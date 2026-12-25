@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "formenergy",
+  "name": "Form Energy",
+  "industries": [
+    "energy"
+  ],
+  "domain": "formenergy.com",
+  "founded": 2017,
+  "presences": [
+    {
+      "site": "boston:formenergy",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://formenergy.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 750000000,
+      "approx": false,
+      "scope": "Series G round",
+      "scopeLevel": "world",
+      "asOf": "August 2026",
+      "source": "https://www.esgtoday.com/form-energy-raises-750-million-for-multi-day-energy-storage-solution/",
+      "label": "latest round",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mateo Jaramillo",
+      "title": "Co-founder and CEO",
+      "group": "leader",
+      "source": "https://www.esgtoday.com/form-energy-raises-750-million-for-multi-day-energy-storage-solution/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Form Energy raised $750 million to expand its multi-day battery factory in West Virginia.",
+      "date": "2026-08",
+      "source": "https://www.esgtoday.com/form-energy-raises-750-million-for-multi-day-energy-storage-solution/"
+    }
+  ]
+}

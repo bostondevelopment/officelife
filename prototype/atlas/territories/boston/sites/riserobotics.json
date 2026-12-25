@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "riserobotics",
+  "name": null,
+  "type": "workshop",
+  "address": "1 Union Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c80b91a3"
+    ]
+  }
+}

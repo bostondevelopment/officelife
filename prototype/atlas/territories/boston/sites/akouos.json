@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "akouos",
+  "name": null,
+  "type": "lab",
+  "address": "645 Summer Street, Suite 200",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "52358769"
+    ]
+  }
+}

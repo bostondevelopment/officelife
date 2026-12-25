@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "flaretx",
+  "name": null,
+  "type": "lab",
+  "address": "200 Technology Square, Suite 501",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f3becaae"
+    ]
+  }
+}

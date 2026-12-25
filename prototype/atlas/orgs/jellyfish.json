@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "jellyfish",
+  "name": "Jellyfish",
+  "legalName": "Jellyfish",
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "domain": "jellyfish.co",
+  "founded": 2017,
+  "logo": {
+    "file": "jellyfish.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:snyk",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.jellyfish.co/privacy-policy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 71000000,
+      "approx": false,
+      "scope": "Series C round",
+      "scopeLevel": "world",
+      "asOf": "2022",
+      "source": "https://jellyfish.co/newsroom/jellyfish-raises-71-million-series-c-funding-led-by-accel-insight-partners-and-tiger-global/",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Andrew Lau",
+      "title": "CEO and Co-founder",
+      "group": "leader",
+      "source": "https://jellyfish.co/newsroom/jellyfish-raises-71-million-series-c-funding-led-by-accel-insight-partners-and-tiger-global/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its software shows companies where their engineers' time actually goes.",
+      "date": "2026-12",
+      "source": "https://www.jellyfish.co/company"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mindgard",
+  "name": "Mindgard",
+  "legalName": "Mindgard",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "mindgard.ai",
+  "logo": {
+    "file": "mindgard.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:ventures406",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://mindgard.ai/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 30000000,
+      "approx": false,
+      "scope": "Series A round led by Album VC",
+      "scopeLevel": "world",
+      "asOf": "August 2026",
+      "source": "https://www.iqcapital.vc/news/mindgard-raises-30m-series-a",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "James Brear",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.iqcapital.vc/news/mindgard-raises-30m-series-a",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It tests AI systems for security weaknesses, and also has a UK office.",
+      "date": "2026-12",
+      "source": "https://mindgard.ai/contact-us"
+    }
+  ]
+}

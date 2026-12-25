@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "seaporttx",
+  "name": "Seaport Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "seaporttx.com",
+  "founded": 2024,
+  "logo": {
+    "file": "seaporttx.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:seaporttx",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://finviz.com/news/413030/seaport-therapeutics-reports-third-quarter-2026-financial-results-and-highlights-recent-corporate-and-clinical-progress"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 254900000,
+      "approx": false,
+      "scope": "May 2026 initial public offering, gross",
+      "scopeLevel": "world",
+      "asOf": "May 2026",
+      "source": "https://www.lw.com/en/news/2026/05/latham-advises-on-seaport-therapeutics-upsized-initial-public-offering",
+      "label": "IPO",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Daphne Zohar",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://investors.seaporttx.com/static-files/bb0657ca-51e8-4267-be6e-ec167e40cabf",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Seaport, which develops drugs for depression and anxiety, went public in 2026 in an upsized offering.",
+      "date": "2026-05",
+      "source": "https://www.lw.com/en/news/2026/05/latham-advises-on-seaport-therapeutics-upsized-initial-public-offering"
+    }
+  ]
+}

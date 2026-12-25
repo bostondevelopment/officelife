@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "agios",
+  "name": "Agios Pharmaceuticals",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "agios.com",
+  "logo": {
+    "file": "agios.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:agios",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.agios.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 539,
+      "approx": false,
+      "scope": "full-time employees company-wide, before 2026 cuts",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://stockanalysis.com/stocks/agio/employees/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Brian Goff",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000129/agio-110526xfyxex991earnin.htm",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

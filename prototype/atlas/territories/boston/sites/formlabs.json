@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "formlabs",
+  "name": null,
+  "type": "office",
+  "address": "35 Medford Street, Suite 201",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0865435d"
+    ]
+  }
+}

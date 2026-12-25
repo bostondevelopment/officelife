@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sublime",
+  "name": "Sublime Systems",
+  "industries": [
+    "energy"
+  ],
+  "domain": "sublime-systems.com",
+  "founded": 2020,
+  "logo": {
+    "file": "sublime.png",
+    "aspect": 1.01
+  },
+  "presences": [
+    {
+      "site": "boston:sublime",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://sublime-systems.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 200000000,
+      "approx": true,
+      "scope": "total funding including a federal grant later withdrawn",
+      "scopeLevel": "world",
+      "asOf": "March 2026",
+      "source": "https://www.canarymedia.com/articles/clean-industry/clean-cement-startup-sublime-cuts-jobs",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rob Davies",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://sublime-systems.com/sublime-systems-appoints-new-chief-executive-officer-an-executive-chair-and-a-board-member-as-it-continues-to-establish-its-commercial-and-industrial-footprint/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Sublime laid off two-thirds of its staff after losing an $87 million federal grant for its Holyoke plant.",
+      "date": "2026-03",
+      "source": "https://www.canarymedia.com/articles/clean-industry/clean-cement-startup-sublime-cuts-jobs"
+    }
+  ]
+}

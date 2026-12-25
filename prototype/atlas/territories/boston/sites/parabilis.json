@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "parabilis",
+  "name": null,
+  "type": "lab",
+  "address": "30 Acorn Park Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "93302412"
+    ]
+  }
+}

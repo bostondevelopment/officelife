@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "primemedicine",
+  "name": "Prime Medicine",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "primemedicine.com",
+  "founded": 2019,
+  "presences": [
+    {
+      "site": "boston:first60",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001894562/000162828026073392/prme-20260930.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 134700000,
+      "approx": false,
+      "scope": "net proceeds of a November 2026 stock offering",
+      "scopeLevel": "world",
+      "asOf": "November 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001894562/000162828026073392/prme-20260930.htm",
+      "label": "Stock offering",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Allan Reine",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001894562/000162828026073392/prme-20260930.htm",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Prime Medicine was built around prime editing, a gene-editing method first published by Broad Institute scientists in 2019.",
+      "date": "2019-10",
+      "source": "https://www.genengnews.com/news/prime-time-for-prime-medicine-gene-editing-startup-raises-315m/"
+    }
+  ]
+}

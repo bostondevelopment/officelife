@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hometap",
+  "name": "Hometap",
+  "legalName": "Hometap",
+  "industries": [
+    "services",
+    "software"
+  ],
+  "domain": "hometap.com",
+  "founded": 2017,
+  "logo": {
+    "file": "hometap.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:hometap",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.hometap.com/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 50000000,
+      "approx": false,
+      "scope": "December 2025 round",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.hometap.com/press-release/hometap-secures-50-million-from-gallatin-point",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jeffrey Glass",
+      "title": "CEO and Co-founder",
+      "group": "leader",
+      "source": "https://www.hometap.com/press-release/hometap-appoints-general-counsel-and-chief-product-officer",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "It raised $50M in December 2025 to keep buying shares in the future value of homes.",
+      "date": "2025-12",
+      "source": "https://www.hometap.com/press-release/hometap-secures-50-million-from-gallatin-point"
+    }
+  ]
+}

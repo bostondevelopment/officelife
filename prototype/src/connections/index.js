@@ -122,10 +122,12 @@ export class Connections {
     this.project = project;
     const at = n => n.spot ? [n.spot.roof[0], n.spot.roof[1], n.spot.roof[2] * n.spot.scale + Math.max(0, n.spot.lift)] : n.at;
 
+    // The more lines are out at once, the fainter each one is, so the full view stays calm.
+    const thin = clamp(165 / Math.max(1, this.links.filter(l => l.live).length), .62, 1);
     for (const l of this.links) {
       const inIndustry = !c.industry || l.ends.some(x => x.spot?.tenants.some(t => t.industries.includes(c.industry)));
       const hub = l.ends.some(x => x.at); l.live = this.on && !l.roofless && this.types.has(l.type) && !c.measure && inIndustry;
-      const goal = !this.on || l.roofless || !this.types.has(l.type) || c.measure ? 0 : f ? (f.links.has(l.i) ? 1 : this.peek && inIndustry && !hub ? .06 : 0) : !inIndustry ? 0 : this.hover === l.i ? 1 : this.hover >= 0 ? .08 : hub ? 0 : small() ? .24 : .46;
+      const goal = !this.on || l.roofless || !this.types.has(l.type) || c.measure ? 0 : f ? (f.links.has(l.i) ? 1 : this.peek && inIndustry && !hub ? .06 : 0) : !inIndustry ? 0 : this.hover === l.i ? 1 : this.hover >= 0 ? .08 : hub ? 0 : (small() ? .24 : .46) * thin;
       l.amt = ease(l.amt, goal, 5); const A = at(l.ends[0]), B = at(l.ends[1]); l.h = hub ? 40 : height(A, B) * (1 + l.nth * .45);
       l.A = A; l.B = B; this.arcs.set(l.i, A, B, l.h, l.amt, l.seed, l.type === 'money' || l.type === 'client' || l.type === 'family');
     }

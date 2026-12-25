@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "athenahealth",
+  "name": "Boston Landing",
+  "type": "office",
+  "address": "80 Guest Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "854fe002"
+    ]
+  }
+}

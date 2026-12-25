@@ -436,6 +436,12 @@ def coverage(only=None):
         lack = lambda f: sorted(i for i, o in here.items() if not f(o)); has = lambda *m: lambda o: any(f["metric"] in m for f in o["facts"]); money = {m["id"] for m in tax["metrics"] if m["unit"] == "money"}
         for label, f in (("No employee count", has("employees")), ("No open-jobs count", has("openings")), ("No money figure", has(*money)), ("No leader", lambda o: any(p["group"] == "leader" for p in o["people"])), ("No logo, or a placeholder", lambda o: o.get("logo", {}).get("quality") != "placeholder" and "logo" in o), ("Board or executives missing", lambda o: any(p["group"] != "leader" for p in o["people"]))):
             v = lack(f); print(f"\n{label} ({len(v)}): {', '.join(v)}")
+        links = ROOT.parent / "src/connections/data.json"
+        if links.exists():
+            deg = Counter(); [deg.update((l["from"], l["to"])) for l in read(links)["links"]]
+            money_in = {i for i, o in here.items() if {"venture", "investing", "hub"} & set(o["industries"][:1])}
+            thin = sorted((deg[i], i) for i in money_in if deg[i] < 3); print(f"\nInvestors and startup hubs with under 3 connections: look for local companies they backed that are missing here ({len(thin)}): " + ", ".join(f"{i} {n}" for n, i in thin))
+            alone = sorted(i for i in here if not deg[i] and i not in money_in); print(f"\nNo connection to anyone yet ({len(alone)}): {', '.join(alone)}")
         old = sorted(i for i, o in here.items() if any((today - datetime.date.fromisoformat((f["checked"] + "-01-01")[:10])).days > 180 for f in o["facts"])); print(f"\nLast checked over 6 months ago ({len(old)}): {', '.join(old)}")
 
 def new_territory(tid, name, lng, lat):

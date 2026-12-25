@@ -223,20 +223,28 @@ export class CityScene {
     this.labels = [];
     const placed = [], flatQ = new THREE.Quaternion(), Z = new THREE.Vector3(0, 0, 1), P = new THREE.Vector3(), V = new THREE.Vector3();
     const far = smooth(15.2, 13.2, zoom), small = W < 720 ? .78 : 1;
+    // A shared tower shows its three main tenants; selecting it brings out all of them, side by side when there are many.
+    for (const s of this.spots) {
+      const list = s === sel ? s.logos : s.logos.filter(l => !ind || l.company.industries.includes(ind)).slice(0, 3);
+      s.cols = s === sel ? list.length > 6 ? 3 : list.length > 3 ? 2 : 1 : 1; s.rows = Math.max(1, Math.ceil(list.length / s.cols)); s.base = list.at(-1) ?? s.logos.at(-1);
+      for (const l of s.logos) { const k = list.indexOf(l); l.in = k >= 0; if (l.in) { l.row = k % s.rows; l.col = Math.floor(k / s.rows); } else { l.row ??= 0; l.col ??= 0; } }
+    }
     for (const { s, l, i } of this.signs) {
-      const n = s.logos.length, a = l.company.logo.aspect, chosen = s === sel, match = !ind || l.company.industries.includes(ind);
-      const flatH = Math.max(11, s.roof[3] * 2.15 / Math.hypot(1, a) / (n > 1 ? 1.25 : 1));
+      const n = s.rows, a = l.company.logo.aspect, chosen = s === sel, match = !ind || l.company.industries.includes(ind);
+      const flatH = Math.max(11, s.roof[3] * 2.15 / Math.hypot(1, a) / (s.logos.length > 1 ? 1.25 : 1));
       const raised = Math.max(s.sel, 1 - smooth(44, 82, flatH * s.px), sel ? 0 : clamp(s.lift / 30));
-      const px = mix((l.company.rank < 14 ? 58 : 45) * mix(1, 1.12, far), n > 1 ? 78 : 96, s.sel) * small / Math.sqrt(a) * (a > 1 ? 1.1 : 1);
+      const px = mix((l.company.rank < 14 ? 58 : 45) * mix(1, 1.12, far), s.cols > 1 ? 62 : s.logos.length > 1 ? 78 : 96, s.sel) * small / Math.sqrt(a) * (a > 1 ? 1.1 : 1);
       const size = mix(flatH, Math.max(flatH * mix(1, .8, s.sel), px / s.px), raised) * (chosen ? Math.min(1, 150 * small / (Math.max(flatH * .8, px / s.px) * s.px)) : 1);
       const roofZ = s.roof[2] * s.scale + s.lift;
       const anchor = mix(roofZ, Math.max(roofZ, 170 + s.lift), far * (1 - s.sel));
-      const slot = i - (n - 1) / 2;
+      const slot = Math.min(l.row, n - 1) - (n - 1) / 2;
       P.set(s.roof[0], s.roof[1], roofZ + .4);
       const fx = Math.cos(s.turn), fy = Math.sin(s.turn), gap = slot * flatH * 1.12;
       P.x += fy * gap * (1 - raised); P.y -= fx * gap * (1 - raised);
       P.z = mix(P.z, anchor + size * .85, raised);
-      P.addScaledVector(up, (n - 1 - i) * size * 1.16 * raised);
+      const even = size * Math.sqrt(a) / (a > 1 ? 1.1 : 1), step1 = mix(size * 1.16, even * 1.16, s.sel), side = (l.col - (s.cols - 1) / 2) * even * 2.05 * raised;
+      l.up = ease(l.up ?? n - 1 - l.row, Math.max(0, n - 1 - l.row), 7); l.side = ease(l.side ?? 0, side, 7);
+      P.addScaledVector(up, l.up * step1 * raised).addScaledVector(right, l.side);
       // Where the sign would sit without climbing. Crowding is judged from here, so a sign's own movement never changes the answer.
       const w0 = wAt(P.x, P.y, P.z), sy0 = (.5 - (e[1] * P.x + e[5] * P.y + e[9] * P.z + e[13]) / w0 * .5) * H;
       P.addScaledVector(up, l.climb * size * raised);
@@ -249,7 +257,7 @@ export class CityScene {
       // The more important sign wins when two would overlap on screen.
       const w = wAt(P.x, P.y, P.z), sx = ((e[0] * P.x + e[4] * P.y + e[8] * P.z + e[12]) / w * .5 + .5) * W, sy = (.5 - (e[1] * P.x + e[5] * P.y + e[9] * P.z + e[13]) / w * .5) * H;
       const hw = size * a * s.px / 2 + 3, hh = size * s.px / 2 + 3;
-      let ok = w > 0 && (match || chosen) && (!sel || chosen) && (!this.measure || !!sel || !!ball);
+      let ok = w > 0 && (l.in || !!ball) && (match || chosen) && (!sel || chosen) && (!this.measure || !!sel || !!ball);
       let climb = 0;
       if (ok && raised > .35 && !chosen && up1 < .5) {
         const held = l.goal ?? 0;
@@ -269,10 +277,10 @@ export class CityScene {
       l.mesh.scale.setScalar(size2 * (.6 + .4 * l.show));
       if (ball && ok && up1 > .8) this.labels.push({ x: sx, y: sy + size2 * s.px / 2, fact: ball.fact, id: l.company.id, big: ball.radius * s.px });
       for (const m of l.mesh.material) m.opacity = l.show;
-      if (i === n - 1) {
+      if (l === s.base) {
         const on = raised * (match ? 1 : 0) * (sel && !chosen ? 0 : 1) * (this.measure && !sel ? 0 : 1);
         s.beam.visible = on > .02;
-        const u = s.beam.material.uniforms; u.uA.value.set(s.roof[0], s.roof[1], roofZ); u.uB.value.copy(P).addScaledVector(up, -size * .5 * l.show);
+        const u = s.beam.material.uniforms; u.uA.value.set(s.roof[0], s.roof[1], roofZ); u.uB.value.copy(P).addScaledVector(up, -size * .5 * l.show).addScaledVector(right, -l.side);
         u.uAmt.value = on * mix(.62, 1, far); u.uRight.value.copy(right).multiplyScalar(mix(7, 11, far) / s.px);
       }
     }

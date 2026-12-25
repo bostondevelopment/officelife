@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kolect",
+  "name": "Kolect AI",
+  "legalName": "Panoverse Inc.",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "kolect.ai",
+  "logo": {
+    "file": "kolect.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:onekendall200",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.kolect.ai/privacy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 1200000,
+      "approx": true,
+      "scope": "pre-seed round, reported amount",
+      "scopeLevel": "world",
+      "asOf": "January 2026",
+      "source": "https://linkventures.com/portfolio-news/kolect-ai-secures-1-2m-pre-seed-6f11d943",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It automates campaigns that brands run with small-audience influencers.",
+      "date": "2026-12",
+      "source": "https://www.linkventures.com/portfolio"
+    }
+  ]
+}

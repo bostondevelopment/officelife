@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lovepop",
+  "name": null,
+  "type": "office",
+  "address": "68 Harrison Avenue, 6th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "70a8660c"
+    ]
+  }
+}

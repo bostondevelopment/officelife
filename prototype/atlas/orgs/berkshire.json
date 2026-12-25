@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "berkshire",
+  "name": "Berkshire Partners",
+  "industries": [
+    "investing"
+  ],
+  "domain": "berkshirepartners.com",
+  "founded": 1986,
+  "presences": [
+    {
+      "site": "boston:clarendon200",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://berkshirepartners.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 7800000000,
+      "approx": true,
+      "scope": "commitments to Berkshire Fund XI",
+      "scopeLevel": "world",
+      "asOf": "October 2024",
+      "source": "https://en.antaranews.com/news/331981/berkshire-partners-announces-close-of-fund-xi-with-approximately-78-billion-in-commitments",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Berkshire Partners closed its Fund XI with about $7.8 billion of commitments.",
+      "date": "2024-10",
+      "source": "https://en.antaranews.com/news/331981/berkshire-partners-announces-close-of-fund-xi-with-approximately-78-billion-in-commitments"
+    }
+  ]
+}

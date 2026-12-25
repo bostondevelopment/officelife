@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "akouos",
+  "name": "Akouos",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "akouos.com",
+  "founded": 2016,
+  "presences": [
+    {
+      "site": "boston:akouos",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://cms.mhra.gov.uk//system/files/2026-04/mhra-102165-pip01-25.pdf"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Akouos makes gene therapies for inherited hearing loss and has been part of Eli Lilly since 2022.",
+      "date": "2022",
+      "source": "https://www.ibj.com/articles/lilly-to-acquire-gene-therapy-startup-for-487m"
+    }
+  ]
+}

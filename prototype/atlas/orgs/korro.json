@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "korro",
+  "name": "Korro Bio",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "korrobio.com",
+  "founded": 2018,
+  "presences": [
+    {
+      "site": "boston:first60",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001703647/000119312526448550/krro-20260930.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 80300000,
+      "approx": false,
+      "scope": "first quarter 2026 private share sale, net",
+      "scopeLevel": "world",
+      "asOf": "March 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001703647/000119312526448550/krro-20260930.htm",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ram Aiyar",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Novo Nordisk is ending its research deal with Korro, effective February 2027.",
+      "date": "2026-11",
+      "source": "https://www.pharmexec.com/view/novo-terminates-research-collaboration-korro-bio"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+[
+ {
+  "i": 0,
+  "from": "flagship",
+  "to": "seres",
+  "verdict": "corrected",
+  "new": {
+   "type": "family",
+   "label": "founded",
+   "since": "2010",
+   "detail": "Seres, which makes drugs from gut bacteria, was created inside Flagship Pioneering, a firm that builds biotech companies.",
+   "source": "https://medcitynews.com/2013/11/microbiome-seres-health-new-startup-treating-disease-gut/"
+  },
+  "source": "https://medcitynews.com/2013/11/microbiome-seres-health-new-startup-treating-disease-gut/",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "racapital",
+  "to": "seres",
+  "verdict": "corrected",
+  "new": {
+   "detail": "RA Capital, a health care investment firm, lists Seres, which makes drugs from gut bacteria, among its investments."
+  },
+  "source": "https://www.racap.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "flagship",
+  "to": "sailbio",
+  "verdict": "corrected",
+  "new": {
+   "since": "2023",
+   "source": "https://www.flagshippioneering.com/news/press-release/flagship-pioneering-announces-the-merger-of-two-leading-programmable-medicine-platforms-to-form-sail-biomedicines",
+   "detail": "Flagship Pioneering founded Sail, a developer of RNA medicines, formed in 2023 by merging two of its startups."
+  },
+  "source": "https://www.flagshippioneering.com/news/press-release/flagship-pioneering-announces-the-merger-of-two-leading-programmable-medicine-platforms-to-form-sail-biomedicines",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "thirdrock",
+  "to": "agios",
+  "verdict": "corrected",
+  "new": {
+   "label": "was an early investor in",
+   "since": "2008",
+   "source": "https://www.biospace.com/agios-pharmaceuticals-closes-33-million-series-a-funding",
+   "detail": "Third Rock Ventures co-led the 2008 first funding round of Agios, which makes drugs for rare blood diseases."
+  },
+  "source": "https://www.biospace.com/agios-pharmaceuticals-closes-33-million-series-a-funding",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "thirdrock",
+  "to": "rhythm",
+  "verdict": "corrected",
+  "new": {
+   "label": "was an early investor in",
+   "since": "2010",
+   "source": "https://www.biospace.com/rhythm-closes-40-million-series-a-financing",
+   "detail": "Third Rock Ventures joined the first funding round of Rhythm, a maker of drugs for rare kinds of obesity, in 2010."
+  },
+  "source": "https://www.biospace.com/rhythm-closes-40-million-series-a-financing",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "thirdrock",
+  "to": "flaretx",
+  "verdict": "corrected",
+  "new": {
+   "label": "led the first funding of",
+   "since": "2021",
+   "source": "https://globalgenes.org/raredaily/flare-launches-with-82-million-to-advance-novel-drug-discovery-approach-for-transcription-factors/",
+   "detail": "Third Rock Ventures led the 2021 funding that launched Flare, a company developing cancer drugs."
+  },
+  "source": "https://globalgenes.org/raredaily/flare-launches-with-82-million-to-advance-novel-drug-discovery-approach-for-transcription-factors/",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "racapital",
+  "to": "aktis",
+  "verdict": "corrected",
+  "new": {
+   "detail": "RA Capital, a health care investment firm, lists Aktis, which is developing radioactive cancer drugs, among its investments."
+  },
+  "source": "https://www.racap.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "aktis",
+  "to": "lilly",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://medcitynews.com/2026/01/aktis-oncology-ipo-miniprotein-radiopharmaceutical-cancer-radiation-akts/",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "racapital",
+  "to": "parabilis",
+  "verdict": "corrected",
+  "new": {
+   "detail": "RA Capital, a health care investment firm, lists cancer drug developer Parabilis among its investments."
+  },
+  "source": "https://www.racap.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "broad",
+  "to": "primemedicine",
+  "verdict": "corrected",
+  "new": {
+   "detail": "The Broad Institute lets Prime Medicine use prime editing, a way to rewrite DNA invented at Broad, to make treatments."
+  },
+  "source": "https://www.genengnews.com/news/prime-time-for-prime-medicine-gene-editing-startup-raises-315m/",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "primemedicine",
+  "to": "beam",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Prime Medicine and Beam, two companies that edit genes to treat disease, have shared technology rights since 2019."
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/0001894562/000162828026073392/prme-20260930.htm",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "primemedicine",
+  "to": "bms",
+  "verdict": "corrected",
+  "new": {
+   "since": "2024-09",
+   "detail": "Prime Medicine's gene editing is being used by a Bristol Myers Squibb unit to develop treatments made from immune cells."
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/0001894562/000162828026073392/prme-20260930.htm",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "fprime",
+  "to": "primemedicine",
+  "verdict": "corrected",
+  "new": {
+   "detail": "F-Prime, a venture capital firm, lists Prime Medicine, a gene-editing company, among its investments."
+  },
+  "source": "https://fprimecapital.com/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "fprime",
+  "to": "bicara",
+  "verdict": "corrected",
+  "new": {
+   "detail": "F-Prime, a venture capital firm, lists cancer drug developer Bicara among its investments."
+  },
+  "source": "https://fprimecapital.com/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "racapital",
+  "to": "bicara",
+  "verdict": "corrected",
+  "new": {
+   "detail": "RA Capital, a health care investment firm, lists cancer drug developer Bicara among its investments."
+  },
+  "source": "https://www.racap.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "thirdrock",
+  "to": "seaporttx",
+  "verdict": "corrected",
+  "new": {
+   "since": "2024-04",
+   "source": "https://www.sec.gov/Archives/edgar/data/1782999/000119312524090082/d798323dex991.htm",
+   "detail": "Third Rock Ventures joined the 2024 first funding round of Seaport, which develops drugs for depression and anxiety."
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/1782999/000119312524090082/d798323dex991.htm",
+  "how": "opened page"
+ },
+ {
+  "i": 16,
+  "from": "atlas",
+  "to": "alnylam",
+  "verdict": "corrected",
+  "new": {
+   "label": "was an early investor in",
+   "source": "https://www.sec.gov/Archives/edgar/data/1178670/000095013504001018/b49404apsv1.htm",
+   "detail": "Atlas Venture was an early investor in drug maker Alnylam and had a partner on its board when it filed to go public in 2004."
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/1178670/000095013504001018/b49404apsv1.htm",
+  "how": "opened page"
+ },
+ {
+  "i": 17,
+  "from": "fprime",
+  "to": "kensho",
+  "verdict": "corrected",
+  "new": {
+   "detail": "F-Prime invested in Kensho, a Cambridge artificial intelligence company that S&P Global bought in 2018."
+  },
+  "source": "https://fprimecapital.com/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 18,
+  "from": "racapital",
+  "to": "nimbus",
+  "verdict": "corrected",
+  "new": {
+   "detail": "RA Capital, a health care investment firm, lists drug discovery company Nimbus among its investments."
+  },
+  "source": "https://www.racap.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 19,
+  "from": "racapital",
+  "to": "verve",
+  "verdict": "corrected",
+  "new": {
+   "detail": "RA Capital invested in Verve, a gene-editing company for heart disease that Eli Lilly bought in 2025."
+  },
+  "source": "https://www.racap.com/portfolio",
+  "how": "opened page"
+ }
+]

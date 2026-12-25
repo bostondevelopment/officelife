@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "rapport",
+  "name": "Rapport Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "rapportrx.com",
+  "founded": 2022,
+  "logo": {
+    "file": "rapport.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:high99",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526446217/rapp-20260930.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 410700000,
+      "approx": false,
+      "scope": "October-November 2026 share and convertible note sales, net",
+      "scopeLevel": "world",
+      "asOf": "November 2026",
+      "source": "https://www.cooley.com/news/coverage/2026/2026-11-02-rapport-announces-closing-of-$410-7-million-underwritten-offerings-concurrent-private-placement",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Abraham Ceesay",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://biospace.com/press-releases/rapport-therapeutics-reports-third-quarter-2026-financials-and-provides-business-update",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Rapport reported a positive mid-stage bipolar mania trial and plans two final-stage studies in 2027.",
+      "date": "2026-10",
+      "source": "https://finviz.com/news/404329/rapport-therapeutics-announces-positive-topline-results-from-its-phase-2-trial-of-rap-219-for-the-treatment-of-bipolar-mania"
+    }
+  ]
+}

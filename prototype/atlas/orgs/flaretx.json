@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "flaretx",
+  "name": "Flare Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "flaretx.com",
+  "logo": {
+    "file": "flaretx.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:flaretx",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.flaretx.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 85000000,
+      "approx": false,
+      "scope": "Series C round",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://trial.medpath.com/news/flare-therapeutics-secures-85m-series-c-appoints-anna-protopapas-as-ceo-to-advance-first-in-class-aron-degrader-for-prostate-cancer",
+      "label": "Series C round",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Anna Protopapas",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://trial.medpath.com/news/flare-therapeutics-secures-85m-series-c-appoints-anna-protopapas-as-ceo-to-advance-first-in-class-aron-degrader-for-prostate-cancer",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

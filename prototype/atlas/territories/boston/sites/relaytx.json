@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "relaytx",
+  "name": null,
+  "type": "lab",
+  "address": "60 Hampshire Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1ca8ad2a"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "thl",
+  "name": "THL Partners",
+  "industries": [
+    "investing"
+  ],
+  "domain": "thl.com",
+  "founded": 1974,
+  "logo": {
+    "file": "thl.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:fed100",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://thl.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 6350000000,
+      "approx": false,
+      "scope": "investable capital in THL Equity Fund X",
+      "scopeLevel": "world",
+      "asOf": "May 2026",
+      "source": "https://thl.com/articles/thl-partners-raises-6-35-billion-of-investable-capital-for-fund-x/",
+      "status": "corrected",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Todd Abbrecht",
+      "title": "Co-Chief Executive Officer",
+      "group": "leader",
+      "source": "https://thl.com/articles/thl-partners-raises-6-35-billion-of-investable-capital-for-fund-x/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Scott Sperling",
+      "title": "Co-Chief Executive Officer",
+      "group": "leader",
+      "source": "https://thl.com/articles/thl-partners-raises-6-35-billion-of-investable-capital-for-fund-x/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "THL, founded in 1974, led early buyouts including Snapple and Experian.",
+      "date": "1974",
+      "source": "https://thl.com/about/"
+    }
+  ]
+}

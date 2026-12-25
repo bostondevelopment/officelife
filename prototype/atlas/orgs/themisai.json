@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "themisai",
+  "name": "Themis AI",
+  "legalName": "Themis AI",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "themisai.io",
+  "founded": 2021,
+  "presences": [
+    {
+      "site": "boston:onekendall200",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.themisai.io/privacy-policy"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Stewart Jamieson",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.themisai.io/about",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It came out of Daniela Rus's lab at MIT CSAIL and builds tools that flag when AI may be wrong.",
+      "date": "2026-12",
+      "source": "https://www.themisai.io/about"
+    }
+  ]
+}

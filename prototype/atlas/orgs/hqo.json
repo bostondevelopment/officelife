@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hqo",
+  "name": "HqO",
+  "legalName": "HqO",
+  "industries": [
+    "software"
+  ],
+  "domain": "hqo.com",
+  "logo": {
+    "file": "hqo.png",
+    "aspect": 1.73
+  },
+  "presences": [
+    {
+      "site": "boston:hqo",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.hqo.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 50000000,
+      "approx": true,
+      "scope": "Series D round led by Koch Real Estate Investments (more than $50 million)",
+      "scopeLevel": "world",
+      "asOf": "October 2023",
+      "source": "https://commercialobserver.com/2023/10/hqo-koch-funding-series-d/",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Chase Garbarino",
+      "title": "Co-founder and CEO",
+      "group": "leader",
+      "source": "https://commercialobserver.com/2026/10/hqo-rex/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It makes software that landlords use to run office buildings and serve their tenants.",
+      "date": "2026-12",
+      "source": "https://commercialobserver.com/2026/10/hqo-rex/"
+    }
+  ]
+}

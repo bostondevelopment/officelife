@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "state200",
+  "name": null,
+  "type": "office",
+  "address": "200 State Street, 12th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "bce57121"
+    ]
+  }
+}

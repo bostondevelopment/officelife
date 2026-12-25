@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "insurify",
+  "name": "Insurify",
+  "legalName": "Insurify",
+  "industries": [
+    "insurer",
+    "software",
+    "ai"
+  ],
+  "domain": "insurify.com",
+  "founded": 2013,
+  "logo": {
+    "file": "insurify.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:broadway201",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://insurify.com/terms"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 100000000,
+      "approx": false,
+      "scope": "Series B round",
+      "scopeLevel": "world",
+      "asOf": "September 2021",
+      "source": "https://www.businesswire.com/news/home/20210901005592/en/Insurify-Secures-100M-in-Series-B-financing-led-by-Motive-Partners",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 250,
+      "approx": true,
+      "scope": "company-wide, 250+ on its About page",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://insurify.com/about",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Snejina Zacharia",
+      "title": "Co-founder and co-CEO",
+      "group": "leader",
+      "source": "https://en.wikipedia.org/wiki/Insurify",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It began as an idea in MIT's $100K entrepreneurship competition in 2013.",
+      "date": "2013",
+      "source": "https://insurify.com/about"
+    }
+  ]
+}

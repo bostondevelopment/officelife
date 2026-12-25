@@ -3,7 +3,7 @@
   "id": "ventures406",
   "name": "Independence Wharf",
   "type": "office",
-  "address": "470 Atlantic Avenue, 12th floor",
+  "address": "470 Atlantic Avenue",
   "geometry": {
     "source": "buildings",
     "buildings": [

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "riserobotics",
+  "name": "RISE Robotics",
+  "industries": [
+    "robotics"
+  ],
+  "domain": "riserobotics.com",
+  "founded": 2011,
+  "logo": {
+    "file": "riserobotics.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:riserobotics",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://riserobotics.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 10000000,
+      "approx": false,
+      "scope": "round closed with Gates Corporation",
+      "scopeLevel": "world",
+      "asOf": "2024",
+      "source": "https://riserobotics.com/company/",
+      "label": "2024 round",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Hiten Sonpal",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://riserobotics.com/company/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "RISE swaps hydraulics for belt-driven actuators; its SuperJammer prototype set a Guinness record by lifting over 7,000 pounds.",
+      "date": "2025",
+      "source": "https://riserobotics.com/company/"
+    }
+  ]
+}

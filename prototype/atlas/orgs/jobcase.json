@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "jobcase",
+  "name": "Jobcase",
+  "legalName": "Jobcase",
+  "industries": [
+    "software"
+  ],
+  "domain": "jobcase.com",
+  "founded": 2015,
+  "logo": {
+    "file": "jobcase.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:broadway201",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bbb.org/us/ma/cambridge/profile/electronics-and-technology/jobcase-inc-0021-145334"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 100000000,
+      "approx": false,
+      "scope": "growth round led by Providence Strategic Growth",
+      "scopeLevel": "world",
+      "asOf": "2019",
+      "source": "https://www.wbur.org/news/2019/02/28/jobcases-100m-funding-round-will-help-startup-grow-and-stay-in-mass",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Don Koetting",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.bbb.org/us/ma/cambridge/profile/electronics-and-technology/jobcase-inc-0021-145334",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It runs an online community where hourly workers help each other find jobs.",
+      "date": "2019-02",
+      "source": "https://www.wbur.org/news/2019/02/28/jobcases-100m-funding-round-will-help-startup-grow-and-stay-in-mass"
+    }
+  ]
+}

@@ -109,7 +109,8 @@ async function start() {
   function approach(spot, orbit) {
     // Aim at the middle of the lifted building, so scrolling in leads to its windows; look down into a ballpark.
     const campus = spot.radius > 130, park = !!spot.home; arrived = false;
-    glide({ center: place(campus ? spot.center : spot.roof), zoom: fit(spot) + (park ? .35 : 0), pitch: park ? 50 : campus ? 58 : 66, bearing: park ? spot.toward - 4 : map.getBearing() + 35, elevation: 62 + (campus ? 0 : spot.top * .55), padding: small() ? { right: 0, bottom: 58 + heights.half() } : { right: 300, bottom: 0 } }, 2600, () => { arrived = true; if (city.selected === spot && !calm && orbit && !park) { spin = true; wake(); } });
+    const signs = spot.tenants.length, back = campus ? 0 : signs > 4 ? (small() ? .45 : .15) : signs > 2 && small() ? .2 : 0; // leave room for a tall group of signs
+    glide({ center: place(campus ? spot.center : spot.roof), zoom: fit(spot) - back + (park ? .35 : 0), pitch: park ? 50 : campus ? 58 : 66, bearing: park ? spot.toward - 4 : map.getBearing() + 35, elevation: 62 + (campus ? 0 : spot.top * .55 + back * 130), padding: small() ? { right: 0, bottom: 58 + heights.half() } : { right: 300, bottom: 0 } }, 2600, () => { arrived = true; if (city.selected === spot && !calm && orbit && !park) { spin = true; wake(); } });
   }
   /** Let go of the camera. If it was on its way down to street level, put it there without a jump. */
   function stop() {

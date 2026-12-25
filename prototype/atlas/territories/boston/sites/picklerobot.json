@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "picklerobot",
+  "name": null,
+  "type": "office",
+  "address": "465 Medford Street, Suite 102",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3a1cb485"
+    ]
+  }
+}

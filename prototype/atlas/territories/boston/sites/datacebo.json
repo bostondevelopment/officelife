@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "datacebo",
+  "name": null,
+  "type": "office",
+  "address": "229 Berkeley Street, Suite 201",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "758a7cb4"
+    ]
+  }
+}

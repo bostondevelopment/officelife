@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "teradar",
+  "name": null,
+  "type": "office",
+  "address": "88 Black Falcon Avenue, Suite 188",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c5bf2611"
+    ]
+  }
+}

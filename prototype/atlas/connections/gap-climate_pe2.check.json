@@ -1,0 +1,164 @@
+[
+ {
+  "i": 0,
+  "from": "ta",
+  "to": "advent",
+  "verdict": "corrected",
+  "new": {
+   "detail": "TA founder Peter Brooke spun Advent International, another investment firm, out of TA Associates in 1984."
+  },
+  "source": "https://en.wikipedia.org/wiki/TA_Associates",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "ta",
+  "to": "summit",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Roe Stamps and Stephen Woodsum left careers at TA Associates and founded Summit Partners, an investment firm, in 1984."
+  },
+  "source": "https://en.wikipedia.org/wiki/Summit_Partners",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "hancock",
+  "to": "harbourvest",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Insurer John Hancock started HarbourVest in 1982 as Hancock Venture Partners; it became independent in 1997."
+  },
+  "source": "https://en.wikipedia.org/wiki/HarbourVest_Partners",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "thl",
+  "to": "berkshire",
+  "verdict": "corrected",
+  "new": {
+   "label": "founders from",
+   "since": "1986",
+   "detail": "Berkshire Partners co-founder Richard Lubin was a partner at investor Thomas H. Lee's firm before starting Berkshire."
+  },
+  "source": "https://berkshirepartners.com/?p=643",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "charlesbank",
+  "to": "wayfair",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Charlesbank co-led a $535 million loan-like investment in online retailer Wayfair in 2020 and has since exited."
+  },
+  "source": "https://www.charlesbank.com/investments/wayfair/",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "greathill",
+  "to": "wayfair",
+  "verdict": "corrected",
+  "new": {
+   "since": "2011",
+   "detail": "Michael Kumin, a managing partner at investor Great Hill, is lead independent director of online retailer Wayfair."
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/1616707/000161670726000074/w-20260331.htm",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "thl",
+  "to": "mgb",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Scott Sperling, co-CEO of investment firm THL, chairs the board of the Mass General Brigham hospital system."
+  },
+  "source": "https://www.massnurses.org/2026/12/10/mgb-home-care-clinicians-to-protest-outside-board-chairs-private-equity-office-in-boston-on-december-14-for-a-fair-first-contract-to-protect-patient-care/",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "baincapital",
+  "to": "danafarber",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Josh Bekenstein, a senior advisory partner at investor Bain Capital, chairs the board of Dana-Farber Cancer Institute."
+  },
+  "source": "https://baincapital.com/people/josh-bekenstein",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "baincapital",
+  "to": "celtics",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Bain Capital's Steve Pagliuca personally co-owned and helped run the Celtics until the 2025 sale."
+  },
+  "source": "https://media.wbur.org/wp/2025/08/Steve-Pagliuca-Statement-on-Celtics-Closing.pdf",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "thl",
+  "to": "righthand",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investment firm THL has backed RightHand Robotics, a maker of warehouse picking robots, since 2021."
+  },
+  "source": "https://thl.com/company/righthand-robotics/",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "mit",
+  "to": "righthand",
+  "verdict": "corrected",
+  "new": {
+   "detail": "RightHand Robotics, a warehouse robot maker, spun out of MIT; co-founder Lael Odhner holds three MIT degrees."
+  },
+  "source": "https://news.mit.edu/2021/righthand-robotics-0701",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "engine",
+  "to": "sublime",
+  "verdict": "unsupported",
+  "new": {},
+  "source": "https://engine.xyz/resident-companies/sublime-systems",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "engine",
+  "to": "formenergy",
+  "verdict": "unsupported",
+  "new": {},
+  "source": "https://engine.xyz/resident-companies/form-energy",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "engine",
+  "to": "riserobotics",
+  "verdict": "unsupported",
+  "new": {},
+  "source": "https://engine.xyz/resident-companies/rise-robotics",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "engine",
+  "to": "kytopen",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Kytopen, a cell engineering company, is a resident of The Engine, a shared space for hard-tech startups."
+  },
+  "source": "https://engine.xyz/resident-companies/kytopen",
+  "how": "opened page"
+ }
+]

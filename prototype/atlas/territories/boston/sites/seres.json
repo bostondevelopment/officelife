@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "seres",
+  "name": null,
+  "type": "lab",
+  "address": "101 Cambridge Park Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e20d2bac"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "first60",
+  "name": null,
+  "type": "lab",
+  "address": "60 First Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c9f66aca"
+    ]
+  }
+}

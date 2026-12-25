@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "panorama",
+  "name": "Panorama Education",
+  "legalName": "Panorama Education",
+  "industries": [
+    "education",
+    "software"
+  ],
+  "domain": "panoramaed.com",
+  "founded": 2012,
+  "logo": {
+    "file": "panorama.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:panorama",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www2.dallasisd.org/inside_disd/depts/business/support/purchasing/vendordetail.cfm?av=PANORAMA+EDUCATION%2C+INC&CCode=20240&desc=CONSULTANT+SERVICES+-+ACADEMIC&bidnum=207972"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 60000000,
+      "approx": false,
+      "scope": "Series C round led by General Atlantic",
+      "scopeLevel": "world",
+      "asOf": "September 2021",
+      "source": "https://www.generalatlantic.com/media-article/panorama-education-raises-60m-in-series-c-funding-led-by-general-atlantic-to-expand-tools-for-educators-to-effectively-support-every-student/",
+      "status": "corrected",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Aaron Feuer",
+      "title": "CEO and Co-founder",
+      "group": "leader",
+      "source": "https://www.panoramaed.com/about",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It began by running surveys of students, parents and teachers for school districts.",
+      "date": "2015-08",
+      "source": "https://techcrunch.com/2015/08/04/panorama-raises-12-million-to-help-schools-understand-their-students"
+    }
+  ]
+}

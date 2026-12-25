@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nimbus",
+  "name": null,
+  "type": "office",
+  "address": "22 Boston Wharf Road, Floor 9",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cb2a982e"
+    ]
+  }
+}

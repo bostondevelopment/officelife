@@ -1,0 +1,192 @@
+{
+ "hubs": [
+  {
+   "id": "mgb",
+   "name": "Mass General Brigham",
+   "kind": "parent",
+   "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates"
+  }
+ ],
+ "links": [
+  {
+   "from": "ta",
+   "to": "advent",
+   "type": "family",
+   "label": "spun out",
+   "detail": "Advent International was set up in 1984 by TA founder Peter Brooke as a spin-out from TA Associates.",
+   "since": "1984",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/TA_Associates",
+   "how": "opened page"
+  },
+  {
+   "from": "ta",
+   "to": "summit",
+   "type": "people",
+   "label": "founders from",
+   "detail": "Summit Partners' founders, Roe Stamps and Stephen Woodsum, had worked together at TA Associates.",
+   "since": "1984",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/Summit_Partners",
+   "how": "opened page"
+  },
+  {
+   "from": "hancock",
+   "to": "harbourvest",
+   "type": "family",
+   "label": "spun out",
+   "detail": "HarbourVest began in 1982 as Hancock Venture Partners, a subsidiary of John Hancock Insurance.",
+   "since": "1982",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/HarbourVest_Partners",
+   "how": "opened page"
+  },
+  {
+   "from": "thl",
+   "to": "berkshire",
+   "type": "people",
+   "label": "roots in",
+   "detail": "Berkshire Partners, founded in 1984, traces its roots back to Thomas H. Lee Partners.",
+   "since": "1984",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/Berkshire_Partners",
+   "how": "opened page"
+  },
+  {
+   "from": "charlesbank",
+   "to": "wayfair",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Charlesbank co-led a $535 million convertible debt placement in Wayfair in 2020; the holding is now sold.",
+   "since": "2020",
+   "until": null,
+   "current": false,
+   "source": "https://www.charlesbank.com/investments/wayfair/",
+   "how": "opened page"
+  },
+  {
+   "from": "greathill",
+   "to": "wayfair",
+   "type": "people",
+   "label": "board director",
+   "detail": "Great Hill managing partner Michael Kumin has served on Wayfair's board as lead independent director.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.greathillpartners.com/companies/wayfair",
+   "how": "opened page"
+  },
+  {
+   "from": "thl",
+   "to": "mgb",
+   "type": "people",
+   "label": "co-CEO chairs board",
+   "detail": "THL co-CEO Scott Sperling chairs the board of Mass General Brigham.",
+   "since": "2018",
+   "until": null,
+   "current": true,
+   "source": "https://bwhbulletin.org/2020/01/30/brigham-leaders-unveil-new-portrait-to-honor-sperling/",
+   "how": "opened page"
+  },
+  {
+   "from": "baincapital",
+   "to": "danafarber",
+   "type": "people",
+   "label": "partner chairs board",
+   "detail": "Josh Bekenstein, a Bain Capital founder and senior advisory partner, chairs Dana-Farber's board.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://baincapital.com/people/josh-bekenstein",
+   "how": "opened page"
+  },
+  {
+   "from": "baincapital",
+   "to": "celtics",
+   "type": "people",
+   "label": "co-owner from",
+   "detail": "Steve Pagliuca of Bain Capital was a co-owner and managing partner of the Boston Celtics ownership group.",
+   "since": "2002",
+   "until": "2025",
+   "current": false,
+   "source": "https://en.wikipedia.org/wiki/Stephen_Pagliuca",
+   "how": "opened page"
+  },
+  {
+   "from": "thl",
+   "to": "righthand",
+   "type": "money",
+   "label": "invested in",
+   "detail": "THL invested in RightHand Robotics, a warehouse picking robot maker, in 2021.",
+   "since": "2021",
+   "until": null,
+   "current": true,
+   "source": "https://thl.com/company/righthand-robotics/",
+   "how": "opened page"
+  },
+  {
+   "from": "mit",
+   "to": "righthand",
+   "type": "people",
+   "label": "founders from",
+   "detail": "RightHand Robotics is MIT alumnus-founded; co-founder Lael Odhner holds three MIT degrees.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://news.mit.edu/2021/righthand-robotics-0701",
+   "how": "opened page"
+  },
+  {
+   "from": "engine",
+   "to": "sublime",
+   "type": "partner",
+   "label": "resident company",
+   "detail": "The Engine lists Sublime Systems among the companies of its Cambridge startup space.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://engine.xyz/resident-companies/sublime-systems",
+   "how": "opened page"
+  },
+  {
+   "from": "engine",
+   "to": "formenergy",
+   "type": "partner",
+   "label": "resident company",
+   "detail": "The Engine lists Form Energy among the companies of its Cambridge startup space.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://engine.xyz/resident-companies/form-energy",
+   "how": "opened page"
+  },
+  {
+   "from": "engine",
+   "to": "riserobotics",
+   "type": "partner",
+   "label": "resident company",
+   "detail": "The Engine lists RISE Robotics among the companies of its Cambridge startup space.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://engine.xyz/resident-companies/rise-robotics",
+   "how": "opened page"
+  },
+  {
+   "from": "engine",
+   "to": "kytopen",
+   "type": "partner",
+   "label": "resident company",
+   "detail": "The Engine lists Kytopen among the companies of its Cambridge startup space.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://engine.xyz/resident-companies/kytopen",
+   "how": "opened page"
+  }
+ ]
+}

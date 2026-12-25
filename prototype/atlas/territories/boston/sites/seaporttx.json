@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "seaporttx",
+  "name": null,
+  "type": "lab",
+  "address": "101 Seaport Boulevard, Floor 12",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "fa003f37"
+    ]
+  }
+}

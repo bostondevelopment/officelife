@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "nimbus",
+  "name": "Nimbus Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "nimbustx.com",
+  "founded": 2009,
+  "logo": {
+    "file": "nimbus.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:nimbus",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://nimbustx.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Abbas Kazimi",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.thepharmaletter.com/ones-to-watch/nimbus-therapeutics",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Takeda paid $4 billion upfront in 2023 for one Nimbus drug program.",
+      "date": "2023-02",
+      "source": "https://www.takeda.com/newsroom/newsreleases/2023/takeda-completes-acquisition-of-nimbus-therapeutics-tyk2-program-subsidiary/"
+    }
+  ]
+}

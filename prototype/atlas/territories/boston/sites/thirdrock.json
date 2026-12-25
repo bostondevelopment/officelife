@@ -3,7 +3,7 @@
   "id": "thirdrock",
   "name": null,
   "type": "office",
-  "address": "201 Brookline Avenue, Suite 1401",
+  "address": "201 Brookline Avenue",
   "geometry": {
     "source": "buildings",
     "buildings": [

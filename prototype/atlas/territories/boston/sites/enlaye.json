@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "enlaye",
+  "name": null,
+  "type": "office",
+  "address": "114 Western Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4e6616f4"
+    ]
+  }
+}

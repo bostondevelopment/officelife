@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "airworks",
+  "name": null,
+  "type": "office",
+  "address": "151 Merrimac Street, Suite 520",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ff42bca3"
+    ]
+  }
+}

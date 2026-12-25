@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ta",
+  "name": "TA Associates",
+  "industries": [
+    "investing"
+  ],
+  "domain": "ta.com",
+  "founded": 1968,
+  "logo": {
+    "file": "ta.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:clarendon200",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.ta.com/global-offices/north-america"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 65000000000,
+      "approx": false,
+      "scope": "capital raised since founding",
+      "scopeLevel": "world",
+      "asOf": "2023",
+      "source": "https://www.ta.com/about/",
+      "status": "corrected",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ajit Nedungadi",
+      "title": "Chief Executive Officer and Co-Managing Partner",
+      "group": "leader",
+      "source": "https://www.ta.com/team/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "TA was founded in Boston in 1968 as an affiliate of the brokerage Tucker, Anthony & R.L. Day.",
+      "date": "1968",
+      "source": "https://www.ta.com/about/"
+    }
+  ]
+}

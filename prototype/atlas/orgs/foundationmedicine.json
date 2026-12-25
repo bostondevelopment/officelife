@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "foundationmedicine",
+  "name": "Foundation Medicine",
+  "industries": [
+    "health",
+    "biotech"
+  ],
+  "domain": "foundationmedicine.com",
+  "founded": 2010,
+  "presences": [
+    {
+      "site": "boston:summer400",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.foundationmedicine.com/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1700,
+      "approx": true,
+      "scope": "company worldwide",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.foundationmedicine.com/about",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Vera Grossmann",
+      "title": "Interim CEO",
+      "group": "leader",
+      "source": "https://www.morningstar.com/news/business-wire/20261022693654/foundation-medicine-appoints-chadi-nabhan-md-mba-as-chief-medical-officer",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Interim CEO Vera Grossmann took over in August 2026 after Dan Malarek moved to run Roche Diagnostics North America.",
+      "date": "2026-08",
+      "source": "https://www.morningstar.com/news/business-wire/20261022693654/foundation-medicine-appoints-chadi-nabhan-md-mba-as-chief-medical-officer"
+    }
+  ]
+}

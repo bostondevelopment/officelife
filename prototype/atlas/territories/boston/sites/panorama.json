@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "panorama",
+  "name": null,
+  "type": "office",
+  "address": "24 School Street, Floor 2",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f1c981fb"
+    ]
+  }
+}

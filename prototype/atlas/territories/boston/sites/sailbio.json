@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sailbio",
+  "name": null,
+  "type": "lab",
+  "address": "140 First Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "391872f6"
+    ]
+  }
+}

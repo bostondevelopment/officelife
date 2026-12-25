@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "corvus",
+  "name": "Corvus Insurance",
+  "legalName": "Corvus Insurance",
+  "industries": [
+    "insurer",
+    "software"
+  ],
+  "domain": "corvusinsurance.com",
+  "founded": 2017,
+  "logo": {
+    "file": "corvus.png",
+    "aspect": 2.62
+  },
+  "presences": [
+    {
+      "site": "boston:ofc",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.corvusinsurance.com/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It uses data to underwrite cyber insurance and is now part of Travelers.",
+      "date": "2026-12",
+      "source": "https://www.corvusinsurance.com/contact-us"
+    }
+  ]
+}

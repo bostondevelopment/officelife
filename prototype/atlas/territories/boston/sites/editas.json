@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "editas",
+  "name": null,
+  "type": "lab",
+  "address": "11 Hurley Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ae3df31d"
+    ]
+  }
+}

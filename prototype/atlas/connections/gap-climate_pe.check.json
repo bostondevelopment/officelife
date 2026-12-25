@@ -1,0 +1,331 @@
+[
+ {
+  "i": 0,
+  "from": "harvard",
+  "to": "charlesbank",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Former principals of Harvard's private investment group founded the firm Charlesbank in 1998."
+  },
+  "source": "https://www.charlesbank.com/faqs/",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "baincapital",
+  "to": "bcv",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Bain Capital Ventures is the startup investing arm of the Boston investment firm Bain Capital."
+  },
+  "source": "https://baincapital.com/businesses/ventures/",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "bcv",
+  "to": "flywire",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Bain Capital Ventures, a startup investor, backed the payments company Flywire before it went public."
+  },
+  "source": "https://baincapitalventures.com/portfolio/flywire/",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "bcv",
+  "to": "rapid7",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Bain Capital Ventures, a startup investor, backed the security software company Rapid7 before it went public."
+  },
+  "source": "https://baincapitalventures.com/portfolio/rapid7/",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "autodesk",
+  "to": "formlabs",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Design software maker Autodesk invested in 3D printer maker Formlabs in 2016."
+  },
+  "source": "https://formlabs.com/company/press/formlabs-announces-series-b/",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "mit",
+  "to": "formlabs",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://formlabs.com/company/",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "engineventures",
+  "to": "formenergy",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investor Engine Ventures backs Form Energy, which makes batteries that store power for days."
+  },
+  "source": "https://engineventures.com/companies/form-energy",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "mit",
+  "to": "formenergy",
+  "verdict": "corrected",
+  "new": {
+   "detail": "MIT professor Yet-Ming Chiang co-founded the battery maker Form Energy with others, some MIT-trained."
+  },
+  "source": "https://engineventures.com/companies/form-energy",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "greentown",
+  "to": "formenergy",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Battery maker Form Energy is a member or alumnus of Greentown Labs, a climate startup incubator."
+  },
+  "source": "https://greentown.org/members/form-energy",
+  "how": "search text only"
+ },
+ {
+  "i": 9,
+  "from": "engineventures",
+  "to": "sublime",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investor Engine Ventures backs Sublime Systems, which makes low-carbon cement."
+  },
+  "source": "https://engineventures.com/companies/sublime-systems",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "mit",
+  "to": "sublime",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Sublime Systems, a low-carbon cement maker, spun out of MIT."
+  },
+  "source": "https://www.canarymedia.com/articles/clean-industry/clean-cement-startup-sublime-cuts-jobs",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "suffolk",
+  "to": "sublime",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Builder Suffolk's venture arm invested in Sublime in 2025 and reserved cement from its planned plant."
+  },
+  "source": "https://pulse2.com/sublime-systems-investment-raised-from-suffolk-technologies",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "sublime",
+  "to": "microsoft",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Microsoft agreed in 2025 to buy up to 622,500 tonnes of low-carbon cement from the startup Sublime."
+  },
+  "source": "https://trellis.net/article/microsoft-deal-low-carbon-cement-startup/",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "greentown",
+  "to": "sublime",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Cement startup Sublime Systems is an alumnus of Greentown Labs, a climate startup incubator."
+  },
+  "source": "https://greentown.org/news/greentown-labs-startup-news-roundup-november-2026",
+  "how": "search text only"
+ },
+ {
+  "i": 14,
+  "from": "formenergy",
+  "to": "sublime",
+  "verdict": "corrected",
+  "new": {
+   "detail": "MIT professor Yet-Ming Chiang co-founded both the battery maker Form Energy and cement maker Sublime."
+  },
+  "source": "https://engineventures.com/companies/sublime-systems",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "engineventures",
+  "to": "mantel",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investor Engine Ventures backs Mantel, which captures carbon dioxide from industrial plants."
+  },
+  "source": "https://engineventures.com/companies/mantel",
+  "how": "opened page"
+ },
+ {
+  "i": 16,
+  "from": "mit",
+  "to": "mantel",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Carbon capture company Mantel grew out of research in MIT's chemical engineering department."
+  },
+  "source": "https://engineventures.com/companies/mantel",
+  "how": "opened page"
+ },
+ {
+  "i": 17,
+  "from": "engine",
+  "to": "mantel",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Carbon capture company Mantel is a resident of The Engine, a startup space tied to MIT."
+  },
+  "source": "https://engine.xyz/resident-companies/mantel-capture",
+  "how": "opened page"
+ },
+ {
+  "i": 18,
+  "from": "mit",
+  "to": "picklerobot",
+  "verdict": "corrected",
+  "new": {
+   "detail": "MIT alumni founded Pickle Robot, which builds robots that unload trucks."
+  },
+  "source": "https://news.mit.edu/2025/robots-spare-warehouse-workers-heavy-lifting-1205",
+  "how": "opened page"
+ },
+ {
+  "i": 19,
+  "from": "engineventures",
+  "to": "riserobotics",
+  "verdict": "corrected",
+  "new": {
+   "detail": "The Engine led a $3 million round in 2020 for RISE Robotics, which replaces hydraulic lifts with belts."
+  },
+  "source": "https://pulse2.com/rise-robotics-3-million-funding/",
+  "how": "opened page"
+ },
+ {
+  "i": 20,
+  "from": "mit",
+  "to": "riserobotics",
+  "verdict": "corrected",
+  "new": {
+   "detail": "MIT graduates Blake Sessions and Arron Acosta founded the machinery company RISE Robotics."
+  },
+  "source": "https://engineventures.com/companies/rise-robotics",
+  "how": "opened page"
+ },
+ {
+  "i": 21,
+  "from": "engineventures",
+  "to": "teradar",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investor Engine Ventures led the first funding round of Teradar, which makes sensors for cars."
+  },
+  "source": "https://techcrunch.com/2025/11/12/teradar-exits-stealth-with-an-all-weather-sensor-for-autonomy-and-150m-in-funding",
+  "how": "opened page"
+ },
+ {
+  "i": 22,
+  "from": "engine",
+  "to": "teradar",
+  "verdict": "corrected",
+  "new": {
+   "label": "started at",
+   "detail": "Car sensor company Teradar was started at The Engine, a startup incubator tied to MIT."
+  },
+  "source": "https://techcrunch.com/2025/11/12/teradar-exits-stealth-with-an-all-weather-sensor-for-autonomy-and-150m-in-funding",
+  "how": "opened page"
+ },
+ {
+  "i": 23,
+  "from": "engineventures",
+  "to": "mori",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investor Engine Ventures backs Mori, which makes a silk-based coating that keeps food fresh."
+  },
+  "source": "https://engineventures.com/companies/mori",
+  "how": "opened page"
+ },
+ {
+  "i": 24,
+  "from": "mit",
+  "to": "mori",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Food coating company Mori's core silk technology was co-invented by a researcher now teaching at MIT."
+  },
+  "source": "https://engineventures.com/companies/mori",
+  "how": "opened page"
+ },
+ {
+  "i": 25,
+  "from": "engineventures",
+  "to": "kytopen",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investor Engine Ventures backs Kytopen, which makes tools for engineering cells used in therapies."
+  },
+  "source": "https://engineventures.com/companies",
+  "how": "opened page"
+ },
+ {
+  "i": 26,
+  "from": "mit",
+  "to": "kytopen",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Cell engineering company Kytopen spun out of MIT, co-founded by an MIT engineering professor."
+  },
+  "source": "https://news.mit.edu/2021/accelerating-pace-engineered-cell-therapies-lab-bedside-0506",
+  "how": "opened page"
+ },
+ {
+  "i": 27,
+  "from": "engineventures",
+  "to": "biobot",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investor Engine Ventures backs Biobot, which tracks public health by testing sewage."
+  },
+  "source": "https://engineventures.com/companies/biobot-analytics",
+  "how": "opened page"
+ },
+ {
+  "i": 28,
+  "from": "mit",
+  "to": "biobot",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Biobot, which tests sewage to track disease, began as an MIT research project by its two founders."
+  },
+  "source": "https://engineventures.com/companies/biobot-analytics",
+  "how": "opened page"
+ },
+ {
+  "i": 29,
+  "from": "baincapital",
+  "to": "athenahealth",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investment firms Bain Capital and Hellman & Friedman bought health software firm athenahealth in 2021."
+  },
+  "source": "https://baincapital.com/technology/case-studies/athena-health.html",
+  "how": "opened page"
+ }
+]

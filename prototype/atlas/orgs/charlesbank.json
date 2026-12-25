@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "charlesbank",
+  "name": "Charlesbank Capital Partners",
+  "industries": [
+    "investing"
+  ],
+  "domain": "charlesbank.com",
+  "founded": 1998,
+  "logo": {
+    "file": "charlesbank.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:clarendon200",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.charlesbank.com/offices/boston/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "managed-assets",
+      "value": 22200000000,
+      "approx": true,
+      "scope": "firm-wide assets under management",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://www.charlesbank.com/faqs/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Brandon White",
+      "title": "Co-Managing Partner",
+      "group": "leader",
+      "source": "https://www.alternativeswatch.com/2026/08/21/charlesbank-white-hau-co-managing-partners-michael-choe/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Sandor Hau",
+      "title": "Co-Managing Partner",
+      "group": "leader",
+      "source": "https://www.alternativeswatch.com/2026/08/21/charlesbank-white-hau-co-managing-partners-michael-choe/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Charlesbank was founded in 1998 by former principals of Harvard Private Capital Group.",
+      "date": "1998",
+      "source": "https://www.charlesbank.com/faqs/"
+    }
+  ]
+}

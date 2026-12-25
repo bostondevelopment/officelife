@@ -1,0 +1,383 @@
+[
+ {
+  "i": 0,
+  "from": "thirdrock",
+  "to": "foundationmedicine",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Third Rock Ventures led the first funding round of cancer-test maker Foundation Medicine in 2010.",
+   "current": false,
+   "until": "2018-07",
+   "source": "https://www.technologyreview.com/2010/06/16/202854/startup-to-offer-patients-a-genetic-profile-of-their-cancer/"
+  },
+  "source": "https://www.technologyreview.com/2010/06/16/202854/startup-to-offer-patients-a-genetic-profile-of-their-cancer/",
+  "how": "opened page",
+  "note": "Ended when Roche bought the company in 2018 (date from search text: roche.com investor update 2018-07-31)."
+ },
+ {
+  "i": 1,
+  "from": "broad",
+  "to": "foundationmedicine",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.technologyreview.com/2010/06/16/202854/startup-to-offer-patients-a-genetic-profile-of-their-cancer/",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "danafarber",
+  "to": "foundationmedicine",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.technologyreview.com/2010/06/16/202854/startup-to-offer-patients-a-genetic-profile-of-their-cancer/",
+  "how": "opened page",
+  "note": "Article names Meyerson and Garraway as founding advisers (affiliation given as Broad/Harvard); Garraway's Dana-Farber post seen on en.wikipedia.org/wiki/Levi_Garraway."
+ },
+ {
+  "i": 3,
+  "from": "thirdrock",
+  "to": "relaytx",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Third Rock Ventures co-led drug maker Relay Therapeutics' $57 million first round in 2016.",
+   "source": "https://globalventuring.com/university/relay-therapeutics-sets-itself-in-motion-with-57m/"
+  },
+  "source": "https://globalventuring.com/university/relay-therapeutics-sets-itself-in-motion-with-57m/",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "softbank",
+  "to": "relaytx",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://venturebeat.com/business/biotech-startup-relay-therapeutics-raises-400-million-from-softbank-gv-others"
+  },
+  "source": "https://venturebeat.com/business/biotech-startup-relay-therapeutics-raises-400-million-from-softbank-gv-others",
+  "how": "opened page",
+  "note": "SoftBank is already a hub in connections/money.json."
+ },
+ {
+  "i": 5,
+  "from": "thirdrock",
+  "to": "tangotx",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.biospace.com/tango-therapeutics-officially-debuts-with-55-million-and-a-crew-of-superstar-scientific-advisers"
+  },
+  "source": "https://www.biospace.com/tango-therapeutics-officially-debuts-with-55-million-and-a-crew-of-superstar-scientific-advisers",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "flagship",
+  "to": "editas",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://mcgovern.mit.edu/2013/11/25/editas-medicine-to-develop-new-class-of-genome-editing-therapeutics"
+  },
+  "source": "https://mcgovern.mit.edu/2013/11/25/editas-medicine-to-develop-new-class-of-genome-editing-therapeutics",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "thirdrock",
+  "to": "editas",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://mcgovern.mit.edu/2013/11/25/editas-medicine-to-develop-new-class-of-genome-editing-therapeutics"
+  },
+  "source": "https://mcgovern.mit.edu/2013/11/25/editas-medicine-to-develop-new-class-of-genome-editing-therapeutics",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "broad",
+  "to": "editas",
+  "verdict": "confirmed",
+  "new": {
+   "since": "2014-12",
+   "detail": "The Broad Institute, with Harvard and MIT, licenses CRISPR gene-editing patents to Editas."
+  },
+  "source": "https://wyss.harvard.edu/news/broad-institute-harvard-and-mit-license-crispr-cas9-technology-to-editas-medicine-for-therapeutic-applications",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "harvard",
+  "to": "editas",
+  "verdict": "confirmed",
+  "new": {
+   "since": "2014-12",
+   "detail": "Harvard, with the Broad Institute and MIT, licenses CRISPR gene-editing patents to Editas."
+  },
+  "source": "https://wyss.harvard.edu/news/broad-institute-harvard-and-mit-license-crispr-cas9-technology-to-editas-medicine-for-therapeutic-applications",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "editas",
+  "to": "bms",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Bristol Myers Squibb is testing a cancer cell therapy made under its gene-editing deal with Editas.",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001650664/000165066426000103/edit-20260930.htm"
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/0001650664/000165066426000103/edit-20260930.htm",
+  "how": "opened page",
+  "note": "Options to add programs expired June 2026; licensed programs continue."
+ },
+ {
+  "i": 11,
+  "from": "lilly",
+  "to": "verve",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.prnewswire.com/news-releases/lilly-completes-acquisition-of-verve-therapeutics-to-advance-one-time-treatments-for-people-with-high-cardiovascular-risk-302513948.html"
+  },
+  "source": "https://www.prnewswire.com/news-releases/lilly-completes-acquisition-of-verve-therapeutics-to-advance-one-time-treatments-for-people-with-high-cardiovascular-risk-302513948.html",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "fprime",
+  "to": "verve",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.biospace.com/verve-therapeutics-launches-with-58-5-million-led-by-alphabet-s-gv",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "beam",
+  "to": "verve",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Verve's heart drugs use gene-editing technology it licensed from Beam Therapeutics in 2019."
+  },
+  "source": "https://www.genengnews.com/news/gene-editing-cardiovascular-therapy-startup-licenses-crispr-patents-partners-with-beam/",
+  "how": "opened page",
+  "note": "Beam sold its opt-in profit rights in these programs to Lilly in Oct 2023 (biopharmadive 698229); the technology license is separate."
+ },
+ {
+  "i": 14,
+  "from": "broad",
+  "to": "verve",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.genengnews.com/news/gene-editing-cardiovascular-therapy-startup-licenses-crispr-patents-partners-with-beam/",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "harvard",
+  "to": "verve",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.genengnews.com/news/gene-editing-cardiovascular-therapy-startup-licenses-crispr-patents-partners-with-beam/",
+  "how": "opened page"
+ },
+ {
+  "i": 16,
+  "from": "flagship",
+  "to": "generate",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.biospace.com/press-releases/generate-biomedicines-announces-multi-target-collaboration-with-novartis-to-discover-and-develop-protein-therapeutics-with-generative-ai"
+  },
+  "source": "https://www.biospace.com/press-releases/generate-biomedicines-announces-multi-target-collaboration-with-novartis-to-discover-and-develop-protein-therapeutics-with-generative-ai",
+  "how": "opened page"
+ },
+ {
+  "i": 17,
+  "from": "generate",
+  "to": "novartis",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.biospace.com/press-releases/generate-biomedicines-announces-multi-target-collaboration-with-novartis-to-discover-and-develop-protein-therapeutics-with-generative-ai",
+   "since": "2024-09"
+  },
+  "source": "https://www.biospace.com/press-releases/generate-biomedicines-announces-multi-target-collaboration-with-novartis-to-discover-and-develop-protein-therapeutics-with-generative-ai",
+  "how": "opened page"
+ },
+ {
+  "i": 18,
+  "from": "flagship",
+  "to": "tessera",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.flagshippioneering.com/news/press-release/tessera-therapeutics-appoints-joseph-romanelli-as-president-and-chief-executive-officer",
+  "how": "opened page"
+ },
+ {
+  "i": 19,
+  "from": "flagship",
+  "to": "cellarity",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Flagship Pioneering founded Cellarity, now a company developing a sickle cell disease drug.",
+   "source": "https://cellarity.com/about"
+  },
+  "source": "https://cellarity.com/about",
+  "how": "opened page",
+  "note": "Year conflicts: 2019 (current company pages) vs 2017 (2022 release)."
+ },
+ {
+  "i": 20,
+  "from": "mit",
+  "to": "camp4",
+  "verdict": "unsupported",
+  "new": {},
+  "source": "https://www.sec.gov/Archives/edgar/data/1736730/000162828026071054/camp-20260930.htm",
+  "how": "opened page",
+  "note": "Drop: CAMP4 moved to Watertown, so it is off the map and is not an investor/parent hub. The relationship itself is true (news.mit.edu 2025)."
+ },
+ {
+  "i": 21,
+  "from": "whitehead",
+  "to": "camp4",
+  "verdict": "unsupported",
+  "new": {},
+  "source": "https://www.sec.gov/Archives/edgar/data/1736730/000162828026071054/camp-20260930.htm",
+  "how": "opened page",
+  "note": "Drop: CAMP4 moved to Watertown, so it is off the map and is not an investor/parent hub. The relationship itself is true (news.mit.edu 2025)."
+ },
+ {
+  "i": 22,
+  "from": "childrens",
+  "to": "camp4",
+  "verdict": "unsupported",
+  "new": {},
+  "source": "https://www.sec.gov/Archives/edgar/data/1736730/000162828026071054/camp-20260930.htm",
+  "how": "opened page",
+  "note": "Drop: CAMP4 moved to Watertown, so it is off the map and is not an investor/parent hub. The relationship itself is true (news.mit.edu 2025)."
+ },
+ {
+  "i": 23,
+  "from": "childrens",
+  "to": "scholarrock",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Scholar Rock licensed founding discoveries from Boston Children's Hospital; two of its founders had posts there.",
+   "source": "https://sec.gov/Archives/edgar/data/1727196/000091205718000185/filename2.htm"
+  },
+  "source": "https://sec.gov/Archives/edgar/data/1727196/000091205718000185/filename2.htm",
+  "how": "opened page",
+  "note": "Exhibit copy is undated; 2014-01 announcement date from search text. Founder affiliations seen in the FY2025 10-K."
+ },
+ {
+  "i": 24,
+  "from": "broad",
+  "to": "scholarrock",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Scholar Rock agreed in December 2026 to sublet its next headquarters, at 300 Binney Street, from the Broad Institute.",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001727196/000119312526506112/srrk-20261218.htm"
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/0001727196/000119312526506112/srrk-20261218.htm",
+  "how": "opened page"
+ },
+ {
+  "i": 25,
+  "from": "atlas",
+  "to": "nimbus",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://lifescivc.com/2019/05/a-decade-of-discovery/",
+  "how": "opened page"
+ },
+ {
+  "i": 26,
+  "from": "nimbus",
+  "to": "takeda",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.takeda.com/newsroom/newsreleases/2023/takeda-completes-acquisition-of-nimbus-therapeutics-tyk2-program-subsidiary/",
+  "how": "opened page"
+ },
+ {
+  "i": 27,
+  "from": "nimbus",
+  "to": "lilly",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.biospace.com/press-releases/nimbus-therapeutics-announces-research-collaboration-and-license-agreement-with-lilly-for-novel-oral-obesity-treatment"
+  },
+  "source": "https://www.biospace.com/press-releases/nimbus-therapeutics-announces-research-collaboration-and-license-agreement-with-lilly-for-novel-oral-obesity-treatment",
+  "how": "opened page"
+ },
+ {
+  "i": 28,
+  "from": "atlas",
+  "to": "korro",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.biospace.com/korro-bio-launched-to-advance-groundbreaking-new-approach-to-nucleic-acid-editing",
+   "detail": "Atlas Venture co-founded and incubated RNA-editing company Korro Bio in 2018."
+  },
+  "source": "https://www.biospace.com/korro-bio-launched-to-advance-groundbreaking-new-approach-to-nucleic-acid-editing",
+  "how": "opened page"
+ },
+ {
+  "i": 29,
+  "from": "lilly",
+  "to": "akouos",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://cms.mhra.gov.uk//system/files/2026-04/mhra-102165-pip01-25.pdf",
+   "since": "2022-12"
+  },
+  "source": "https://cms.mhra.gov.uk//system/files/2026-04/mhra-102165-pip01-25.pdf",
+  "how": "opened page",
+  "note": "Ownership from the MHRA decision; December 2022 closing month from search text."
+ },
+ {
+  "i": 30,
+  "from": "mee",
+  "to": "akouos",
+  "verdict": "confirmed",
+  "new": {
+   "since": "2017-10"
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/1722271/000155837021003583/akus-20201231x10k.htm",
+  "how": "opened page"
+ },
+ {
+  "i": 31,
+  "from": "racapital",
+  "to": "akouos",
+  "verdict": "corrected",
+  "new": {
+   "detail": "RA Capital joined the $50 million funding round of hearing-loss gene therapy company Akouos in 2018.",
+   "since": "2018-08",
+   "until": "2022-12",
+   "source": "https://hearingreview.com/inside-hearing/industry-news/akouos-raises-50-million-series-financing-forms-scientific-advisory-board"
+  },
+  "source": "https://hearingreview.com/inside-hearing/industry-news/akouos-raises-50-million-series-financing-forms-scientific-advisory-board",
+  "how": "opened page",
+  "note": "It was the Series A, after a seed round."
+ },
+ {
+  "i": 32,
+  "from": "thirdrock",
+  "to": "rapport",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.biospace.com/rapport-therapeutics-launches-with-100-million-to-transform-the-treatment-of-neurological-disease-through-the-discovery-and-development-of-precision-therapies"
+  },
+  "source": "https://www.biospace.com/rapport-therapeutics-launches-with-100-million-to-transform-the-treatment-of-neurological-disease-through-the-discovery-and-development-of-precision-therapies",
+  "how": "opened page"
+ },
+ {
+  "i": 33,
+  "from": "baincapital",
+  "to": "athenahealth",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.bostonglobe.com/2026/11/16/business/athenahealth-layoff-4-percent-bain-capital/",
+   "detail": "Bain Capital and Hellman & Friedman control health-software maker athenahealth, bought for $17 billion in 2022."
+  },
+  "source": "https://www.bostonglobe.com/2026/11/16/business/athenahealth-layoff-4-percent-bain-capital/",
+  "how": "opened page"
+ }
+]

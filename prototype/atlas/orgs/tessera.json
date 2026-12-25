@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tessera",
+  "name": "Tessera Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "tesseratherapeutics.com",
+  "founded": 2018,
+  "logo": {
+    "file": "tessera.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:south101",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://warnact.io/company-tessera-therapeutics"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 160,
+      "approx": true,
+      "scope": "company, after early 2026 layoffs",
+      "scopeLevel": "world",
+      "asOf": "January 2026",
+      "source": "https://www.boston.com/news/business/2026/01/12/somerville-biotech-company-laying-off-35-of-workforce/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Joseph Romanelli",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.flagshippioneering.com/news/press-release/tessera-therapeutics-appoints-joseph-romanelli-as-president-and-chief-executive-officer",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Joseph Romanelli became Tessera's CEO in July 2026.",
+      "date": "2026-07",
+      "source": "https://www.flagshippioneering.com/news/press-release/tessera-therapeutics-appoints-joseph-romanelli-as-president-and-chief-executive-officer"
+    }
+  ]
+}

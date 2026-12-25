@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lovepop",
+  "name": "Lovepop",
+  "legalName": "Lovepop",
+  "industries": [
+    "brand"
+  ],
+  "domain": "lovepop.com",
+  "founded": 2014,
+  "logo": {
+    "file": "lovepop.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:lovepop",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.lovepop.com/pages/lovepop-win-250-worth-of-cards-sweepstakes"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Wombi Rose",
+      "title": "CEO and Co-founder",
+      "group": "leader",
+      "source": "https://www.lovepop.com/blogs/pop-up-cards/pop-up-greeting-card-collection-by-kenny-mayne",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its founders got the idea for pop-up cards on a Harvard Business School trip to Vietnam.",
+      "date": "2014",
+      "source": "https://www.lovepop.com/pages/about-lovepop"
+    }
+  ]
+}

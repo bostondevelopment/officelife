@@ -3,7 +3,7 @@
   "id": "pillar",
   "name": null,
   "type": "office",
-  "address": "10 St. James Avenue, 7th floor",
+  "address": "10 St. James Avenue",
   "geometry": {
     "source": "buildings",
     "buildings": [

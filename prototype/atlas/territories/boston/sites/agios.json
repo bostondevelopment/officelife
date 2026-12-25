@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "agios",
+  "name": null,
+  "type": "lab",
+  "address": "88 Sidney Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0756a154"
+    ]
+  }
+}

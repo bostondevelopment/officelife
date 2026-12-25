@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "scholarrock",
+  "name": null,
+  "type": "lab",
+  "address": "301 Binney Street, 3rd Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a86aef56"
+    ]
+  }
+}

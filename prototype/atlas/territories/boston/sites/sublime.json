@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sublime",
+  "name": null,
+  "type": "lab",
+  "address": "28 Park Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "8ecc30a0"
+    ]
+  }
+}

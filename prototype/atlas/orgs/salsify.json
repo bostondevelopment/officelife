@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "salsify",
+  "name": "Salsify",
+  "legalName": "Salsify",
+  "industries": [
+    "software"
+  ],
+  "domain": "salsify.com",
+  "founded": 2012,
+  "logo": {
+    "file": "salsify.png",
+    "aspect": 1.05
+  },
+  "presences": [
+    {
+      "site": "boston:ofc",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.salsify.com/privacy-policy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 450000000,
+      "approx": true,
+      "scope": "total raised, as of the 2022 Series F (over $450 million)",
+      "scopeLevel": "world",
+      "asOf": "April 2022",
+      "source": "https://www.salsify.com/press-release-salsify-investment-2022",
+      "status": "corrected",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Piyush Chaudhari",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.salsify.com/press-release-cinven-international-private-equity-firm-to-acquire-salsify-inc",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its software manages the product pages that brands publish across online stores.",
+      "date": "2017-01",
+      "source": "https://prnewswire.com/news-releases/salsify-closes-30m-series-c-funding-to-drive-strategic-product-content-management-for-retailers-and-brands-300392566.html"
+    }
+  ]
+}

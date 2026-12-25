@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "aura",
+  "name": null,
+  "type": "office",
+  "address": "250 Northern Avenue, 3rd Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0351850e"
+    ]
+  }
+}

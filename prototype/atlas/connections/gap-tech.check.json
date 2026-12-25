@@ -1,0 +1,281 @@
+[
+ {
+  "i": 0,
+  "from": "linkventures",
+  "to": "datacebo",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Investment firm Link Ventures co-led an $8.5 million seed round in DataCebo, a synthetic data software maker, in 2023."
+  },
+  "source": "https://tfir.io/generative-ai-startup-datacebo-raises-8-5-million-in-seed-funding/",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "mit",
+  "to": "datacebo",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "DataCebo's founders first built its software, which generates synthetic data, in an MIT lab before starting the company."
+  },
+  "source": "https://tfir.io/generative-ai-startup-datacebo-raises-8-5-million-in-seed-funding/",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "linkventures",
+  "to": "themisai",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Investment firm Link Ventures backs Themis AI, which makes software that flags when AI may be wrong."
+  },
+  "source": "https://www.linkventures.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "mit",
+  "to": "themisai",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Themis AI, which checks whether AI answers can be trusted, grew out of an MIT computer science lab in 2021."
+  },
+  "source": "https://www.themisai.io/about",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "linkventures",
+  "to": "datalign",
+  "verdict": "corrected",
+  "new": {
+   "since": null,
+   "source": "https://datalign.com/blog/datalign-secures-9m-seed-funding-to-accelerate-ai-powered-financial-advisory",
+   "detail": "Link Ventures had invested $9 million in all, as of 2025, in Datalign, which matches people with financial advisors."
+  },
+  "source": "https://datalign.com/blog/datalign-secures-9m-seed-funding-to-accelerate-ai-powered-financial-advisory",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "glasswing",
+  "to": "enlaye",
+  "verdict": "corrected",
+  "new": {
+   "since": "2026-06",
+   "detail": "Glasswing Ventures led a $5 million seed round in 2026 for Enlaye, which makes risk software for construction."
+  },
+  "source": "https://www.enr.com/articles/63134-ai-powered-construction-risk-analysis-platform-enlaye-raises-5-million",
+  "how": "search text only"
+ },
+ {
+  "i": 6,
+  "from": "linkventures",
+  "to": "enlaye",
+  "verdict": "corrected",
+  "new": {
+   "since": "2026-06",
+   "detail": "Link Ventures co-led a $5 million seed round in 2026 for Enlaye, which makes risk software for construction."
+  },
+  "source": "https://www.enr.com/articles/63134-ai-powered-construction-risk-analysis-platform-enlaye-raises-5-million",
+  "how": "search text only"
+ },
+ {
+  "i": 7,
+  "from": "linkventures",
+  "to": "vocara",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Investment firm Link Ventures backs Vocara, which makes AI voice agents that handle insurance sales calls."
+  },
+  "source": "https://www.linkventures.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "linkventures",
+  "to": "jobcase",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Link Ventures once invested in Jobcase, an online jobs community for workers, and now lists it as exited."
+  },
+  "source": "https://www.linkventures.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "psg",
+  "to": "jobcase",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investment firm PSG led a $100 million round in jobs site Jobcase in 2019 and took a majority stake in 2020.",
+   "label": "took majority stake in",
+   "source": "https://hrtechfeed.com/jobcase-raises-another-30-million/"
+  },
+  "source": "https://hrtechfeed.com/jobcase-raises-another-30-million/",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "mit",
+  "to": "tamr",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Tamr, which makes software that cleans up company data, was founded in 2013 on research done at MIT."
+  },
+  "source": "https://www.tamr.com/about",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "underscore",
+  "to": "salsify",
+  "verdict": "corrected",
+  "new": {
+   "since": "2012",
+   "detail": "Underscore.VC, a backer since 2012, led a $30 million round in 2017 for Salsify, which manages online product pages."
+  },
+  "source": "https://prnewswire.com/news-releases/salsify-closes-30m-series-c-funding-to-drive-strategic-product-content-management-for-retailers-and-brands-300392566.html",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "matrix",
+  "to": "salsify",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Matrix Partners, already an investor, joined a 2017 round in Salsify, which makes software for online product pages."
+  },
+  "source": "https://prnewswire.com/news-releases/salsify-closes-30m-series-c-funding-to-drive-strategic-product-content-management-for-retailers-and-brands-300392566.html",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "pillar",
+  "to": "jellyfish",
+  "verdict": "confirmed",
+  "new": {
+   "since": "2017",
+   "detail": "Pillar VC invested in Jellyfish, which makes software that shows companies how their engineering teams work."
+  },
+  "source": "https://www.pillar.vc/companies/",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "general-catalyst",
+  "to": "kayak",
+  "verdict": "corrected",
+  "new": {
+   "source": "https://generalcatalyst.com/stories/hatching-success",
+   "detail": "Investment firm General Catalyst helped start travel search site KAYAK, which Priceline bought in 2013."
+  },
+  "source": "https://generalcatalyst.com/stories/hatching-success",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "general-catalyst",
+  "to": "hometap",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "General Catalyst invests in Hometap, which gives homeowners cash for a share of their home's future value."
+  },
+  "source": "https://www.housingwire.com/articles/home-equity-investment-company-hometap-raises-100-million/",
+  "how": "opened page"
+ },
+ {
+  "i": 16,
+  "from": "pillar",
+  "to": "hometap",
+  "verdict": "confirmed",
+  "new": {
+   "since": "2018",
+   "detail": "Pillar VC invests in Hometap, which gives homeowners cash for a share of their home's future value."
+  },
+  "source": "https://www.pillar.vc/companies/",
+  "how": "opened page"
+ },
+ {
+  "i": 17,
+  "from": "mit",
+  "to": "insurify",
+  "verdict": "corrected",
+  "new": {
+   "type": "people",
+   "label": "founder studied at",
+   "since": null,
+   "source": "https://en.wikipedia.org/wiki/Insurify",
+   "detail": "Snejina Zacharia, an MIT Sloan fellow, co-founded insurance shopping site Insurify after entering it in an MIT contest."
+  },
+  "source": "https://en.wikipedia.org/wiki/Insurify",
+  "how": "opened page"
+ },
+ {
+  "i": 18,
+  "from": "kayak",
+  "to": "insurify",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "A co-founder of insurance shopping site Insurify was previously president of travel search site KAYAK."
+  },
+  "source": "https://en.wikipedia.org/wiki/Insurify",
+  "how": "opened page"
+ },
+ {
+  "i": 19,
+  "from": "general-catalyst",
+  "to": "aura",
+  "verdict": "corrected",
+  "new": {
+   "since": null,
+   "detail": "General Catalyst, already an investor, joined a 2025 funding round in Aura, which sells identity and online safety tools."
+  },
+  "source": "https://www.aura.com/press/release/aura-completes-series-g-funding-round-raises-140-million-in-equity-and-debt",
+  "how": "opened page"
+ },
+ {
+  "i": 20,
+  "from": "harvardilab",
+  "to": "lovepop",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Lovepop, which makes pop-up greeting cards, was a venture in Harvard's startup center for students."
+  },
+  "source": "https://innovationlabs.harvard.edu/venture/lovepop",
+  "how": "opened page"
+ },
+ {
+  "i": 21,
+  "from": "hbs",
+  "to": "catalant",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Catalant, which matches companies with consultants, began in 2013 as a Harvard Business School course project."
+  },
+  "source": "https://en.wikipedia.org/wiki/Catalant",
+  "how": "opened page"
+ },
+ {
+  "i": 22,
+  "from": "general-catalyst",
+  "to": "catalant",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "General Catalyst led a 2016 funding round in Catalant, which matches companies with independent consultants."
+  },
+  "source": "https://globalventuring.com/blog/2020/01/24/catalant-35m-series-e-round/",
+  "how": "opened page"
+ },
+ {
+  "i": 23,
+  "from": "atlas",
+  "to": "recordedfuture",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Atlas Venture invested in 2010 in threat intelligence firm Recorded Future, whose control was sold in 2019."
+  },
+  "source": "https://globalventuring.com/blog/2015/04/21/recorded-future-documents-12m-series-d/",
+  "how": "opened page"
+ }
+]

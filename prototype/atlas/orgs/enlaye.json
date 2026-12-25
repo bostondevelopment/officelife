@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "enlaye",
+  "name": "Enlaye",
+  "legalName": "Enlaye",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "enlaye.com",
+  "founded": 2023,
+  "presences": [
+    {
+      "site": "boston:enlaye",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.enlaye.com/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 5000000,
+      "approx": false,
+      "scope": "seed round",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://www.enr.com/articles/63134-ai-powered-construction-risk-analysis-platform-enlaye-raises-5-million",
+      "status": "corrected",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Philippe Rival",
+      "title": "CEO and Co-founder",
+      "group": "leader",
+      "source": "https://glasswing.vc/blog/glasswing-ventures-leads-5m-seed-investment-in-ai-native-risk-lifecycle-management-platform-enlaye/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Glasswing and Link Ventures led a $5M seed round for its construction risk software.",
+      "date": "2026-06",
+      "source": "https://www.enr.com/articles/63134-ai-powered-construction-risk-analysis-platform-enlaye-raises-5-million"
+    }
+  ]
+}

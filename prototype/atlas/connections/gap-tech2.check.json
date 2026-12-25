@@ -1,0 +1,167 @@
+[
+ {
+  "i": 0,
+  "from": "linkventures",
+  "to": "kolect",
+  "verdict": "confirmed",
+  "new": {
+   "since": "2025"
+  },
+  "source": "https://www.linkventures.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "linkventures",
+  "to": "smartertravel",
+  "verdict": "confirmed",
+  "new": {
+   "since": "2013"
+  },
+  "source": "https://www.linkventures.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "matrix",
+  "to": "owllabs",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.wilmerhale.com/en/insights/news/alumni-from-irobot-and-hubspot-launch-owl-labs-and-announce-6m-series-a-funding",
+  "how": "opened page",
+  "note": "Relationship holds, but Owl Labs' address is unsupported."
+ },
+ {
+  "i": 3,
+  "from": "hubspot",
+  "to": "owllabs",
+  "verdict": "corrected",
+  "new": {
+   "label": "supplied early staff",
+   "detail": "Owl Labs, a maker of meeting cameras, recruited some of its early team from software company HubSpot.",
+   "since": "2017-05"
+  },
+  "source": "https://www.wilmerhale.com/en/insights/news/alumni-from-irobot-and-hubspot-launch-owl-labs-and-announce-6m-series-a-funding",
+  "how": "opened page",
+  "note": "Owl Labs' address is unsupported."
+ },
+ {
+  "i": 4,
+  "from": "accomplice",
+  "to": "hopper",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://accomplice.co/",
+  "how": "opened page",
+  "note": "Relationship holds, but Hopper has no proven office."
+ },
+ {
+  "i": 5,
+  "from": "accomplice",
+  "to": "hqo",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://accomplice.co/",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "accomplice",
+  "to": "recordedfuture",
+  "verdict": "corrected",
+  "new": {
+   "until": "2019-05",
+   "detail": "Accomplice backed Recorded Future, a cyber threat research firm whose earlier investors were bought out in 2019."
+  },
+  "source": "https://techcrunch.com/2019/05/30/insight-partners-bags-threat-intel-company-recorded-future-for-780m",
+  "how": "opened page",
+  "note": "Backing is on accomplice.co; end date comes from the 2019 sale, which does not name Accomplice. recordedfuture is not a current org id: needs to be added or the link dropped."
+ },
+ {
+  "i": 7,
+  "from": "underscore",
+  "to": "himarley",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://underscore.vc/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "underscore",
+  "to": "copley",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Underscore VC invested early in Copley, whose AI software runs advertising campaigns for business marketers."
+  },
+  "source": "https://underscore.vc/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "spark",
+  "to": "panorama",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://techcrunch.com/2015/08/04/panorama-raises-12-million-to-help-schools-understand-their-students",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "psg",
+  "to": "airworks",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.airworks.io/blog-post/airworks-announces-strategic-growth-investment-led-by-psg"
+  },
+  "source": "https://www.airworks.io/blog-post/airworks-announces-strategic-growth-investment-led-by-psg",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "mit",
+  "to": "airworks",
+  "verdict": "confirmed",
+  "new": {
+   "label": "launched through",
+   "detail": "AirWorks, which turns aerial images into maps, was launched by an MIT student through MIT's delta v startup accelerator.",
+   "since": null,
+   "source": "https://airworks.io/about-us/"
+  },
+  "source": "https://airworks.io/about-us/",
+  "how": "opened page",
+  "note": "The 2018 spin-out date is in search text only; the cited MIT page does not mention AirWorks."
+ },
+ {
+  "i": 12,
+  "from": "psg",
+  "to": "lightkeeper",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://lightkeeper.com/lightkeeper-secures-growth-investment-from-psg/"
+  },
+  "source": "https://lightkeeper.com/lightkeeper-secures-growth-investment-from-psg/",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "ventures406",
+  "to": "mindgard",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.406ventures.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "ventures406",
+  "to": "corvus",
+  "verdict": "corrected",
+  "new": {
+   "until": "2024-01"
+  },
+  "source": "https://www.406ventures.com/portfolio",
+  "how": "opened page",
+  "note": "406 lists it as exited, acquired by Travelers; close date 2024-01-02 from Travelers release (search text)."
+ }
+]

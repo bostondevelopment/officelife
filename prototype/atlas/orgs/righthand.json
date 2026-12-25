@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "righthand",
+  "name": "RightHand Robotics",
+  "industries": [
+    "robotics"
+  ],
+  "domain": "righthandrobotics.com",
+  "logo": {
+    "file": "righthand.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:righthand",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://righthandrobotics.com/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Yaro Tenzer",
+      "title": "Co-founder and CEO",
+      "group": "leader",
+      "source": "https://www.mmh.com/article/righthand_robotics_announces_strategic_investment_from_rockwell_automation",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Rockwell Automation made a strategic investment in RightHand Robotics, which builds warehouse picking robots.",
+      "date": "2025-03",
+      "source": "https://www.mmh.com/article/righthand_robotics_announces_strategic_investment_from_rockwell_automation"
+    }
+  ]
+}

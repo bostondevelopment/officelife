@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "formlabs",
+  "name": "Formlabs",
+  "industries": [
+    "robotics"
+  ],
+  "domain": "formlabs.com",
+  "founded": 2011,
+  "logo": {
+    "file": "formlabs.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:formlabs",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://formlabs.com/company/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 750,
+      "approx": true,
+      "scope": "company worldwide ('over 750')",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://formlabs.com/company/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Max Lobovsky",
+      "title": "Co-founder and CEO",
+      "group": "leader",
+      "source": "https://formlabs.com/company/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Three MIT graduate students started Formlabs in 2011 to build an affordable, professional-quality 3D printer.",
+      "date": "2011",
+      "source": "https://formlabs.com/company/"
+    },
+    {
+      "kind": "news",
+      "text": "Formlabs added former Apple hardware chief Dan Riccio as an adviser and investor.",
+      "date": "2026-08",
+      "source": "https://formlabs.com/company/press/formlabs-board-changes-dan-riccio/"
+    }
+  ]
+}

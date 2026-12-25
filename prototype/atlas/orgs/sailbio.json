@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sailbio",
+  "name": "Sail Biomedicines",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "sail.bio",
+  "founded": 2023,
+  "logo": {
+    "file": "sailbio.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:sailbio",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://sail.bio/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 465000000,
+      "approx": false,
+      "scope": "equity investment by Johnson & Johnson",
+      "scopeLevel": "world",
+      "asOf": "July 2026",
+      "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-collaboration-with-sail-biomedicines-to-advance-in-vivo-car-t-programs-and-transform-autoimmune-disease-through-immune-reset",
+      "label": "Johnson & Johnson's equity investment",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "John Mendlein",
+      "title": "Executive Chairman",
+      "group": "leader",
+      "source": "https://www.sail.bio/about-us/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

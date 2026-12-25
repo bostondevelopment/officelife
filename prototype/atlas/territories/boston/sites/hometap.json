@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hometap",
+  "name": null,
+  "type": "office",
+  "address": "361 Newbury Street, 5th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e15e38aa"
+    ]
+  }
+}

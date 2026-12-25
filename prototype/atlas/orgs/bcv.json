@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bcv",
+  "name": "Bain Capital Ventures",
+  "industries": [
+    "venture"
+  ],
+  "domain": "baincapitalventures.com",
+  "logo": {
+    "file": "bcv.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:clarendon200",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://baincapitalventures.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 1600000000,
+      "approx": true,
+      "scope": "latest fund, announced 2026",
+      "scopeLevel": "world",
+      "asOf": "September 2026",
+      "source": "https://techcrunch.com/2026/09/17/how-bain-capital-ventures-plans-to-deploy-its-fresh-1-6b-fund/",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "managed-assets",
+      "value": 10500000000,
+      "approx": true,
+      "scope": "Bain Capital Ventures assets under management (estimate)",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://baincapital.com/businesses/ventures/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Enrique Salem",
+      "title": "Co-Managing Partner",
+      "group": "leader",
+      "source": "https://www.alternativeswatch.com/2026/09/16/bain-capital-ventures-bcv-1-6-billion-fund-xi-ai/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Bain Capital Ventures raised a new fund of about $1.6 billion.",
+      "date": "2026-09",
+      "source": "https://techcrunch.com/2026/09/17/how-bain-capital-ventures-plans-to-deploy-its-fresh-1-6b-fund/"
+    }
+  ]
+}

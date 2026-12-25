@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cellarity",
+  "name": "Cellarity",
+  "industries": [
+    "biotech",
+    "ai"
+  ],
+  "domain": "cellarity.com",
+  "founded": 2019,
+  "logo": {
+    "file": "cellarity.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:south101",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://cellarity.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "John Leaman",
+      "title": "President and CFO",
+      "group": "leader",
+      "source": "https://cellarity.com/about",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "In October 2026 Flagship moved Cellarity's drug discovery platform into Etcelera, leaving Cellarity with its sickle cell drug.",
+      "date": "2026-10",
+      "source": "https://www.biopharmadive.com/news/flagship-etcelera-etiome-empress-cellarity-launch/872947/"
+    }
+  ]
+}

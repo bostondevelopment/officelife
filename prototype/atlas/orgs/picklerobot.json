@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "picklerobot",
+  "name": "Pickle Robot",
+  "industries": [
+    "robotics"
+  ],
+  "domain": "picklerobot.com",
+  "founded": 2018,
+  "logo": {
+    "file": "picklerobot.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:picklerobot",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://picklerobot.com/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 50000000,
+      "approx": false,
+      "scope": "Series B round",
+      "scopeLevel": "world",
+      "asOf": "November 2024",
+      "source": "https://www.mmh.com/article/pickle_robot_closes_50_million_series_b_fundin/Robotics",
+      "label": "latest round",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "AJ Meyer",
+      "title": "Co-founder and CEO",
+      "group": "leader",
+      "source": "https://www.mmh.com/article/pickle_robot_closes_50_million_series_b_fundin/Robotics",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Pickle's name is an homage to Apple Computer; its one-armed robots unload boxes of up to 50 pounds from trailers.",
+      "date": "2025-12",
+      "source": "https://news.mit.edu/2025/robots-spare-warehouse-workers-heavy-lifting-1205"
+    }
+  ]
+}

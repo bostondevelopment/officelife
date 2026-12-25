@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "athenahealth",
+  "name": "athenahealth",
+  "industries": [
+    "health",
+    "software"
+  ],
+  "domain": "athenahealth.com",
+  "founded": 1997,
+  "presences": [
+    {
+      "site": "boston:athenahealth",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonglobe.com/2026/11/16/business/athenahealth-layoff-4-percent-bain-capital/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "valuation",
+      "value": 17000000000,
+      "scope": "acquisition price",
+      "scopeLevel": "world",
+      "asOf": "2022",
+      "source": "https://www.businesswire.com/news/home/20220215005801/en/athenahealth-Acquired-by-Hellman-Friedman-and-Bain-Capital",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Bob Segert",
+      "title": "Chairman and CEO",
+      "group": "leader",
+      "source": "https://www.businesswire.com/news/home/20260129739649/en/athenaOne-Adopted-by-CenterWell-to-Help-Navigate-Health-System-Complexity-and-Improve-Patient-Interactions",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Bain Capital and Hellman & Friedman bought athenahealth for $17 billion in 2022.",
+      "date": "2022-02",
+      "source": "https://www.businesswire.com/news/home/20220215005801/en/athenahealth-Acquired-by-Hellman-Friedman-and-Bain-Capital"
+    }
+  ]
+}

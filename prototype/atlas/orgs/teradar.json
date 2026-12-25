@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "teradar",
+  "name": "Teradar",
+  "industries": [
+    "robotics"
+  ],
+  "domain": "teradar.com",
+  "founded": 2020,
+  "logo": {
+    "file": "teradar.png",
+    "aspect": 1.29
+  },
+  "presences": [
+    {
+      "site": "boston:teradar",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://teradar.com/company"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 150000000,
+      "approx": false,
+      "scope": "Series B round",
+      "scopeLevel": "world",
+      "asOf": "November 2025",
+      "source": "https://techcrunch.com/2025/11/12/teradar-exits-stealth-with-an-all-weather-sensor-for-autonomy-and-150m-in-funding",
+      "label": "latest round",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Matt Carey",
+      "title": "Co-founder and CEO",
+      "group": "leader",
+      "source": "https://teradar.com/company",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Teradar came out of stealth with a terahertz sensor for cars and $150 million in new funding.",
+      "date": "2025-11",
+      "source": "https://techcrunch.com/2025/11/12/teradar-exits-stealth-with-an-all-weather-sensor-for-autonomy-and-150m-in-funding"
+    }
+  ]
+}

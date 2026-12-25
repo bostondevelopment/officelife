@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tamr",
+  "name": "Tamr",
+  "legalName": "Tamr",
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "domain": "tamr.com",
+  "founded": 2013,
+  "logo": {
+    "file": "tamr.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:tamr",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.tamr.com/privacy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 21000000,
+      "approx": false,
+      "scope": "October 2026 growth round led by Volition Capital",
+      "scopeLevel": "world",
+      "asOf": "October 2026",
+      "source": "https://www.storagenewsletter.com/2026/11/11/tamr-secures-21-million-in-growth-equity-investment-led-by-volition-capital-to-accelerate-ai-native-master-data-management/",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Anthony Deighton",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.tamr.com/about",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It is based on Turing Award winner Mike Stonebraker's research at MIT.",
+      "date": "2026-12",
+      "source": "https://www.tamr.com/about"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "vocara",
+  "name": "Vocara",
+  "legalName": "Vocara AI",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "vocara.ai",
+  "logo": {
+    "file": "vocara.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:vocara",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.vocara.ai/privacy"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Drew Ross",
+      "title": "CEO and Co-founder",
+      "group": "leader",
+      "source": "https://vocara.ai/company/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It makes AI voice agents that handle sales calls for insurance companies.",
+      "date": "2026-12",
+      "source": "https://vocara.ai/"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "aura",
+  "name": "Aura",
+  "legalName": "Aura Sub LLC",
+  "industries": [
+    "software",
+    "services"
+  ],
+  "domain": "aura.com",
+  "founded": 2017,
+  "logo": {
+    "file": "aura.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:aura",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026080508/aura-sx1a2.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 140000000,
+      "approx": false,
+      "scope": "Series G round, equity and debt",
+      "scopeLevel": "world",
+      "asOf": "March 2025",
+      "source": "https://www.aura.com/press/release/aura-completes-series-g-funding-round-raises-140-million-in-equity-and-debt",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 192500000,
+      "approx": false,
+      "scope": "company-wide, year 2025, before the Qoria acquisition",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026080508/aura-sx1a2.htm",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Hari Ravichandran",
+      "title": "Founder and CEO",
+      "group": "leader",
+      "source": "https://www.aura.com/about",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its founder says he started it after his own identity was stolen.",
+      "date": "2026-12",
+      "source": "https://www.aura.com/about"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "datalign",
+  "name": "Datalign Advisory",
+  "legalName": "Datalign Advisory",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "datalignadvisory.com",
+  "founded": 2022,
+  "logo": {
+    "file": "datalign.png",
+    "aspect": 1.12
+  },
+  "presences": [
+    {
+      "site": "boston:onekendall200",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://datalign.com/privacy-policy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 9000000,
+      "approx": false,
+      "scope": "total invested by Link Ventures as announced",
+      "scopeLevel": "world",
+      "asOf": "February 2025",
+      "source": "https://finsmes.com/2025/02/datalign-raises-9m-in-seed-funding.html",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Satayan Mahajan",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://finsmes.com/2025/02/datalign-raises-9m-in-seed-funding.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It uses AI to match people looking for a financial advisor with advisory firms.",
+      "date": "2026-12",
+      "source": "https://www.linkventures.com/portfolio"
+    }
+  ]
+}

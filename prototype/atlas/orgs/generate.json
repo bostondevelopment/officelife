@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "generate",
+  "name": "Generate:Biomedicines",
+  "industries": [
+    "biotech",
+    "ai"
+  ],
+  "domain": "generatebiomedicines.com",
+  "founded": 2018,
+  "logo": {
+    "file": "generate.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:south101",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://investors.generatebiomedicines.com/?p=8"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 400000000,
+      "scope": "February 2026 stock market debut",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://news.bgov.com/capital-markets/flagship-backed-generate-biomedicines-raises-400-million-in-ipo",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mike Nally",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://finviz.com/news/421549/generate-biomedicines-reports-third-quarter-2026-financial-results-and-provides-business-update",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Generate, which designs protein drugs with AI, raised $400 million going public in February 2026.",
+      "date": "2026-02",
+      "source": "https://news.bgov.com/capital-markets/flagship-backed-generate-biomedicines-raises-400-million-in-ipo"
+    }
+  ]
+}

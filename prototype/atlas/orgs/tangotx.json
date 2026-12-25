@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tangotx",
+  "name": "Tango Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "tangotx.com",
+  "founded": 2017,
+  "logo": {
+    "file": "tangotx.png",
+    "aspect": 1.34
+  },
+  "presences": [
+    {
+      "site": "boston:thirdrock",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001819133/000119312526452634/tngx-20260930.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 600000000,
+      "approx": true,
+      "scope": "June 2026 public share offering, gross",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://www.biospace.com/press-releases/tango-therapeutics-announces-pricing-of-600-million-upsized-public-offering",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Malte Peters",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.barchart.com/story/news/36949082/tango-therapeutics-announces-ceo-transition-barbara-weber-to-retire-malte-peters-appointed-successor",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Malte Peters became CEO in January 2026, succeeding founding CEO Barbara Weber.",
+      "date": "2026-01",
+      "source": "https://www.barchart.com/story/news/36949082/tango-therapeutics-announces-ceo-transition-barbara-weber-to-retire-malte-peters-appointed-successor"
+    }
+  ]
+}

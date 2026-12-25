@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kayak",
+  "name": null,
+  "type": "office",
+  "address": "10 Canal Park",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4675ffd9"
+    ]
+  }
+}

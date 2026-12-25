@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kayak",
+  "name": "KAYAK",
+  "legalName": "KAYAK Software Corporation",
+  "industries": [
+    "travel",
+    "software"
+  ],
+  "domain": "kayak.com",
+  "founded": 2004,
+  "logo": {
+    "file": "kayak.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:kayak",
+      "role": "Global technology headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.kayak.com/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 800,
+      "approx": true,
+      "scope": "company-wide, more than 800",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.kayak.com/about",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Peer Bueller",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.bookingholdings.com/press-releases/kayak-appoints-peer-bueller-as-chief-executive-officer/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A co-founder says the idea was pitched over gin and tonics in Harvard Square.",
+      "date": "2004",
+      "source": "https://paulenglish.com/kayak"
+    }
+  ]
+}

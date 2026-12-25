@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "relaytx",
+  "name": "Relay Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "relaytx.com",
+  "founded": 2016,
+  "logo": {
+    "file": "relaytx.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:relaytx",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526447294/rlay-20260930.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 400000000,
+      "scope": "Series C round",
+      "scopeLevel": "world",
+      "asOf": "2018",
+      "source": "https://ir.relaytx.com/news-releases/news-release-details/relay-therapeutics-secures-400-million-series-c-financing",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sanjiv Patel",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.globenewswire.com/news-release/2026/11/04/3395819/0/en/relay-therapeutics-reports-third-quarter-2026-financial-results-and-corporate-updates.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The FDA approved Lyrfigtu, a bile duct cancer drug and the first approved medicine from Relay's drug discovery platform.",
+      "date": "2026-09",
+      "source": "https://biospace.com/press-releases/relay-therapeutics-reports-third-quarter-2026-financial-results-and-corporate-updates"
+    }
+  ]
+}

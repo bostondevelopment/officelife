@@ -3,7 +3,7 @@
   "id": "high99",
   "name": null,
   "type": "office",
-  "address": "99 High Street, 14th Floor",
+  "address": "99 High Street",
   "geometry": {
     "source": "buildings",
     "buildings": [

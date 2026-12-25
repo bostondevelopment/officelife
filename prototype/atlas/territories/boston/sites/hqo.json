@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hqo",
+  "name": null,
+  "type": "office",
+  "address": "38 Chauncy Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "bd4327b9"
+    ]
+  }
+}

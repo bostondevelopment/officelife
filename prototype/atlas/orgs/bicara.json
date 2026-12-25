@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bicara",
+  "name": "Bicara Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "bicara.com",
+  "founded": 2018,
+  "presences": [
+    {
+      "site": "boston:pillar",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/2023658/000202365826000008/0002023658-26-000008-index.htm"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Claire Mazumdar",
+      "title": "CEO until December 31, 2026",
+      "group": "leader",
+      "source": "https://ca.finance.yahoo.com/news/bicara-therapeutics-reports-second-quarter-113000510.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

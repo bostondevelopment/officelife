@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "recordedfuture",
+  "name": "Recorded Future",
+  "legalName": "Recorded Future",
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "domain": "recordedfuture.com",
+  "founded": 2009,
+  "presences": [
+    {
+      "site": "boston:datadog",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.recordedfuture.com/privacy-policy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "valuation",
+      "value": 2650000000,
+      "approx": false,
+      "scope": "price Mastercard paid to buy the company",
+      "scopeLevel": "world",
+      "asOf": "2024",
+      "source": "https://en.wikipedia.org/wiki/Recorded_Future",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 1000,
+      "approx": true,
+      "scope": "company-wide, more than 1,000",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.recordedfuture.com/blog/working-in-boston",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Colin Mahony",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.recordedfuture.com/newsroom/press-releases/2026-recorded-future-named-leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Mastercard owns it, having completed its purchase of this threat intelligence company in December 2024.",
+      "date": "2024-12",
+      "source": "https://www.mastercard.com/news/press/2024/december/mastercard-finalizes-acquisition-of-recorded-future"
+    }
+  ]
+}

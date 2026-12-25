@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "verve",
+  "name": "Verve Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "vervetx.com",
+  "founded": 2018,
+  "presences": [
+    {
+      "site": "boston:thirdrock",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1840574/000119312525165462/d71385d8k.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 123000000,
+      "scope": "private funding up to June 2020",
+      "scopeLevel": "world",
+      "asOf": "2020",
+      "source": "https://ir.vervetx.com/node/6351/pdf",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sekar Kathiresan",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://breakthrough.elabela.co/p/head-of-obesity-research-at-eli-lilly",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "A single dose of Verve's gene-editing drug cut LDL cholesterol by up to 62% in an early trial, Lilly reported.",
+      "date": "2026-05",
+      "source": "https://www.biopharmadive.com/news/lilly-verve-heart-cholesterol-base-editing-phase-1-results/821078/"
+    }
+  ]
+}

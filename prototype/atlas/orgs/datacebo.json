@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "datacebo",
+  "name": "DataCebo",
+  "legalName": "DataCebo",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "datacebo.com",
+  "founded": 2020,
+  "logo": {
+    "file": "datacebo.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:datacebo",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.datacebo.com/privacy-policy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 8500000,
+      "approx": false,
+      "scope": "seed round",
+      "scopeLevel": "world",
+      "asOf": "2023",
+      "source": "https://tfir.io/generative-ai-startup-datacebo-raises-8-5-million-in-seed-funding/",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kalyan Veeramachaneni",
+      "title": "CEO and Co-founder",
+      "group": "leader",
+      "source": "https://tfir.io/generative-ai-startup-datacebo-raises-8-5-million-in-seed-funding/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its synthetic data software grew out of the Synthetic Data Vault, built in an MIT lab.",
+      "date": "2023-12",
+      "source": "https://tfir.io/generative-ai-startup-datacebo-raises-8-5-million-in-seed-funding/"
+    }
+  ]
+}

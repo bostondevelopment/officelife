@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kytopen",
+  "name": "Kytopen",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "kytopen.com",
+  "founded": 2017,
+  "logo": {
+    "file": "kytopen.png",
+    "aspect": 3.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:engine",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.kytopen.com/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 30000000,
+      "approx": false,
+      "scope": "Series A round",
+      "scopeLevel": "world",
+      "asOf": "September 2021",
+      "source": "https://www.biospace.com/article/mit-spinout-raises-30-million-to-enable-next-gen-engineered-cell-therapies",
+      "label": "Series A",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Michael Chiu",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.prnewswire.com/news-releases/kytopen-expands-commercialization-efforts-and-board-of-directors-following-series-b-investment-led-by-telegraph-hill-partners-302735299.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Kytopen uses electric fields and fluid flow to deliver genetic material into cells for cell therapies.",
+      "date": "2021",
+      "source": "https://news.mit.edu/2021/accelerating-pace-engineered-cell-therapies-lab-bedside-0506"
+    }
+  ]
+}

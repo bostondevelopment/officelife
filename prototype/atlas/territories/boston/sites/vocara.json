@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "vocara",
+  "name": null,
+  "type": "office",
+  "address": "1 Center Plaza, Suite 425",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a6e1d334"
+    ]
+  }
+}
