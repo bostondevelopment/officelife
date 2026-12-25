@@ -53,3 +53,7 @@ The Connections button draws lines of light between organizations that are linke
 - `atlas/connections/` holds each research batch with its independent check. `build_links.py` keeps only checked links and writes `data.json`; `threads.json` lists the ready-made threads.
 - Rebuild: `cd atlas/connections && python3 build_links.py money.json money.check.json partner.json partner.check.json`
 - Links that ended stay in the data with `current: false` and are not drawn. The list is what could be sourced, never complete.
+
+## Phone layout
+
+Below 720px wide the menus become a tab bar at the bottom, and every panel becomes a sheet with a grip (`src/phone.css`, `src/sheets.js`): drag or tap it to resize, pull it down to close.

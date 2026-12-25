@@ -39,12 +39,3 @@
 #linkTip{position:absolute;left:0;top:0;z-index:4;margin:0;max-width:310px;padding:8px 11px 6px;background:var(--text);color:#10161c;font-size:14px;line-height:1.35;border-radius:5px;pointer-events:none}
 #linkTip b{display:block}
 @media(max-width:1180px){.chosen #linkBtn{display:none}}
-@media(max-width:720px){
- #linkTray{left:8px;right:8px;width:auto;top:auto;bottom:70px;max-height:42dvh}
- #linkTypes button{gap:7px;padding:6px 7px 4px}
- #linkTypes .kindline{width:26px}
- #linkTypes{display:flex;flex-wrap:wrap}
- #linkTypes button{width:auto}
- .chosen #linkTray{display:none}
- #hubPanel{left:8px;right:8px;top:auto;bottom:70px;width:auto;max-height:40dvh;padding:16px}
-}

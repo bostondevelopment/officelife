@@ -1,0 +1,77 @@
+/* Phone layout: a tab bar under the thumb, sheets above it, and the map in between. */
+header svg{display:none}
+.grip{display:none!important}
+@media(max-width:720px){
+ :root{--nav:calc(58px + env(safe-area-inset-bottom))}
+ header{z-index:4;left:14px;right:10px;top:calc(8px + env(safe-area-inset-top));flex-wrap:nowrap;gap:6px}
+ header::after{content:"";position:fixed;left:0;right:0;bottom:0;height:var(--nav);background:var(--plate);border-top:1px solid var(--line);z-index:-1;pointer-events:auto}
+ h1{flex:1;font-size:19px}
+ header .plate{min-height:40px;padding:8px 11px 6px}
+ #trainBtn{margin-left:0;order:1}
+ #tourBtn{order:2}
+ #listBtn,#modes,#linkBtn{position:fixed;bottom:env(safe-area-inset-bottom);height:58px;min-height:0;margin:0;border:0;border-radius:0;background:none;padding:0}
+ #listBtn{left:0;width:20%}
+ #modes{left:20%;width:60%}
+ #linkBtn{left:80%;width:20%}
+ #modes button{flex:1;padding:0;border-radius:0}
+ header #listBtn,#modes button,header #linkBtn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:11.5px;font-weight:600;line-height:1;color:var(--soft);letter-spacing:0}
+ header svg{display:block;width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ #modes button[aria-pressed=true],#listBtn[aria-expanded=true],#linkBtn[aria-pressed=true]{background:none;color:var(--text);box-shadow:inset 0 3px 0 -1px var(--text)}
+ /* One tab reads as current: an open list or the connections layer wins over the view beneath. */
+ .linking #modes button[aria-pressed=true],header:has(#listBtn[aria-expanded=true]) :is(#modes button,#linkBtn){color:var(--soft);box-shadow:none}
+ #linkBtn::before{display:none}
+ .chosen header{display:flex}
+ .chosen :is(h1,#trainBtn,#tourBtn,#city){display:none}
+ .chosen #modes{display:flex}
+ .chosen #linkBtn{display:flex}
+
+ #chips{bottom:calc(var(--nav) + 7px);padding:3px 12px;overscroll-behavior-x:contain;-webkit-mask:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+ #chips button{min-height:40px}
+ .linking #chips,.chosen #chips,body:has(#list:not([hidden])) #chips{display:none}
+ #legend{bottom:calc(var(--nav) + 62px);font-size:14px}
+ .maplibregl-ctrl-bottom-right{top:calc(54px + env(safe-area-inset-top));bottom:auto!important}
+
+ #panel,#hubPanel,#linkTray,#list{left:0;right:0;top:auto;bottom:var(--nav);width:auto;border-width:1px 0 0;border-radius:14px 14px 0 0;max-height:none;padding:0 16px 18px;overflow:hidden auto;overscroll-behavior:contain;transition:height .22s ease-out}
+ #list{padding:0 4px;overflow:hidden}
+ #list #search{margin:0 10px 8px}
+ #results{overscroll-behavior:contain}
+ #results button{min-height:48px}
+ [data-size=peek]{height:122px}
+ [data-size=half]{height:44dvh}
+ [data-size=full]{height:calc(100dvh - var(--nav) - 56px - env(safe-area-inset-top))}
+ .dragging{transition:none!important}
+ .grip{display:block!important;position:sticky;top:0;z-index:2;flex:none;width:calc(100% + 32px);height:26px;margin:0 -16px;padding:0;border:0;background:var(--plate);border-radius:14px 14px 0 0;touch-action:none;cursor:grab}
+ #list .grip{width:100%;margin:0}
+ .grip::before{content:"";display:block;width:40px;height:4px;margin:auto;border-radius:2px;background:#5b6f80}
+ #close,#hubPanel .shut{top:20px;right:8px;width:44px;height:44px;z-index:1}
+ #panel article{display:flow-root;margin-top:12px}
+ #panel img{float:left;height:46px;max-width:112px;object-fit:contain;margin:0 12px 4px 0}
+ #panel h3{font-size:21px}
+ #panel article>:not(img,h3,.kind){clear:both}
+ #panel .tabs button{min-height:40px}
+ #panel summary{min-height:44px;display:list-item;padding:10px 0}
+ .touring #panel{display:none}
+ #tour,.chosen #tour{bottom:calc(var(--nav) + 8px)}
+ #tour button{min-height:44px}
+
+ #linkTray{padding:0 0 14px}
+ #linkTray .grip{width:100%;margin:0}
+ #linkTypes{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;padding:0 12px 4px;scrollbar-width:none;overscroll-behavior-x:contain}
+ #linkTypes::-webkit-scrollbar{display:none}
+ #linkTray #linkTypes button{flex:none;width:auto;min-height:42px;gap:8px;padding:8px 11px 6px;border:1px solid var(--line);border-radius:6px;font-size:14px;white-space:nowrap}
+ #linkTypes .kindline{width:26px}
+ #linkTray h2{margin:14px 16px 8px}
+ #linkPath label{margin:6px 16px}
+ #linkPath select{min-height:44px;font-size:16px}
+ #linkSteps,#linkNote{margin-left:16px;margin-right:16px}
+ #linkThreads button{min-height:46px;padding:8px 16px 6px!important;font-size:16px!important}
+ .links button{min-height:48px}
+ .links a{padding:8px 0 8px 8px;margin-top:2px}
+ .chosen #linkTray,body:has(#hubPanel:not([hidden])) #linkTray,body:has(#list:not([hidden])) :is(#panel,#hubPanel){display:none}
+}
+@media(max-width:359px){header #listBtn,#modes button,header #linkBtn{font-size:10.5px}header .plate{padding:8px 8px 6px}}
+@media(prefers-reduced-motion:reduce){#panel,#hubPanel,#linkTray,#list{transition:none}}
+/* A phone on its side keeps the desktop layout, with one scrolling row of industries. */
+@media(max-height:500px) and (min-width:721px){#chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;bottom:8px}.maplibregl-ctrl-group{display:none}}
+/* Tablets and phones on their side: tighter buttons, so the whole menu fits on one line. */
+@media(min-width:721px) and (max-width:940px){header{left:14px;right:14px;gap:6px}h1{margin-right:2px;font-size:19px}header .plate,#modes button{font-size:14px}header .plate{padding:9px 9px 7px}#modes button{padding:6px 9px 4px}#trainBtn::before,#linkBtn::before{margin-right:6px!important}}

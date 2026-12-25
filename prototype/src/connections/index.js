@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { city as shared } from '../materials.js';
 import { esc, link as safe } from '../format.js';
+import { heights, setSize, sheet } from '../sheets.js';
 import { Arcs, TYPES, height } from './arcs.js';
 import './connections.css';
 import data from './data.json';
@@ -87,7 +88,7 @@ export class Connections {
     clearTimeout(this.later2); this.later2 = setTimeout(() => {
       map.fire('mousedown'); map.setCenterClampedToGround(true);
       const tray = !$('linkTray').hidden, side = !!this.city.selected || !!this.hubOpen, wide = !small(), M = this.city.local.elements, lngLat = q => { const X = M[12] + q[0] * M[0], Y = M[13] + q[1] * M[5]; return [X * 360 - 180, 360 / Math.PI * Math.atan(Math.exp((1 - 2 * Y) * Math.PI)) - 90]; };
-      const pad = wide ? { left: tray ? 340 : 20, right: side ? 350 : 20, top: 60, bottom: 110 } : { left: 0, right: 0, top: 100, bottom: innerHeight * .49 };
+      const pad = wide ? { left: tray ? 340 : 20, right: side ? 350 : 20, top: 60, bottom: 110 } : { left: 0, right: 0, top: side ? 10 : 50, bottom: 58 + (side ? heights.half() : tray ? heights[$('linkTray').dataset.size === 'peek' ? 'peek' : 'half']() : 50) + 14 };
       // Try the view on a copy of the camera, and correct it until every rooftop falls inside the free part of the screen, with room above for signs.
       const box = [pad.left + (side && wide ? 105 : 45), pad.top + (wide ? 150 : 120), innerWidth - pad.right - (side && wide ? 85 : 45), innerHeight - pad.bottom - 20], tr = map.transform.clone(), at = pts.map(q => lngLat(q)), mean = k => at.reduce((t, q) => t + q[k], 0) / at.length;
       tr.setPadding({ top: 0, bottom: 0, left: 0, right: 0 }); tr.setElevation(0); tr.setPitch(56); let zoom = 13, center = { lng: mean(0), lat: mean(1) }; const LL = map.getCenter().constructor;
@@ -220,7 +221,10 @@ export class Connections {
     else if (this.limits) { const l = this.limits, back = () => { if (this.on) return; map.setMaxBounds(l.bounds); map.setMinZoom(l.min); this.limits = null; }; if (map.getZoom() < 12.6) { map.easeTo({ zoom: 13, center: [-71.075, 42.357], duration: calm ? 0 : 800 }); this.narrow = setTimeout(back, calm ? 0 : 850); } else back(); }
   }
   tray() {
-    $('linkBtn').onclick = () => this.toggle(!this.on);
+    $('linkBtn').onclick = () => { if (small() && this.on && (this.city.selected || this.hubOpen)) { if (this.city.selected) $('close').click(); else { this.clear(); this.frame(); } return; } this.toggle(!this.on); };
+    // On a phone the tabs are one row, so City also leaves this layer.
+    document.querySelector('#modes [data-mode=city]').addEventListener('click', () => { if (small() && this.on) this.toggle(false); });
+    sheet($('linkTray'), ['peek', 'half', 'full'], 'peek', () => this.toggle(false)); sheet($('hubPanel'), ['half', 'full'], 'half', () => { this.clear(); this.frame(); });
     $('listBtn').addEventListener('click', () => { $('linkTray').hidden = !this.on || !$('list').hidden; }); $('tourBtn').addEventListener('click', () => { if (this.on) this.toggle(false); }, true);
     new MutationObserver(() => { if (this.on) $('linkTray').hidden = !$('list').hidden; }).observe($('list'), { attributes: true, attributeFilter: ['hidden'] });
     for (const [id, t] of Object.entries(TYPES)) {
@@ -242,7 +246,7 @@ export class Connections {
       if (a === b) { out.innerHTML = '<li>Pick two different organizations.</li>'; return; }
       const steps = this.route(a, b); if (!steps) { out.innerHTML = '<li>No published chain between them, with the kinds switched on.</li>'; this.setFocus(null); return; }
       out.innerHTML = steps.map(s => `<li>${swatch(s.l.type)}<span><b>${esc(this.nodes.get(s.id).name)} to ${esc(this.nodes.get(s.to).name)}</b>${esc(s.l.detail)}</span></li>`).join('');
-      if (small()) out.scrollIntoView({ block: 'nearest' });
+      if (small()) { setSize($('linkTray'), 'half'); out.scrollIntoView({ block: 'nearest' }); $('linkTray').scrollTop = $('linkPath').offsetTop - 30; }
       this.setFocus([a, ...steps.map(s => s.to)], steps.map(s => s.l));
     };
     if (this.city.selected) { this.keep = true; $('close').click(); setTimeout(go, 40); } else go();

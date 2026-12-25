@@ -3,7 +3,9 @@ import '@fontsource-variable/overpass';
 import './style.css';
 import maplibregl from 'maplibre-gl';
 import { CityScene, best } from './scene.js';
+import { heights, sheet } from './sheets.js';
 import { Connections } from './connections/index.js';
+import './phone.css'; // last, so the phone layout wins
 import { unpack } from './shapes.js';
 import { Trains } from './trains.js';
 import { card } from './panel.js';
@@ -107,7 +109,7 @@ async function start() {
   function approach(spot, orbit) {
     // Aim at the middle of the lifted building, so scrolling in leads to its windows; look down into a ballpark.
     const campus = spot.radius > 130, park = !!spot.home; arrived = false;
-    glide({ center: place(campus ? spot.center : spot.roof), zoom: fit(spot) + (park ? .35 : 0), pitch: park ? 50 : campus ? 58 : 66, bearing: park ? spot.toward - 4 : map.getBearing() + 35, elevation: 62 + (campus ? 0 : spot.top * .55), padding: small() ? { right: 0, bottom: innerHeight * .34 } : { right: 300, bottom: 0 } }, 2600, () => { arrived = true; if (city.selected === spot && !calm && orbit && !park) { spin = true; wake(); } });
+    glide({ center: place(campus ? spot.center : spot.roof), zoom: fit(spot) + (park ? .35 : 0), pitch: park ? 50 : campus ? 58 : 66, bearing: park ? spot.toward - 4 : map.getBearing() + 35, elevation: 62 + (campus ? 0 : spot.top * .55), padding: small() ? { right: 0, bottom: 58 + heights.half() } : { right: 300, bottom: 0 } }, 2600, () => { arrived = true; if (city.selected === spot && !calm && orbit && !park) { spin = true; wake(); } });
   }
   /** Let go of the camera. If it was on its way down to street level, put it there without a jump. */
   function stop() {
@@ -174,7 +176,7 @@ async function start() {
     else if (!city.selected) glide({ center: map.getCenter(), zoom: map.getZoom(), pitch: 60, bearing: map.getBearing(), elevation: 0, padding: { right: 0, bottom: 0 } }, 900, () => map.setCenterClampedToGround(true));
     wake();
   }
-  for (const b of $('modes').children) b.onclick = () => { endTour(); setMode(b.dataset.mode); };
+  for (const b of $('modes').children) b.onclick = () => { endTour(); if (small()) { closeList(); if (city.selected) select(null); } setMode(b.dataset.mode); };
   function drawCounts() {
     const list = city.labels ?? [];
     while (pool.length < list.length) { const p = document.createElement('span'); $('counts').append(p); pool.push(p); }
@@ -205,6 +207,7 @@ async function start() {
     if (!box.children.length) { const p = document.createElement('p'); p.textContent = 'Nothing matches. Try a name, a street or an industry.'; box.append(p); }
   }
   $('search').oninput = drawList; drawList();
+  sheet($('list'), ['half', 'full'], 'full', closeList); sheet($('panel'), ['half', 'full'], 'half', () => $('close')?.click());
 
   // ---- tour
   let stopAt = -1, timer = 0;
