@@ -7,6 +7,11 @@
     "services"
   ],
   "domain": "kpmg.com",
+  "founded": 1987,
+  "logo": {
+    "file": "kpmg.png",
+    "aspect": 2.25
+  },
   "presences": [
     {
       "site": "boston:kpmg",

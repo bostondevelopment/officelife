@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "adaforsyth",
+  "name": "ADA Forsyth Institute",
+  "legalName": "ADA Forsyth Institute",
+  "industries": [
+    "health"
+  ],
+  "domain": "forsyth.org",
+  "logo": {
+    "file": "adaforsyth.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:adaforsyth",
+      "role": "Headquarters and labs",
+      "status": "open",
+      "rank": 60,
+      "source": "https://forsyth.org/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The oral health research institute, an affiliate of the Harvard School of Dental Medicine, has its labs on Chestnut Street.",
+      "date": "2025-01",
+      "source": "https://forsyth.org/contact/"
+    }
+  ]
+}

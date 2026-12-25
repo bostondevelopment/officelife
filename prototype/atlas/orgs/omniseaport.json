@@ -7,6 +7,10 @@
   ],
   "domain": "omnihotels.com",
   "founded": 2021,
+  "logo": {
+    "file": "omniseaport.png",
+    "aspect": 1.0
+  },
   "presences": [
     {
       "site": "boston:omniseaport",

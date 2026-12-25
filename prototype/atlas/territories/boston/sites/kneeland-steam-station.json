@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kneeland-steam-station",
+  "name": "Kneeland Steam Station",
+  "type": "factory",
+  "address": "165 Kneeland Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "caf5cd4e"
+    ]
+  }
+}

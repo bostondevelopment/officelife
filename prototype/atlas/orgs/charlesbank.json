@@ -31,6 +31,17 @@
       "source": "https://www.charlesbank.com/faqs/",
       "status": "confirmed",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 165,
+      "approx": true,
+      "scope": "team members",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://www.charlesbank.com/about/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
     }
   ],
   "people": [

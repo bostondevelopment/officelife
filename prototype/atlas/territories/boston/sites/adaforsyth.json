@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "adaforsyth",
+  "name": "100 Chestnut",
+  "type": "lab",
+  "address": "100 Chestnut St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c2be5970"
+    ]
+  }
+}

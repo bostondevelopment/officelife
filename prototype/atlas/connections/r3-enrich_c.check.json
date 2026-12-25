@@ -1,0 +1,454 @@
+[
+ {
+  "i": 0,
+  "from": "converse",
+  "to": "mfa",
+  "verdict": "confirmed",
+  "source": "https://www.mfa.org/give/corporate-sponsorship",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "sanofi",
+  "to": "mfa",
+  "verdict": "left-out",
+  "source": "https://www.mfa.org/give/corporate-sponsorship",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 2,
+  "from": "biogen",
+  "to": "mfa",
+  "verdict": "left-out",
+  "source": "https://www.mfa.org/give/corporate-sponsorship",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 3,
+  "from": "mfs",
+  "to": "mfa",
+  "verdict": "confirmed",
+  "source": "https://www.mfa.org/give/corporate-sponsorship",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "wbur",
+  "to": "mfa",
+  "verdict": "left-out",
+  "source": "https://www.mfa.org/give/corporate-sponsorship",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 5,
+  "from": "fairmontcopley",
+  "to": "mfa",
+  "verdict": "left-out",
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 6,
+  "from": "vertex",
+  "to": "mfa",
+  "verdict": "left-out",
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 7,
+  "from": "newbalance",
+  "to": "mfa",
+  "verdict": "left-out",
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 8,
+  "from": "fidelity",
+  "to": "mfa",
+  "verdict": "left-out",
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 9,
+  "from": "harborhotel",
+  "to": "aquarium",
+  "verdict": "confirmed",
+  "source": "https://neaq.org/corporate-partner",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 10,
+  "from": "hyattcambridge",
+  "to": "aquarium",
+  "verdict": "confirmed",
+  "source": "https://neaq.org/corporate-partner",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 11,
+  "from": "vicinity",
+  "to": "aquarium",
+  "verdict": "left-out",
+  "source": "https://neaq.org/corporate-partner",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 12,
+  "from": "amgen",
+  "to": "aquarium",
+  "verdict": "left-out",
+  "source": "https://neaq.org/corporate-partner",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 13,
+  "from": "newbalance",
+  "to": "aquarium",
+  "verdict": "left-out",
+  "source": "https://neaq.org/corporate-partner",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 14,
+  "from": "ptc",
+  "to": "childrensmuseum",
+  "verdict": "confirmed",
+  "source": "http://annualreports.bostonchildrensmuseum.org/wp-content/uploads/2025/10/AnnualReport2025_Lists.pdf",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 15,
+  "from": "intercontinental",
+  "to": "childrensmuseum",
+  "verdict": "confirmed",
+  "source": "http://annualreports.bostonchildrensmuseum.org/wp-content/uploads/2025/10/AnnualReport2025_Lists.pdf",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 16,
+  "from": "fourseasonsdalton",
+  "to": "childrensmuseum",
+  "verdict": "confirmed",
+  "source": "http://annualreports.bostonchildrensmuseum.org/wp-content/uploads/2025/10/AnnualReport2025_Lists.pdf",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 17,
+  "from": "charleshotel",
+  "to": "childrensmuseum",
+  "verdict": "confirmed",
+  "source": "http://annualreports.bostonchildrensmuseum.org/wp-content/uploads/2025/10/AnnualReport2025_Lists.pdf",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 18,
+  "from": "bochcenter",
+  "to": "childrensmuseum",
+  "verdict": "confirmed",
+  "source": "http://annualreports.bostonchildrensmuseum.org/wp-content/uploads/2025/10/AnnualReport2025_Lists.pdf",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 19,
+  "from": "lego",
+  "to": "childrensmuseum",
+  "verdict": "confirmed",
+  "source": "https://www.lego.com/aboutus/news/2025/may/the-lego-group-officially-opens-new-world-class-boston-hub",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 20,
+  "from": "lego",
+  "to": "mos",
+  "verdict": "confirmed",
+  "source": "https://www.lego.com/aboutus/news/2025/may/the-lego-group-officially-opens-new-world-class-boston-hub",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 21,
+  "from": "lego",
+  "to": "bpl",
+  "verdict": "confirmed",
+  "source": "https://www.bpl.org/news/boston-public-library-announces-1-million-grant-from-lego-community-fund-u-s/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 22,
+  "from": "gevernova",
+  "to": "mit",
+  "verdict": "confirmed",
+  "source": "https://www.gevernova.com/news/press-releases/ge-vernova-mit-launch-new-alliance-accelerate-energy-innovation",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 23,
+  "from": "royalsonesta",
+  "to": "mos",
+  "verdict": "confirmed",
+  "source": "https://www.mos.org/node/1711",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 24,
+  "from": "ptc",
+  "to": "mos",
+  "verdict": "left-out",
+  "source": "https://www.mos.org/node/1711",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 25,
+  "from": "microsoft",
+  "to": "mos",
+  "verdict": "left-out",
+  "source": "https://www.mos.org/node/1711",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 26,
+  "from": "draper",
+  "to": "mos",
+  "verdict": "left-out",
+  "source": "https://www.mos.org/node/1711",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 27,
+  "from": "mintz",
+  "to": "mos",
+  "verdict": "left-out",
+  "source": "https://www.mos.org/node/1711",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 28,
+  "from": "converse",
+  "to": "ica",
+  "verdict": "corrected",
+  "source": "https://www.icaboston.org/current-corporate-partners",
+  "how": "opened page",
+  "new": {
+   "detail": "Converse is on the ICA's corporate partner list for July 2024 to June 2025."
+  }
+ },
+ {
+  "i": 29,
+  "from": "vertex",
+  "to": "ica",
+  "verdict": "left-out",
+  "source": "https://www.icaboston.org/current-corporate-partners",
+  "how": "opened page",
+  "new": {
+   "detail": "Vertex is on the ICA's corporate partner list for July 2024 to June 2025."
+  },
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 30,
+  "from": "battery",
+  "to": "ica",
+  "verdict": "left-out",
+  "source": "https://www.icaboston.org/current-corporate-partners",
+  "how": "opened page",
+  "new": {
+   "detail": "Battery Ventures is on the ICA's corporate partner list for July 2024 to June 2025."
+  },
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 31,
+  "from": "rapport",
+  "to": "ica",
+  "verdict": "left-out",
+  "source": "https://www.icaboston.org/current-corporate-partners",
+  "how": "opened page",
+  "new": {
+   "detail": "Rapport Therapeutics is on the ICA's corporate partner list for July 2024 to June 2025."
+  },
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 32,
+  "from": "bu",
+  "to": "ica",
+  "verdict": "left-out",
+  "source": "https://www.icaboston.org/current-corporate-partners",
+  "how": "opened page",
+  "new": {
+   "detail": "Boston University's College of Fine Arts is on the ICA's corporate partner list for July 2024 to June 2025."
+  },
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 33,
+  "from": "vertex",
+  "to": "gardner",
+  "verdict": "confirmed",
+  "source": "https://www.gardnermuseum.org/node/76",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 34,
+  "from": "eastern",
+  "to": "gardner",
+  "verdict": "left-out",
+  "source": "https://www.gardnermuseum.org/node/76",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 35,
+  "from": "fidelity",
+  "to": "gardner",
+  "verdict": "left-out",
+  "source": "https://www.gardnermuseum.org/node/76",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 36,
+  "from": "danafarber",
+  "to": "gardner",
+  "verdict": "left-out",
+  "source": "https://www.gardnermuseum.org/node/76",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 37,
+  "from": "newbalance",
+  "to": "gardner",
+  "verdict": "left-out",
+  "source": "https://www.gardnermuseum.org/node/76",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 38,
+  "from": "liberty",
+  "to": "bochcenter",
+  "verdict": "left-out",
+  "source": "https://www.bochcenter.org/support/corporate-giving",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 39,
+  "from": "bcbsma",
+  "to": "publicmarket",
+  "verdict": "confirmed",
+  "source": "https://bostonpublicmarket.org/donate/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 40,
+  "from": "fairmontcopley",
+  "to": "bso",
+  "verdict": "confirmed",
+  "source": "https://www.bso.org/visit/dining-lodging/fairmont-copley-plaza",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 41,
+  "from": "bostonbeer",
+  "to": "redsox",
+  "verdict": "corrected",
+  "source": "https://www.bostonbeer.com/news/2025/07/samuel-adams-and-boston-red-sox-toast-to-ten-more-years-of-partnership",
+  "how": "opened page",
+  "new": {
+   "since": "2018"
+  }
+ },
+ {
+  "i": 42,
+  "from": "bostondesigncenter",
+  "to": "kravet",
+  "verdict": "confirmed",
+  "source": "https://nerej.com/related-beal-and-jamestown-lease-over-225000-sf-at-idb-in-last-year",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 43,
+  "from": "mbta",
+  "to": "southstation",
+  "verdict": "confirmed",
+  "source": "https://www.progressiverailroading.com/passenger_rail/news/Gov-Healey-rejects-federal-takeover-of-Boston-train-station--75303",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 44,
+  "from": "cityhall",
+  "to": "faneuil",
+  "verdict": "corrected",
+  "source": "https://www.boston.com/news/business/2026/08/11/faneuil-hall-managers-sue-tenants-over-more-than-2-million-in-alleged-unpaid-rent/",
+  "how": "opened page",
+  "new": {
+   "detail": "Faneuil Hall Marketplace is a city-owned historic site, managed by J. Safra Real Estate since 2024."
+  }
+ },
+ {
+  "i": 45,
+  "from": "globe",
+  "to": "publicmarket",
+  "verdict": "left-out",
+  "source": "https://bostonpublicmarket.org/donate/",
+  "how": "opened page",
+  "new": {},
+  "note": "True, but only a name on a supporter list."
+ }
+]

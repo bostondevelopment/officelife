@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "deepgenomics",
+  "name": "Deep Genomics",
+  "legalName": "Deep Genomics",
+  "industries": [
+    "ai",
+    "biotech"
+  ],
+  "domain": "deepgenomics.com",
+  "logo": {
+    "file": "deepgenomics.png",
+    "aspect": 2.99
+  },
+  "presences": [
+    {
+      "site": "boston:deepgenomics",
+      "role": "Boston office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.deepgenomics.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Brian O'Callaghan",
+      "title": "Chief Executive Officer",
+      "source": "https://www.deepgenomics.com/team",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Toronto-founded company uses AI to design RNA medicines and keeps a Boston office at One Canal.",
+      "date": "2026",
+      "source": "https://www.deepgenomics.com/contact/"
+    }
+  ]
+}

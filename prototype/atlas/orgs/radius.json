@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "radius",
+  "name": "Radius International",
+  "legalName": "Radius International",
+  "industries": [
+    "services"
+  ],
+  "domain": "radiuscargo.com",
+  "logo": {
+    "file": "radius.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:radius",
+      "role": "Corporate office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://radiuscargo.com/radius_news/radius-international-is-moving-to-a-new-home-at-station-landing/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Kirk Koylion",
+      "title": "Co-founder and Director",
+      "source": "https://radiuscargo.com/about/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The freight and customs company moved its corporate office to Station Landing in September 2026.",
+      "date": "2026-09",
+      "source": "https://radiuscargo.com/radius_news/radius-international-is-moving-to-a-new-home-at-station-landing/"
+    }
+  ]
+}

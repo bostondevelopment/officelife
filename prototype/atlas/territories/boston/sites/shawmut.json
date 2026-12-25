@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "shawmut",
+  "name": "560 Harrison Avenue",
+  "type": "office",
+  "address": "560 Harrison Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1b9b8ede"
+    ]
+  }
+}

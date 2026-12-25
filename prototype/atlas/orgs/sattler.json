@@ -7,6 +7,7 @@
     "education"
   ],
   "domain": "sattler.edu",
+  "founded": 2016,
   "logo": {
     "file": "sattler.png",
     "aspect": 2.86
@@ -20,7 +21,21 @@
       "source": "https://sattler.edu/visit/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 15,
+      "approx": false,
+      "scope": "faculty only",
+      "scopeLevel": "site",
+      "asOf": "2023",
+      "source": "https://en.wikipedia.org/wiki/Sattler_College",
+      "status": "confirmed",
+      "label": "Faculty",
+      "place": "boston:massdor",
+      "checked": "2026-12-25"
+    }
+  ],
   "people": [
     {
       "name": "Finny Kuruvilla",
@@ -36,6 +51,11 @@
       "text": "This college's campus is on the 17th floor of the Saltonstall Building, a tower full of state offices.",
       "date": "2017-10",
       "source": "https://sattler.edu/visit/"
+    },
+    {
+      "kind": "fact",
+      "text": "Sattler is named for Michael Sattler, a 16th-century Anabaptist martyr, and teaches on one floor of a state office tower.",
+      "source": "https://en.wikipedia.org/wiki/Sattler_College"
     }
   ]
 }

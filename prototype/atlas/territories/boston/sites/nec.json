@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nec",
+  "name": "New England Conservatory",
+  "type": "university",
+  "address": "290 Huntington Avenue",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "47181b06"
+    ],
+    "landmark": "a002076f"
+  }
+}

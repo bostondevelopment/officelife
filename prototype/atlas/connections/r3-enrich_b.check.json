@@ -1,0 +1,298 @@
+[
+ {
+  "i": 0,
+  "from": "globe",
+  "to": "redsox",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://en.wikipedia.org/wiki/John_W._Henry;",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "gbh",
+  "to": "bpl",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.wgbh.org/foundation/highlights/cultivating-community-at-gbhs-library-studio",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "ecsb",
+  "to": "crls",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.federalreserve.gov/apps/CRAPubWeb/CRA/DownloadPDF/738303_20251110",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "silversmith",
+  "to": "mfa",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "bbh",
+  "to": "mfa",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "ropesgray",
+  "to": "mfa",
+  "verdict": "left-out",
+  "new": {},
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page",
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 6,
+  "from": "mfs",
+  "to": "mfa",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "bcg",
+  "to": "mfa",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "mintz",
+  "to": "gbfb",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.gbfb.org/who-we-are/executives-board/",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "santander",
+  "to": "berklee",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.berklee.edu/berklee-now/news/berklee-partners-with-santander-us-to-establish-global-opportunity-fund",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "google",
+  "to": "openly",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://siliconrepublic.com/start-ups/openly-funding-round-gradient-ventures;",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "markley",
+  "to": "amazon",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://aws.amazon.com/directconnect/locations/",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "coresite",
+  "to": "amazon",
+  "verdict": "corrected",
+  "new": {
+   "label": "offers access to",
+   "detail": "CoreSite's Boston brochure says its Somerville BO1 data center has access to AWS Direct Connect.",
+   "source": "https://coresite.com/hubfs/-website-documents/market-brochures/mb-Boston-Data-Center-Colocation-Services.pdf"
+  },
+  "source": "https://coresite.com/hubfs/-website-documents/market-brochures/mb-Boston-Data-Center-Colocation-Services.pdf",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "goodwin",
+  "to": "generate",
+  "verdict": "corrected",
+  "new": {
+   "current": false,
+   "until": "2026-03"
+  },
+  "source": "https://www.mondaq.com/pressrelease/190360/goodwin-advises-generate-biomedicines-inc-on-the-closing-of-its-%24400-million-initial-public-offering",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "goodwin",
+  "to": "seaporttx",
+  "verdict": "corrected",
+  "new": {
+   "current": false,
+   "until": "2026-05"
+  },
+  "source": "https://mondaq.com/pressrelease/195954/goodwin-advises-seaport-therapeutics-on-pricing-of-%242549-million-upsized-initial-public-offering",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "wilmerhale",
+  "to": "biogen",
+  "verdict": "corrected",
+  "new": {
+   "current": false,
+   "until": "2026-06"
+  },
+  "source": "https://www.wilmerhale.com/en/insights/news/20260622-wilmerhale-advises-biogen-in-acquisition-of-raythera",
+  "how": "opened page"
+ },
+ {
+  "i": 16,
+  "from": "ropesgray",
+  "to": "harvard",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Ropes & Gray is among Harvard's counsel in its federal funding lawsuit filed in 2025.",
+   "source": "https://www.harvard.edu/federal-lawsuits/wp-content/uploads/sites/17/2025/06/2025.06.02-069-Motion-for-Summary-Judgment.pdf"
+  },
+  "source": "https://www.harvard.edu/federal-lawsuits/wp-content/uploads/sites/17/2025/06/2025.06.02-069-Motion-for-Summary-Judgment.pdf",
+  "how": "opened page"
+ },
+ {
+  "i": 17,
+  "from": "kpmg",
+  "to": "sarepta",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526177247/srpt-20260424.htm",
+  "how": "opened page"
+ },
+ {
+  "i": 18,
+  "from": "kpmg",
+  "to": "rapid7",
+  "verdict": "corrected",
+  "new": {
+   "detail": "KPMG has audited Rapid7 since 2013; holders were asked to ratify it again for 2026.",
+   "since": "2013",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001560327/000156032726000019/rp-20260421.htm"
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/0001560327/000156032726000019/rp-20260421.htm",
+  "how": "opened page"
+ },
+ {
+  "i": 19,
+  "from": "ey",
+  "to": "vertex",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.boardroomalpha.com/sec/vrtx-8-k-2026-05-13-0000875320-26-000204",
+  "how": "opened page"
+ },
+ {
+  "i": 20,
+  "from": "ey",
+  "to": "statestreet",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.stocktitan.net/sec-filings/STT/8-k-state-street-corp-reports-material-event-2469077162c5.html",
+  "how": "opened page"
+ },
+ {
+  "i": 21,
+  "from": "bra",
+  "to": "mit",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.brplusa.com/market/academic",
+  "how": "opened page"
+ },
+ {
+  "i": 22,
+  "from": "bra",
+  "to": "bu",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.brplusa.com/market/academic",
+  "how": "opened page"
+ },
+ {
+  "i": 23,
+  "from": "rwsullivan",
+  "to": "harvard",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.rwsullivan.com/project-sector/code/",
+  "how": "opened page"
+ },
+ {
+  "i": 24,
+  "from": "rwsullivan",
+  "to": "statestreet",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.rwsullivan.com/project-sector/code/",
+  "how": "opened page"
+ },
+ {
+  "i": 25,
+  "from": "gilbane",
+  "to": "wentworth",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Gilbane built Wentworth's Center for Engineering, Innovation and Sciences, opened in January 2019.",
+   "until": "2019",
+   "source": "https://library.wit.edu/guides/institute-history/2005-2019",
+   "current": false
+  },
+  "source": "https://library.wit.edu/guides/institute-history/2005-2019",
+  "how": "opened page"
+ },
+ {
+  "i": 26,
+  "from": "cannistraro",
+  "to": "vertex",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bisnow.com/news/boston/commercial-real-estate/jc-cannistraro-50-years-young-38256",
+  "how": "search text only"
+ },
+ {
+  "i": 27,
+  "from": "statestreet",
+  "to": "gbfb",
+  "verdict": "confirmed",
+  "source": "https://www.gbfb.org/who-we-are/executives-board/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 28,
+  "from": "biogen",
+  "to": "gbfb",
+  "verdict": "confirmed",
+  "source": "https://www.gbfb.org/who-we-are/executives-board/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 29,
+  "from": "fidelity",
+  "to": "gbfb",
+  "verdict": "confirmed",
+  "source": "https://www.gbfb.org/who-we-are/executives-board/",
+  "how": "opened page",
+  "new": {}
+ }
+]

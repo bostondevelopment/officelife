@@ -24,6 +24,13 @@
       "status": "open",
       "rank": 71,
       "source": "https://hemostasis.bidmc.org/contact/"
+    },
+    {
+      "site": "boston:one-brookline-place",
+      "role": "Medical offices",
+      "status": "open",
+      "rank": 72,
+      "source": "https://www.brooklineplace.com/directory"
     }
   ],
   "domain": "bidmc.org",

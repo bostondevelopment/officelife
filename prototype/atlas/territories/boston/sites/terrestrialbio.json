@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "terrestrialbio",
+  "name": "Allston Labworks, 250 Western Avenue",
+  "type": "lab",
+  "address": "250 Western Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2677fe38"
+    ]
+  }
+}

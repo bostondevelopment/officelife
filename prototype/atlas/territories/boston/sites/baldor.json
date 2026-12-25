@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "baldor",
+  "name": "Baldor Boston",
+  "type": "factory",
+  "address": "130 Eastern Avenue, Chelsea",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4c4bf4ab"
+    ]
+  }
+}

@@ -30,7 +30,15 @@
       "checked": "2026-12-25"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Mike Ascione",
+      "title": "Co-Managing Partner",
+      "group": "leader",
+      "source": "https://berkshirepartners.com/team",
+      "checked": "2026-12-25"
+    }
+  ],
   "stories": [
     {
       "kind": "news",

@@ -7,8 +7,7 @@
   ],
   "logo": {
     "file": "cha.png",
-    "aspect": 2.33,
-    "quality": "placeholder"
+    "aspect": 1.57
   },
   "presences": [
     {
@@ -17,6 +16,13 @@
       "status": "open",
       "source": "https://en.wikipedia.org/wiki/Cambridge_Health_Alliance",
       "rank": 94
+    },
+    {
+      "site": "boston:henderson-carriage-building",
+      "role": "Health center",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.challiance.org/locations/cambridge/cha-cambridge-family-health-north"
     }
   ],
   "domain": "challiance.org",

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "arbor",
+  "name": "20 Acorn Park Drive",
+  "type": "lab",
+  "address": "20 Acorn Park Drive, Suite 500",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "03b18d2f"
+    ]
+  }
+}

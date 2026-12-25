@@ -7,6 +7,10 @@
   ],
   "domain": "primemedicine.com",
   "founded": 2019,
+  "logo": {
+    "file": "primemedicine.png",
+    "aspect": 3.0
+  },
   "presences": [
     {
       "site": "boston:first60",

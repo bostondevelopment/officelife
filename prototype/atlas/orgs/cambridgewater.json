@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cambridgewater",
+  "name": "Cambridge Water Department",
+  "legalName": "Cambridge Water Department",
+  "industries": [
+    "government"
+  ],
+  "domain": "cambridgema.gov",
+  "presences": [
+    {
+      "site": "boston:cambridgewater",
+      "role": "Water treatment plant",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.cambridgema.gov/Water"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Mark Gallagher",
+      "title": "Managing Director",
+      "source": "https://www.cambridgema.gov/Water",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Cambridge Water Department has offered public evening tours of its water treatment plant.",
+      "date": "2025-11",
+      "source": "https://www.cambridgema.gov/Water/newsandevents/Calendar/2025/11/03/cambridgewatertreatmentplanttour1"
+    }
+  ]
+}

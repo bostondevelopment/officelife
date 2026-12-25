@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lesley",
+  "name": "Lesley University",
+  "legalName": "Lesley University",
+  "industries": [
+    "education"
+  ],
+  "domain": "lesley.edu",
+  "founded": 1909,
+  "logo": {
+    "file": "lesley.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:portersquarebooks",
+      "role": "Campus building",
+      "status": "open",
+      "rank": 60,
+      "source": "https://lesley.edu/news/a-message-from-the-board-of-trustees-presidential-transition"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Joanne M. Kossuth",
+      "title": "Interim President",
+      "source": "https://www.bostonglobe.com/2026/11/22/metro/lesley-university-quad-doble/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its University Hall was once a Sears, Roebuck store.",
+      "date": "2024",
+      "source": "https://lesley.edu/news/big-moves-for-small-eateries"
+    }
+  ]
+}

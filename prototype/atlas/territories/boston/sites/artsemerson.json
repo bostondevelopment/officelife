@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "artsemerson",
+  "name": "Paramount Center",
+  "type": "hall",
+  "address": "559 Washington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "eae76b58"
+    ]
+  }
+}

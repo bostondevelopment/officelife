@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bps",
+  "name": "Boston Public Schools",
+  "legalName": "Boston Public Schools",
+  "industries": [
+    "education",
+    "government"
+  ],
+  "domain": "bostonpublicschools.org",
+  "founded": 1647,
+  "presences": [
+    {
+      "site": "boston:bps",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Boston_Public_Schools"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 46514,
+      "approx": false,
+      "scope": "Boston Public Schools enrollment including in-district charters, 2025-26",
+      "scopeLevel": "system",
+      "asOf": "2025-26",
+      "source": "https://www.bmrb.org/wp-content/uploads/2026/02/RU_02_11_26.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mary Skipper",
+      "title": "Superintendent",
+      "source": "https://boston.gov/departments/schools/mary-skipper",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The district calls itself the oldest public school system in America.",
+      "date": "2026-12",
+      "source": "https://en.wikipedia.org/wiki/Boston_Public_Schools"
+    }
+  ]
+}

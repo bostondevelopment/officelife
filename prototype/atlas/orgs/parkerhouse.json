@@ -7,6 +7,10 @@
   ],
   "domain": "omnihotels.com",
   "founded": 1855,
+  "logo": {
+    "file": "parkerhouse.png",
+    "aspect": 1.0
+  },
   "presences": [
     {
       "site": "boston:parkerhouse",
@@ -17,7 +21,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Kevin Hurley",
+      "title": "General Manager",
+      "group": "leader",
+      "source": "https://www.costar.com/article/612556484/recent-renovation-returns-omni-parker-house-to-original-splendor-ahead-of-busy-summer",
+      "checked": "2026-12-25"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

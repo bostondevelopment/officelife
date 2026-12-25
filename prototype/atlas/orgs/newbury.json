@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newbury",
+  "name": "The Newbury Boston",
+  "legalName": "The Newbury Boston",
+  "industries": [
+    "travel"
+  ],
+  "domain": "thenewburyboston.com",
+  "founded": 1927,
+  "logo": {
+    "file": "newbury.png",
+    "aspect": 1.37
+  },
+  "presences": [
+    {
+      "site": "boston:newbury",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.thenewburyboston.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Robert Rouleau",
+      "title": "General Manager",
+      "source": "https://www.hospitalitynet.org/appointment/79030250.html",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 1933 its owner reportedly switched on every guest room light so the hotel would look full.",
+      "date": "1933",
+      "source": "https://en.wikipedia.org/wiki/The_Newbury_Boston"
+    },
+    {
+      "kind": "fact",
+      "text": "Holds 2 Michelin Keys for 2026 and faces the Public Garden.",
+      "date": "2026-12",
+      "source": "https://www.thenewburyboston.com/"
+    }
+  ]
+}

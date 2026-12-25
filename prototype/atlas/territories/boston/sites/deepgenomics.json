@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "deepgenomics",
+  "name": "One Canal",
+  "type": "lab",
+  "address": "1 Canal Park, Suite 300",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3bb9437d"
+    ]
+  }
+}

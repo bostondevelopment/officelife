@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mwra",
+  "name": "Massachusetts Water Resources Authority",
+  "legalName": "Massachusetts Water Resources Authority",
+  "industries": [
+    "government"
+  ],
+  "domain": "mwra.com",
+  "presences": [
+    {
+      "site": "boston:mwra",
+      "role": "Offices and drinking water laboratory",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mwra.com/media/file/chelsea-dep-lab-certificate-2025-0"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Stephen Estes-Smargiassi",
+      "title": "Interim Executive Director",
+      "source": "https://www.mwra.com/about-mwra/governance-management/management-team",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The authority's Chelsea site holds the lab that tests Greater Boston's drinking water.",
+      "date": "2026",
+      "source": "https://www.mwra.com/your-water-system/laboratory-services"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+[
+ {
+  "i": 0,
+  "from": "berkshire",
+  "to": "triumvirate",
+  "verdict": "confirmed",
+  "source": "https://www.businesswire.com/news/home/20250204933025/en",
+  "how": "search text only",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "mwra",
+  "to": "bwsc",
+  "verdict": "confirmed",
+  "source": "https://www.bwsc.org/about",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "mwra",
+  "to": "cambridgecity",
+  "verdict": "confirmed",
+  "source": "https://www.mwra.com/node/1289",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "fidelity",
+  "to": "deepgenomics",
+  "verdict": "confirmed",
+  "source": "https://www.deepgenomics.com/news/deep-genomics-raises-180m-in-series-c-financing",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "softbank",
+  "to": "deepgenomics",
+  "verdict": "confirmed",
+  "source": "https://www.deepgenomics.com/news/deep-genomics-raises-180m-in-series-c-financing",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 5,
+  "from": "kayem",
+  "to": "redsox",
+  "verdict": "confirmed",
+  "source": "https://www.wbur.org/news/2026/07/31/fenway-frank-kayem",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 6,
+  "from": "triumvirate",
+  "to": "labcentral",
+  "verdict": "confirmed",
+  "source": "https://www.labcentral.org/news-events/press-releases/triumvirate-environmental-and-labcentral-expand-partnership-to-further-support-innovation-in-life-sciences",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 7,
+  "from": "stategarden",
+  "to": "gbfb",
+  "verdict": "confirmed",
+  "source": "https://www.gbfb.org/who-we-are/executives-board/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 8,
+  "from": "adaforsyth",
+  "to": "harvard",
+  "verdict": "confirmed",
+  "source": "https://forsyth.org/?p=43",
+  "how": "search text only",
+  "new": {}
+ }
+]

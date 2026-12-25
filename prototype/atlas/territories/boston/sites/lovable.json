@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lovable",
+  "name": "One Lincoln Street (lower section)",
+  "type": "office",
+  "address": "One Lincoln Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1da934b8"
+    ]
+  }
+}

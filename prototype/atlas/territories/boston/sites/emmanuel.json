@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "emmanuel",
+  "name": "Marian Hall",
+  "type": "university",
+  "address": "400 The Fenway",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "74f00737"
+    ]
+  }
+}

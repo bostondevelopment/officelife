@@ -21,8 +21,28 @@
       "source": "https://nerej.com/related-beal-and-jamestown-lease-over-225000-sf-at-idb-in-last-year"
     }
   ],
-  "facts": [],
-  "people": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 822,
+      "approx": false,
+      "scope": "Kravet US employees",
+      "scopeLevel": "country",
+      "asOf": "March 2026",
+      "source": "https://www.greatplacetowork.com/certified-company/7041176",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Cary Kravet",
+      "title": "President and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://homenewsnow.com/?p=57084",
+      "checked": "2026-12-25"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

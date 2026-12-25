@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "orpheum",
+  "name": "Orpheum Theatre",
+  "legalName": "Orpheum Theatre",
+  "industries": [
+    "venue"
+  ],
+  "domain": "crossroadspresents.com",
+  "founded": 1852,
+  "presences": [
+    {
+      "site": "boston:orpheum",
+      "role": "Venue",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Orpheum_Theatre_(Boston)"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "seats",
+      "value": 2700,
+      "approx": true,
+      "scope": "seats in the hall",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://en.wikipedia.org/wiki/Orpheum_Theatre_(Boston)",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Built in 1852 as the Boston Music Hall, it housed the Boston Symphony until 1900.",
+      "date": "1852",
+      "source": "https://en.wikipedia.org/wiki/Orpheum_Theatre_(Boston)"
+    }
+  ]
+}

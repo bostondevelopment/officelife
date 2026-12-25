@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "warrior-ice-arena",
+  "name": "Warrior Ice Arena",
+  "type": "hall",
+  "address": "90 Guest Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4d1fba65"
+    ]
+  }
+}

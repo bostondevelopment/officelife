@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "smartbear",
+  "name": "450 Artisan Way",
+  "type": "office",
+  "address": "450 Artisan Way",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a86efc5d"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "henderson-carriage-building",
+  "name": "Henderson Carriage Building",
+  "type": "hospital",
+  "address": "2067 Massachusetts Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e68123e4"
+    ]
+  }
+}

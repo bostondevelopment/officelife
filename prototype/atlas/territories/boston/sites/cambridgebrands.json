@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cambridgebrands",
+  "name": "Cambridge Brands candy factory",
+  "type": "factory",
+  "address": "810 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7b997d64"
+    ]
+  }
+}

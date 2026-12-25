@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cambridgepolice",
+  "name": "Robert W. Healy Public Safety Facility",
+  "type": "civic",
+  "address": "125 Sixth Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5e9eaf4f"
+    ]
+  }
+}

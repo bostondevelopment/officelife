@@ -8,6 +8,10 @@
     "software"
   ],
   "domain": "research.ibm.com",
+  "logo": {
+    "file": "ibm.png",
+    "aspect": 2.29
+  },
   "presences": [
     {
       "site": "boston:ibm",

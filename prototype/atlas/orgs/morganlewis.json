@@ -32,6 +32,17 @@
       "source": "https://www.nonbillable.co.uk/law-firms/morgan-lewis",
       "status": "confirmed",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 2200,
+      "approx": true,
+      "scope": "lawyers and legal professionals firm-wide, 'more than'",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.morganlewis.com/our-firm/about-us",
+      "status": "confirmed",
+      "checked": "2026-12-25"
     }
   ],
   "people": [

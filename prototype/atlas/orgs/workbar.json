@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "workbar",
+  "name": "Workbar",
+  "legalName": "Workbar",
+  "industries": [
+    "hub"
+  ],
+  "domain": "workbar.com",
+  "founded": 2009,
+  "logo": {
+    "file": "workbar.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:workbar",
+      "role": "Coworking space",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.workbar.com/locations/harvard-square"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Sarah Travers",
+      "title": "Chief Executive Officer",
+      "source": "https://www.einpresswire.com/article/895912637/workbar-announces-12th-location-in-historic-harvard-square",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Announced its Harvard Square coworking floor as its 12th location.",
+      "date": "2026-03",
+      "source": "https://www.workbar.com/press-media/workbar-announces-12th-location-in-historic-harvard-square"
+    }
+  ]
+}

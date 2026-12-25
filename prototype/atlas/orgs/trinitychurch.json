@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "trinitychurch",
+  "name": "Trinity Church",
+  "legalName": "Trinity Church in the City of Boston",
+  "industries": [
+    "venue"
+  ],
+  "domain": "trinitychurchboston.org",
+  "founded": 1733,
+  "presences": [
+    {
+      "site": "boston:trinitychurch",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://trinitychurchboston.org/staff"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "The Rev. Morgan S. Allen",
+      "title": "Rector",
+      "source": "https://trinitychurchboston.org/staff",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 1885 architects voted this building the finest in the United States.",
+      "date": "1885",
+      "source": "https://trinitychurchboston.org/about/history"
+    }
+  ]
+}

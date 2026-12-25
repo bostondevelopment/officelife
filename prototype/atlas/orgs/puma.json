@@ -7,6 +7,7 @@
     "brand"
   ],
   "domain": "puma.com",
+  "founded": 1948,
   "logo": {
     "file": "puma.png",
     "aspect": 1.0
@@ -31,6 +32,17 @@
       "source": "https://nerej.com/puma-opens-150000sf-headquarters-at-federal-realtys-assembly-row",
       "status": "confirmed",
       "place": "boston",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 18488,
+      "approx": false,
+      "scope": "PUMA group worldwide",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://annual-report.puma.com/2025/en/downloads/PUMA_AR2025_group_development_EN.pdf",
+      "status": "corrected",
       "checked": "2026-12-25"
     }
   ],

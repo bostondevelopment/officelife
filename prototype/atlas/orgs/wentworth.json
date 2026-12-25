@@ -81,6 +81,12 @@
       "kind": "fact",
       "text": "Wentworth was founded in 1904 but did not start classes until September 1911.",
       "source": "https://library.wit.edu/guides/institute-history/1903-1923"
+    },
+    {
+      "kind": "news",
+      "text": "A $25 million gift from alumnus Douglas Schumann, the largest in Wentworth's history, named its engineering school.",
+      "date": "2025-10",
+      "source": "https://wit.edu/news/alumnus-douglas-d-schumann-64-donates-25-million-name-school-engineering"
     }
   ]
 }

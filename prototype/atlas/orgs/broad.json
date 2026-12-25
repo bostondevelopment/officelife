@@ -18,6 +18,20 @@
       "status": "open",
       "source": "https://www.broadinstitute.org/connect-with-us",
       "rank": 74
+    },
+    {
+      "site": "boston:300-binney-street",
+      "role": "Labs and offices",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.broadinstitute.org/contact-us"
+    },
+    {
+      "site": "boston:105-broadway",
+      "role": "Labs and offices",
+      "status": "open",
+      "rank": 72,
+      "source": "https://www.broadinstitute.org/contact-us"
     }
   ],
   "domain": "broadinstitute.org",

@@ -8,6 +8,7 @@
     "brand"
   ],
   "domain": "ezcater.com",
+  "founded": 2007,
   "logo": {
     "file": "ezcater.png",
     "aspect": 1.0,
@@ -68,5 +69,12 @@
       "checked": "2026-12-24"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "ezCater grew out of PreferredTime, a startup its co-founder Briscoe Rodgers began to link drug companies and health care.",
+      "date": "2007",
+      "source": "https://www.ezcater.com/company/team/briscoe-rodgers"
+    }
+  ]
 }

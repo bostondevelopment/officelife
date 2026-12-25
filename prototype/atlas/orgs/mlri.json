@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mlri",
+  "name": "Massachusetts Law Reform Institute",
+  "legalName": "Massachusetts Law Reform Institute",
+  "industries": [
+    "services"
+  ],
+  "domain": "mlri.org",
+  "presences": [
+    {
+      "site": "boston:mlri",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.guidestar.org/profile/04-6004303"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Georgia D. Katsoulomitis",
+      "title": "Executive Director",
+      "source": "https://www.guidestar.org/profile/04-6004303",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

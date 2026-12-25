@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "orpheum",
+  "name": "Orpheum Theatre",
+  "type": "hall",
+  "address": "1 Hamilton Place",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e20d5578"
+    ]
+  }
+}

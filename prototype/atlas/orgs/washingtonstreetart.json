@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "washingtonstreetart",
+  "name": "Washington Street Art Center",
+  "legalName": "Washington Street Art Center",
+  "industries": [
+    "venue"
+  ],
+  "domain": "washingtonstreet.squarespace.com",
+  "logo": {
+    "file": "washingtonstreetart.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:washingtonstreetart",
+      "role": "Gallery and studios",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.somervillema.gov/events/2026/06/12/opening-reception-natural-connections"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Showed 24 artists who collaborated with nature in a summer 2026 exhibition.",
+      "date": "2026-06",
+      "source": "https://groups.google.com/g/somervillearts/c/eIc7fPHE9I4"
+    }
+  ]
+}

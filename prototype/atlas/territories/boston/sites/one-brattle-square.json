@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "one-brattle-square",
+  "name": "One Brattle Square",
+  "type": "university",
+  "address": "1 Brattle Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "80793772"
+    ]
+  }
+}

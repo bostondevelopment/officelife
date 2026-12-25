@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cimentquebec",
+  "name": "Ciment Québec",
+  "legalName": "Ciment Québec",
+  "industries": [
+    "brand"
+  ],
+  "domain": "cimentquebec.com",
+  "logo": {
+    "file": "cimentquebec.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:cimentquebec",
+      "role": "Cement distribution terminal",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.cimentquebec.com/en-us/cement/contact-us-cement/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Everett distribution centre on the waterfront handles bulk cement.",
+      "date": "2026",
+      "source": "https://www.cimentquebec.com/en-us/cement/contact-us-cement/"
+    }
+  ]
+}

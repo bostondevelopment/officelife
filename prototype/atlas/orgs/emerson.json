@@ -16,6 +16,13 @@
       "status": "open",
       "source": "https://emerson.edu/about/quick-facts/",
       "rank": 75
+    },
+    {
+      "site": "boston:artsemerson",
+      "role": "Theatres and student housing",
+      "status": "open",
+      "rank": 71,
+      "source": "https://artsemerson.org/artsemerson-announces-2026-27-season"
     }
   ],
   "domain": "emerson.edu",

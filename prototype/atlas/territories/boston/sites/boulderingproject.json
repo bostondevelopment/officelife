@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "boulderingproject",
+  "name": "Somernova, Tyler Street",
+  "type": "studio",
+  "address": "12A Tyler Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "be4c8106"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "constellation",
+  "name": "Constellation Everett Marine Terminal",
+  "legalName": "Constellation Everett Marine Terminal",
+  "industries": [
+    "energy"
+  ],
+  "domain": "constellationenergy.com",
+  "logo": {
+    "file": "constellation.png",
+    "aspect": 3.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:constellation",
+      "role": "Liquefied natural gas import terminal",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.constellationenergy.com/about/locations/everett-lng-facility.html"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Constellation plans to keep the gas import terminal running through winter 2029-30 under supply contracts.",
+      "date": "2024-06",
+      "source": "https://www.eia.gov/todayinenergy/detail.php?id=62404"
+    }
+  ]
+}

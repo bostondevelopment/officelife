@@ -7,6 +7,7 @@
     "biotech"
   ],
   "domain": "racap.com",
+  "founded": 2001,
   "logo": {
     "file": "racapital.png",
     "aspect": 1.0
@@ -32,6 +33,17 @@
       "status": "confirmed",
       "label": "Money managed",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 250,
+      "approx": true,
+      "scope": "RA Capital Management and Raven combined",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.racap.com/about",
+      "status": "confirmed",
+      "checked": "2026-12-25"
     }
   ],
   "people": [
@@ -43,5 +55,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "RA Capital began when a Vertex co-founder gave a Harvard virology PhD student about $4 million to invest in biotech.",
+      "source": "https://en.wikipedia.org/wiki/RA_Capital_Management"
+    }
+  ]
 }

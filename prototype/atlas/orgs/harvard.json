@@ -16,6 +16,13 @@
       "status": "open",
       "source": "https://www.harvard.edu/president/contact/",
       "rank": 2
+    },
+    {
+      "site": "boston:one-brattle-square",
+      "role": "Harvard Kennedy School offices and classrooms",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.hks.harvard.edu/more/contact-us"
     }
   ],
   "domain": "harvard.edu",

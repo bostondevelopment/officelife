@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "charlesriver",
+  "name": "625 Mount Auburn Street",
+  "type": "office",
+  "address": "625 Mount Auburn Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "31309f61"
+    ]
+  }
+}

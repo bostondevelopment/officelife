@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "40-holland-street",
+  "name": "40 Holland Street",
+  "type": "hospital",
+  "address": "40 Holland Street, Somerville",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "14ea2267"
+    ]
+  }
+}

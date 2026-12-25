@@ -21,7 +21,20 @@
       "source": "https://www.bwsc.org/sites/default/files/2025-11/BWSC%20Taste%20Test%20Win_0.pdf"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 502,
+      "approx": false,
+      "scope": "full-time employees, from its annual financial report",
+      "scopeLevel": "site",
+      "asOf": "2023",
+      "source": "https://bwsc.org/sites/default/files/2024-09/BWSC%202023-2022%20ACFR.pdf",
+      "status": "corrected",
+      "place": "boston:bwsc",
+      "checked": "2026-12-25"
+    }
+  ],
   "people": [
     {
       "name": "Henry F. Vitale",

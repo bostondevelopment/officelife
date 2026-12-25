@@ -1,0 +1,182 @@
+[
+ {
+  "i": 0,
+  "from": "nec",
+  "to": "harvard",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://news.harvard.edu/gazette/story/2004/06/nec-fas-announce-joint-degree-program",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "nec",
+  "to": "bso",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://necmusic.edu/about/news/boston-symphony-orchestra-and-new-england-conservatory-launch-landmark-bso-x-nec-alliance/",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "bu",
+  "to": "huntington",
+  "verdict": "confirmed",
+  "new": {
+   "current": false
+  },
+  "source": "https://en.wikipedia.org/wiki/Huntington_Theatre_Company",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "shawmut",
+  "to": "huntington",
+  "verdict": "confirmed",
+  "new": {
+   "current": false
+  },
+  "source": "https://www.acppubs.com/NEC/article/6CA593FB-shawmut-design-and-construction-celebrates-reopening-of-renovated-and-restored-huntington-theatre",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "shawmut",
+  "to": "bps",
+  "verdict": "confirmed",
+  "new": {
+   "current": false
+  },
+  "source": "https://nerej.com/shawmut-design-and-construction-celebrates-opening-of-125-million-bruce-c-bolling-municipal-building-in-dudley-square",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "shawmut",
+  "to": "parkerhouse",
+  "verdict": "corrected",
+  "new": {
+   "until": "2025-08",
+   "current": false
+  },
+  "source": "https://nerej.com/shawmut-completes-renovation-omni-parker-house",
+  "how": "search text only"
+ },
+ {
+  "i": 6,
+  "from": "shawmut",
+  "to": "harvard",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://nerej.com/shawmut-topping-off-american-repertory-theater-harvard",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "racapital",
+  "to": "terrestrialbio",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.drugdeliverybusiness.com/vaxess-rebrands-terrestrial-bio-50m-glp1/",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "engineventures",
+  "to": "terrestrialbio",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.drugdeliverybusiness.com/vaxess-rebrands-terrestrial-bio-50m-glp1/",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "motherchurch",
+  "to": "csmonitor",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://en.wikipedia.org/wiki/The_Christian_Science_Monitor",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "motherchurch",
+  "to": "mbelibrary",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://en.wikipedia.org/wiki/The_First_Church_of_Christ,_Scientist",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "emmanuel",
+  "to": "merck",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.emmanuel.edu/about/whats-happening/research-partnerships-initiatives/merck-partnership",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "emmanuel",
+  "to": "mcphs",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://emmanuel.edu/beyond-campus/our-neighborhood-and-neighbors/colleges-fenway",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "emmanuel",
+  "to": "simmons",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://emmanuel.edu/beyond-campus/our-neighborhood-and-neighbors/colleges-fenway",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "emmanuel",
+  "to": "wentworth",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://emmanuel.edu/beyond-campus/our-neighborhood-and-neighbors/colleges-fenway",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "mcphs",
+  "to": "simmons",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://emmanuel.edu/beyond-campus/our-neighborhood-and-neighbors/colleges-fenway",
+  "how": "opened page"
+ },
+ {
+  "i": 16,
+  "from": "mcphs",
+  "to": "wentworth",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://emmanuel.edu/beyond-campus/our-neighborhood-and-neighbors/colleges-fenway",
+  "how": "opened page"
+ },
+ {
+  "i": 17,
+  "from": "simmons",
+  "to": "wentworth",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://emmanuel.edu/beyond-campus/our-neighborhood-and-neighbors/colleges-fenway",
+  "how": "opened page"
+ },
+ {
+  "i": 18,
+  "from": "mgh",
+  "to": "libertyhotel",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://libertyhotel.com/hotel/history/",
+  "how": "opened page"
+ }
+]

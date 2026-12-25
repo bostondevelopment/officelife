@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "synergy",
+  "name": "Synergy",
+  "legalName": "Synergy",
+  "industries": [
+    "services"
+  ],
+  "domain": "synergyboston.com",
+  "logo": {
+    "file": "synergy.png",
+    "aspect": 2.59
+  },
+  "presences": [
+    {
+      "site": "boston:postoffice10",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://synergyboston.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "David Greaney",
+      "title": "Founder and CEO",
+      "source": "https://www.connectcre.com/stories/synergy-completes-revamp-of-10-post-office-square-in-downtown-boston/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Synergy renovated its home building, adding a new lobby and amenity floor.",
+      "date": "2025-11",
+      "source": "https://www.connectcre.com/stories/synergy-completes-revamp-of-10-post-office-square-in-downtown-boston/"
+    }
+  ]
+}

@@ -17,6 +17,13 @@
       "status": "open",
       "source": "https://www.tdgarden.com/about-td-garden",
       "rank": 93
+    },
+    {
+      "site": "boston:warrior-ice-arena",
+      "role": "Practice rink",
+      "status": "open",
+      "rank": 71,
+      "source": "https://warrioricearena.com/"
     }
   ],
   "domain": "nhl.com/bruins",

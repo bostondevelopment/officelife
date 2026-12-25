@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "shrinersboston",
+  "name": "Shriners Children's Boston",
+  "type": "hospital",
+  "address": "51 Blossom Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "fe1e83ba"
+    ]
+  }
+}

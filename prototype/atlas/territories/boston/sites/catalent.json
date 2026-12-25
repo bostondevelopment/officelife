@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "catalent",
+  "name": "Catalent Chelsea",
+  "type": "factory",
+  "address": "190 Everett Avenue, Chelsea",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c56eb635"
+    ]
+  }
+}

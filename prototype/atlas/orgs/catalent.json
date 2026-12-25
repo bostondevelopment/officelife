@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "catalent",
+  "name": "Catalent",
+  "legalName": "Catalent",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "catalent.com",
+  "logo": {
+    "file": "catalent.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:catalent",
+      "role": "Drug development and manufacturing site",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.catalent.com/our-locations/north-america/boston-usa/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The 96,000 square foot site is Catalent's centre for spray drying and inhaler capsules.",
+      "date": "2026",
+      "source": "https://www.catalent.com/our-locations/north-america/boston-usa/"
+    }
+  ]
+}

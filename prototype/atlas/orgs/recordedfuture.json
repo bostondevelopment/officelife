@@ -9,6 +9,10 @@
   ],
   "domain": "recordedfuture.com",
   "founded": 2009,
+  "logo": {
+    "file": "recordedfuture.png",
+    "aspect": 3.0
+  },
   "presences": [
     {
       "site": "boston:datadog",

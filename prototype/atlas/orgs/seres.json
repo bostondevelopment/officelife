@@ -7,6 +7,10 @@
   ],
   "domain": "serestherapeutics.com",
   "founded": 2010,
+  "logo": {
+    "file": "seres.png",
+    "aspect": 2.56
+  },
   "presences": [
     {
       "site": "boston:seres",
@@ -26,5 +30,12 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Seres developed Vowst, the first FDA-approved oral microbiome drug, and sold it to Nestle Health Science in 2024.",
+      "date": "2024-09",
+      "source": "https://www.biopharmadive.com/news/seres-nestle-sell-microbiome-pill-vowst/718207/"
+    }
+  ]
 }

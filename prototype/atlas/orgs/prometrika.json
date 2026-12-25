@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "prometrika",
+  "name": "Prometrika",
+  "legalName": "Prometrika",
+  "industries": [
+    "services",
+    "biotech"
+  ],
+  "domain": "prometrika.com",
+  "founded": 2003,
+  "logo": {
+    "file": "prometrika.png",
+    "aspect": 2.56
+  },
+  "presences": [
+    {
+      "site": "boston:prometrika",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.prometrika.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Miganush Stepanians",
+      "title": "President and CEO",
+      "source": "https://www.massbio.org/members/prometrika-llc/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A Cambridge contract research firm running biotech clinical trials since 2003.",
+      "date": "2026-12",
+      "source": "https://www.massbio.org/members/prometrika-llc/"
+    }
+  ]
+}

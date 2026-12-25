@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "300-binney-street",
+  "name": "300 Binney Street",
+  "type": "lab",
+  "address": "300 Binney Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "021e34c2"
+    ]
+  }
+}

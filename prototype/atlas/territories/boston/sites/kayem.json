@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kayem",
+  "name": "Kayem Foods",
+  "type": "factory",
+  "address": "75 Arlington Street, Chelsea",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b0e36608"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "105-broadway",
+  "name": "105 Broadway",
+  "type": "lab",
+  "address": "105 Broadway",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f8796c69"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "postoffice10",
+  "name": "10 Post Office Square",
+  "type": "office",
+  "address": "10 Post Office Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2c01327d",
+      "eee884b4"
+    ]
+  }
+}

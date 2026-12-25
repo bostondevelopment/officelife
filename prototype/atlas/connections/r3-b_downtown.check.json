@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "from": "emerson",
+  "to": "artsemerson",
+  "verdict": "confirmed",
+  "source": "https://emerson.edu/news/artsemerson-celebrating-15-years-of-connecting-communities-with-2025-2026-season/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "synergy",
+  "to": "arrowstreet",
+  "verdict": "confirmed",
+  "source": "https://www.connectcre.com/stories/synergy-completes-revamp-of-10-post-office-square-in-downtown-boston/",
+  "how": "search text only",
+  "new": {}
+ }
+]

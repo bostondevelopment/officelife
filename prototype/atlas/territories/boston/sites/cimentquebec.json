@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cimentquebec",
+  "name": "Ciment Québec Everett terminal",
+  "type": "factory",
+  "address": "202 Rover Street, Everett",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a9d14128"
+    ]
+  }
+}

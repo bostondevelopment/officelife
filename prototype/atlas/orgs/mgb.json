@@ -17,7 +17,19 @@
       "source": "https://www.massgeneralbrigham.org/en/about/our-story/history"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 85000,
+      "approx": true,
+      "scope": "whole Mass General Brigham system",
+      "scopeLevel": "system",
+      "asOf": "October 2026",
+      "source": "https://www.boston25news.com/news/local/difficult-necessary-largest-hospital-system-mass-announces-more-layoffs/TOXCQADUQBBFXD2R7DBCO46P6A/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
   "people": [
     {
       "name": "Anne Klibanski, MD",

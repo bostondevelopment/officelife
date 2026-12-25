@@ -32,6 +32,17 @@
       "status": "corrected",
       "label": "Latest fund",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 150,
+      "approx": true,
+      "scope": "employees, '150+' in the firm's 2022 timeline entry",
+      "scopeLevel": "world",
+      "asOf": "2022",
+      "source": "https://thl.com/about",
+      "status": "confirmed",
+      "checked": "2026-12-25"
     }
   ],
   "people": [

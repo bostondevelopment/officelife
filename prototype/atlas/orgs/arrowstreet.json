@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "arrowstreet",
+  "name": "Arrowstreet",
+  "legalName": "Arrowstreet",
+  "industries": [
+    "services"
+  ],
+  "domain": "arrowstreet.com",
+  "founded": 1961,
+  "logo": {
+    "file": "arrowstreet.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:postoffice10",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.arrowstreet.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The architecture firm announced its new Post Office Square office in February 2014.",
+      "date": "2014",
+      "source": "https://www.arrowstreet.com/2014/02/weve-arrived-in-post-office-square/"
+    }
+  ]
+}

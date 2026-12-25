@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kayem",
+  "name": "Kayem Foods",
+  "legalName": "Kayem Foods",
+  "industries": [
+    "brand"
+  ],
+  "domain": "kayem.com",
+  "logo": {
+    "file": "kayem.png",
+    "aspect": 1.91
+  },
+  "presences": [
+    {
+      "site": "boston:kayem",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.kayem.com/contact-us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Matt Monkiewicz",
+      "title": "President and CEO",
+      "source": "https://www.wbur.org/news/2026/07/31/fenway-frank-kayem",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The Chelsea meat maker recalled about 1.6 million pounds of products in October 2026 over storage temperatures.",
+      "date": "2026-10",
+      "source": "https://content.govdelivery.com/accounts/USFSIS/bulletins/42f8c9e"
+    }
+  ]
+}

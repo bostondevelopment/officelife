@@ -1,0 +1,94 @@
+[
+ {
+  "i": 0,
+  "from": "bbn",
+  "to": "akamai",
+  "verdict": "corrected",
+  "source": "https://en.wikipedia.org/wiki/George_Conrades",
+  "how": "search text only",
+  "new": {
+   "detail": "George Conrades, who had run BBN from 1994 to 1997, became Akamai's first chairman and CEO in 1999."
+  }
+ },
+ {
+  "i": 1,
+  "from": "mit",
+  "to": "bbn",
+  "verdict": "confirmed",
+  "source": "https://en.wikipedia.org/wiki/Leo_Beranek",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "charlesriver",
+  "to": "draper",
+  "verdict": "confirmed",
+  "source": "https://cra.com/?p=16139",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "vertex",
+  "to": "arbor",
+  "verdict": "confirmed",
+  "source": "https://www.biospace.com/article/vertex-leans-into-gene-editing-space-with-extended-arbor-pact/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "vertex",
+  "to": "arbor",
+  "verdict": "confirmed",
+  "source": "https://globalgenes.org/raredaily/arbor-secures-73-9-million-to-advance-gene-editing-therapeutics/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 5,
+  "from": "lesley",
+  "to": "portersquarebooks",
+  "verdict": "confirmed",
+  "source": "https://www.shelf-awareness.com/theshelf/2024-08-20/porter_square_books_moving_flagship_cambridge_mass._store.html",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 6,
+  "from": "lesley",
+  "to": "bunkerhill",
+  "verdict": "confirmed",
+  "source": "https://www.bhcc.edu/news/2025/february/lesley-university-and-bunker-hill-community-college-announce-joint-admissions-agreement-.html",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 7,
+  "from": "cambridgecity",
+  "to": "cambridgewater",
+  "verdict": "confirmed",
+  "source": "https://www.cambridgema.gov/Water",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 8,
+  "from": "cambridgecity",
+  "to": "cambridgepolice",
+  "verdict": "confirmed",
+  "source": "https://www.cambridgema.gov/Departments/cambridgepolice/aboutthedepartment",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 9,
+  "from": "cha",
+  "to": "bidmc",
+  "verdict": "confirmed",
+  "source": "https://cha.harvard.edu/not-a-patient/academics",
+  "how": "opened page",
+  "new": {}
+ }
+]

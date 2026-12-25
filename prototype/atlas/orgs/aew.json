@@ -31,6 +31,17 @@
       "source": "https://www.aew.com/",
       "status": "corrected",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 800,
+      "approx": true,
+      "scope": "AEW Capital Management and AEW Europe staff, '800+'",
+      "scopeLevel": "world",
+      "asOf": "September 2026",
+      "source": "https://www.aew.com/about",
+      "status": "corrected",
+      "checked": "2026-12-25"
     }
   ],
   "people": [

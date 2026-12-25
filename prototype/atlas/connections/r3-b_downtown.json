@@ -1,0 +1,29 @@
+{
+ "hubs": [],
+ "links": [
+  {
+   "from": "emerson",
+   "to": "artsemerson",
+   "type": "family",
+   "label": "presents through",
+   "detail": "ArtsEmerson is Emerson College's performing arts presenter, based at the Paramount Center.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://emerson.edu/news/artsemerson-celebrating-15-years-of-connecting-communities-with-2025-2026-season/",
+   "how": "search text only"
+  },
+  {
+   "from": "synergy",
+   "to": "arrowstreet",
+   "type": "client",
+   "detail": "Arrowstreet has its office in 10 Post Office Square, a building its owner Synergy also uses as headquarters.",
+   "source": "https://www.connectcre.com/stories/synergy-completes-revamp-of-10-post-office-square-in-downtown-boston/",
+   "how": "search text only",
+   "since": null,
+   "label": "is landlord to",
+   "until": null,
+   "current": true
+  }
+ ]
+}

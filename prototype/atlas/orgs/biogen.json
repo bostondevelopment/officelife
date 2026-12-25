@@ -17,6 +17,13 @@
       "status": "open",
       "source": "https://fortune.com/company-assets/913/quartr/annual-report-10-k-09eb3-2026-02-06-12-30-37.pdf",
       "rank": 25
+    },
+    {
+      "site": "boston:125-broadway",
+      "role": "Labs",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.businesswire.com/news/home/20220920005312/en/BXP-Expands-Life-Sciences-Portfolio-in-Kendall-Square-in-Cambridge-MA"
     }
   ],
   "domain": "biogen.com",

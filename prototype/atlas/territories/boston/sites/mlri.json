@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mlri",
+  "name": "40 Court Street",
+  "type": "office",
+  "address": "40 Court Street, Suite 700",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b24817b3"
+    ]
+  }
+}

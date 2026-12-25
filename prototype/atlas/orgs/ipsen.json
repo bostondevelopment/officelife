@@ -34,6 +34,17 @@
       "status": "confirmed",
       "checked": "2026-12-25",
       "currency": "EUR"
+    },
+    {
+      "metric": "employees",
+      "value": 5000,
+      "approx": true,
+      "scope": "Ipsen worldwide",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.ipsen.com/company/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
     }
   ],
   "people": [
@@ -45,5 +56,12 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Ipsen, founded as a French family business in 1929, opened its new North American headquarters in Cambridge in 2019.",
+      "date": "2019-06",
+      "source": "https://www.ipsen.com/us/press-releases/ipsen-celebrates-opening-of-new-cambridge-headquarterswith-day-of-service/"
+    }
+  ]
 }

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "nec",
+  "name": "New England Conservatory",
+  "legalName": "New England Conservatory",
+  "industries": [
+    "education",
+    "venue"
+  ],
+  "domain": "necmusic.edu",
+  "founded": 1867,
+  "logo": {
+    "file": "nec.png",
+    "aspect": 1.06
+  },
+  "presences": [
+    {
+      "site": "boston:nec",
+      "role": "Main campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://necmusic.edu/visit"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Andrea Kalyn",
+      "title": "President",
+      "source": "https://necmusic.edu/about/news/nec-embraces-collaborative-co-equal-president-ceo-leadership-model/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Kathleen Kelly",
+      "title": "Chief Executive Officer",
+      "source": "https://necmusic.edu/about/news/nec-embraces-collaborative-co-equal-president-ceo-leadership-model/",
+      "group": "executive",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Jordan Hall opened in 1903 with a concert by the Boston Symphony Orchestra.",
+      "date": "1903",
+      "source": "https://en.wikipedia.org/wiki/New_England_Conservatory"
+    },
+    {
+      "kind": "news",
+      "text": "Moved to a shared leadership model with a President and a co-equal CEO.",
+      "date": "2026-08",
+      "source": "https://necmusic.edu/about/news/nec-embraces-collaborative-co-equal-president-ceo-leadership-model/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bps",
+  "name": "Bruce C. Bolling Municipal Building",
+  "type": "civic",
+  "address": "2300 Washington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ea753f88"
+    ]
+  }
+}

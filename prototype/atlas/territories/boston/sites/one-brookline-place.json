@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "one-brookline-place",
+  "name": "One Brookline Place",
+  "type": "office",
+  "address": "1 Brookline Place, Brookline",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4e5016aa"
+    ]
+  }
+}

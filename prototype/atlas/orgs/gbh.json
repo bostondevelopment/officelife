@@ -8,6 +8,10 @@
   ],
   "domain": "wgbh.org",
   "founded": 1951,
+  "logo": {
+    "file": "gbh.png",
+    "aspect": 1.74
+  },
   "presences": [
     {
       "site": "boston:gbh",

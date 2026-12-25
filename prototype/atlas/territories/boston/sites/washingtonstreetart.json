@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "washingtonstreetart",
+  "name": "321 Washington Street",
+  "type": "studio",
+  "address": "321 Washington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "80be2727"
+    ]
+  }
+}

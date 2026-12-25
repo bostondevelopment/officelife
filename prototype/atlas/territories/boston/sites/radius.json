@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "radius",
+  "name": "101 Station Landing",
+  "type": "office",
+  "address": "101 Station Landing, Medford",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "950921a1"
+    ]
+  }
+}

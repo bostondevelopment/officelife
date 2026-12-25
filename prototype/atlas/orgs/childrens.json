@@ -23,6 +23,13 @@
       "status": "open",
       "rank": 71,
       "source": "https://research.childrenshospital.org/research-units/do-laboratory-research/contact-us"
+    },
+    {
+      "site": "boston:two-brookline-place",
+      "role": "Clinic",
+      "status": "open",
+      "rank": 72,
+      "source": "https://www.childrenshospital.org/locations/boston-childrens-brookline-place"
     }
   ],
   "domain": "childrenshospital.org",

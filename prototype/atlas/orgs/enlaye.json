@@ -9,6 +9,10 @@
   ],
   "domain": "enlaye.com",
   "founded": 2023,
+  "logo": {
+    "file": "enlaye.png",
+    "aspect": 1.0
+  },
   "presences": [
     {
       "site": "boston:enlaye",

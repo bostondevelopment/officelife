@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "triumvirate",
+  "name": "200 Inner Belt Road",
+  "type": "office",
+  "address": "200 Inner Belt Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "30407175"
+    ]
+  }
+}

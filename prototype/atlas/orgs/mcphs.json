@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mcphs",
+  "name": "MCPHS University",
+  "legalName": "Massachusetts College of Pharmacy and Health Sciences",
+  "industries": [
+    "education",
+    "health"
+  ],
+  "domain": "mcphs.edu",
+  "founded": 1823,
+  "logo": {
+    "file": "mcphs.png",
+    "aspect": 2.99
+  },
+  "presences": [
+    {
+      "site": "boston:mcphs",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mcphs.edu/about/presidents-message"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Richard J. Lessard",
+      "title": "President",
+      "source": "https://www.mcphs.edu/about/presidents-message",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Fourteen Boston pharmacists started it in 1823; it is the oldest college in Boston.",
+      "date": "1823",
+      "source": "https://en.wikipedia.org/wiki/Massachusetts_College_of_Pharmacy_and_Health_Sciences"
+    }
+  ]
+}

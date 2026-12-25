@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kimptonmarlowe",
+  "name": "Kimpton Marlowe Hotel",
+  "legalName": "Kimpton Marlowe Hotel",
+  "industries": [
+    "travel"
+  ],
+  "domain": "kimptonmarlowe.com",
+  "presences": [
+    {
+      "site": "boston:kimptonmarlowe",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://cvent.com/microsites/cvent-luxury-kimpton-marlowe-boston"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Joe Capalbo",
+      "title": "General Manager",
+      "source": "https://www.tripadvisor.com/Hotel_Review-d259028",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The riverside hotel by the Museum of Science has about 237 rooms and the restaurant Bambara.",
+      "date": "2026",
+      "source": "https://cvent.com/microsites/cvent-luxury-kimpton-marlowe-boston"
+    }
+  ]
+}

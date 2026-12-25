@@ -7,6 +7,7 @@
     "services"
   ],
   "domain": "mintz.com",
+  "founded": 1933,
   "logo": {
     "file": "mintz.png",
     "aspect": 1.0
@@ -62,6 +63,11 @@
       "text": "Mike Fantozzi will succeed Bob Bodian as Mintz's Managing Member on 1 July 2027.",
       "source": "https://www.mintz.com/insights-center/news-press/mintz-names-mike-fantozzi-next-managing-member-bob-bodian-transitions",
       "date": "2026-09"
+    },
+    {
+      "kind": "fact",
+      "text": "Mintz began in 1933 at One Federal Street as Lowrance & Levin; by 1939 it still had only five lawyers.",
+      "source": "https://www.mintz.com/why-mintz/our-history"
     }
   ]
 }

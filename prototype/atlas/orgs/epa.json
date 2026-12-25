@@ -40,5 +40,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "EPA New England's own lab is out in North Chelmsford, not at its Boston headquarters.",
+      "source": "https://www.markey.senate.gov/news/press-releases/senator-markey-applauds-epas-decision-to-keep-region-1-new-england-regional-laboratory-in-chelmsford-massachusetts"
+    }
+  ]
 }

@@ -18,7 +18,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Ahmed Yacout",
+      "title": "General Manager",
+      "group": "leader",
+      "source": "https://press.fourseasons.com/onedalton/hotel-news/2023/new-general-manager-ahmed-yacout",
+      "checked": "2026-12-25"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

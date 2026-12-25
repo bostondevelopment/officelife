@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bfd",
+  "name": "Boston Fire Department Headquarters",
+  "type": "civic",
+  "address": "115 Southampton Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7a82fff2"
+    ]
+  }
+}

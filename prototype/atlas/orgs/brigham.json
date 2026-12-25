@@ -17,6 +17,13 @@
       "status": "open",
       "source": "https://en.wikipedia.org/wiki/Brigham_and_Women%27s_Hospital",
       "rank": 10
+    },
+    {
+      "site": "boston:one-brookline-place",
+      "role": "Primary care",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.brooklineplace.com/directory"
     }
   ],
   "domain": "brighamandwomens.org",

@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bbn",
+  "name": "RTX BBN Technologies",
+  "legalName": "RTX BBN Technologies",
+  "industries": [
+    "services",
+    "software"
+  ],
+  "domain": "rtx.com",
+  "founded": 1948,
+  "logo": {
+    "file": "bbn.png",
+    "aspect": 2.23
+  },
+  "presences": [
+    {
+      "site": "boston:bbn",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.usaspending.gov/recipient/827c3318-8db6-971f-be93-aa9ec4468d03-C/latest"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Founded in 1948, BBN did pioneering work on the ARPANET and the first email.",
+      "date": "2026",
+      "source": "https://www.rtx.com/what-we-do/bbn-technologies"
+    }
+  ]
+}

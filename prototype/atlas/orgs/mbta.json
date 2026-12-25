@@ -42,6 +42,13 @@
       "status": "open",
       "rank": 73,
       "source": "https://www.mbta.com/news/2017-05-15/fmcb-approves-construction-contract-rehabilitate-wellington-maintenance-facility"
+    },
+    {
+      "site": "boston:mbta-charlestown-bus-facility",
+      "role": "Bus maintenance facility",
+      "status": "open",
+      "rank": 74,
+      "source": "https://www.mbta.com/projects/bus-facility-modernization"
     }
   ],
   "facts": [

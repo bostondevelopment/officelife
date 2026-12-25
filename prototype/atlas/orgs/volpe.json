@@ -7,6 +7,7 @@
     "government"
   ],
   "domain": "volpe.dot.gov",
+  "founded": 1970,
   "presences": [
     {
       "site": "boston:volpe",
@@ -27,9 +28,29 @@
       "status": "single-source",
       "place": "boston",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 650,
+      "approx": true,
+      "scope": "Volpe Center total workforce",
+      "scopeLevel": "site",
+      "asOf": "2023",
+      "source": "https://www.bostonglobe.com/2023/11/24/business/nasa-center-kendall-square/",
+      "status": "corrected",
+      "place": "boston:volpe",
+      "checked": "2026-12-25"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Gregg G. Fleming",
+      "title": "Director",
+      "group": "leader",
+      "source": "https://www.volpe.dot.gov/news/announcing-new-us-dot-volpe-center-director-gregg-fleming",
+      "checked": "2026-12-25"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

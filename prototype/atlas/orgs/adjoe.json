@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "adjoe",
+  "name": "adjoe",
+  "legalName": "adjoe",
+  "industries": [
+    "software"
+  ],
+  "domain": "adjoe.io",
+  "founded": 2018,
+  "logo": {
+    "file": "adjoe.png",
+    "aspect": 2.93
+  },
+  "presences": [
+    {
+      "site": "boston:postoffice10",
+      "role": "U.S. headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.martechcube.com/adjoe-expands-to-u-s-with-boston-hq-and-new-career-opportunities/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jonas Thiemann",
+      "title": "Co-founder and co-CEO",
+      "source": "https://tracxn.com/d/companies/adjoe/__x3uJIKUfF_nWs3zTCxlDafcunT6YXwiuDqlEnwQwwtE",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The German mobile ad company opened its first U.S. headquarters here.",
+      "date": "2025-08",
+      "source": "https://www.morningstar.com/news/business-wire/20250818715026/adjoe-expands-us-presence-with-new-boston-headquarters-announces-open-roles"
+    }
+  ]
+}

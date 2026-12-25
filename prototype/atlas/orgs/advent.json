@@ -32,6 +32,18 @@
       "status": "confirmed",
       "label": "Money managed",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 295,
+      "approx": true,
+      "scope": "investment professionals only, '295+'",
+      "scopeLevel": "world",
+      "asOf": "September 2026",
+      "source": "https://www.adventinternational.com/about/",
+      "label": "investment professionals",
+      "status": "corrected",
+      "checked": "2026-12-25"
     }
   ],
   "people": [

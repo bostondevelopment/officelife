@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bbn",
+  "name": "BBN campus, Moulton Street",
+  "type": "lab",
+  "address": "10 Moulton Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3384ba21",
+      "901e9c06"
+    ]
+  }
+}

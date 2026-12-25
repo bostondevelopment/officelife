@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "workbar",
+  "name": "50 Church Street",
+  "type": "office",
+  "address": "50 Church Street, 5th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "808ed8c6"
+    ]
+  }
+}

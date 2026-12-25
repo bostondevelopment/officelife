@@ -9,6 +9,10 @@
   ],
   "domain": "encorebostonharbor.com",
   "founded": 2019,
+  "logo": {
+    "file": "encore.png",
+    "aspect": 2.58
+  },
   "presences": [
     {
       "site": "boston:encore",

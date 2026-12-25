@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "arbor",
+  "name": "Arbor Biotechnologies",
+  "legalName": "Arbor Biotechnologies",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "arbor.bio",
+  "founded": 2016,
+  "logo": {
+    "file": "arbor.png",
+    "aspect": 1.23
+  },
+  "presences": [
+    {
+      "site": "boston:arbor",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://arbor.bio/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 73900000,
+      "approx": false,
+      "scope": "Series C round",
+      "scopeLevel": "world",
+      "asOf": "March 2025",
+      "source": "https://globalgenes.org/raredaily/arbor-secures-73-9-million-to-advance-gene-editing-therapeutics/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Devyn Smith",
+      "title": "Chief Executive Officer",
+      "source": "https://globalgenes.org/raredaily/arbor-secures-73-9-million-to-advance-gene-editing-therapeutics/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Raised a $73.9 million Series C in 2025 to develop gene-editing medicines.",
+      "date": "2025-03",
+      "source": "https://globalgenes.org/raredaily/arbor-secures-73-9-million-to-advance-gene-editing-therapeutics/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "prometrika",
+  "name": "100 CambridgePark Drive",
+  "type": "office",
+  "address": "100 CambridgePark Drive, 2nd Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "798e4c0f"
+    ]
+  }
+}

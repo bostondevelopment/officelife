@@ -7,6 +7,7 @@
     "services"
   ],
   "domain": "skadden.com",
+  "founded": 1948,
   "logo": {
     "file": "skadden.png",
     "aspect": 3.0
@@ -20,7 +21,20 @@
       "source": "https://www.skadden.com/locations/americas/boston"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1700,
+      "approx": true,
+      "scope": "lawyers firm-wide, not all staff",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://chambers.com/law-firm/skadden-global-2:3656",
+      "label": "lawyers",
+      "status": "corrected",
+      "checked": "2026-12-25"
+    }
+  ],
   "people": [
     {
       "name": "Moshe Spinowitz",
@@ -30,5 +44,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Skadden began on April Fools' Day 1948; Boston became its second office in 1973.",
+      "source": "https://en.wikipedia.org/wiki/Skadden"
+    }
+  ]
 }

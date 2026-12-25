@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "huntington",
+  "name": "The Huntington",
+  "legalName": "Huntington Theatre Company",
+  "industries": [
+    "venue"
+  ],
+  "domain": "huntingtontheatre.org",
+  "founded": 1982,
+  "logo": {
+    "file": "huntington.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:shawmut",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.huntingtontheatre.org/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Loretta Greco",
+      "title": "Artistic Director",
+      "source": "https://www.huntingtontheatre.org/about-us",
+      "group": "leader",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Christopher Mannelli",
+      "title": "Executive Director",
+      "source": "https://www.huntingtontheatre.org/about-us",
+      "group": "executive",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Won the 2013 Tony Award for best regional theatre.",
+      "date": "2013",
+      "source": "https://en.wikipedia.org/wiki/Huntington_Theatre_Company"
+    },
+    {
+      "kind": "fact",
+      "text": "Boston theatre company; these are its administrative offices, not its stage.",
+      "date": "2026-12",
+      "source": "https://www.huntingtontheatre.org/contact-us"
+    }
+  ]
+}

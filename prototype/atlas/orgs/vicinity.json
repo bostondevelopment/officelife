@@ -24,6 +24,13 @@
       "status": "open",
       "rank": 61,
       "source": "https://data.epa.gov/efservice/tri_facility/city_name/CAMBRIDGE/state_abbr/MA/JSON"
+    },
+    {
+      "site": "boston:kneeland-steam-station",
+      "role": "Steam plant",
+      "status": "open",
+      "rank": 72,
+      "source": "https://www.vicinityenergy.us/locations/boston/"
     }
   ],
   "facts": [

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "shawmut",
+  "name": "Shawmut Design and Construction",
+  "legalName": "Shawmut Design and Construction",
+  "industries": [
+    "services"
+  ],
+  "domain": "shawmut.com",
+  "founded": 1982,
+  "logo": {
+    "file": "shawmut.png",
+    "aspect": 1.9
+  },
+  "presences": [
+    {
+      "site": "boston:shawmut",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.shawmut.com/locations/boston"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Les Hiscoe",
+      "title": "Chief Executive Officer",
+      "source": "https://en.wikipedia.org/wiki/Shawmut_Design_and_Construction",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The construction firm says it is employee-owned.",
+      "date": "2026-12",
+      "source": "https://www.constructionowners.com/news/shawmuts-first-finish-names-bryan-higgins-president-as-founder-steps-down"
+    }
+  ]
+}

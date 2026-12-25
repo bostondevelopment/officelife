@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "libertyhotel",
+  "name": "The Liberty Hotel",
+  "legalName": "The Liberty Hotel",
+  "industries": [
+    "travel"
+  ],
+  "domain": "libertyhotel.com",
+  "founded": 2007,
+  "logo": {
+    "file": "libertyhotel.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:libertyhotel",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.libertyhotel.com/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Mass General owns the old jail site and leased it to a developer who turned it into a hotel.",
+      "date": "2001",
+      "source": "https://libertyhotel.com/hotel/history/"
+    },
+    {
+      "kind": "fact",
+      "text": "Guests sleep in what used to be the Charles Street Jail.",
+      "date": "2026-12",
+      "source": "https://www.libertyhotel.com/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mwra",
+  "name": "MWRA Chelsea Facility",
+  "type": "office",
+  "address": "2 Griffin Way, Chelsea",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "46523e38"
+    ]
+  }
+}

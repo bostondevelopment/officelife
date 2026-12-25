@@ -7,6 +7,7 @@
     "education"
   ],
   "domain": "hult.edu",
+  "founded": 1964,
   "logo": {
     "file": "hult.png",
     "aspect": 1.63
@@ -43,6 +44,11 @@
       "text": "Hult also runs a dormitory at 10 Education Circle and classrooms at 4 Museum Way.",
       "date": "2025-12",
       "source": "https://www.cambridgema.gov/-/media/Files/CDD/Planning/TownGown/tg2025/hulttowngownreport2025.pdf"
+    },
+    {
+      "kind": "fact",
+      "text": "Hult began in 1964 as the Arthur D. Little consulting firm's own management school.",
+      "source": "https://en.wikipedia.org/wiki/Hult_International_Business_School"
     }
   ]
 }

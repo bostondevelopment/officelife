@@ -51,5 +51,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": ".406 Ventures is named for Ted Williams's 1941 batting average.",
+      "source": "https://406ventures.com/about"
+    }
+  ]
 }

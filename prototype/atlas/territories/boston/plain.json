@@ -1411,14 +1411,13 @@
  {
   "building": "f1cc8e6e",
   "name": "Allston Landing biomanufacturing plant",
-  "address": "500 Soldiers Field Road, Boston",
-  "reason": "unknown",
-  "why": "A former Genzyme drug plant; Resilience announced in 2025 it would wind it down, and no new user is confirmed.",
-  "built": 1991,
-  "tenants": [],
-  "source": "https://www.biopharmadive.com/news/national-resilience-manufacturing-operations-wind-down/750246/",
+  "address": "500 Soldiers Field Road, Allston",
+  "reason": "industrial",
+  "why": "Former Genzyme drug plant; Resilience said in 2025 it would wind it down, and no new user is confirmed.",
+  "built": 1992,
+  "source": "https://www.statnews.com/2025/06/09/national-resilience-drug-manufacturing-winding-down-many-facilities/",
   "basis": "researched",
-  "asOf": "2025",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
@@ -1567,14 +1566,13 @@
  {
   "building": "810b2ac9",
   "name": "Widett Circle warehouse",
-  "address": "100 Widett Ci, Boston",
-  "reason": "unknown",
-  "why": "A warehouse at Widett Circle, where the MBTA plans a train yard; its current user is not confirmed.",
+  "address": "100 Widett Circle",
+  "reason": "industrial",
+  "why": "Warehouse at Widett Circle, the old food district the MBTA bought and plans to turn into a train yard.",
   "built": 1969,
-  "tenants": [],
   "source": "https://mass.streetsblog.org/2026/09/03/mbta-reveals-its-plans-for-phase-1-of-new-widett-circle-rail-yard",
   "basis": "researched",
-  "asOf": "2026-12",
+  "asOf": "2026-09",
   "checked": "2026-12-25"
  },
  {
@@ -1865,13 +1863,15 @@
  },
  {
   "building": "a8825b66",
-  "name": "Building at Guest and North Beacon Streets",
-  "address": "145 N Beacon St, Boston",
-  "reason": "unknown",
-  "why": "The old tax address does not match what stands here now at Boston Landing.",
-  "tenants": [],
-  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
-  "basis": "tax-record",
+  "name": "Public Storage, 145 North Beacon Street",
+  "address": "145 North Beacon Street",
+  "reason": "industrial",
+  "why": "A self-storage building, so there are no company offices to name.",
+  "tenants": [
+   "Public Storage"
+  ],
+  "source": "https://www.publicstorage.com/self-storage-ma-brighton/7159.html",
+  "basis": "researched",
   "asOf": "2026-12",
   "checked": "2026-12-25"
  },
@@ -2057,11 +2057,10 @@
  {
   "building": "aaddc9dd",
   "name": "355 Main Street",
-  "address": "355 Main St, Cambridge",
+  "address": "355 Main Street, Cambridge",
   "reason": "unknown",
-  "why": "A Kendall Center tower joined to Google's newer 325 Main; who uses 355 today is not confirmed.",
+  "why": "Kendall Center tower joined to Google's 325 Main; current use of 355 is not confirmed.",
   "built": 1982,
-  "tenants": [],
   "source": "https://www.pickardchilton.com/work/google-cambridge",
   "basis": "researched",
   "asOf": "2026-12",
@@ -2111,12 +2110,14 @@
  {
   "building": "8e199f58",
   "name": "45-75 Sidney Street",
-  "address": "45-75 Sidney St, Cambridge",
-  "reason": "unknown",
-  "why": "Blueprint Medicines' former headquarters; owner Sanofi is closing it at the end of 2026 and moving staff out.",
+  "address": "45-75 Sidney Street, Cambridge",
+  "reason": "multi",
+  "why": "Lab building with Takeda Vaccines; Sanofi is closing Blueprint Medicines' former headquarters here.",
   "built": 1999,
-  "tenants": [],
-  "source": "https://pharmaphorum.com/news/sanofi-lay-229-blueprint-employees-close-offices",
+  "tenants": [
+   "Takeda Vaccines"
+  ],
+  "source": "https://www.takeda.com/en-us/main-addresses/",
   "basis": "researched",
   "asOf": "2026-12",
   "checked": "2026-12-25"
@@ -2170,11 +2171,10 @@
  {
   "building": "ac33b27d",
   "name": "100 Technology Square",
-  "address": "545 Technology Sq, Cambridge",
-  "reason": "unknown",
-  "why": "A lab and office building with space offered for sublease; occupants not confirmed.",
+  "address": "100 Technology Square, Cambridge",
+  "reason": "multi",
+  "why": "Technology Square lab and office tower with a floor offered for sublease in late 2026.",
   "built": 2003,
-  "tenants": [],
   "source": "https://www.loopnet.com/Listing/100-Technology-Sq-Cambridge-MA/35351212/",
   "basis": "researched",
   "asOf": "2026-12",
@@ -2186,7 +2186,7 @@
   "address": "273 First St, Cambridge",
   "reason": "unknown",
   "why": "No current occupant or project could be confirmed for this large building.",
-  "tenants": [],
+  "built": 1902,
   "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
   "basis": "tax-record",
   "asOf": "2026-12",
@@ -2306,13 +2306,12 @@
  {
   "building": "068121bb",
   "name": "MIT Building NE18",
-  "address": "265-275 Main St, Cambridge",
+  "address": "255 Main St, Cambridge",
   "reason": "unknown",
-  "why": "A building listed as MIT's NE18; who uses it today could not be confirmed.",
+  "why": "Listed by MIT as leased building NE18; who fills it today could not be confirmed.",
   "built": 1986,
-  "tenants": [],
-  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
-  "basis": "tax-record",
+  "source": "https://web.mit.edu/Facilities/services/non-facilities.html",
+  "basis": "researched",
   "asOf": "2026-12",
   "checked": "2026-12-25"
  },
@@ -2464,23 +2463,21 @@
  {
   "building": "b41ec7c0",
   "name": "591 Concord Avenue",
-  "address": "591 Concord Ave, Cambridge",
+  "address": "591 Concord Avenue, Cambridge",
   "reason": "unknown",
-  "why": "An office and lab building; a listing offers space, and no occupant could be confirmed.",
+  "why": "An office and lab building; no occupant could be confirmed.",
   "built": 2017,
-  "tenants": [],
-  "source": "https://www.loopnet.com/property/591-concord-ave-cambridge-ma-02138/25017-000419530/",
-  "basis": "researched",
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
   "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
   "building": "fe2c6762",
   "name": "50 Hampshire Street",
-  "address": "205 Broadway, Cambridge",
-  "reason": "unknown",
-  "why": "A lab and office building with a floor offered for sublease; occupants not confirmed.",
-  "tenants": [],
+  "address": "50 Hampshire Street, Cambridge",
+  "reason": "multi",
+  "why": "Office and lab building, also marketed as One Cambridge Place, with a floor offered for sublease in 2026.",
   "source": "https://www.cresa.com/locations/north-america/massachusetts/boston-ma/subleases-and-sales/50-hampshire-street",
   "basis": "researched",
   "asOf": "2026-12",
@@ -2518,12 +2515,12 @@
  },
  {
   "building": "6c47de57",
-  "name": "25 First Street",
-  "address": "25 First Street, Cambridge",
+  "name": "The Davenport",
+  "address": "21 Thorndike St, Cambridge",
   "reason": "unknown",
-  "why": "The Davenport, long home to HubSpot offices; today's use could not be confirmed.",
-  "tenants": [],
-  "source": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+  "why": "HubSpot's former offices in a brick landmark; it said in 2023 it was closing them and moving staff to Canal Park.",
+  "built": 1905,
+  "source": "https://www.nbcboston.com/boston-business-journal/hubspot-to-cut-500-jobs-or-7-of-its-workforce/2959700/?amp=1",
   "basis": "researched",
   "asOf": "2026-12",
   "checked": "2026-12-25"
@@ -3635,12 +3632,11 @@
   "name": "65 Cambridge Street",
   "address": "65 Cambridge Street",
   "reason": "unknown",
-  "why": "We could not confirm what this building is used for today.",
+  "why": "A 1932 building we could not tie to any current occupant.",
   "built": 1932,
-  "tenants": [],
   "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
   "basis": "tax-record",
-  "asOf": "2026-12",
+  "asOf": "2026",
   "checked": "2026-12-25"
  },
  {
@@ -3702,15 +3698,14 @@
  },
  {
   "building": "86cdd5ad",
-  "name": "1000 Washington Street",
-  "address": "1000 Washington Street",
-  "reason": "unknown",
-  "why": "Lenders took over this office building in mid-2026; who rents here now could not be confirmed.",
+  "name": "321 Harrison Avenue",
+  "address": "321 Harrison Avenue",
+  "reason": "multi",
+  "why": "Office and lab building that lenders took over from BioMed Realty in June 2026.",
   "built": 1914,
-  "tenants": [],
   "source": "https://bankerandtradesman.com/lender-takes-over-south-end-properties-from-lab-mega-landlord/",
   "basis": "researched",
-  "asOf": "2026-07",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
@@ -3891,10 +3886,9 @@
   "address": "350 Newbury Street",
   "reason": "unknown",
   "why": "Mapped as part of the Hynes subway station area; its occupier could not be confirmed.",
-  "tenants": [],
   "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
   "basis": "tax-record",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12",
   "checked": "2026-12-25",
   "height": 12
  },
@@ -4086,13 +4080,12 @@
  {
   "building": "2a63c90d",
   "address": "647 Summer Street",
-  "reason": "unknown",
-  "why": "We could not find a reliable current source for this building.",
+  "reason": "industrial",
+  "why": "Part of the Pappas Commerce Center industrial buildings in Marine Park.",
   "built": 1960,
-  "tenants": [],
-  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
-  "basis": "tax-record",
-  "asOf": "2026",
+  "source": "https://property.jll.com/listings/pappas-commerce-center-647b-summer-st-boston",
+  "basis": "researched",
+  "asOf": "2025",
   "checked": "2026-12-25"
  },
  {
@@ -4525,13 +4518,12 @@
  {
   "building": "4c9cc863",
   "address": "1 Harbor Street",
-  "reason": "unknown",
-  "why": "A low Marine Park warehouse with no publicly named occupant.",
+  "reason": "industrial",
+  "why": "Light-industrial building on city land in Marine Park; Vertex took over its ground lease in 2020.",
   "built": 2005,
-  "tenants": [],
-  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
-  "basis": "tax-record",
-  "asOf": "2026",
+  "source": "https://www.boston.gov/sites/default/files/file/2020/09/tAMMY9.8.2020.pdf",
+  "basis": "researched",
+  "asOf": "2025",
   "checked": "2026-12-25"
  },
  {
@@ -4646,14 +4638,17 @@
  },
  {
   "building": "dbdcde5a",
+  "name": "Lineage Everett",
   "address": "60 Commercial St, Everett",
-  "reason": "unknown",
-  "why": "A large building in Everett's industrial waterfront; no current occupant could be confirmed.",
+  "reason": "multi",
+  "why": "A port-side cold storage warehouse run by Lineage for refrigerated and frozen food.",
   "built": 1975,
-  "tenants": [],
-  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
-  "basis": "tax-record",
-  "asOf": "2026-12-25",
+  "tenants": [
+   "Lineage"
+  ],
+  "source": "https://www.onelineage.com/facilities/everett",
+  "basis": "researched",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
@@ -4846,14 +4841,14 @@
  },
  {
   "building": "d7dadebb",
-  "address": "101 Commercial Street, Everett",
+  "name": "101 Commercial Street",
+  "address": "101 Commercial St, Everett",
   "reason": "unknown",
-  "why": "We could not find a reliable current source for this building.",
+  "why": "A large Commercial Street building; no current occupant could be confirmed.",
   "built": 1940,
-  "tenants": [],
   "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
   "basis": "tax-record",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
@@ -5105,11 +5100,10 @@
   "address": "East Boston, Logan Airport",
   "reason": "unknown",
   "why": "An aircraft hangar at Logan; no recent source confirms which airline uses it today.",
-  "built": 1933,
-  "tenants": [],
+  "built": 1960,
   "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
   "basis": "tax-record",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
@@ -5165,26 +5159,29 @@
  },
  {
   "building": "1e694631",
+  "name": "143 Williams Street",
   "address": "143 Williams St, Chelsea",
-  "reason": "unknown",
-  "why": "A large industrial building in Chelsea; no current occupant could be confirmed.",
+  "reason": "industrial",
+  "why": "A large 1911 light-industrial building on Williams Street.",
   "built": 1911,
-  "tenants": [],
   "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
-  "basis": "tax-record",
-  "asOf": "2026-12-25",
+  "basis": "researched",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
   "building": "a9d14128",
+  "name": "Ciment Québec Everett terminal",
   "address": "202 Rover St, Everett",
-  "reason": "unknown",
-  "why": "A tall industrial structure on the Everett waterfront; its current use could not be confirmed.",
+  "reason": "multi",
+  "why": "Ciment Québec's cement distribution terminal on the Everett waterfront.",
   "built": 1997,
-  "tenants": [],
-  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
-  "basis": "tax-record",
-  "asOf": "2026-12-25",
+  "tenants": [
+   "Ciment Québec"
+  ],
+  "source": "https://www.cimentquebec.com/en-us/cement/contact-us-cement/",
+  "basis": "researched",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
@@ -5313,22 +5310,24 @@
   "address": "Everett",
   "reason": "unknown",
   "why": "A large building in Everett's industrial area; no address or occupant could be confirmed.",
-  "tenants": [],
   "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
   "basis": "tax-record",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
   "building": "8d9865a1",
-  "address": "200 Terminal St, Charlestown",
-  "reason": "unknown",
-  "why": "A port-area building in Charlestown; no current occupant could be confirmed.",
+  "name": "Boston CORe",
+  "address": "200 Terminal St, Boston",
+  "reason": "industrial",
+  "why": "Waste Management turns food waste into a slurry used to make renewable energy.",
   "built": 1930,
-  "tenants": [],
-  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
-  "basis": "tax-record",
-  "asOf": "2026-12-25",
+  "tenants": [
+   "Waste Management"
+  ],
+  "source": "https://recyclingworksma.com/recycler/200-terminal-street-charlestown-ma-02129-boston-core-waste-management/",
+  "basis": "researched",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
@@ -5344,13 +5343,13 @@
  },
  {
   "building": "99c10273",
+  "name": "Chelsea Point",
   "address": "22 Willow St, Chelsea",
-  "reason": "unknown",
-  "why": "We could not find a reliable current source for this building.",
-  "tenants": [],
-  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
-  "basis": "tax-record",
-  "asOf": "2026-12-25",
+  "reason": "multi",
+  "why": "An older industrial property that was leased to dozens of businesses when it sold in 2019.",
+  "source": "https://rebusinessonline.com/cushman-wakefield-brokers-sale-of-287856-sf-industrial-property-in-chelsea-massachusetts/",
+  "basis": "researched",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
@@ -5410,14 +5409,14 @@
  },
  {
   "building": "7c16199b",
+  "name": "Charlestown Commerce Center",
   "address": "50 Terminal St, Charlestown",
-  "reason": "unknown",
-  "why": "An old brick port warehouse in Charlestown; its current use could not be confirmed.",
+  "reason": "multi",
+  "why": "An old port warehouse now rented in small units to many businesses.",
   "built": 1920,
-  "tenants": [],
-  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
-  "basis": "tax-record",
-  "asOf": "2026-12-25",
+  "source": "https://www.loopnet.com/Listing/50-Terminal-St-Charlestown-MA/9622222",
+  "basis": "researched",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  },
  {
@@ -5462,6 +5461,2204 @@
   "source": "https://bankerandtradesman.com/chelsea-welcomes-new-market-basket-supermarket/",
   "basis": "researched",
   "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "efeea4c3",
+  "name": "179 Lincoln Street",
+  "address": "179 Lincoln Street",
+  "reason": "multi",
+  "why": "A former shoe factory turned offices; footwear maker ASICS moved into space here in 2025.",
+  "tenants": [
+   "ASICS"
+  ],
+  "source": "https://sgbonline.com/asics-recommits-to-boston",
+  "basis": "researched",
+  "asOf": "2025-07",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c1c525f9",
+  "name": "Exchange Place",
+  "address": "53 State Street",
+  "reason": "multi",
+  "why": "Shared office tower; its law tenant Rubin and Rudman has signed to move out in 2028.",
+  "tenants": [
+   "Rubin and Rudman (leaving 2028)"
+  ],
+  "source": "https://www.downtownboston.org/wp-content/uploads/2026/12/3Q26-Downtown-Boston-Alliance-Quarterly-Report-FINAL.pdf",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "68c303cb",
+  "name": "155 Federal Street",
+  "address": "155 Federal Street",
+  "reason": "multi",
+  "why": "An 18-storey office building with several tenants, among them accountants PKF O'Connor Davies.",
+  "built": 1983,
+  "tenants": [
+   "PKF O'Connor Davies"
+  ],
+  "source": "https://www.pkfod.com/locations/boston-office/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "977b16fb",
+  "name": "Old South Building",
+  "address": "294 Washington Street",
+  "reason": "changing",
+  "why": "City approved turning much of this 1903 office block into about 255 apartments in 2026.",
+  "built": 1903,
+  "source": "https://www.bostonplans.org/news-calendar/news-updates/2026/03/19/planning-department-advances-largest-downtown-offi",
+  "basis": "researched",
+  "asOf": "2026-03",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "799ba532",
+  "name": "230 Congress Street",
+  "address": "230 Congress Street",
+  "reason": "multi",
+  "why": "A 1931 office building let to multiple tenants in smaller suites.",
+  "built": 1931,
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/230-congress-street/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3ef5b765",
+  "name": "One International Place (tower section)",
+  "address": "1 International Place",
+  "reason": "multi",
+  "why": "Part of One International Place; law firm Greenberg Traurig is here but has leased new space at South Station.",
+  "built": 1985,
+  "tenants": [
+   "Greenberg Traurig (leaving)"
+  ],
+  "source": "https://www.gtlaw.com/en/general/boston-office-relocation",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7c9390ce",
+  "name": "One International Place (second section)",
+  "address": "1 International Place",
+  "reason": "multi",
+  "why": "Another part of International Place; McCarter & English is due to move in during 2027.",
+  "built": 1985,
+  "source": "https://nerej.com/chiofaro-pgim-sign-mccarter-english-47466-sf-one-international-place",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c7e6d95c",
+  "name": "Two International Place (side section)",
+  "address": "2 International Place",
+  "reason": "multi",
+  "why": "Part of Two International Place; investment firm KKR moved into new offices here in November 2026.",
+  "built": 1990,
+  "tenants": [
+   "KKR"
+  ],
+  "source": "https://www.bostonglobe.com/2026/11/18/business/kkr-boston-office-international-place/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6be6865a",
+  "name": "745 Atlantic",
+  "address": "745 Atlantic Avenue",
+  "reason": "multi",
+  "why": "A multi-tenant office building near South Station; PR agency Corporate Ink lists its address here.",
+  "built": 1988,
+  "tenants": [
+   "Corporate Ink"
+  ],
+  "source": "https://corporateink.com/privacy-policy/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "31e8cba0",
+  "name": "11 Beacon Street",
+  "address": "11 Beacon Street",
+  "reason": "multi",
+  "why": "A Beacon Hill office block favoured by nonprofits and a nonprofit newsroom.",
+  "built": 1920,
+  "tenants": [
+   "MassINC / CommonWealth Beacon"
+  ],
+  "source": "https://commonwealthbeacon.org/about/policies/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f6fee26b",
+  "name": "One Bowdoin Square",
+  "address": "1 Bowdoin Square",
+  "reason": "multi",
+  "why": "An 11-storey 1968 office building that sold in 2025 for $28 million, reported as a big discount.",
+  "built": 1968,
+  "source": "https://www.bisnow.com/news/boston/deal-sheet/the-boston-deal-sheet-130239",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1da934b8",
+  "name": "One Lincoln Street (lower section)",
+  "address": "1 Lincoln Street",
+  "reason": "multi",
+  "why": "The base of the One Lincoln tower, shared by HarbourVest, Lovable and others.",
+  "built": 2001,
+  "tenants": [
+   "HarbourVest",
+   "Lovable",
+   "Sherin & Lodgen",
+   "CFGI",
+   "WeWork"
+  ],
+  "source": "https://nerej.com/lovable-chooses-divcowests-one-lincoln-as-new-go-to-market-hub",
+  "basis": "researched",
+  "asOf": "2026-04",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3c6cb369",
+  "name": "50 Congress Street",
+  "address": "50 Congress Street",
+  "reason": "changing",
+  "why": "City approved converting this 1910 office building into 169 apartments.",
+  "built": 1910,
+  "source": "https://www.bostonplans.org/documents/projects/office-to-residential-conversion-program/office-to-resi-conversion-program-presentation",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5fd965e0",
+  "name": "18 Tremont Street",
+  "address": "18 Tremont Street",
+  "reason": "multi",
+  "why": "A 12-storey office building sold at a steep discount in 2026 to Kendall Capital, an apartment converter.",
+  "built": 1915,
+  "source": "https://bankerandtradesman.com/downtown-office-trades-for-71-percent-discount/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "caf5cd4e",
+  "name": "Kneeland Steam Station",
+  "address": "165 Kneeland Street",
+  "reason": "industrial",
+  "why": "Vicinity Energy's downtown site, part of the network that pipes steam to city buildings.",
+  "tenants": [
+   "Vicinity Energy"
+  ],
+  "source": "https://www.vicinityenergy.us/locations/boston/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7430057a",
+  "name": "101 Merrimac Street",
+  "address": "101 Merrimac Street",
+  "reason": "multi",
+  "why": "A West End office building that includes Mass General-affiliated medical offices; Synergy bought it in 2025.",
+  "built": 1989,
+  "source": "https://bankerandtradesman.com/synergy-buys-west-end-office-complex-for-big-discount/",
+  "basis": "researched",
+  "asOf": "2025-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d9a5b137",
+  "name": "343 Congress Street",
+  "address": "343 Congress Street",
+  "reason": "multi",
+  "why": "A Fort Point brick warehouse turned into offices.",
+  "built": 1915,
+  "source": "https://www.lexology.com/firms/1178769",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7705887d",
+  "name": "25 Thomson Place",
+  "address": "25 Thomson Place",
+  "reason": "multi",
+  "why": "A 1909 Fort Point office building with several tenants.",
+  "built": 1909,
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/25-35-thomson-place/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "70c94c99",
+  "name": "One Washington Mall",
+  "address": "1 Washington Mall",
+  "reason": "multi",
+  "why": "A 1971 office tower facing City Hall Plaza with many tenants.",
+  "built": 1971,
+  "source": "https://www.propertyshark.com/cre/commercial-property/us/ma/boston/one-washington/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a53f7d1c",
+  "name": "Boston Fish Pier (long row building)",
+  "address": "212 Northern Avenue",
+  "reason": "industrial",
+  "why": "One of the Fish Pier's two long 1910s buildings, still dominated by fishing businesses.",
+  "source": "https://en.wikipedia.org/wiki/Boston_Fish_Pier",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "27aaf581",
+  "name": "Boston Fish Pier (second long building)",
+  "address": "212 Northern Avenue",
+  "reason": "industrial",
+  "why": "One of the Fish Pier's two long 1910s buildings, still dominated by fishing businesses.",
+  "source": "https://en.wikipedia.org/wiki/Boston_Fish_Pier",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4cae3961",
+  "name": "280 Summer Street",
+  "address": "280 Summer Street",
+  "reason": "multi",
+  "why": "A 1910 Fort Point office building with space offered for lease.",
+  "built": 1910,
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/280-summer-street/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d54d65a1",
+  "name": "21 Custom House Street",
+  "address": "21 Custom House Street",
+  "reason": "multi",
+  "why": "A 1987 mid-rise office building shared by multiple tenants.",
+  "built": 1987,
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/21-custom-house-street/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "849b7cc1",
+  "name": "India Building",
+  "address": "84 State Street",
+  "reason": "multi",
+  "why": "A 1902 State Street office building let to multiple tenants in smaller suites.",
+  "built": 1902,
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/84-state-street-1",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4a9120e4",
+  "name": "320 Summer Street",
+  "address": "320 Summer Street",
+  "reason": "changing",
+  "why": "City approved converting these Fort Point offices into 145 apartments.",
+  "built": 1910,
+  "source": "https://www.bostonplans.org/documents/projects/office-to-residential-conversion-program/office-to-resi-conversion-program-presentation",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "43cb4a1c",
+  "name": "133 Federal Street",
+  "address": "133 Federal Street",
+  "reason": "changing",
+  "why": "A 1960 Brutalist landmark; its owner has applied to turn it into 155 apartments.",
+  "built": 1960,
+  "source": "https://www.bostonplans.org/documents/projects/office-to-residential-conversion-program/office-to-resi-conversion-program-presentation",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b24817b3",
+  "name": "40 Court Street",
+  "address": "40 Court Street",
+  "reason": "multi",
+  "why": "A 1914 office building whose tenants include the Massachusetts Law Reform Institute, a legal-aid group.",
+  "built": 1914,
+  "tenants": [
+   "Massachusetts Law Reform Institute"
+  ],
+  "source": "https://www.guidestar.org/profile/04-6004303",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6637f11c",
+  "name": "253 Summer Street",
+  "address": "253 Summer Street",
+  "reason": "multi",
+  "why": "Fort Point office building leased out by Synergy.",
+  "built": 1902,
+  "source": "https://synergyboston.com/properties/253-summer-street/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e20d5578",
+  "name": "Orpheum Theatre",
+  "address": "1 Hamilton Place",
+  "reason": "multi",
+  "why": "A concert hall built in 1852, tucked behind Washington Street storefronts.",
+  "built": 1852,
+  "tenants": [
+   "Orpheum Theatre"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Orpheum_Theatre_(Boston)",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fef8f88a",
+  "name": "Courtyard Boston Downtown",
+  "address": "275 Tremont Street",
+  "reason": "hotel",
+  "why": "A 1920s hotel in the Theatre District.",
+  "built": 1924,
+  "tenants": [
+   "Courtyard by Marriott"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "eae76b58",
+  "name": "Paramount Center",
+  "address": "559 Washington Street",
+  "reason": "multi",
+  "why": "Emerson College's theatres and student housing behind a restored movie-palace front.",
+  "tenants": [
+   "ArtsEmerson",
+   "Emerson College"
+  ],
+  "source": "https://artsemerson.org/artsemerson-announces-2026-27-season",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "46bc6e54",
+  "name": "Hyatt Regency Boston",
+  "address": "1 Avenue de Lafayette",
+  "reason": "hotel",
+  "why": "A downtown hotel rising above the Lafayette complex.",
+  "built": 1984,
+  "tenants": [
+   "Hyatt Regency"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5ea1626b",
+  "name": "Wyndham Boston Beacon Hill",
+  "address": "5 Blossom Street",
+  "reason": "hotel",
+  "why": "A hotel next to Massachusetts General Hospital.",
+  "built": 1968,
+  "tenants": [
+   "Wyndham"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "71902e2a",
+  "name": "The Langham, Boston",
+  "address": "250 Franklin Street",
+  "reason": "hotel",
+  "why": "A hotel in the former Federal Reserve Bank of Boston building.",
+  "built": 1922,
+  "tenants": [
+   "The Langham"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Langham_Hotel_Boston",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fe1e83ba",
+  "name": "Shriners Children's Boston",
+  "address": "51 Blossom Street",
+  "reason": "multi",
+  "why": "A children's hospital known for treating burns.",
+  "built": 1968,
+  "tenants": [
+   "Shriners Children's Boston"
+  ],
+  "source": "https://www.shrinerschildrens.org/en/Locations/Boston/About-Us/Our-History",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a7fb5892",
+  "name": "South Market",
+  "address": "Faneuil Hall Marketplace",
+  "reason": "shops",
+  "why": "One of the long granite market halls beside Quincy Market, full of shops and offices.",
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a8a6a10e",
+  "name": "Kingston Street Substation",
+  "address": "Kingston Street",
+  "reason": "industrial",
+  "why": "An electrical substation feeding downtown, so it has no company sign.",
+  "built": 1987,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e22d16a7",
+  "name": "Seaport Hotel Boston",
+  "address": "1 Seaport Lane",
+  "reason": "hotel",
+  "why": "The hotel beside the World Trade Center on the South Boston waterfront.",
+  "tenants": [
+   "Seaport Hotel"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e0f59a3d",
+  "name": "399 Boylston Street",
+  "address": "399 Boylston Street",
+  "reason": "multi",
+  "why": "Back Bay office tower with many smaller tenants; DivcoWest bought it about 90% leased in 2025.",
+  "source": "https://www.businesswire.com/news/home/20251105540862/en/DivcoWest-Acquires-399-Boylston-Street-a-90-Leased-Back-Bay-Office-Building-Reflecting-Long-Term-Commitment-to-Boston",
+  "basis": "researched",
+  "asOf": "2025-11",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "49d5e72e",
+  "address": "776 Summer Street",
+  "reason": "changing",
+  "why": "Part of the old L Street power station, where a mixed-use district is approved but new buildings have not started.",
+  "source": "https://www.bizjournals.com/boston/news/2025/12/30/is-2026-when-boston-s-big-projects-take-off.html",
+  "basis": "researched",
+  "asOf": "2025-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "beb5b2fc",
+  "name": "Brigham Circle",
+  "address": "1610 Tremont Street",
+  "reason": "multi",
+  "why": "Mixed shops and offices at Brigham Circle, so no one company has its sign on the whole building.",
+  "source": "https://loopnet.com/Listing/1610-1636-Tremont-St-Boston-MA/33857875",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "85d0d1e7",
+  "name": "Two Brookline Place",
+  "address": "2 Brookline Place, Brookline",
+  "reason": "multi",
+  "why": "Medical building by Brookline Village station with Boston Children's Hospital outpatient clinics.",
+  "tenants": [
+   "Boston Children's Hospital"
+  ],
+  "source": "https://www.childrenshospital.org/locations/boston-childrens-brookline-place",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d962a1e6",
+  "name": "855 Boylston Street",
+  "address": "855 Boylston Street",
+  "reason": "multi",
+  "why": "Mid-rise Back Bay office building leased to a number of firms rather than one.",
+  "source": "https://nerej.com/newmark-finalizes-sale-of-855-boylston-street",
+  "basis": "researched",
+  "asOf": "2023",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a749a0fb",
+  "name": "Edison turbine halls, L Street Station",
+  "address": "776 Summer Street",
+  "reason": "changing",
+  "why": "Old Edison turbine halls, due to be restored as part of the planned 776 Summer district.",
+  "source": "http://www.bostonplans.org/projects/development-projects/776-summer-street-phase-1",
+  "basis": "researched",
+  "asOf": "2025-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4e5016aa",
+  "name": "One Brookline Place",
+  "address": "1 Brookline Place, Brookline",
+  "reason": "multi",
+  "why": "Medical office building shared by several doctors' practices, including Beth Israel Deaconess and Brigham.",
+  "tenants": [
+   "Beth Israel Deaconess Medical Center",
+   "Brigham and Women's Primary Care",
+   "Centre Pediatric Associates"
+  ],
+  "source": "https://www.brooklineplace.com/directory",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1b9b8ede",
+  "name": "560 Harrison Avenue",
+  "address": "560 Harrison Avenue",
+  "reason": "multi",
+  "why": "Old SoWa building shared by a restaurant, a builder, a theatre company's offices and other firms.",
+  "tenants": [
+   "Shawmut Design and Construction",
+   "Huntington Theatre Company"
+  ],
+  "source": "https://gtiproperties.com/commercial-properties/560-harrison-tenant-directory/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4d1fba65",
+  "name": "Warrior Ice Arena",
+  "address": "90 Guest Street",
+  "reason": "multi",
+  "why": "The Boston Bruins' practice rink at Boston Landing, open to the public for practices.",
+  "built": 2016,
+  "tenants": [
+   "Boston Bruins"
+  ],
+  "source": "https://warrioricearena.com/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ddb461ff",
+  "address": "86 Coolidge Avenue, Watertown",
+  "reason": "multi",
+  "why": "Home of Urell, a sales representative for heating and plumbing manufacturers.",
+  "tenants": [
+   "Urell"
+  ],
+  "source": "https://urell.com/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1de180f9",
+  "name": "620 Memorial Drive",
+  "address": "620 Memorial Drive, Cambridge",
+  "reason": "multi",
+  "why": "MIT-owned lab building, renovated for commercial research tenants.",
+  "source": "https://capitalprojects.mit.edu/node/53",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3c146761",
+  "name": "Dick's House of Sport",
+  "address": "Prudential Center, Boston",
+  "reason": "shops",
+  "why": "A large sports store at the Prudential Center; shops are not mapped as organizations.",
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2f3a9738",
+  "name": "Harvard T.H. Chan School of Public Health",
+  "address": "665 Huntington Avenue",
+  "reason": "multi",
+  "why": "Building 1 of Harvard's School of Public Health, home to its environmental health department.",
+  "tenants": [
+   "Harvard University"
+  ],
+  "source": "https://www.hsph.harvard.edu/environmental-health/about/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5f36b31f",
+  "name": "Doctors Office Building",
+  "address": "720 Harrison Avenue",
+  "reason": "multi",
+  "why": "Medical offices on the Boston Medical Center campus, shared by many practices and clinics.",
+  "tenants": [
+   "Boston Medical Center"
+  ],
+  "source": "https://www.bumc.bu.edu/about/building-index",
+  "basis": "researched",
+  "asOf": "2025-11",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "45b98abc",
+  "address": "776 Summer Street",
+  "reason": "changing",
+  "why": "Part of the old L Street power station, where a mixed-use district is approved but new buildings have not started.",
+  "source": "https://www.bizjournals.com/boston/news/2025/12/30/is-2026-when-boston-s-big-projects-take-off.html",
+  "basis": "researched",
+  "asOf": "2025-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "58811bf6",
+  "name": "Medical campus power plant",
+  "address": "750 Albany Street",
+  "reason": "industrial",
+  "why": "The power plant that supplies steam, chilled water and electricity to the medical campus.",
+  "source": "https://www.bumc.bu.edu/about/map-directions/building-index/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ec743921",
+  "name": "Shapiro Center",
+  "address": "725 Albany Street",
+  "reason": "multi",
+  "why": "Boston Medical Center's Shapiro Center, where patients come for outpatient care.",
+  "tenants": [
+   "Boston Medical Center"
+  ],
+  "source": "https://bmc.org/content/shapiro-center",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a25b144c",
+  "address": "1-8 Allstate Road",
+  "reason": "shops",
+  "why": "Big-box retail at the South Bay shopping area, so it holds stores rather than company offices.",
+  "built": 1993,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2677fe38",
+  "name": "Allston Labworks, 250 Western Avenue",
+  "address": "250 Western Avenue",
+  "reason": "multi",
+  "why": "New lab building; biotech Terrestrial Bio signed the first lab lease here in 2026.",
+  "tenants": [
+   "Terrestrial Bio"
+  ],
+  "source": "https://nerej.com/king-street-properties-signs-terrestrial-bio-to-42000-sf-lease",
+  "basis": "researched",
+  "asOf": "2026-05",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c3bc324e",
+  "name": "The Liberty Hotel",
+  "address": "215 Charles Street",
+  "reason": "hotel",
+  "why": "A luxury hotel inside the former Charles Street Jail.",
+  "tenants": [
+   "The Liberty Hotel"
+  ],
+  "source": "https://www.libertyhotel.com/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "88063437",
+  "name": "Evans Biomedical Research Center",
+  "address": "650 Albany Street",
+  "reason": "multi",
+  "why": "A biomedical research building on Boston University's medical campus.",
+  "source": "https://www.bumc.bu.edu/about/building-index",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e78c540b",
+  "name": "The Home Depot",
+  "address": "5 Allstate Road",
+  "reason": "shops",
+  "why": "A Home Depot store at South Bay.",
+  "built": 1998,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ea753f88",
+  "name": "Bruce C. Bolling Municipal Building",
+  "address": "2300 Washington Street",
+  "reason": "public",
+  "why": "The headquarters of Boston Public Schools, in a restored Roxbury landmark.",
+  "tenants": [
+   "Boston Public Schools"
+  ],
+  "source": "https://www.boston.gov/sites/default/files/file/2026/03/FY27%20BPS%20Budget%20Priorities.pdf",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1c3b69c2",
+  "name": "James W. Hennigan School",
+  "address": "200 Heath Street",
+  "reason": "public",
+  "why": "A Boston public school; the West Zone early learning center here was merged into it in 2025.",
+  "tenants": [
+   "Boston Public Schools"
+  ],
+  "source": "https://district.bostonpublicschools.org/Page/9597",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "11c444a1",
+  "name": "citizenM Boston Back Bay",
+  "address": "408 Newbury Street",
+  "reason": "hotel",
+  "why": "A citizenM hotel, built as part of the Lyrik Back Bay project.",
+  "tenants": [
+   "citizenM"
+  ],
+  "source": "https://www.marriott.com/en-us/hotels/boszb-citizenm-boston-back-bay/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9e123c39",
+  "name": "Moakley Building",
+  "address": "830 Harrison Avenue",
+  "reason": "multi",
+  "why": "Boston Medical Center's Moakley Building, home to its cancer center.",
+  "tenants": [
+   "Boston Medical Center"
+  ],
+  "source": "https://bmc.org/content/moakley-building",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1ad21f7c",
+  "name": "Former Jackson Mann school",
+  "address": "40 Armington Street",
+  "reason": "public",
+  "why": "Allston school site where the city is studying a new community center, school and housing.",
+  "tenants": [
+   "City of Boston"
+  ],
+  "source": "https://www.boston.gov/sites/default/files/file/2026/05/BCYF%20AB%20Housing%20on%20Public%20Asset%20Study%20Community%20Meeting.pdf",
+  "basis": "researched",
+  "asOf": "2026-05",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0cb90b89",
+  "name": "James Condon Elementary School",
+  "address": "200 D Street",
+  "reason": "public",
+  "why": "A Boston public elementary school.",
+  "built": 1977,
+  "tenants": [
+   "Boston Public Schools"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fc7711f4",
+  "name": "The Newbury Boston",
+  "address": "One Newbury Street",
+  "reason": "hotel",
+  "why": "A luxury hotel facing the Public Garden, in the 1927 building once known as the Taj Boston.",
+  "built": 1927,
+  "tenants": [
+   "The Newbury Boston"
+  ],
+  "source": "https://www.thenewburyboston.com/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3bac8f85",
+  "name": "Brookline High School, 22 Tappan Street",
+  "address": "22 Tappan Street, Brookline",
+  "reason": "public",
+  "why": "Part of Brookline's public high school.",
+  "built": 2020,
+  "tenants": [
+   "Public Schools of Brookline"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "74f00737",
+  "name": "Marian Hall",
+  "address": "400 The Fenway",
+  "reason": "multi",
+  "why": "Emmanuel College building with dining, classrooms, the gym and student space.",
+  "tenants": [
+   "Emmanuel College"
+  ],
+  "source": "https://www.emmanuel.edu/our-campus",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f2a0ac80",
+  "name": "Ruggles station",
+  "address": "Ruggles Station",
+  "reason": "public",
+  "why": "An MBTA subway, commuter rail and bus station.",
+  "tenants": [
+   "MBTA"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "274a0da5",
+  "name": "Building 4",
+  "address": "55 Malcolm X Boulevard",
+  "reason": "public",
+  "why": "A school building on the Roxbury public campus.",
+  "built": 1976,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "42510357",
+  "name": "BU Goldman School of Dental Medicine",
+  "address": "635 Albany Street",
+  "reason": "multi",
+  "why": "Boston University's dental school and its patient treatment center.",
+  "tenants": [
+   "Boston University"
+  ],
+  "source": "https://www.bu.edu/dental/about/directions",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d2598945",
+  "name": "Josiah Quincy Upper School",
+  "address": "900 Washington Street",
+  "reason": "public",
+  "why": "A Boston public school for grades 6-12, in a building opened for the 2024-25 year.",
+  "built": 2024,
+  "tenants": [
+   "Boston Public Schools"
+  ],
+  "source": "https://www.boston.gov/news/mayor-wu-superintendent-skipper-cut-ribbon-josiah-quincy-upper-school",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e6c1b9e0",
+  "address": "653 Summer Street",
+  "reason": "industrial",
+  "why": "Marine Park industrial building with space offered for lease in 2025.",
+  "source": "https://www.loopnet.com/Listing/653-Summer-St-Boston-MA/37131255/",
+  "basis": "researched",
+  "asOf": "2025-08",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0a527de5",
+  "name": "Newmarket food terminal",
+  "address": "Newmarket Square",
+  "reason": "industrial",
+  "why": "Part of the Newmarket wholesale food district, shared by food distributors.",
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9aac54ff",
+  "address": "225 Southampton Street",
+  "reason": "industrial",
+  "why": "Food-district industrial building near Newmarket, shared by small businesses.",
+  "source": "https://property.compstak.com/225-Southampton-Street-Boston/p/627586",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c97f52ff",
+  "name": "Evans building",
+  "address": "75 East Newton Street",
+  "reason": "multi",
+  "why": "The Evans Building, part of Boston University's medical campus.",
+  "built": 1910,
+  "source": "https://www.bumc.bu.edu/about/building-index",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "cec87b20",
+  "name": "The First Church of Christ, Scientist",
+  "address": "Christian Science Plaza, Falmouth Street",
+  "reason": "multi",
+  "why": "The Mother Church of Christian Science, open to the public for tours.",
+  "tenants": [
+   "The First Church of Christ, Scientist"
+  ],
+  "source": "http://www.christianscience.com/find-us/visit-the-mother-church",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f30cf114",
+  "name": "Hyatt Place Boston/Seaport District",
+  "address": "295 Northern Avenue",
+  "reason": "hotel",
+  "why": "A Hyatt Place hotel in the Seaport.",
+  "built": 2018,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "56138bd6",
+  "name": "George Robert White Building",
+  "address": "179 Longwood Avenue",
+  "reason": "multi",
+  "why": "The main building of MCPHS, a pharmacy and health sciences university.",
+  "tenants": [
+   "MCPHS University"
+  ],
+  "source": "https://www.mcphs.edu/about/presidents-message",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "75846f5d",
+  "name": "MBTA South Side Service and Inspection Facility",
+  "address": "West Fourth Street",
+  "reason": "public",
+  "why": "Where the MBTA services its commuter rail trains.",
+  "built": 1989,
+  "tenants": [
+   "MBTA"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9c66be83",
+  "name": "Michael Driscoll School",
+  "address": "725 Washington Street, Brookline",
+  "reason": "public",
+  "why": "A Brookline public school whose new building opened in 2023.",
+  "built": 2023,
+  "tenants": [
+   "Public Schools of Brookline"
+  ],
+  "source": "https://www.gilbaneco.com/projects/the-driscoll-school/",
+  "basis": "researched",
+  "asOf": "2023-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "00ecc80b",
+  "address": "32 George Street",
+  "reason": "industrial",
+  "why": "A 1905 industrial building that was offered for sale in 2026.",
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/32-george-street/",
+  "basis": "researched",
+  "asOf": "2026-06",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "415f8f02",
+  "name": "Trinity Church",
+  "address": "206 Clarendon Street",
+  "reason": "multi",
+  "why": "The 19th-century Copley Square church, home to an Episcopal parish.",
+  "tenants": [
+   "Trinity Church in the City of Boston"
+  ],
+  "source": "https://trinitychurchboston.org/staff",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c3981250",
+  "name": "100 Holton Street area",
+  "address": "80-100 Holton Street",
+  "reason": "multi",
+  "why": "Old Allston industrial building shared by small businesses, including Red Sky Studios.",
+  "source": "https://construction.harvard.edu/2025/12/02/allston-development-monthly-update-december-2025",
+  "basis": "researched",
+  "asOf": "2025-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7a82fff2",
+  "name": "Boston Fire Department Headquarters",
+  "address": "115 Southampton Street",
+  "reason": "public",
+  "why": "The Boston Fire Department's headquarters.",
+  "tenants": [
+   "Boston Fire Department"
+  ],
+  "source": "https://bostonfirehistory.org/firehouses/active-firehouses/headquarters-115-southampton-st-roxbury/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6376d6f0",
+  "name": "101 Smith Place",
+  "address": "101 Smith Place, Cambridge",
+  "reason": "empty",
+  "why": "New lab building with most of its space listed for lease as of November 2026.",
+  "built": 2024,
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/cambridge/101-smith-place/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "681f7d12",
+  "name": "Cambridge Discovery Park Building 100",
+  "address": "100 Acorn Park Drive, Cambridge",
+  "reason": "multi",
+  "why": "Multi-tenant office building at Cambridge Discovery Park with space listed for lease in 2026.",
+  "built": 2005,
+  "source": "https://www.commercialsearch.com/commercial-property/us/ma/cambridge/100-acorn-park/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "97f224d1",
+  "name": "Cambridge Discovery Park Building 200",
+  "address": "60 Acorn Park Drive, Cambridge",
+  "reason": "multi",
+  "why": "Forrester has its headquarters here and gave back half its floors in a 2025 lease change.",
+  "built": 2011,
+  "tenants": [
+   "Forrester"
+  ],
+  "source": "https://ng.investing.com/news/sec-filings/forrester-research-restructures-headquarters-lease-93CH-1869419",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3384ba21",
+  "name": "10 Moulton Street",
+  "address": "10 Moulton Street, Cambridge",
+  "reason": "multi",
+  "why": "Headquarters of RTX BBN Technologies, a research lab known for early work on the ARPANET and email.",
+  "tenants": [
+   "RTX BBN Technologies"
+  ],
+  "source": "https://www.usaspending.gov/recipient/827c3318-8db6-971f-be93-aa9ec4468d03-C/latest",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "901e9c06",
+  "name": "50 Moulton Street",
+  "address": "50 Moulton Street, Cambridge",
+  "reason": "multi",
+  "why": "Part of RTX BBN Technologies' Moulton Street campus.",
+  "built": 1950,
+  "tenants": [
+   "RTX BBN Technologies"
+  ],
+  "source": "https://www.dice.com/job-detail/737c1895-cb66-4acc-82ef-5ae15dc3d05b",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "03b18d2f",
+  "name": "20 Acorn Park Drive",
+  "address": "20 Acorn Park Drive, Cambridge",
+  "reason": "multi",
+  "why": "Lab building at Cambridge Discovery Park; Arbor Biotechnologies is one tenant.",
+  "built": 2019,
+  "tenants": [
+   "Arbor Biotechnologies"
+  ],
+  "source": "https://arbor.bio/contact/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "31309f61",
+  "name": "625 Mount Auburn Street",
+  "address": "625 Mount Auburn Street, Cambridge",
+  "reason": "multi",
+  "why": "Office building that is home to Charles River Analytics, an AI and robotics research firm now part of GRVTY.",
+  "built": 1961,
+  "tenants": [
+   "Charles River Analytics"
+  ],
+  "source": "https://cra.com/contact/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "798e4c0f",
+  "name": "100 CambridgePark Drive",
+  "address": "100 CambridgePark Drive, Cambridge",
+  "reason": "multi",
+  "why": "Multi-tenant office and lab building near Alewife; the clinical research firm Prometrika is one tenant.",
+  "built": 1990,
+  "tenants": [
+   "Prometrika"
+  ],
+  "source": "https://www.prometrika.com/contact/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8535392c",
+  "name": "Walter J. Sullivan Water Treatment Plant",
+  "address": "250 Fresh Pond Parkway, Cambridge",
+  "reason": "public",
+  "why": "Cambridge's city water treatment plant beside Fresh Pond; it has offered public tours.",
+  "built": 2000,
+  "tenants": [
+   "Cambridge Water Department"
+  ],
+  "source": "https://www.cambridgema.gov/Water/newsandevents/Calendar/2025/11/03/cambridgewatertreatmentplanttour1",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "14ea2267",
+  "name": "40 Holland Street",
+  "address": "40 Holland Street, Somerville",
+  "reason": "multi",
+  "why": "Atrius Health medical practice in Davis Square.",
+  "built": 1985,
+  "tenants": [
+   "Atrius Health"
+  ],
+  "source": "https://www.atriushealth.org/locations/somerville",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e68123e4",
+  "name": "Henderson Carriage Building",
+  "address": "2067 Massachusetts Avenue, Cambridge",
+  "reason": "multi",
+  "why": "Old carriage works now shared by offices, a CHA health center and shops.",
+  "built": 1890,
+  "tenants": [
+   "CHA Cambridge Family Health North"
+  ],
+  "source": "https://www.challiance.org/locations/cambridge/cha-cambridge-family-health-north",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "80793772",
+  "name": "One Brattle Square",
+  "address": "1 Brattle Square, Cambridge",
+  "reason": "multi",
+  "why": "Harvard Square offices over shops; Harvard Kennedy School has offices and classrooms here.",
+  "built": 1991,
+  "tenants": [
+   "Harvard Kennedy School"
+  ],
+  "source": "https://www.hks.harvard.edu/more/contact-us",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "808ed8c6",
+  "name": "50 Church Street",
+  "address": "50 Church Street, Cambridge",
+  "reason": "multi",
+  "why": "Harvard Square office building with several tenants, including a Workbar coworking floor.",
+  "built": 1979,
+  "tenants": [
+   "Workbar"
+  ],
+  "source": "https://www.workbar.com/locations/harvard-square",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2aeeb22e",
+  "name": "University Hall",
+  "address": "1815 Massachusetts Avenue, Cambridge",
+  "reason": "multi",
+  "why": "Lesley University's Porter Square building, a former Sears store, with shops including a bookstore.",
+  "built": 1929,
+  "tenants": [
+   "Lesley University",
+   "Porter Square Books"
+  ],
+  "source": "https://www.portersquarebooks.com/contact-us",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b914abc2",
+  "name": "Putnam Avenue Upper School complex",
+  "address": "100 Putnam Avenue, Cambridge",
+  "reason": "public",
+  "why": "A Cambridge public school.",
+  "source": "https://cpsd.ss5.sharpschool.com/schools",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5f5f909a",
+  "name": "Morse School",
+  "address": "40 Granite Street, Cambridge",
+  "reason": "public",
+  "why": "A Cambridge public elementary school.",
+  "source": "https://cpsd.ss5.sharpschool.com/schools",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a8b66952",
+  "name": "War Memorial Recreation Center",
+  "address": "1640 Cambridge Street, Cambridge",
+  "reason": "public",
+  "why": "City recreation center on the Cambridge Rindge and Latin high school campus.",
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d9d76f4e",
+  "name": "Somerville Department of Public Works",
+  "address": "1 Franey Road, Somerville",
+  "reason": "public",
+  "why": "The city's public works yard and offices.",
+  "source": "https://www.somervillema.gov/buildings/department-public-works",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "be4c8106",
+  "name": "Somernova, Tyler Street",
+  "address": "12-14 Tyler Street, Somerville",
+  "reason": "multi",
+  "why": "Old envelope factory now shared by a climbing gym, food makers and hard-tech firms.",
+  "built": 1910,
+  "tenants": [
+   "Bouldering Project"
+  ],
+  "source": "https://boulderingproject.com/location/somerville/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ad7ff731",
+  "name": "200 Sidney Street",
+  "address": "200 Sidney Street, Cambridge",
+  "reason": "multi",
+  "why": "Lab building; Seres Therapeutics is leaving at the end of 2026.",
+  "built": 1998,
+  "source": "https://www.sec.gov/Archives/edgar/data/0001609809/000119312526446427/mcrb-20260930.htm",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "bcba7e6b",
+  "name": "Sidney Research Campus (200 Sidney Street)",
+  "address": "200 Sidney Street, Cambridge",
+  "reason": "multi",
+  "why": "Low wing of the 200 Sidney Street lab complex; Seres Therapeutics is leaving at the end of 2026.",
+  "built": 1998,
+  "source": "https://www.sec.gov/Archives/edgar/data/0001609809/000119312526446427/mcrb-20260930.htm",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "80be2727",
+  "name": "321 Washington Street",
+  "address": "321 Washington Street, Somerville",
+  "reason": "multi",
+  "why": "Old warehouse that is home to the Washington Street Art Center.",
+  "built": 1935,
+  "tenants": [
+   "Washington Street Art Center"
+  ],
+  "source": "https://www.somervillema.gov/events/2026/06/12/opening-reception-natural-connections",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7935c9d5",
+  "name": "20 Sidney Street",
+  "address": "20 Sidney Street, Cambridge",
+  "reason": "multi",
+  "why": "A hotel and office building; Walden Robotics leased 50,000 sq ft here in 2026.",
+  "built": 1997,
+  "tenants": [
+   "Le Méridien Boston Cambridge"
+  ],
+  "source": "https://traded.co/deals/massachusetts/office/lease/russ-tedrake-of-walden-robotics-leases-50000-square-feet-at-biomed-realtys-20-sidney-street/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7b997d64",
+  "name": "Cambridge Brands candy factory",
+  "address": "810 Main Street, Cambridge",
+  "reason": "industrial",
+  "why": "Tootsie Roll's candy factory, where every Junior Mint is made.",
+  "built": 1920,
+  "tenants": [
+   "Cambridge Brands"
+  ],
+  "source": "https://finance.yahoo.com/markets/stocks/articles/more-secretive-wonka-mysteries-abound-095044383.html",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d09ca96b",
+  "name": "Boynton Gateway",
+  "address": "495 Columbia Street, Somerville",
+  "reason": "empty",
+  "why": "A new lab building listed as vacant in late 2026.",
+  "built": 2022,
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/somerville/boynton-gateway/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3ff8e5ad",
+  "name": "10 Prospect",
+  "address": "10 Prospect Street, Somerville",
+  "reason": "empty",
+  "why": "New Union Square lab building, still largely empty; Predicta Biosciences signed its first lab lease in 2026.",
+  "built": 2021,
+  "source": "https://patch.com/massachusetts/somerville/biotech-company-moving-cambridge-somerville",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c59f0398",
+  "name": "210 Broadway",
+  "address": "210 Broadway, Cambridge",
+  "reason": "multi",
+  "why": "Four-story office building that BioMed Realty sold to The Bulfinch Cos. in October 2026.",
+  "built": 1999,
+  "source": "https://www.bisnow.com/news/boston/deal-sheet/biomed-sells-kendall-square-office-at-loss-boston-deal-sheet",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c5be17ee",
+  "name": "Cambridge Street Upper School and King Open complex",
+  "address": "840-850 Cambridge Street, Cambridge",
+  "reason": "public",
+  "why": "Cambridge public schools.",
+  "built": 2018,
+  "source": "https://cpsd.ss5.sharpschool.com/schools",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fa1915d1",
+  "name": "One Kendall Square Building 500",
+  "address": "One Kendall Square, Building 500, Cambridge",
+  "reason": "multi",
+  "why": "Lab and office building in One Kendall Square, a multi-tenant campus owned by Alexandria.",
+  "source": "https://www.bisnow.com/news/boston/office/alexandria-cambridge-largest-office-lease-2026",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "163332a4",
+  "name": "Draper",
+  "address": "555 Technology Square, Cambridge",
+  "reason": "multi",
+  "why": "Draper's Cambridge campus, the engineering lab behind Apollo's guidance computer.",
+  "built": 1970,
+  "tenants": [
+   "Draper"
+  ],
+  "source": "https://www.draper.com/contact",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "45ea8354",
+  "name": "One Kendall Square Building 700",
+  "address": "One Kendall Square, Building 700, Cambridge",
+  "reason": "multi",
+  "why": "Lab and office building in One Kendall Square, a multi-tenant campus owned by Alexandria.",
+  "source": "https://www.bisnow.com/news/boston/office/alexandria-cambridge-largest-office-lease-2026",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "40265627",
+  "name": "399 Binney Street",
+  "address": "399 Binney Street, Cambridge",
+  "reason": "multi",
+  "why": "Lab building at One Kendall Square; City Therapeutics leases space here.",
+  "built": 2018,
+  "tenants": [
+   "City Therapeutics"
+  ],
+  "source": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926110430/tm2619715d6_ex10-18.htm",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "030b7dee",
+  "name": "One Kendall Square Building 1400",
+  "address": "One Kendall Square, Building 1400, Cambridge",
+  "reason": "multi",
+  "why": "Lab and office building in One Kendall Square, a multi-tenant campus owned by Alexandria.",
+  "source": "https://www.bisnow.com/news/boston/office/alexandria-cambridge-largest-office-lease-2026",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "bc6f7a4f",
+  "name": "Mercedes-Benz of Boston",
+  "address": "259 McGrath Highway, Somerville",
+  "reason": "shops",
+  "why": "Car dealership and service center.",
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "dd8fa224",
+  "name": "125 Broadway",
+  "address": "125 Broadway, Cambridge",
+  "reason": "multi",
+  "why": "A Biogen lab building, leased in full to Biogen through April 2028.",
+  "tenants": [
+   "Biogen"
+  ],
+  "source": "https://www.businesswire.com/news/home/20220920005312/en/BXP-Expands-Life-Sciences-Portfolio-in-Kendall-Square-in-Cambridge-MA",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "021e34c2",
+  "name": "300 Binney Street",
+  "address": "300 Binney Street, Cambridge",
+  "reason": "multi",
+  "why": "A Broad Institute building; Scholar Rock plans to sublease part as its headquarters from 2027.",
+  "tenants": [
+   "Broad Institute"
+  ],
+  "source": "https://secwatch.observer/filing/0001193125-26-506112",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f8796c69",
+  "name": "105 Broadway",
+  "address": "105 Broadway, Cambridge",
+  "reason": "multi",
+  "why": "One of the Broad Institute's Kendall Square buildings.",
+  "tenants": [
+   "Broad Institute"
+  ],
+  "source": "https://www.broadinstitute.org/contact-us",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "58cb9a49",
+  "name": "300 Bent Street",
+  "address": "300 Bent Street, Cambridge",
+  "reason": "multi",
+  "why": "Not offices: a telecom and data hub used by carriers, with Lumen as principal tenant.",
+  "tenants": [
+   "Lumen Technologies",
+   "Verizon"
+  ],
+  "source": "https://therealreporter.com/briefs/cambridge_mission_critical_telecommunication_center_undergoes_100000_sf_ren",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5e9eaf4f",
+  "name": "Robert W. Healy Public Safety Facility",
+  "address": "125 Sixth Street, Cambridge",
+  "reason": "public",
+  "why": "Headquarters of the Cambridge Police Department.",
+  "tenants": [
+   "Cambridge Police Department"
+  ],
+  "source": "https://www.cambridgema.gov/departments/cambridgepolice/contactus",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8e4a895f",
+  "name": "Stop & Shop",
+  "address": "771 McGrath Highway, Somerville",
+  "reason": "shops",
+  "why": "Supermarket.",
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e04bc8b2",
+  "name": "AT&T telephone exchange",
+  "address": "254 Bent St, Cambridge",
+  "reason": "industrial",
+  "why": "A telephone exchange owned by AT&T, full of network gear rather than a public office.",
+  "built": 1974,
+  "tenants": [
+   "AT&T"
+  ],
+  "source": "https://www.cambridgema.gov/assess/PropertyDatabase/27-93",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c2be5970",
+  "name": "100 Chestnut",
+  "address": "100 Chestnut St, Somerville",
+  "reason": "multi",
+  "why": "A 2020s lab and office building; the ADA Forsyth Institute is its largest named tenant.",
+  "built": 2021,
+  "tenants": [
+   "ADA Forsyth Institute"
+  ],
+  "source": "https://forsyth.org/contact/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "30407175",
+  "name": "200 Inner Belt Road",
+  "address": "200 Inner Belt Rd, Somerville",
+  "reason": "multi",
+  "why": "Office, lab and manufacturing building shared by a few tenants, including Triumvirate Environmental.",
+  "built": 2000,
+  "tenants": [
+   "Triumvirate Environmental"
+  ],
+  "source": "https://www.triumvirate.com/locations/new-england",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c3999fec",
+  "name": "74M",
+  "address": "74 Middlesex Ave, Somerville",
+  "reason": "empty",
+  "why": "A new lab building; Mass General Brigham signed its first lease, for part of it, in October 2026.",
+  "built": 2022,
+  "source": "https://bcbn.org/boston-cambridge-biotech-news/2026/10/01/mass-general-brigham-signs-100000-square-foot-lease-in-empty-assembly-building/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8b2183f9",
+  "name": "Fifth Street telephone exchange",
+  "address": "194 Fifth St, Cambridge",
+  "reason": "industrial",
+  "why": "A telephone exchange, owned on the tax roll by New England Telephone; no public sign.",
+  "built": 1972,
+  "source": "https://www.cambridgema.gov/assess/PropertyDatabase/1577",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d50e6b5c",
+  "name": "12 First Avenue",
+  "address": "12 First Ave, Somerville",
+  "reason": "industrial",
+  "why": "A 1960s flex-industrial building with space listed for lease.",
+  "built": 1966,
+  "source": "https://www.commercialsearch.com/commercial-property/us/ma/somerville/12-1st-avenue-somerville-ma-02143/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d4b4bfbb",
+  "name": "121 Inner Belt Road",
+  "address": "121 Inner Belt Rd, Somerville",
+  "reason": "multi",
+  "why": "Office and warehouse building; Mass General Brigham's medical records release unit is here.",
+  "built": 1985,
+  "tenants": [
+   "Mass General Brigham"
+  ],
+  "source": "https://www.massgeneralbrigham.org/en/patient-care/patient-visitor-information/medical-records",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b759c3f0",
+  "name": "5 Middlesex Avenue",
+  "address": "5 Middlesex Ave, Somerville",
+  "reason": "changing",
+  "why": "TransMedics bought it in January 2026 for future expansion beside its new headquarters.",
+  "built": 1980,
+  "source": "https://www.bisnow.com/news/boston/life-sciences/andover-transplant-company-signs-full-building-somerville-lease-pays-15m-for-adjacent-property-132665",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1daf1ca9",
+  "name": "300 Third Street",
+  "address": "300 Third St, Cambridge",
+  "reason": "multi",
+  "why": "Alnylam leases lab and office space here, on a lease that runs to January 2034.",
+  "built": 2000,
+  "tenants": [
+   "Alnylam"
+  ],
+  "source": "https://www.sec.gov/Archives/edgar/data/1178670/000162828026007497/alny-20251231.htm",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "950921a1",
+  "name": "101 Station Landing",
+  "address": "101 Station Landing, Medford",
+  "reason": "multi",
+  "why": "Station Landing office building shared by several firms; freight company Radius moved in during 2026.",
+  "built": 1989,
+  "tenants": [
+   "Radius International"
+  ],
+  "source": "https://radiuscargo.com/radius_news/radius-international-is-moving-to-a-new-home-at-station-landing/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "85f609f8",
+  "name": "63-69 Inner Belt Road",
+  "address": "69 Inner Belt Rd, Somerville",
+  "reason": "industrial",
+  "why": "A low 1960s industrial building on Inner Belt Road.",
+  "built": 1968,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0394e8b4",
+  "name": "RS56",
+  "address": "52 56 Roland St, Boston",
+  "reason": "multi",
+  "why": "A 1930 industrial building near Sullivan Square, with several flex spaces listed for lease in 2026.",
+  "built": 1930,
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/56-roland-street/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3cb6fa8f",
+  "name": "40 Roland Street",
+  "address": "40 Roland St, Boston",
+  "reason": "industrial",
+  "why": "An old industrial loft building; a large redevelopment has been proposed for the site.",
+  "built": 1920,
+  "source": "https://bostonplans.org/projects/development-projects/40-roland-street",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a86efc5d",
+  "name": "450 Artisan Way",
+  "address": "450 Artisan Way, Somerville",
+  "reason": "multi",
+  "why": "Assembly Row office building; software maker SmartBear has its headquarters upstairs, over shops.",
+  "built": 2013,
+  "tenants": [
+   "SmartBear"
+  ],
+  "source": "https://smartbear.com/company/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3bb9437d",
+  "name": "One Canal",
+  "address": "1 Canal Pk, Cambridge",
+  "reason": "multi",
+  "why": "A refitted lab building with suites for small biotechs and floors still listed for lease.",
+  "built": 1992,
+  "tenants": [
+   "Deep Genomics"
+  ],
+  "source": "https://www.cushmanwakefield.com/en/united-states/properties/for-lease/life-sciences/ma/cambridge/1-canal-park/s81912s122127730-l",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c89db607",
+  "name": "Kimpton Marlowe Hotel",
+  "address": "25-27 Land Blvd, Cambridge",
+  "reason": "hotel",
+  "why": "A riverside hotel with about 237 rooms.",
+  "built": 2001,
+  "tenants": [
+   "Kimpton Marlowe Hotel"
+  ],
+  "source": "https://cvent.com/microsites/cvent-luxury-kimpton-marlowe-boston",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "73a219fb",
+  "name": "MBTA Charlestown bus facility",
+  "address": "80 70 Alford St, Boston",
+  "reason": "public",
+  "why": "Maintenance building at the MBTA's largest bus garage.",
+  "tenants": [
+   "MBTA"
+  ],
+  "source": "https://www.mbta.com/projects/bus-facility-modernization",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e4fb32c3",
+  "name": "Storage tank",
+  "address": "173 Alford St, Everett",
+  "reason": "industrial",
+  "why": "A storage tank, so there is no office or company sign.",
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "dd9d4a9c",
+  "name": "Mystic Generating Station cooling unit",
+  "address": "39 Rover St, Everett",
+  "reason": "empty",
+  "why": "Cooling equipment of the Mystic power plant, which retired in June 2024.",
+  "source": "https://en.wikipedia.org/wiki/Mystic_Generating_Station",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7f6ec00e",
+  "name": "Mystic Generating Station cooling unit",
+  "address": "39 Rover St, Everett",
+  "reason": "empty",
+  "why": "Cooling equipment of the Mystic power plant, which retired in June 2024.",
+  "source": "https://en.wikipedia.org/wiki/Mystic_Generating_Station",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0ba534ac",
+  "name": "Charlestown Commerce Center",
+  "address": "50 Terminal St, Charlestown",
+  "reason": "multi",
+  "why": "An old port warehouse now rented in small units to many businesses.",
+  "built": 1920,
+  "source": "https://www.loopnet.com/Listing/50-Terminal-St-Charlestown-MA/9622222",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f9ac007b",
+  "name": "Everett LNG Terminal",
+  "address": "18 Rover St, Everett",
+  "reason": "industrial",
+  "why": "Constellation's gas import terminal, which takes in liquefied natural gas by ship.",
+  "tenants": [
+   "Constellation"
+  ],
+  "source": "https://www.constellationenergy.com/about/locations/everett-lng-facility.html",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "39cd300d",
+  "name": "239 Causeway Street",
+  "address": "239 245 Causeway St, Boston",
+  "reason": "multi",
+  "why": "A small Bulfinch Triangle office building with several suites listed for lease in 2026.",
+  "built": 1917,
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/239-causeway-street-4/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c22283dd",
+  "name": "Storage tank",
+  "address": "18 Rover St, Everett",
+  "reason": "industrial",
+  "why": "A storage tank beside the Everett gas terminal, so there is no office or sign.",
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8ec93f4f",
+  "name": "17 Commercial Street",
+  "address": "17 Commercial St, Everett",
+  "reason": "industrial",
+  "why": "A 1960 warehouse on Commercial Street.",
+  "built": 1960,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4df7b66d",
+  "name": "New England Produce Center",
+  "address": "260 Beacham St, Everett",
+  "reason": "multi",
+  "why": "Wholesale market where produce dealers supply New England's grocers and restaurants.",
+  "built": 1968,
+  "tenants": [
+   "New England Produce Center"
+  ],
+  "source": "https://en.wikipedia.org/wiki/New_England_Produce_Center",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9b5cb019",
+  "name": "Chain Forge (Building 105)",
+  "address": "105 First Av, Boston",
+  "reason": "changing",
+  "why": "The Navy Yard's old chain forge, being cleaned up before a new search for a developer; a hotel plan ended.",
+  "source": "https://www.bostonplans.org/planning-zoning/planning-initiatives/chain-forge-building-105-disposition-planning",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2cf3f63d",
+  "name": "44 Garden Street",
+  "address": "44 Garden St, Everett",
+  "reason": "industrial",
+  "why": "Flex and warehouse space leased in pieces.",
+  "built": 1955,
+  "source": "https://www.loopnet.ca/Listing/44-48-Garden-St-Everett-MA/25725048",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ff70a44f",
+  "name": "333 Terminal Street",
+  "address": "333 Terminal St, Boston",
+  "reason": "industrial",
+  "why": "A 2010s manufacturing building in the port area.",
+  "built": 2014,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8929e77e",
+  "name": "329 Second Street",
+  "address": "329 331 Second St, Everett",
+  "reason": "industrial",
+  "why": "A mixed commercial property in Everett's industrial area.",
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "30edfdca",
+  "name": "Williams Street warehouses",
+  "address": "253 Williams St, Chelsea",
+  "reason": "industrial",
+  "why": "Warehouse space in Chelsea's produce district.",
+  "built": 1997,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c0b3e4a9",
+  "name": "State Garden",
+  "address": "240 Second St, Chelsea",
+  "reason": "multi",
+  "why": "Chelsea base of State Garden, the produce company behind Olivia's Organics salad greens.",
+  "built": 1997,
+  "tenants": [
+   "State Garden"
+  ],
+  "source": "https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=1195618",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "169fe4a1",
+  "name": "300 Third Street",
+  "address": "300 Third St, Chelsea",
+  "reason": "industrial",
+  "why": "A 1981 industrial building in Chelsea's food district.",
+  "built": 1981,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9ad9f56a",
+  "name": "124 Second Street",
+  "address": "124 Second St, Chelsea",
+  "reason": "industrial",
+  "why": "A multi-tenant 1976 warehouse with space listed for lease in late 2026.",
+  "built": 1976,
+  "source": "https://www.loopnet.com/Listing/124-Second-St-Chelsea-MA/39748961/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c56eb635",
+  "name": "Catalent Chelsea",
+  "address": "190 Everett Av, Chelsea",
+  "reason": "multi",
+  "why": "Catalent develops and makes drug powders and inhaler capsules here.",
+  "built": 1908,
+  "tenants": [
+   "Catalent"
+  ],
+  "source": "https://www.catalent.com/our-locations/north-america/boston-usa/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f289dc5c",
+  "name": "Marginal Street apartments",
+  "address": "Marginal St, Boston",
+  "reason": "homes",
+  "why": "Apartments on the East Boston waterfront.",
+  "built": 2013,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b0e36608",
+  "name": "Kayem Foods",
+  "address": "75 Arlington St, Chelsea",
+  "reason": "multi",
+  "why": "Home of Kayem, the Chelsea maker of hot dogs and sausages, including the Fenway Frank.",
+  "built": 1970,
+  "tenants": [
+   "Kayem Foods"
+  ],
+  "source": "https://www.kayem.com/contact-us/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3d423d0b",
+  "name": "Marginal Street apartments",
+  "address": "Marginal St, Boston",
+  "reason": "homes",
+  "why": "Apartments on the East Boston waterfront.",
+  "built": 2015,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "46523e38",
+  "name": "MWRA Chelsea Facility",
+  "address": "2 Griffin Way, Chelsea",
+  "reason": "multi",
+  "why": "Offices and water lab of the Massachusetts Water Resources Authority, in a shared office park.",
+  "built": 2001,
+  "tenants": [
+   "Massachusetts Water Resources Authority"
+  ],
+  "source": "https://www.mwra.com/media/file/g1-2023",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4c4bf4ab",
+  "name": "Baldor Boston",
+  "address": "130 Eastern Av, Chelsea",
+  "reason": "multi",
+  "why": "Cold storage warehouse of Baldor, a produce and specialty food distributor.",
+  "built": 2018,
+  "tenants": [
+   "Baldor Specialty Foods"
+  ],
+  "source": "https://chelseachamber.org/baldor-boston-llc/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "819c56c5",
+  "name": "570-600 Chelsea Street",
+  "address": "570 600 Chelsea St, Boston",
+  "reason": "industrial",
+  "why": "A one-storey distribution warehouse near Logan.",
+  "built": 1969,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
   "checked": "2026-12-25"
  }
 ]

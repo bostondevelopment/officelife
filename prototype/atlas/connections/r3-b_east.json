@@ -1,0 +1,120 @@
+{
+ "hubs": [
+  {
+   "id": "softbank",
+   "name": "SoftBank",
+   "kind": "investor",
+   "source": "https://www.deepgenomics.com/news/deep-genomics-raises-180m-in-series-c-financing"
+  }
+ ],
+ "links": [
+  {
+   "from": "berkshire",
+   "to": "triumvirate",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Berkshire Partners made a growth investment in Triumvirate Environmental in February 2025.",
+   "since": "2025-02",
+   "until": null,
+   "current": true,
+   "source": "https://www.businesswire.com/news/home/20250204933025/en",
+   "how": "search text only"
+  },
+  {
+   "from": "mwra",
+   "to": "bwsc",
+   "type": "client",
+   "label": "supplies water to",
+   "detail": "Boston Water and Sewer Commission buys treated water and wastewater treatment from MWRA.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.bwsc.org/about",
+   "how": "opened page"
+  },
+  {
+   "from": "mwra",
+   "to": "cambridgecity",
+   "type": "client",
+   "label": "serves",
+   "detail": "MWRA provides the City of Cambridge with sewer service and emergency backup water.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.mwra.com/node/1289",
+   "how": "opened page"
+  },
+  {
+   "from": "fidelity",
+   "to": "deepgenomics",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Fidelity Management & Research joined Deep Genomics' $180 million Series C in July 2021.",
+   "since": "2021-07",
+   "until": null,
+   "current": true,
+   "source": "https://www.deepgenomics.com/news/deep-genomics-raises-180m-in-series-c-financing",
+   "how": "opened page"
+  },
+  {
+   "from": "softbank",
+   "to": "deepgenomics",
+   "type": "money",
+   "label": "invested in",
+   "detail": "SoftBank Vision Fund 2 led Deep Genomics' $180 million Series C in July 2021.",
+   "since": "2021-07",
+   "until": null,
+   "current": true,
+   "source": "https://www.deepgenomics.com/news/deep-genomics-raises-180m-in-series-c-financing",
+   "how": "opened page"
+  },
+  {
+   "from": "kayem",
+   "to": "redsox",
+   "type": "client",
+   "label": "supplies Fenway Franks to",
+   "detail": "Kayem of Chelsea has made the official Fenway Frank for the Red Sox since 2009.",
+   "since": "2009",
+   "until": null,
+   "current": true,
+   "source": "https://www.wbur.org/news/2026/07/31/fenway-frank-kayem",
+   "how": "opened page"
+  },
+  {
+   "from": "triumvirate",
+   "to": "labcentral",
+   "type": "partner",
+   "label": "sponsors and supports",
+   "detail": "Triumvirate, a LabCentral founding sponsor since 2013, extended the sponsorship in 2024 and handles lab safety and waste.",
+   "since": "2013",
+   "until": null,
+   "current": true,
+   "source": "https://www.labcentral.org/news-events/press-releases/triumvirate-environmental-and-labcentral-expand-partnership-to-further-support-innovation-in-life-sciences",
+   "how": "opened page"
+  },
+  {
+   "from": "stategarden",
+   "to": "gbfb",
+   "type": "people",
+   "label": "CEO sits on the board of",
+   "detail": "State Garden CEO Mark DeMichaelis is on the board of The Greater Boston Food Bank.",
+   "since": "2019",
+   "until": null,
+   "current": true,
+   "source": "https://www.gbfb.org/who-we-are/executives-board/",
+   "how": "opened page"
+  },
+  {
+   "from": "adaforsyth",
+   "to": "harvard",
+   "type": "partner",
+   "label": "academic affiliate of",
+   "detail": "The Forsyth institute has been academically affiliated with the Harvard School of Dental Medicine since 1955.",
+   "since": "1955",
+   "until": null,
+   "current": true,
+   "source": "https://forsyth.org/?p=43",
+   "how": "search text only"
+  }
+ ]
+}

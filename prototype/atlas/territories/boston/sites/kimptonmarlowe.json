@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kimptonmarlowe",
+  "name": "Kimpton Marlowe Hotel",
+  "type": "hotel",
+  "address": "25 Edwin H. Land Boulevard",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c89db607"
+    ]
+  }
+}

@@ -8,6 +8,10 @@
   ],
   "domain": "foundationmedicine.com",
   "founded": 2010,
+  "logo": {
+    "file": "foundationmedicine.png",
+    "aspect": 3.0
+  },
   "presences": [
     {
       "site": "boston:summer400",

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "portersquarebooks",
+  "name": "Porter Square Books",
+  "legalName": "Porter Square Books",
+  "industries": [
+    "brand",
+    "media"
+  ],
+  "domain": "portersquarebooks.com",
+  "founded": 2004,
+  "logo": {
+    "file": "portersquarebooks.png",
+    "aspect": 2.7
+  },
+  "presences": [
+    {
+      "site": "boston:portersquarebooks",
+      "role": "Store",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.portersquarebooks.com/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "David Sandberg",
+      "title": "Co-owner",
+      "source": "https://www.cambridgeday.com/2024/08/20/porter-square-books-celebrates-20-with-a-move-that-will-revive-long-empty-spaces-in-lesley-hall/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Marked its 20th year in 2024 by moving into University Hall, and stayed independent.",
+      "date": "2024-08",
+      "source": "https://www.cambridgeday.com/2024/08/20/porter-square-books-celebrates-20-with-a-move-that-will-revive-long-empty-spaces-in-lesley-hall/"
+    }
+  ]
+}

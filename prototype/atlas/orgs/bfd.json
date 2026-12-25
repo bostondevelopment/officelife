@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bfd",
+  "name": "Boston Fire Department",
+  "legalName": "Boston Fire Department",
+  "industries": [
+    "government"
+  ],
+  "domain": "boston.gov",
+  "founded": 1678,
+  "presences": [
+    {
+      "site": "boston:bfd",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Boston_Fire_Department"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Rodney Marshall",
+      "title": "Fire Commissioner",
+      "source": "https://boston.gov/news/rodney-marshall-appointed-45th-commissioner-boston-fire-department",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Began using the telegraph to report fires in 1851, reportedly a world first.",
+      "date": "1851",
+      "source": "https://en.wikipedia.org/wiki/Boston_Fire_Department"
+    },
+    {
+      "kind": "news",
+      "text": "Rodney Marshall was appointed commissioner in April 2026, the first Black person in the role.",
+      "date": "2026-04",
+      "source": "https://www.wgbh.org/news/local/2026-04-16/wu-taps-bostons-first-black-fire-commissioner"
+    }
+  ]
+}

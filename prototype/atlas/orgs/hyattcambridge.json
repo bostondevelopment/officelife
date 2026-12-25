@@ -27,5 +27,12 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Graham Gund's firm designed this riverside hotel as a stepped ziggurat.",
+      "date": "1977",
+      "source": "https://sah-archipedia.org/node/13616"
+    }
+  ]
 }

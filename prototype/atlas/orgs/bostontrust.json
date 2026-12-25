@@ -8,6 +8,7 @@
     "bank"
   ],
   "domain": "bostontrustwalden.com",
+  "founded": 1974,
   "logo": {
     "file": "bostontrust.png",
     "aspect": 3.0
@@ -31,6 +32,18 @@
       "asOf": "30 September 2025",
       "source": "https://www.prnewswire.com/news-releases/boston-trust-walden-company-to-convert-to-national-trust-bank-302627071.html",
       "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 97,
+      "approx": false,
+      "scope": "employees based in Boston, as listed on the firm's About page",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.bostontrustwalden.com/about/",
+      "status": "confirmed",
+      "place": "boston:brattle",
       "checked": "2026-12-25"
     }
   ],

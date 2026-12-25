@@ -22,7 +22,19 @@
       "source": "https://www.cannistraro.com/contact"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1000,
+      "approx": true,
+      "scope": "company employees, 'more than'",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://cannistraro.com/our-story/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
   "people": [
     {
       "name": "John C. Cannistraro, Jr.",
@@ -38,6 +50,11 @@
       "text": "Its pipe and sheet metal shop fills a metal shop built in 1940 at the former Boston Naval Annex.",
       "date": "2023",
       "source": "https://smacna.org/news/smacnews/issue-archive/issue/articles/smacnews-july-august-2023/home-port-for-j-c--cannistraro"
+    },
+    {
+      "kind": "fact",
+      "text": "Cannistraro began in 1963 as a small plumbing shop started with $1,500.",
+      "source": "https://cannistraro.com/our-story/"
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "trinitychurch",
+  "name": "Trinity Church",
+  "type": "hall",
+  "address": "206 Clarendon Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "415f8f02"
+    ]
+  }
+}

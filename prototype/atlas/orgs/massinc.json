@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "massinc",
+  "name": "MassINC / CommonWealth Beacon",
+  "legalName": "Massachusetts Institute for a New Commonwealth",
+  "industries": [
+    "media"
+  ],
+  "domain": "commonwealthbeacon.org",
+  "logo": {
+    "file": "massinc.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:massinc",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://massinc.org/about-us/our-organization"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Joe Kriesberg",
+      "title": "CEO, MassINC and Publisher, CommonWealth Beacon",
+      "source": "https://www.guidestar.org/profile/043271457",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "CommonWealth Beacon is a nonprofit newsroom published by the think tank MassINC.",
+      "date": "2026",
+      "source": "https://commonwealthbeacon.org/about/policies/"
+    }
+  ]
+}

@@ -7,6 +7,10 @@
     "ai"
   ],
   "domain": "glasswing.vc",
+  "logo": {
+    "file": "glasswing.png",
+    "aspect": 2.74
+  },
   "presences": [
     {
       "site": "boston:glasswing",

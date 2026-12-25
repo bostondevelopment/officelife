@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "corporateink",
+  "name": "745 Atlantic",
+  "type": "office",
+  "address": "745 Atlantic Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6be6865a"
+    ]
+  }
+}

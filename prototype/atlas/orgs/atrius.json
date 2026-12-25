@@ -15,6 +15,13 @@
       "status": "open",
       "rank": 60,
       "source": "https://www.atriushealth.org/locations/kenmore"
+    },
+    {
+      "site": "boston:40-holland-street",
+      "role": "Medical practice",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.atriushealth.org/locations/somerville"
     }
   ],
   "facts": [],

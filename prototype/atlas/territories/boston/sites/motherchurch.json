@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "motherchurch",
+  "name": "The First Church of Christ, Scientist",
+  "type": "hall",
+  "address": "Christian Science Plaza",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cec87b20"
+    ]
+  }
+}

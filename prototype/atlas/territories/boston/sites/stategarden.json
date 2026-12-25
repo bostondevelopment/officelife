@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "stategarden",
+  "name": "State Garden",
+  "type": "factory",
+  "address": "240 Second Street, Chelsea",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c0b3e4a9"
+    ]
+  }
+}

@@ -18,6 +18,13 @@
       "status": "open",
       "rank": 60,
       "source": "https://api.adviserinfo.sec.gov/search/firm/109846"
+    },
+    {
+      "site": "boston:lovable",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 71,
+      "source": "https://nerej.com/lovable-chooses-divcowests-one-lincoln-as-new-go-to-market-hub"
     }
   ],
   "facts": [
@@ -31,6 +38,17 @@
       "source": "https://www.harbourvest.com/us/en/general-public",
       "status": "confirmed",
       "label": "Money managed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 1300,
+      "approx": true,
+      "scope": "team members worldwide, 'more than'",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.harbourvest.com/us/en/about-harbourvest/newsroom/press-releases/2026/harbourvest-partners-appoints-kaitlin-may-as-head-of-product-man.html",
+      "status": "confirmed",
       "checked": "2026-12-25"
     }
   ],

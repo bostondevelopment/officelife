@@ -8,6 +8,11 @@
   ],
   "domain": "delta.com",
   "founded": 1925,
+  "logo": {
+    "file": "delta.png",
+    "aspect": 1.19,
+    "quality": "soft"
+  },
   "presences": [
     {
       "site": "boston:delta",

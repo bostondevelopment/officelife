@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "constellation",
+  "name": "Everett LNG Terminal",
+  "type": "factory",
+  "address": "18 Rover St, Everett",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f9ac007b"
+    ]
+  }
+}

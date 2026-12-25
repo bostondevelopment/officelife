@@ -9,6 +9,10 @@
   ],
   "domain": "themisai.io",
   "founded": 2021,
+  "logo": {
+    "file": "themisai.png",
+    "aspect": 3.0
+  },
   "presences": [
     {
       "site": "boston:onekendall200",

@@ -7,6 +7,10 @@
   ],
   "domain": "aktisoncology.com",
   "founded": 2020,
+  "logo": {
+    "file": "aktis.png",
+    "aspect": 2.16
+  },
   "presences": [
     {
       "site": "boston:idb",

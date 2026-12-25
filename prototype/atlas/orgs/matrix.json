@@ -7,6 +7,7 @@
     "venture"
   ],
   "domain": "matrix.vc",
+  "founded": 1982,
   "logo": {
     "file": "matrix.png",
     "aspect": 1.0
@@ -75,6 +76,11 @@
       "text": "Matrix joined Suno's $400 million-plus Series D as a returning investor.",
       "source": "https://suno.com/blog/series-d-announcement",
       "date": "2026-06"
+    },
+    {
+      "kind": "fact",
+      "text": "Matrix traces back to a 1977 partnership of Paul Ferri and Warren Hellman; Ferri formed Matrix in Boston in 1982.",
+      "source": "https://en.wikipedia.org/wiki/Matrix_Partners"
     }
   ]
 }

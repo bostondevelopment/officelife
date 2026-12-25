@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "portersquarebooks",
+  "name": "University Hall",
+  "type": "shop",
+  "address": "1815 Massachusetts Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2aeeb22e"
+    ]
+  }
+}

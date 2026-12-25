@@ -32,6 +32,17 @@
       "status": "confirmed",
       "label": "Latest fund",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 87,
+      "approx": false,
+      "scope": "Editas Medicine total (aggregator, from S&P data)",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://stockanalysis.com/stocks/edit/employees/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
     }
   ],
   "people": [

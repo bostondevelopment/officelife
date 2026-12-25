@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lineage",
+  "name": "Lineage Everett",
+  "type": "factory",
+  "address": "60 Commercial St, Everett",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "dbdcde5a"
+    ]
+  }
+}

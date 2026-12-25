@@ -1,0 +1,299 @@
+[
+ {
+  "i": 0,
+  "from": "biogen",
+  "to": "northeastern",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.northeastern.edu/about/board-of-trustees/",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "general-catalyst",
+  "to": "northeastern",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.northeastern.edu/about/board-of-trustees/",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "choate",
+  "to": "northeastern",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.northeastern.edu/about/board-of-trustees/",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "summit",
+  "to": "berklee",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.berklee.edu/board-trustees",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "baincapital",
+  "to": "berklee",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.berklee.edu/board-trustees",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "thl",
+  "to": "berklee",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.berklee.edu/board-trustees",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "harbourvest",
+  "to": "berklee",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.berklee.edu/board-trustees",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "biogen",
+  "to": "mos",
+  "verdict": "left-out",
+  "new": {},
+  "source": "https://www.mos.org/node/1711",
+  "how": "opened page",
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 8,
+  "from": "sanofi",
+  "to": "mos",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.mos.org/node/1711",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "wentworth",
+  "to": "mos",
+  "verdict": "left-out",
+  "new": {},
+  "source": "https://www.mos.org/node/1711",
+  "how": "opened page",
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 10,
+  "from": "sanofi",
+  "to": "mfa",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "biogen",
+  "to": "mfa",
+  "verdict": "left-out",
+  "new": {},
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page",
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 12,
+  "from": "pfizer",
+  "to": "mfa",
+  "verdict": "left-out",
+  "new": {},
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page",
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 13,
+  "from": "wentworth",
+  "to": "mfa",
+  "verdict": "left-out",
+  "new": {},
+  "source": "https://www.mfa.org/give/corporate-membership/member-listing",
+  "how": "opened page",
+  "note": "True, but only a name on a supporter list."
+ },
+ {
+  "i": 14,
+  "from": "simmons",
+  "to": "wentworth",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.simmons.edu/undergraduate/academics/colleges-fenway",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "atrius",
+  "to": "bidmc",
+  "verdict": "corrected",
+  "new": {
+   "label": "is affiliated with",
+   "detail": "Atrius Health lists Beth Israel Deaconess among its affiliated hospitals."
+  },
+  "source": "https://www.atriushealth.org/about-us/our-care-network/our-affiliated-hospitals",
+  "how": "opened page",
+  "note": "Page only lists affiliated hospitals; says nothing about sending patients."
+ },
+ {
+  "i": 16,
+  "from": "atrius",
+  "to": "childrens",
+  "verdict": "corrected",
+  "new": {
+   "label": "is affiliated with",
+   "detail": "Atrius Health lists Boston Children's among its affiliated hospitals."
+  },
+  "source": "https://www.atriushealth.org/about-us/our-care-network/our-affiliated-hospitals",
+  "how": "opened page",
+  "note": "Page only lists affiliated hospitals; says nothing about sending patients."
+ },
+ {
+  "i": 17,
+  "from": "atrius",
+  "to": "mee",
+  "verdict": "corrected",
+  "new": {
+   "label": "is affiliated with",
+   "detail": "Atrius Health lists Mass Eye and Ear among its affiliated hospitals."
+  },
+  "source": "https://www.atriushealth.org/about-us/our-care-network/our-affiliated-hospitals",
+  "how": "opened page",
+  "note": "Page only lists affiliated hospitals; says nothing about sending patients."
+ },
+ {
+  "i": 18,
+  "from": "atrius",
+  "to": "mountauburn",
+  "verdict": "corrected",
+  "new": {
+   "label": "is affiliated with",
+   "detail": "Atrius Health lists Mount Auburn Hospital among its affiliated hospitals."
+  },
+  "source": "https://www.atriushealth.org/about-us/our-care-network/our-affiliated-hospitals",
+  "how": "opened page",
+  "note": "Page only lists affiliated hospitals; says nothing about sending patients."
+ },
+ {
+  "i": 19,
+  "from": "atrius",
+  "to": "nebh",
+  "verdict": "unsupported",
+  "new": {},
+  "source": "https://www.nebh.org/who-we-are/partnerships",
+  "how": "opened page"
+ },
+ {
+  "i": 20,
+  "from": "tuftsmc",
+  "to": "childrens",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.tuftsmedicine.org/about-us/news/open-letter-incredible-families-tufts-childrens-hospital",
+  "how": "opened page"
+ },
+ {
+  "i": 21,
+  "from": "bunkerhill",
+  "to": "suffolk",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://bhcc.edu/news/2026/may/an-exciting-new-path-to-a-four-year-degree-.html",
+  "how": "opened page"
+ },
+ {
+  "i": 22,
+  "from": "bunkerhill",
+  "to": "mgb",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bhcc.edu/news/2026/october/bhcc-president-pam-eddinger-calls-for-deeper-partnerships-to-transform-student-success-1.html",
+  "how": "opened page"
+ },
+ {
+  "i": 23,
+  "from": "northeastern",
+  "to": "rcc",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://news.northeastern.edu/?p=205032",
+  "how": "opened page"
+ },
+ {
+  "i": 24,
+  "from": "harvard",
+  "to": "crls",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://news.harvard.edu/gazette/story/newsplus/harvard-welcomes-cambridge-high-school-students-into-labs/",
+  "how": "opened page"
+ },
+ {
+  "i": 25,
+  "from": "bidmc",
+  "to": "simmons",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.simmons.edu/news/simmons-university-receives-more-400000-grant-beth-israel-deaconess-medical-center",
+  "how": "opened page",
+  "note": "Source is from 2019; no newer confirmation the internships still run."
+ },
+ {
+  "i": 26,
+  "from": "goodwin",
+  "to": "simmons",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.simmons.edu/about/university-leadership/board-trustees",
+  "how": "opened page"
+ },
+ {
+  "i": 27,
+  "from": "broad",
+  "to": "sarepta",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.cgtlive.com/view/sarepta-broad-institute-strike-licensing-agreement-new-class-aav-vectors-gene-therapy",
+  "how": "opened page",
+  "note": "Board page confirms Pisa is chair; goodwinlaw.com (search text) gives the Goodwin chairmanship."
+ },
+ {
+  "i": 28,
+  "from": "sarepta",
+  "to": "harvard",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://news.harvard.edu/gazette/story/2020/01/major-study-on-duchenne-muscular-dystrophy-gains-support/",
+  "how": "opened page",
+  "note": "No termination found; not reconfirmed since 2022."
+ },
+ {
+  "i": 29,
+  "from": "merck",
+  "to": "moderna",
+  "verdict": "corrected",
+  "new": {
+   "label": "agreed to fund research at"
+  },
+  "source": "https://www.nasdaq.com/press-release/moderna-merck-announce-5-year-data-intismeran-autogene-combination-keytrudar",
+  "how": "opened page",
+  "note": "2020 'multiyear' deal; no evidence it still runs in 2026. Consider current:false only if proven; otherwise word in past tense."
+ }
+]

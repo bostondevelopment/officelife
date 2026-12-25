@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cambridgewater",
+  "name": "Walter J. Sullivan Water Treatment Plant",
+  "type": "civic",
+  "address": "250 Fresh Pond Parkway",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "8535392c"
+    ]
+  }
+}

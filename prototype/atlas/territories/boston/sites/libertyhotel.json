@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "libertyhotel",
+  "name": "The Liberty Hotel",
+  "type": "hotel",
+  "address": "215 Charles Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c3bc324e"
+    ]
+  }
+}

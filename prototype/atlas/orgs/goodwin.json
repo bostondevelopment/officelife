@@ -7,6 +7,7 @@
     "services"
   ],
   "domain": "goodwinlaw.com",
+  "founded": 1912,
   "logo": {
     "file": "goodwin.png",
     "aspect": 1.0
@@ -31,6 +32,18 @@
       "source": "https://www.goodwinlaw.com/en/news-and-events/news/2025/10/announcements-firm-new-strategy-goodwin-announces-record-performance-and-next-managing-partner",
       "status": "confirmed",
       "checked": "2026-12-24"
+    },
+    {
+      "metric": "employees",
+      "value": 1800,
+      "approx": true,
+      "scope": "lawyers firm-wide, 'more than'",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.goodwinlaw.com/en/firm/our-firm",
+      "label": "lawyers",
+      "status": "confirmed",
+      "checked": "2026-12-25"
     }
   ],
   "people": [

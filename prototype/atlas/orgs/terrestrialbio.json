@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "terrestrialbio",
+  "name": "Terrestrial Bio",
+  "legalName": "Terrestrial Bio, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "terrestrialbio.com",
+  "logo": {
+    "file": "terrestrialbio.png",
+    "aspect": 2.55
+  },
+  "presences": [
+    {
+      "site": "boston:terrestrialbio",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.blackridgeresearch.com/news-releases/terrestrial-bio-opens-boston-manufacturing-facility-in-the-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Rachel Sha",
+      "title": "Chief Executive Officer",
+      "source": "https://nerej.com/king-street-properties-signs-terrestrial-bio-to-42000-sf-lease",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Signed for 42,000 square feet at Allston Labworks to make its needle-free microarray patches.",
+      "date": "2026-05",
+      "source": "https://nerej.com/king-street-properties-signs-terrestrial-bio-to-42000-sf-lease"
+    },
+    {
+      "kind": "fact",
+      "text": "Formerly Vaxess Technologies; announced the new name alongside a $50M Series C.",
+      "date": "2026-03",
+      "source": "https://www.drugdeliverybusiness.com/vaxess-rebrands-terrestrial-bio-50m-glp1/"
+    }
+  ]
+}

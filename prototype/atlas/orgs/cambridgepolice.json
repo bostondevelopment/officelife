@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cambridgepolice",
+  "name": "Cambridge Police Department",
+  "legalName": "Cambridge Police Department",
+  "industries": [
+    "government"
+  ],
+  "domain": "cambridgema.gov",
+  "founded": 1859,
+  "presences": [
+    {
+      "site": "boston:cambridgepolice",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.cambridgema.gov/departments/cambridgepolice/contactus"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Pauline Wells",
+      "title": "Police Commissioner",
+      "source": "https://www.thecrimson.com/article/2026/12/17/wells-named-police-commissioner/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The department was organized in 1859.",
+      "date": "1859",
+      "source": "https://www.cambridgema.gov/Departments/cambridgepolice/aboutthedepartment"
+    }
+  ]
+}

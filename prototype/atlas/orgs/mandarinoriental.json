@@ -31,5 +31,12 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "This hotel, reported to have cost US$300 million, opened in October 2008.",
+      "date": "2008-10",
+      "source": "https://www.businesstraveller.com/news/2008/10/07/mandarin-oriental-opens-in-boston/"
+    }
+  ]
 }

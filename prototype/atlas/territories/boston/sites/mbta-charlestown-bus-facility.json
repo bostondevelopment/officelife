@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mbta-charlestown-bus-facility",
+  "name": "MBTA Charlestown bus facility",
+  "type": "workshop",
+  "address": "Alford Street, Charlestown",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "73a219fb"
+    ]
+  }
+}

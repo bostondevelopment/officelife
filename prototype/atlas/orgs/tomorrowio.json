@@ -9,6 +9,7 @@
     "software"
   ],
   "domain": "tomorrow.io",
+  "founded": 2016,
   "logo": {
     "file": "tomorrowio.png",
     "aspect": 1.0
@@ -45,6 +46,17 @@
       "source": "https://boards-api.greenhouse.io/v1/boards/tomorrow/jobs",
       "status": "confirmed",
       "checked": "2026-12-24"
+    },
+    {
+      "metric": "employees",
+      "value": 218,
+      "approx": true,
+      "scope": "company-wide",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://en.wikipedia.org/wiki/Tomorrow.io",
+      "status": "confirmed",
+      "checked": "2026-12-25"
     }
   ],
   "people": [
