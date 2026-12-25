@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "downeast",
+  "name": "Downeast Cider House",
+  "industries": [
+    "manufacturing",
+    "brand"
+  ],
+  "domain": "downeastcider.com",
+  "logo": {
+    "file": "downeast.png",
+    "aspect": 1.81,
+    "source": "https://downeastcider.com/cdn/shop/files/DE_Logo_PrimaryWordmark_OffWhite_RGB.png?crop=center&height=2048&v=1776222650&width=2048"
+  },
+  "presences": [
+    {
+      "site": "boston:downeast",
+      "role": "Cidery and taproom",
+      "status": "open",
+      "rank": 60,
+      "source": "https://downeastcider.com/pages/visit"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its East Boston taproom sits inside the cider house, which it calls a 24/5 production facility.",
+      "date": "2026-12",
+      "source": "https://downeastcider.com/pages/visit"
+    }
+  ]
+}

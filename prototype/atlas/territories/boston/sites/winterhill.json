@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "winterhill",
+  "name": "328 Broadway, Somerville",
+  "type": "factory",
+  "address": "328 Broadway, Somerville",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "82034a49"
+    ]
+  }
+}

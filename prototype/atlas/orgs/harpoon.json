@@ -3,7 +3,8 @@
   "id": "harpoon",
   "name": "Harpoon Brewery",
   "industries": [
-    "brand"
+    "brand",
+    "manufacturing"
   ],
   "domain": "harpoonbrewery.com",
   "founded": 1986,

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "stavis",
+  "name": "Stavis Seafoods",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "stavis.com",
+  "founded": 1929,
+  "logo": {
+    "file": "stavis.png",
+    "aspect": 3.0,
+    "source": "https://www.stavis.com/wp-content/uploads/2025/12/Logo-Stavis.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:stavis",
+      "role": "Headquarters and processing plant",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/stavis-seafoods-llc-727785-04152026"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Juan Lopez Martinez",
+      "title": "CEO",
+      "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/stavis-seafoods-llc-727785-04152026",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 2023 it moved its base from the Boston Fish Pier to a former Legal Sea Foods building on Seafood Way.",
+      "date": "2023-06",
+      "source": "https://www.seafoodsource.com/news/business-finance/stavis-seafoods-moving-to-new-facilities-on-boston"
+    }
+  ]
+}

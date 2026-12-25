@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "downeast",
+  "name": "256 Marginal Street",
+  "type": "factory",
+  "address": "256 Marginal Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "81019f13"
+    ]
+  }
+}

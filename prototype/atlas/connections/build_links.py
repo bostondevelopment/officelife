@@ -9,7 +9,7 @@ for research, check in zip(args[::2], args[1::2]):
     for i, l in enumerate(r['links']):
         c = checks.get(i)
         if not c or (c['from'], c['to']) != (l['from'], l['to']) or c['verdict'] == 'unsupported': dropped.append((l['from'], l['to'], l['type'], c and c['verdict'])); continue
-        l |= c.get('new') or {}; l['source'] = c.get('source') or l['source']; l['how'] = c.get('how') or l.get('how'); l['checked'] = '2026-12-25'; links.append(l)
+        l |= c.get('new') or {}; l['source'] = c.get('source') or l['source']; l['how'] = c.get('how') or l.get('how'); l['checked'] = r.get('checked', '2026-12-25'); links.append(l)
 hubs = {i: h for i, h in hubs.items() if i not in orgs}  # an investor with its own building on the map no longer needs to float
 family = {frozenset((l['from'], l['to'])) for l in links if l['type'] == 'family'}
 seen, out = set(), []

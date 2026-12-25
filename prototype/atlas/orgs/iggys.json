@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "iggys",
+  "name": "Iggy's Bread",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "iggysbread.com",
+  "founded": 1994,
+  "logo": {
+    "file": "iggys.png",
+    "aspect": 1.91,
+    "source": "https://images.squarespace-cdn.com/content/v1/5fbfcbf9a5bc066edf9f6423/1610832118062-MTDXXX5CDEVLLTF48FLC/Untitled_Artwork+3.png?format=1500w"
+  },
+  "presences": [
+    {
+      "site": "boston:iggys",
+      "role": "Bakery",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.iggysbread.com/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Iggy's founders moved to Sydney in 2008 and opened an Iggy's there; their daughter now runs it in Bronte.",
+      "date": "2026-12",
+      "source": "https://www.bostonglobe.com/2024/11/05/lifestyle/couple-behind-iggys-opens-stylish-cafe/"
+    }
+  ]
+}

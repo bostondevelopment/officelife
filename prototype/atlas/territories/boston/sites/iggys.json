@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "iggys",
+  "name": "130 Fawcett Street, Cambridge",
+  "type": "factory",
+  "address": "130 Fawcett Street, Cambridge",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ab7e82cd"
+    ]
+  }
+}

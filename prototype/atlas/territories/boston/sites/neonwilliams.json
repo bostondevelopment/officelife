@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "neonwilliams",
+  "name": "64 Joy Street, Somerville",
+  "type": "workshop",
+  "address": "64 Joy Street, Somerville",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0cf46a49"
+    ]
+  },
+  "activity": "factory"
+}

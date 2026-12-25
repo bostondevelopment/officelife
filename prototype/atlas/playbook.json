@@ -1,0 +1,323 @@
+{
+ "lessons": [
+  {
+   "id": "largest-buildings",
+   "kind": "places",
+   "what": "Explain the 200 largest buildings nobody claims: who is there, or why nobody is.",
+   "why": "Turned up 86 organizations no list had suggested",
+   "from": "boston-2",
+   "learned": "2026-12-25"
+  },
+  {
+   "id": "investor-portfolios",
+   "kind": "source",
+   "what": "Read the portfolios of local investors, universities and incubators, and add their companies with offices here.",
+   "why": "Investors with few links meant their companies were missing, not the links",
+   "from": "boston-1",
+   "learned": "2026-12-25"
+  },
+  {
+   "id": "second-tier-buildings",
+   "kind": "places",
+   "what": "After the largest buildings, work through the next 200; factories, food makers and terminals sit there.",
+   "why": "Chelsea and Everett makers only appeared in this tier",
+   "from": "boston-3",
+   "learned": "2026-12-25"
+  },
+  {
+   "id": "makers-refile",
+   "kind": "field",
+   "what": "Add a manufacturing industry, find the main makers and builders, and refile those now under Consumer brands or Law & consulting.",
+   "why": "A cement maker, a pipe maker and a mechanical contractor had no fitting field",
+   "from": "boston-3",
+   "learned": "2026-12-25"
+  },
+  {
+   "id": "prove-the-building",
+   "kind": "rule",
+   "what": "Before writing a building's name, status or tenants, match its id by position and size, and find who is there now from a source under 18 months old. An old building name proves nothing.",
+   "why": "83 of 178 building records were corrected or rejected",
+   "from": "boston-3",
+   "learned": "2026-12-25"
+  },
+  {
+   "id": "signed-is-not-moved",
+   "kind": "rule",
+   "what": "A signed or announced lease is not a move. Leave the tenant out until something shows it is there.",
+   "why": "A bank and a hospital group were nearly added to buildings they had not moved into",
+   "from": "boston-3",
+   "learned": "2026-12-25"
+  },
+  {
+   "id": "not-a-place",
+   "kind": "rule",
+   "what": "A mailing room, records store or registered agent is not a workplace to put on the map.",
+   "why": "A hospital group's records room was imported, then removed",
+   "from": "boston-3",
+   "learned": "2026-12-25"
+  },
+  {
+   "id": "supporter-lists",
+   "kind": "rule",
+   "what": "A name on a supporter list is a weak link; use it only when an organization has nothing better.",
+   "why": "30 such links were removed as noise",
+   "from": "boston-3",
+   "learned": "2026-12-25"
+  },
+  {
+   "id": "story-exactness",
+   "kind": "rule",
+   "what": "Copy dates, amounts and 'first' or 'largest' claims in stories exactly from the source, and say who claims them.",
+   "why": "About a fifth of stories needed correcting",
+   "from": "boston-3",
+   "learned": "2026-12-25"
+  }
+ ],
+ "covered": {
+  "boston": {
+   "industry:ai": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:software": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:robotics": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:biotech": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:health": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:education": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:energy": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:venture": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:hub": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:investing": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:bank": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:insurer": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:services": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:government": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:media": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:travel": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:brand": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:venue": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "largest-buildings": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "investor-portfolios": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "second-tier-buildings": {
+    "on": "2026-12-25",
+    "note": "three research rounds"
+   },
+   "industry:manufacturing": {
+    "on": "2026-12-25",
+    "note": "16 makers added, 10 refiled; 13 leads left"
+   },
+   "makers-refile": {
+    "on": "2026-12-25",
+    "note": "16 makers added, 10 refiled; 13 leads left"
+   }
+  }
+ },
+ "leads": {
+  "boston": [
+   {
+    "name": "Hasbro",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Teddie (if area is widened north)",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "GrandTen Distilling",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "TransMedics",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Eastern Salt",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Radius Recycling Everett",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Signature Breads",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "U.S. Gypsum Charlestown",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Night Shift Lovejoy Wharf",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "J.S.B. Industries Chelsea",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Mutual Beef (Newmarket)",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Pangea Shellfish",
+    "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Schneider Electric Boston",
+    "from": "boston-4",
+    "why": "left over from research"
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "round": "boston-3",
+   "territory": "boston",
+   "on": "2026-12-25",
+   "organizations": 51,
+   "wrong": {
+    "buildings": [
+     47,
+     178
+    ],
+    "facts": [
+     32,
+     28
+    ],
+    "stories": [
+     23,
+     75
+    ],
+    "links": [
+     15,
+     136
+    ],
+    "extra": [
+     12,
+     26
+    ],
+    "founded": [
+     9,
+     43
+    ],
+    "people": [
+     7,
+     30
+    ],
+    "addresses": [
+     4,
+     51
+    ],
+    "changes": [
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "round": "boston-4",
+   "territory": "boston",
+   "on": "2026-12-25",
+   "organizations": 16,
+   "wrong": {
+    "domain": [
+     100,
+     1
+    ],
+    "stories": [
+     25,
+     16
+    ],
+    "addresses": [
+     12,
+     16
+    ],
+    "founded": [
+     10,
+     10
+    ],
+    "people": [
+     0,
+     10
+    ],
+    "facts": [
+     0,
+     4
+    ],
+    "links": [
+     0,
+     2
+    ]
+   }
+  }
+ ]
+}

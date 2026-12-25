@@ -4,7 +4,8 @@
   "name": "Catalent",
   "legalName": "Catalent",
   "industries": [
-    "biotech"
+    "biotech",
+    "manufacturing"
   ],
   "domain": "catalent.com",
   "logo": {

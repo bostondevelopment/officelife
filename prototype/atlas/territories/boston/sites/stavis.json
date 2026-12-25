@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "stavis",
+  "name": "1 Seafood Way",
+  "type": "factory",
+  "address": "1 Seafood Way",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "fe7b8108"
+    ]
+  }
+}

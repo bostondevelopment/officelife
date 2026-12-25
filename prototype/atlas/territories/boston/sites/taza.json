@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "taza",
+  "name": "561 Windsor Street, Somerville",
+  "type": "factory",
+  "address": "561 Windsor Street, Somerville",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "307fce1f"
+    ]
+  }
+}

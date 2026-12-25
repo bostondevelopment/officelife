@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bostonshiprepair",
+  "name": "32A Drydock Avenue",
+  "type": "workshop",
+  "address": "32A Drydock Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "444c2905"
+    ]
+  },
+  "activity": "factory"
+}

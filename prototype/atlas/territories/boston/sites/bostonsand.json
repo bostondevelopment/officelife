@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bostonsand",
+  "name": "40 Bunker Hill Industrial Park, Charlestown",
+  "type": "factory",
+  "address": "40 Bunker Hill Industrial Park, Charlestown",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0043cced"
+    ]
+  }
+}

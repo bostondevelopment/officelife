@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bostonsword",
+  "name": "Boston Sword & Tuna",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "bstseafood.com",
+  "founded": 2003,
+  "presences": [
+    {
+      "site": "boston:bostonsword",
+      "role": "Seafood processing plant",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bstseafood.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "David Bluhm",
+      "title": "Market Vice President",
+      "source": "https://fortunefishco.net/blog/press-release-fortune-international-announces-boston-sword-tuna-leadership-transition",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Paul P. Scola, whose 1972 seafood firm later merged into the company, began at 15 unloading boats with his father at the Boston Fish Pier.",
+      "date": "2025-08",
+      "source": "https://fortunefishco.net/blog/explore-boston-sword-tuna"
+    }
+  ]
+}

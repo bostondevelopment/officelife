@@ -105,6 +105,10 @@
             },
             "credit": {
               "type": "string"
+            },
+            "page": {
+              "type": "string",
+              "description": "Public page describing the tax records, used as the source for homes and garages"
             }
           },
           "required": [

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lamplighter",
+  "name": "284 Broadway, Cambridge",
+  "type": "factory",
+  "address": "284 Broadway, Cambridge",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9a44f83a"
+    ]
+  }
+}

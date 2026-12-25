@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bostonsword",
+  "name": "10 Codfish Way",
+  "type": "factory",
+  "address": "10 Codfish Way",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4f8039e4"
+    ]
+  }
+}

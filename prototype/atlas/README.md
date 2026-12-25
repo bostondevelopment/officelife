@@ -52,12 +52,30 @@ Add an entry to its file in `taxonomy/` and compile. A new industry gets its own
 
 ## Add a city
 ```bash
-uv run atlas/atlas.py new-territory providence Providence -71.4128 41.8240
+uv run atlas/atlas.py new-territory ID "Name" LNG LAT --tz America/Chicago --km 9 8
 ```
-Then `fetch providence`, add sites and presences, `shapes providence` and `compile`. A city picker appears once there are two. Building data covers the whole world.
+```bash
+uv run atlas/atlas.py fetch ID
+```
+For a city in the same state as one we have, use `--like boston` instead of `--tz`; it copies the time zone, state and parcel service. Then add sites and presences, and run `shapes ID` and `compile`. A city picker appears once there are two. Building data covers the whole world. Setup was tried on 25 December 2026 with a small town, two US cities in other states and a city in Ireland.
 
 - Parcel and transit services are optional. Without parcels, lots follow the building outline. The parcel reader expects an ArcGIS service and the train reader expects the MBTA's format; other formats need a small addition to the code.
-- This was tested with a trial Providence and a tenth industry on 24 December 2026.
+
+## Research in rounds
+A round is a folder of research files and their independent checks in `drafts/ROUND/`, which git ignores.
+
+| Command | What it does |
+|---|---|
+| `uv run atlas/survey.py rank CITY ROUND` | Lists the largest unexplained buildings with their tax records, split into beats |
+| `uv run atlas/survey.py score CITY` | Compares a city's coverage with Boston's |
+| `uv run atlas/logos.py fetch ROUND` | Collects logo candidates; then `sheet` and `plates` |
+| `uv run atlas/import_round.py CITY ROUND` | Trial import in a copy; add `--write` to do it for real |
+| `uv run atlas/learn.py review CITY ROUND` | Shows what the round teaches: error rates, missing fields, new leads |
+| `uv run atlas/learn.py owed` | Lists which cities still need a search because of something learned later |
+
+Only items that a second check confirmed or corrected are imported.
+
+`playbook.json` holds what the rounds have taught, and which lessons each city has been searched with. A new industry counts as a lesson, so every older city owes a search for it until it is marked done.
 
 ## Buildings with no company
 Large buildings that no site claims are listed in `territories/<id>/plain.json`. The rules are in `schema/plain.schema.json`, and each `reason` is an id from `taxonomy/plain-reasons.json`.

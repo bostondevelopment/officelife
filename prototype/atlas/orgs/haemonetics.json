@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "haemonetics",
+  "name": "Haemonetics",
+  "industries": [
+    "manufacturing",
+    "health"
+  ],
+  "domain": "haemonetics.com",
+  "logo": {
+    "file": "haemonetics.png",
+    "aspect": 1.0,
+    "source": "https://www.haemonetics.com/favicon.ico",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:klaviyo",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000050/hae-20260328.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 1300000000,
+      "approx": true,
+      "scope": "whole company, fiscal year ended 28 March 2026",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.nasdaq.com/articles/haemonetics-q4-earnings-call-highlights",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Christopher Simon",
+      "title": "President and CEO",
+      "source": "https://www.nasdaq.com/articles/haemonetics-q4-earnings-call-highlights",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The blood-technology maker bought Ireland's Vivasure Medical in January 2026.",
+      "date": "2026-01",
+      "source": "https://finviz.com/news/271748/haemonetics-acquires-vivasure-medical-limited"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sappi",
+  "name": "255 State Street",
+  "type": "office",
+  "address": "255 State Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "33b7ed81"
+    ]
+  }
+}

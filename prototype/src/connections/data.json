@@ -1724,6 +1724,45 @@
    "checked": "2026-12-25"
   },
   {
+   "from": "neonwilliams",
+   "to": "mit",
+   "type": "client",
+   "label": "made neon for",
+   "detail": "Neon Williams installed 150 neon tubes on three floors of an MIT bicycle parking garage.",
+   "since": null,
+   "until": "2024",
+   "current": false,
+   "source": "https://www.thesomervilletimes.com/?p=135237",
+   "how": "opened page",
+   "checked": "2026-12-25"
+  },
+  {
+   "from": "cabot",
+   "to": "mit",
+   "type": "partner",
+   "label": "sponsors Polymer Day at",
+   "detail": "Cabot is a long-standing sponsor of Polymer Day, run by MIT's polymers and soft matter program.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://cabotcorp.com/innovation/collaboration-and-outreach",
+   "how": "opened page",
+   "checked": "2026-12-25"
+  },
+  {
+   "from": "massport",
+   "to": "stavis",
+   "type": "partner",
+   "label": "helped keep in the Seaport",
+   "detail": "Stavis's CEO credited Massport with finding a way to keep the company in the Seaport when it moved in 2023.",
+   "since": "2023",
+   "until": null,
+   "current": true,
+   "source": "https://theshelbyreport.com/2023/06/26/stavis-seafoods-relocates-to-larger-site-in-boston-seaport/",
+   "how": "opened page",
+   "checked": "2026-12-25"
+  },
+  {
    "from": "thirdrock",
    "to": "foundationmedicine",
    "type": "money",

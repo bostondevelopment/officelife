@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bullyboy",
+  "name": "Bully Boy Distillers",
+  "industries": [
+    "manufacturing",
+    "brand"
+  ],
+  "domain": "bullyboydistillers.com",
+  "founded": 2010,
+  "logo": {
+    "file": "bullyboy.png",
+    "aspect": 1.13,
+    "source": "https://images.squarespace-cdn.com/content/v1/568c5e6da2bab8d575214d84/1454005224252-C2PIT37NN86EF22Q6Q2I/favicon.ico?format=100w",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:bullyboy",
+      "role": "Distillery",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonglobe.com/2026/04/28/lifestyle/bully-boy-intermezzo-nonalcoholic-cocktails/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Dave Willis",
+      "title": "Co-founder",
+      "source": "https://archives.beveragebusiness.com/2026/02/a-drink-with-dave-willis/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Brothers Will and Dave Willis started it in 2010 as what is described as Boston's first craft distillery since Prohibition.",
+      "date": "2026-02",
+      "source": "https://archives.beveragebusiness.com/2026/02/a-drink-with-dave-willis/"
+    }
+  ]
+}

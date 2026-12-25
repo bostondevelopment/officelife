@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lamplighter",
+  "name": "Lamplighter Brewing",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "lamplighterbrewing.com",
+  "founded": 2016,
+  "logo": {
+    "file": "lamplighter.png",
+    "aspect": 3.0,
+    "source": "https://lamplighterbrewing.com/cdn/shop/files/logo_dark.svg?v=1715269988&width=160"
+  },
+  "presences": [
+    {
+      "site": "boston:lamplighter",
+      "role": "Brewery and taproom",
+      "status": "open",
+      "rank": 60,
+      "source": "https://lamplighterbrewing.com/pages/about"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Cayla Marvil",
+      "title": "Co-founder",
+      "source": "https://middleburymagazine.com/pursuits-and-parallels/the-watering-hole/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Broadway brewery was an auto repair shop, leased to the start-up by owners who chose not to sell to a developer.",
+      "date": "2026-12",
+      "source": "https://lamplighterbrewing.com/pages/about"
+    }
+  ]
+}

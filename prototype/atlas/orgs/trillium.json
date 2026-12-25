@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "trillium",
+  "name": "Trillium Brewing",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "trilliumbrewing.com",
+  "founded": 2013,
+  "logo": {
+    "file": "trillium.png",
+    "aspect": 2.61,
+    "source": "https://trilliumbrewing.com/cdn/shop/files/Trillium_logo_horizontal_360x.jpg?v=1635874928"
+  },
+  "presences": [
+    {
+      "site": "boston:trillium",
+      "role": "Brewery and restaurant",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.trilliumbrewing.com/pages/fort-point"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "JC Tetreault",
+      "title": "Co-founder",
+      "source": "https://www.brewersassociation.org/association-news/trillium-co-founders-to-keynote-2025-craft-brewers-conference/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Trillium began in Fort Point in March 2013, and its Thomson Place brewery and restaurant opened in fall 2018.",
+      "date": "2018",
+      "source": "https://bostonmagazine.com/?p=2460560"
+    }
+  ]
+}

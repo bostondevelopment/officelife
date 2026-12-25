@@ -13,7 +13,9 @@
   locate TERRITORY "600 Technology Sq"   find the building at a street address
   draft TERRITORY FILE [--write]         turn a survey file into site and organization records
   coverage [TERRITORY]                   report gaps: industries, areas, facts, activities, stale records
-  new-territory ID NAME LNG LAT start a new city
+  new-territory ID NAME LNG LAT [--like CITY | --tz ZONE] [--km W H]   start a new city
+
+Building survey and scorecard: survey.py. Importing a research round: import_round.py. Logos: logos.py.
 """
 import array, datetime, json, math, pathlib, subprocess, sys, warnings
 from concurrent.futures import ThreadPoolExecutor
@@ -464,12 +466,20 @@ def coverage(only=None):
             alone = sorted(i for i in here if not deg[i] and i not in money_in); print(f"\nNo connection to anyone yet ({len(alone)}): {', '.join(alone)}")
         old = sorted(i for i, o in here.items() if any((today - datetime.date.fromisoformat((f["checked"] + "-01-01")[:10])).days > 180 for f in o["facts"])); print(f"\nLast checked over 6 months ago ({len(old)}): {', '.join(old)}")
 
-def new_territory(tid, name, lng, lat):
+def new_territory(tid, name, lng, lat, *more):
+    """--like SIBLING copies the time zone, state and parcel service from a city in the same state. --km WIDTH HEIGHT sets the area, --tz the time zone."""
     d = ROOT / f"territories/{tid}"
     if d.exists(): die(f"{tid} already exists")
-    lng, lat = float(lng), float(lat); (d / "sites").mkdir(parents=True)
-    write(d / "territory.json", {"$schema": "../../schema/territory.schema.json", "id": tid, "name": name, "timezone": "America/New_York", "origin": [lng, lat], "bbox": [round(lng - .04, 3), round(lat - .025, 3), round(lng + .04, 3), round(lat + .025, 3)], "home": {"center": [lng, lat], "zoom": 14.4, "pitch": 60, "bearing": -18}, "buildings": {"provider": "overture", "release": "2026-12-16.0"}, "parcels": None, "transit": None}, True)
-    print(f"Made territories/{tid}. Check the timezone, run fetch {tid}, add sites and presences, then shapes {tid} and compile.")
+    like = read(ROOT / f"territories/{more[more.index('--like') + 1]}/territory.json") if "--like" in more else {}
+    if not like and "--tz" not in more: die("give --like CITY for a city in the same state, or --tz, for example --tz America/Chicago")
+    kw, kh = map(float, more[more.index("--km") + 1:][:2]) if "--km" in more else (10, 8)
+    lng, lat = float(lng), float(lat); dx, dy = kw / 2 / (111.32 * math.cos(math.radians(lat))), kh / 2 / 110.99
+    try: rel = curl("https://stac.overturemaps.org/catalog.json")["latest"]
+    except Exception: rel = like.get("buildings", {}).get("release") or die("could not read the latest building release; try again, or use --like")
+    (d / "sites").mkdir(parents=True)
+    write(d / "territory.json", {"$schema": "../../schema/territory.schema.json", "id": tid, "name": name, **{k: like[k] for k in ("parent", "country") if k in like}, "timezone": more[more.index("--tz") + 1] if "--tz" in more else like.get("timezone"), "origin": [lng, lat], "bbox": [round(lng - dx, 3), round(lat - dy, 3), round(lng + dx, 3), round(lat + dy, 3)], "home": {"center": [lng, lat], "zoom": 14, "pitch": 60, "bearing": -18}, "buildings": {"provider": "overture", "release": rel}, "parcels": like.get("parcels"), "transit": None}, True)
+    write(d / "plain.json", [], True)
+    print(f"Made territories/{tid}, building data {rel}. " + f"Next: fetch {tid}, then survey.py rank.")
 
 if __name__ == "__main__":
     a = sys.argv[1:] or die(__doc__); cmd, r = a[0], a[1:]

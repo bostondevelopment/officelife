@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "trillium",
+  "name": "50 Thomson Place",
+  "type": "factory",
+  "address": "50 Thomson Place",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2b5283a3"
+    ]
+  }
+}

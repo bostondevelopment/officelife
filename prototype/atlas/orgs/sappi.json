@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sappi",
+  "name": "Sappi North America",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "sappi.com",
+  "logo": {
+    "file": "sappi.png",
+    "aspect": 1.0,
+    "source": "https://www.sappi.com/themes/custom/sappi/images/icons/touch-icons/favicon-96.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:sappi",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sappi.com/en-us/about-us/locations"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2056,
+      "approx": true,
+      "scope": "Sappi North America, US and Canada",
+      "scopeLevel": "region",
+      "asOf": "2026",
+      "source": "https://www.sappi.com/en-gb/about-us/sappi-north-america",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mike Haws",
+      "title": "President and CEO (through 31 December 2026)",
+      "source": "https://www.sappi.com/en-gb/about-us/sappi-north-america",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Kirk Ross becomes president and CEO of Sappi North America on January 1, 2027, succeeding Mike Haws.",
+      "date": "2026-10",
+      "source": "https://www.sappi.com/en-gb/about-us/sappi-north-america"
+    }
+  ]
+}

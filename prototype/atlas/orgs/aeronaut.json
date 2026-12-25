@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "aeronaut",
+  "name": "Aeronaut Brewing",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "aeronautbrewing.com",
+  "founded": 2014,
+  "logo": {
+    "file": "aeronaut.png",
+    "aspect": 3.0,
+    "source": "https://www.aeronautbrewing.com/wp-content/uploads/2021/08/aeronaut-logo.png"
+  },
+  "presences": [
+    {
+      "site": "boston:boulderingproject",
+      "role": "Brewery and taproom",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.thebostoncalendar.com/events/aeronaut-oktoberfest-2026"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "When it opened in 2014 it was reported as Somerville's first craft brewery in over a century.",
+      "date": "2014",
+      "source": "https://alum.mit.edu/node/824"
+    }
+  ]
+}

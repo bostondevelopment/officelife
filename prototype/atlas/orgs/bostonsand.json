@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bostonsand",
+  "name": "Boston Sand & Gravel",
+  "legalName": "Boston Sand & Gravel Company",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "bostonsand.com",
+  "founded": 1914,
+  "logo": {
+    "file": "bostonsand.png",
+    "aspect": 1.0,
+    "source": "https://images.squarespace-cdn.com/content/v1/5dc1b6878113043ef840ac1f/1574787062182-SZ96TP7E7FFYDSHYQ59L/BSG_logo_outlines.png"
+  },
+  "presences": [
+    {
+      "site": "boston:bostonsand",
+      "role": "Concrete plant and headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.boston.gov/departments/public-works/approved-concrete-vendor-list"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Dean M. Boylan Jr.",
+      "title": "President",
+      "source": "https://www.bostonglobe.com/2026/04/12/business/boston-sand-gravel-sues-trinity-financial/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It began in Cambridge in 1914, on the site where the CambridgeSide mall now stands.",
+      "date": "2026-12",
+      "source": "https://en.wikipedia.org/wiki/Boston_Sand_%26_Gravel"
+    }
+  ]
+}

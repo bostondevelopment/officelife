@@ -1,0 +1,31 @@
+[
+ {
+  "i": 0,
+  "from": "neonwilliams",
+  "to": "mit",
+  "verdict": "confirmed",
+  "source": "https://www.thesomervilletimes.com/?p=135237",
+  "how": "opened page",
+  "new": {
+   "current": false
+  }
+ },
+ {
+  "i": 1,
+  "from": "cabot",
+  "to": "mit",
+  "verdict": "confirmed",
+  "source": "https://cabotcorp.com/innovation/collaboration-and-outreach",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "massport",
+  "to": "stavis",
+  "verdict": "confirmed",
+  "source": "https://theshelbyreport.com/2023/06/26/stavis-seafoods-relocates-to-larger-site-in-boston-seaport/",
+  "how": "opened page",
+  "new": {}
+ }
+]

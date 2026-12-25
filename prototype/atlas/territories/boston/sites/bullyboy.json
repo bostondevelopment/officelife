@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bullyboy",
+  "name": "44 Cedric Street",
+  "type": "factory",
+  "address": "44 Cedric Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5035a110"
+    ]
+  }
+}

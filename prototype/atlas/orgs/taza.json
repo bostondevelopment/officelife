@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "taza",
+  "name": "Taza Chocolate",
+  "industries": [
+    "manufacturing",
+    "brand"
+  ],
+  "domain": "tazachocolate.com",
+  "logo": {
+    "file": "taza.png",
+    "aspect": 1.41,
+    "source": "https://www.tazachocolate.com/cdn/shop/files/Main_Logo_af7f04a5-2c73-4a89-8fd8-a53750c599d9.png?v=1744867893&width=600"
+  },
+  "presences": [
+    {
+      "site": "boston:taza",
+      "role": "Factory",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.tazachocolate.com/pages/factory-store"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Alex Whitmore",
+      "title": "Founder and CEO",
+      "source": "https://www.snackandbakery.com/articles/115175-taza-chocolate-ceo-talks-confectionery-issues",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "All of Taza's stone-ground chocolate is made in this Somerville factory, where visitors can watch the machines through windows.",
+      "date": "2026-12",
+      "source": "https://www.tazachocolate.com/pages/factory-store"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bostonshiprepair",
+  "name": "Boston Ship Repair",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "nashiprepair.com",
+  "logo": {
+    "file": "bostonshiprepair.png",
+    "aspect": 3.0,
+    "source": "https://nashiprepair.com/wp-content/uploads/2021/02/bost_small-logo01.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:bostonshiprepair",
+      "role": "Shipyard",
+      "status": "open",
+      "rank": 60,
+      "source": "https://shipyards.marinelink.com/yard/boston-ship-repair"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its dry dock beside the cruise terminal is 1,150 feet long and takes ships up to 65,000 tons displacement.",
+      "date": "2026-12",
+      "source": "https://nashiprepair.com/boston-ship-repair/"
+    }
+  ]
+}

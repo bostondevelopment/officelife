@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cabot",
+  "name": "Cabot Corporation",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "cabotcorp.com",
+  "logo": {
+    "file": "cabot.png",
+    "aspect": 3.0,
+    "source": "https://www.cabotcorp.com/images/cabot_logo2x.png"
+  },
+  "presences": [
+    {
+      "site": "boston:aew",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/16040/000119312526206708/cbt-20260505.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 3744000000,
+      "approx": false,
+      "scope": "whole company, fiscal year ended 30 September 2026",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://finviz.com/news/413661/cabot-corporation-reports-fourth-quarter-and-fiscal-year-2026-results",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 80,
+      "approx": true,
+      "scope": "Boston headquarters",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.cabotcorp.com/company/worldwide-locations/north-america/usa-massachusetts-boston",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Erica McLaughlin",
+      "title": "President and CEO",
+      "source": "https://finviz.com/news/413661/cabot-corporation-reports-fourth-quarter-and-fiscal-year-2026-results",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Erica McLaughlin took over as president and CEO on October 1, 2026, succeeding Sean Keohane.",
+      "date": "2026-10",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000016040/000119312526325036/d25963dex991.htm"
+    }
+  ]
+}

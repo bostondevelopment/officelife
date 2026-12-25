@@ -14,5 +14,5 @@
   {"id": "station", "name": "Train station", "defaultLot": "outline", "activity": "station"},
   {"id": "studio", "name": "Studio or newsroom", "defaultLot": "auto", "activity": "studio"},
   {"id": "shop", "name": "Store or market", "defaultLot": "auto", "activity": "market"},
-  {"id": "workshop", "name": "Workshop or maker space", "defaultLot": "auto", "activity": "workshop"}
+  {"id": "workshop", "name": "Workshop or maker space", "defaultLot": "auto"}
 ]

@@ -3,6 +3,7 @@
   "id": "gillette",
   "name": "Gillette",
   "industries": [
+    "manufacturing",
     "brand"
   ],
   "logo": {
