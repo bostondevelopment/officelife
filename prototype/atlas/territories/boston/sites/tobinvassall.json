@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "tobinvassall",
+  "name": null,
+  "type": "school",
+  "address": "197 Vassal Lane",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "84e4a72b"
+    ]
+  }
+}

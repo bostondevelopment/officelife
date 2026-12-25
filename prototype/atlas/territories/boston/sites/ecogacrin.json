@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ecogacrin",
+  "name": null,
+  "type": "office",
+  "address": "28 State Street, Suite 1100",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d2c71c3b"
+    ]
+  }
+}

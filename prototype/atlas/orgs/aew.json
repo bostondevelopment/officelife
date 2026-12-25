@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "aew",
+  "name": "AEW",
+  "legalName": "AEW Capital Management, L.P.",
+  "industries": [
+    "investing"
+  ],
+  "domain": "aew.com",
+  "founded": 1981,
+  "logo": {
+    "file": "aew.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:aew",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.aew.com/contact.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "managed-assets",
+      "value": 82400000000,
+      "scope": "all property types in North America, Europe and Asia Pacific, including listed securities and advisory assets",
+      "scopeLevel": "world",
+      "asOf": "September 2026",
+      "source": "https://www.aew.com/",
+      "status": "corrected",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jonathan Martin",
+      "title": "CEO, AEW Capital Management (North America)",
+      "group": "leader",
+      "source": "https://www.aew.com/about/people",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "AEW is the real estate investment manager within Natixis Investment Managers.",
+      "date": "2026",
+      "source": "https://en.wikipedia.org/wiki/AEW_Capital_Management"
+    }
+  ]
+}

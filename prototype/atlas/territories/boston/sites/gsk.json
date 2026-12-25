@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "gsk",
+  "name": null,
+  "type": "lab",
+  "address": "200 CambridgePark Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ec4948e1"
+    ]
+  }
+}

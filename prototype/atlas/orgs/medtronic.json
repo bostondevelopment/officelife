@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "medtronic",
+  "name": "Medtronic",
+  "legalName": "Medtronic plc",
+  "industries": [
+    "health"
+  ],
+  "domain": "medtronic.com",
+  "founded": 1949,
+  "logo": {
+    "file": "medtronic.png",
+    "aspect": 1.02
+  },
+  "presences": [
+    {
+      "site": "boston:gilbane",
+      "role": "Surgical robotics office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonglobe.com/2024/08/28/business/medtronic-hugo-robot-headquarters/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Geoff Martha",
+      "title": "Chairman and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.medtronic.com/me-en/our-company/leadership/geoff-martha.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Medtronic's Channel Center site is headquarters for its surgical robotics business, home of the Hugo surgical robot.",
+      "date": "2024-08",
+      "source": "https://www.bostonglobe.com/2024/08/28/business/medtronic-hugo-robot-headquarters/"
+    }
+  ]
+}

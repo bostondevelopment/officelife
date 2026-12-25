@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "summer245",
+  "name": "245 Summer Street",
+  "type": "office",
+  "address": "245 Summer Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ab6a81ef"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "i": 0,
+  "from": "choate",
+  "to": "baincapital",
+  "verdict": "confirmed",
+  "new": {
+   "since": "2024-08"
+  },
+  "source": "https://www.choate.com/insights/choate-represents-bain-capital-in-378000-square-foot-lease-renewal-and-expansion/",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "mit",
+  "to": "brattle",
+  "verdict": "confirmed",
+  "source": "https://umbrex.com/resources/profiles-of-the-top-consulting-firms/overview-profile-and-history-of-the-brattle-group/",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "choate",
+  "to": "summit",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.choate.com/insights/choate-represents-summit-partners-in-122m-growth-investment-in-stay22/",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "choate",
+  "to": "greathill",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.choate.com/insights/mission-cloud-services-a-great-hill-partners-portfolio-company-acquired-by-cdw/",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "ecogacrin",
+  "to": "danafarber",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://ecog-acrin.org/contact-us",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "markley",
+  "to": "redsox",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://markleygroup.com/",
+  "how": "opened page"
+ }
+]

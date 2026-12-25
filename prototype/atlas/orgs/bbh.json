@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bbh",
+  "name": "Brown Brothers Harriman",
+  "legalName": "Brown Brothers Harriman",
+  "industries": [
+    "bank",
+    "investing"
+  ],
+  "domain": "bbh.com",
+  "founded": 1818,
+  "logo": {
+    "file": "bbh.png",
+    "aspect": 1.61
+  },
+  "presences": [
+    {
+      "site": "boston:bbh",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bbh.com/us/en/bbh-who-we-are/office-locations/boston-office.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 6000,
+      "approx": true,
+      "scope": "firm-wide, 18 offices",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.bbh.com/us/en/bbh-who-we-are/bbh-news/pressroom/brown-brothers-harriman-announces-managing-partner-succession.html",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "William B. Tyree",
+      "title": "Managing Partner (until end of 2026)",
+      "group": "leader",
+      "source": "https://www.bbh.com/us/en/bbh-who-we-are/bbh-news/pressroom/brown-brothers-harriman-announces-managing-partner-succession.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Boston office fills much of the former New England Telephone headquarters.",
+      "date": "2013",
+      "source": "https://rebusinessonline.com/brown-brothers-to-occupy-410000-sf-in-post-office-square/"
+    },
+    {
+      "kind": "news",
+      "text": "Kevin W. Stone was named to take over as Managing Partner on January 1, 2027.",
+      "date": "2026-09",
+      "source": "https://www.bbh.com/us/en/bbh-who-we-are/bbh-news/pressroom/brown-brothers-harriman-announces-managing-partner-succession.html"
+    }
+  ]
+}

@@ -16,6 +16,34 @@
       "status": "open",
       "source": "https://www.takeda.com/en-us/main-addresses/",
       "rank": 29
+    },
+    {
+      "site": "boston:landsdowne40",
+      "role": "Labs and offices (space offered for sublease)",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.fiercebiotech.com/biotech/takeda-consolidates-boston-footprint-630000-sf-offload"
+    },
+    {
+      "site": "boston:landsdowne35",
+      "role": "Labs and offices (space offered for sublease)",
+      "status": "open",
+      "rank": 72,
+      "source": "https://www.costar.com/article/1804614243/takeda-looks-to-offload-nearly-half-a-million-square-feet-of-office-space-near-boston"
+    },
+    {
+      "site": "boston:mass300",
+      "role": "Labs and offices (space offered for sublease)",
+      "status": "open",
+      "rank": 73,
+      "source": "https://www.costar.com/article/1804614243/takeda-looks-to-offload-nearly-half-a-million-square-feet-of-office-space-near-boston"
+    },
+    {
+      "site": "boston:binney75",
+      "role": "Labs and offices",
+      "status": "open",
+      "rank": 74,
+      "source": "https://www.costar.com/article/1804614243/takeda-looks-to-offload-nearly-half-a-million-square-feet-of-office-space-near-boston"
     }
   ],
   "domain": "takeda.com",

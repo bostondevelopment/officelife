@@ -167,7 +167,7 @@ export class CityScene {
     const sel = this.selected, ind = this.industry;
     city.uFlat.value = ease(city.uFlat.value, this.measure && !sel ? .22 : ind && !sel ? .38 : 1, 3.5);
     city.uFar.value = smooth(16.2, 13.6, zoom);
-    city.uDim.value = ease(city.uDim.value, sel ? .6 : this.measure ? .34 : ind ? .58 : 1, 4);
+    city.uDim.value = ease(city.uDim.value, sel || this.quiet ? .6 : this.measure ? .34 : ind ? .58 : 1, 4);
     city.uFocusAmt.value = ease(city.uFocusAmt.value, sel ? 1 : 0, 3.2);
     if (sel) city.uFocus.value.set(...sel.center, 160 + sel.top * 1.6 + sel.radius);
 
@@ -257,7 +257,7 @@ export class CityScene {
       // The more important sign wins when two would overlap on screen.
       const w = wAt(P.x, P.y, P.z), sx = ((e[0] * P.x + e[4] * P.y + e[8] * P.z + e[12]) / w * .5 + .5) * W, sy = (.5 - (e[1] * P.x + e[5] * P.y + e[9] * P.z + e[13]) / w * .5) * H;
       const hw = size * a * s.px / 2 + 3, hh = size * s.px / 2 + 3;
-      let ok = w > 0 && (l.in || !!ball) && (match || chosen) && (!sel || chosen) && (!this.measure || !!sel || !!ball);
+      let ok = w > 0 && (l.in || !!ball) && (match || chosen) && (!sel || chosen) && (!this.measure || !!sel || !!ball) && !this.quiet;
       let climb = 0;
       if (ok && raised > .35 && !chosen && up1 < .5) {
         const held = l.goal ?? 0;
@@ -278,7 +278,7 @@ export class CityScene {
       if (ball && ok && up1 > .8) this.labels.push({ x: sx, y: sy + size2 * s.px / 2, fact: ball.fact, id: l.company.id, big: ball.radius * s.px });
       for (const m of l.mesh.material) m.opacity = l.show;
       if (l === s.base) {
-        const on = raised * (match ? 1 : 0) * (sel && !chosen ? 0 : 1) * (this.measure && !sel ? 0 : 1);
+        const on = raised * (match ? 1 : 0) * (sel && !chosen ? 0 : 1) * (this.measure && !sel || this.quiet ? 0 : 1);
         s.beam.visible = on > .02;
         const u = s.beam.material.uniforms; u.uA.value.set(s.roof[0], s.roof[1], roofZ); u.uB.value.copy(P).addScaledVector(up, -size * .5 * l.show).addScaledVector(right, -l.side);
         u.uAmt.value = on * mix(.62, 1, far); u.uRight.value.copy(right).multiplyScalar(mix(7, 11, far) / s.px);

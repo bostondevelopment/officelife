@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "brattle",
+  "name": "The Brattle Group",
+  "legalName": "The Brattle Group",
+  "industries": [
+    "services"
+  ],
+  "domain": "brattle.com",
+  "founded": 1990,
+  "logo": {
+    "file": "brattle.png",
+    "aspect": 3.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:brattle",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.brattle.com/locations/boston/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 550,
+      "approx": true,
+      "scope": "professionals worldwide (more than 550)",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.brattle.com/about/",
+      "status": "corrected",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Torben Voetmann",
+      "title": "President & Principal",
+      "group": "leader",
+      "source": "https://www.brattle.com/firm-leadership/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The economics consultancy moved its headquarters from Harvard Square to Boston in 2017.",
+      "date": "2017",
+      "source": "https://www.brattle.com/locations/boston/"
+    }
+  ]
+}

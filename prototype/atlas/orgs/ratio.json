@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ratio",
+  "name": "Ratio Therapeutics",
+  "legalName": "Ratio Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "ratiotx.com",
+  "founded": 2021,
+  "logo": {
+    "file": "ratio.png",
+    "aspect": 1.96
+  },
+  "presences": [
+    {
+      "site": "boston:idb",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://nerej.com/related-beal-and-jamestown-lease-over-225000-sf-at-idb-in-last-year"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 70000000,
+      "scope": "Series C round",
+      "scopeLevel": "world",
+      "asOf": "July 2026",
+      "source": "https://www.biospace.com/press-releases/ratio-therapeutics-closes-70-million-series-c-financing-to-advance-clinical-development-of-targeted-radiotherapeutics-pipeline-and-expand-manufacturing-infrastructure",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jack Hoppin",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.biospace.com/press-releases/ratio-therapeutics-closes-70-million-series-c-financing-to-advance-clinical-development-of-targeted-radiotherapeutics-pipeline-and-expand-manufacturing-infrastructure",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The radiopharmaceutical company raised a $70 million Series C round in 2026.",
+      "date": "2026-07",
+      "source": "https://www.biospace.com/press-releases/ratio-therapeutics-closes-70-million-series-c-financing-to-advance-clinical-development-of-targeted-radiotherapeutics-pipeline-and-expand-manufacturing-infrastructure"
+    }
+  ]
+}

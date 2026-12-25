@@ -1,0 +1,101 @@
+{
+ "hubs": [],
+ "links": [
+  {
+   "from": "ef",
+   "to": "hult",
+   "type": "family",
+   "label": "sister school of",
+   "detail": "Hult is affiliated with EF; Philip Hult of the founding family is EF's co-chairman and appears among Hult's leaders.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://hult.edu/about/leadership",
+   "how": "opened page"
+  },
+  {
+   "from": "sanofi",
+   "to": "blueprint",
+   "type": "family",
+   "label": "owns",
+   "detail": "Sanofi completed its acquisition of Blueprint Medicines in July 2025.",
+   "since": "2025-07",
+   "until": null,
+   "current": true,
+   "source": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-07-18-05-00-00-3117709",
+   "how": "search text only"
+  },
+  {
+   "from": "thirdrock",
+   "to": "blueprint",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Third Rock Ventures led Blueprint's $40 million Series A launch in 2011.",
+   "since": "2011-04",
+   "until": null,
+   "current": false,
+   "source": "https://bio-itworld.com/news/2011/04/11/third-rock-bets-$40-million-on-blueprint-medicines",
+   "how": "search text only"
+  },
+  {
+   "from": "novartis",
+   "to": "exo",
+   "type": "money",
+   "label": "invested in",
+   "detail": "The Novartis Venture Fund backed Exo's Series A and Series B.",
+   "since": "2020-12",
+   "until": null,
+   "current": true,
+   "source": "https://www.businesswire.com/news/home/20211005005207/en/Exo-Therapeutics-Raises-78-Million-Series-B-Financing",
+   "how": "search text only"
+  },
+  {
+   "from": "amgen",
+   "to": "generate",
+   "type": "partner",
+   "label": "drug research partner",
+   "detail": "Amgen and Generate Biomedicines signed a multi-target protein drug research deal in 2022.",
+   "since": "2022-01",
+   "until": null,
+   "current": true,
+   "source": "https://www.amgen.com/newsroom/press-releases/2022/01/amgen-and-generate-biomedicines-announce-multitarget-multimodality-research-collaboration-agreement",
+   "how": "search text only"
+  },
+  {
+   "from": "gsk",
+   "to": "flagship",
+   "type": "partner",
+   "label": "drug research partner",
+   "detail": "GSK and Flagship Pioneering agreed in 2024 to find new medicines and vaccines together.",
+   "since": "2024-07",
+   "until": null,
+   "current": true,
+   "source": "https://www.gsk.com/en-gb/media/press-releases/gsk-and-flagship-pioneering-partner-to-discover-novel-medicines-and-vaccines/",
+   "how": "search text only"
+  },
+  {
+   "from": "mit",
+   "to": "novartis",
+   "type": "client",
+   "label": "leases land to",
+   "detail": "Novartis's 181 Massachusetts Avenue research campus stands on land it leases from MIT.",
+   "since": "2009",
+   "until": null,
+   "current": true,
+   "source": "https://web.mit.edu/css/projects/181-massachusetts-avenue.html",
+   "how": "search text only"
+  },
+  {
+   "from": "zealand",
+   "to": "generate",
+   "type": "partner",
+   "label": "obesity drug research partner",
+   "detail": "Zealand Pharma and Generate Biomedicines are working on AI-designed protein drugs for obesity.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.fiercebiotech.com/biotech/zealand-inks-12b-generate-pact-add-multispecific-proteins-obesity-pipeline",
+   "how": "search text only"
+  }
+ ]
+}

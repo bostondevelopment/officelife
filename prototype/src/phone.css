@@ -27,7 +27,12 @@ header svg{display:none}
 
  #chips{bottom:calc(var(--nav) + 7px);padding:3px 12px;overscroll-behavior-x:contain;-webkit-mask:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
  #chips button{min-height:40px}
- .linking #chips,.chosen #chips,body:has(#list:not([hidden])) #chips{display:none}
+ .linking #chips,.chosen #chips,body:has(#list:not([hidden])) :is(#chips,#plainKey){display:none}
+ #plainKey{bottom:calc(var(--nav) + 60px);width:auto;left:0;right:0;transform:none;max-width:none}
+ #plainKey p{padding:0 16px;font-size:14px}
+ #plainKey div{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding:0 12px}
+ #plainKey button{flex:none;min-height:40px}
+ #panel .plain .date a{display:inline-block;padding:12px 0;margin:-12px 0}
  #legend{bottom:calc(var(--nav) + 62px);font-size:14px}
  .maplibregl-ctrl-bottom-right{top:calc(54px + env(safe-area-inset-top));bottom:auto!important}
 

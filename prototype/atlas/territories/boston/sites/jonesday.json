@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "jonesday",
+  "name": "South Station Tower",
+  "type": "office",
+  "address": "680 Atlantic Ave, Suite 2400",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c45f8c7a"
+    ]
+  }
+}

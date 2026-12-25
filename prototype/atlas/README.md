@@ -58,3 +58,19 @@ Then `fetch providence`, add sites and presences, `shapes providence` and `compi
 
 - Parcel and transit services are optional. Without parcels, lots follow the building outline. The parcel reader expects an ArcGIS service and the train reader expects the MBTA's format; other formats need a small addition to the code.
 - This was tested with a trial Providence and a tenth industry on 24 December 2026.
+
+## Buildings with no company
+Large buildings that no site claims are listed in `territories/<id>/plain.json`. The rules are in `schema/plain.schema.json`, and each `reason` is an id from `taxonomy/plain-reasons.json`.
+
+Fields:
+- `building` (required): the building id, starting with 8 hex characters
+- `reason` (required): one reason id
+- `why` (required): up to 170 characters
+- `source` (required): an http or https link
+- `basis` (required): `researched` if someone looked up who is there, or `tax-record` if the reason comes from the public parcel record
+- `name`, `address`, `built` (year), `tenants`, `asOf`, `checked`: optional
+- `height` (optional, metres): corrects a wrong map height, only where the open building data is clearly wrong
+
+`shapes` makes the lit shell for each entry, and `compile` writes `public/atlas/<id>/plain.json`. A building drops out by itself once a site claims it.
+
+`shapes` also uses the floor count for towers whose mapped height is too low: 6 to 40 floors, footprint under 4,000 square metres, and not one of our sites.

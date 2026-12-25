@@ -1,0 +1,12 @@
+[
+  { "id": "homes", "name": "Homes", "color": "#f2c46d" },
+  { "id": "hotel", "name": "Hotel", "color": "#ff9ec4" },
+  { "id": "multi", "name": "Offices and labs", "color": "#86b4ff" },
+  { "id": "empty", "name": "Mostly empty", "color": "#8d9dab" },
+  { "id": "changing", "name": "Being built or changed", "color": "#ff8246" },
+  { "id": "public", "name": "Public", "color": "#6fdcb0" },
+  { "id": "shops", "name": "Shops", "color": "#e8ec7a" },
+  { "id": "garage", "name": "Parking", "color": "#a996e8" },
+  { "id": "industrial", "name": "Industrial", "color": "#cf9a72" },
+  { "id": "unknown", "name": "Not known yet", "color": "#c9d3db" }
+]

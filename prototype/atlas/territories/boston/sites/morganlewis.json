@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "morganlewis",
+  "name": null,
+  "type": "office",
+  "address": "One Federal Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ba8ce818"
+    ]
+  }
+}

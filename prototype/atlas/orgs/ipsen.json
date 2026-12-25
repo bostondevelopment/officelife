@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ipsen",
+  "name": "Ipsen",
+  "legalName": "Ipsen",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "ipsen.com",
+  "founded": 1929,
+  "logo": {
+    "file": "ipsen.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:ipsen",
+      "role": "North American headquarters (group headquarters is in Paris)",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.ipsen.com/us/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 3675900000,
+      "approx": true,
+      "scope": "Ipsen worldwide total sales, in euros",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.ipsen.com/wp-content/uploads/2026/02/Ipsen-PR_FY-2025-Results-Announcement_12022026.pdf",
+      "label": "EUR sales",
+      "status": "confirmed",
+      "checked": "2026-12-25",
+      "currency": "EUR"
+    }
+  ],
+  "people": [
+    {
+      "name": "David Loew",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.ipsen.com/wp-content/uploads/2026/02/Ipsen-PR_FY-2025-Results-Announcement_12022026.pdf",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

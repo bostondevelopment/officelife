@@ -31,12 +31,12 @@ def die(msg): sys.exit(f"atlas: {msg}")
 # ---------------------------------------------------------------- records
 
 def load():
-    tax = {k: read(ROOT / f"taxonomy/{k}.json") for k in ("industries", "metrics", "site-types", "activities", "casts")}
+    tax = {k: read(ROOT / f"taxonomy/{k}.json") for k in ("industries", "metrics", "site-types", "activities", "casts", "plain-reasons")}
     orgs = {p.stem: read(p) for p in sorted((ROOT / "orgs").glob("*.json"))}
     terr = {}
     for d in sorted((ROOT / "territories").iterdir()):
         if (d / "territory.json").exists():
-            terr[d.name] = {"record": read(d / "territory.json"), "sites": {p.stem: read(p) for p in sorted((d / "sites").glob("*.json"))}}
+            terr[d.name] = {"record": read(d / "territory.json"), "sites": {p.stem: read(p) for p in sorted((d / "sites").glob("*.json"))}, "plain": read(d / "plain.json") if (d / "plain.json").exists() else []}
     return tax, orgs, terr
 
 def check(quiet=False):
@@ -44,9 +44,9 @@ def check(quiet=False):
     tax, orgs, terr = load(); bad = []
     def valid(kind, where, rec):
         for e in schemas[kind].iter_errors(rec): bad.append(f"{where}: {'/'.join(map(str, e.absolute_path)) or 'record'}: {e.message[:160]}")
-    schemas = {k: Draft202012Validator(read(ROOT / f"schema/{k}.schema.json")) for k in ("organization", "site", "territory", "industries", "metrics", "site-types", "activities", "casts")}
+    schemas = {k: Draft202012Validator(read(ROOT / f"schema/{k}.schema.json")) for k in ("organization", "site", "territory", "industries", "metrics", "site-types", "activities", "casts", "plain")}
     for k, v in tax.items():
-        valid(k, f"taxonomy/{k}", v)
+        if k in schemas: valid(k, f"taxonomy/{k}", v)
         if len({x["id"] for x in v}) != len(v): bad.append(f"taxonomy/{k}: repeated id")
     ids = {k: {x["id"] for x in v} for k, v in tax.items()}
     for i in tax["industries"]:
@@ -78,6 +78,10 @@ def check(quiet=False):
             else:
                 for k, p in (("origin", t["record"].get("origin", [])), ("home.center", t["record"].get("home", {}).get("center", []))):
                     if not inside(p): bad.append(f"{tid}: {k} is outside the bbox")
+        valid("plain", f"{tid}/plain", t["plain"]); names = [p.get("building", "")[:8] for p in t["plain"]]
+        for p in t["plain"]:
+            if p.get("reason") not in ids["plain-reasons"]: bad.append(f"{tid}/plain: {p.get('building')}: unknown reason {p.get('reason')}")
+        if len(set(names)) != len(names): bad.append(f"{tid}/plain: a building is listed twice")
         for sid, s in t["sites"].items():
             valid("site", f"{tid}:{sid}", s)
             if s.get("id") != sid: bad.append(f"{tid}:{sid}: id does not match its file")
@@ -216,9 +220,12 @@ def shapes(tid):
         for i in tree.query(outline[sid]):
             if i not in owner and B[i][0][:8] not in skip and B[i][6].area > 20 and B[i][6].intersection(outline[sid]).area > .55 * B[i][6].area: owner[i] = sid
 
+    tall = {p["building"][:8]: p["height"] for p in (read(base / "plain.json") if (base / "plain.json").exists() else []) if p.get("height")}
     def volumes(k, s=None):
         i, n, h, f, mh, hp, g = B[k]; geo = s["geometry"] if s else {}
-        fix = next((v for k2, v in geo.get("heights", {}).items() if i.startswith(k2)), None); H = fix or h or (f * 3.6 if f else geo.get("defaultHeight", 8))
+        fix = next((v for k2, v in geo.get("heights", {}).items() if i.startswith(k2)), None) or (None if s else tall.get(i[:8])); H = fix or h or (f * 3.6 if f else geo.get("defaultHeight", 8))
+        # Some towers carry the height of their lowest roof. Trust the floor count instead, except on wide podiums.
+        if not s and not fix and h and f and 6 <= f <= 40 and h < f * 2.6 and g.area < 4000 and not (hp and i in parts): H = round(f * 3.3, 1)
         vol = [(H, mh or 0, q) for q in polys(g)]
         if hp and i in parts and not fix:
             pp = [(a, b, q) for a, b, x in parts[i] for q in polys(x)]
@@ -302,6 +309,16 @@ def shapes(tid):
         rec["life"] = trace(P, [(q, B[k][0] in use) for k in mine[sid] for q in polys(B[k][6], 20)], [walks[i] for i in walktree.query(ops.unary_union(P))], near_pitch, sid, [Polygon(rec["field"][0])] if "field" in rec else [])
         res.append(rec); print(f"{sid:14} top {rec['top']:6} buildings {rec['buildings']:4} {how:9} lots {len(lotrings)} radius {rec['radius']:.0f} routes {len(rec['life']['routes'])} spots {len(rec['life']['spots'])} pitches {len(rec['life']['pitches'])}")
     write(cache / "sites.json", res)
+    # Large buildings with no organization get a shell just outside their walls, so the app can light and name them.
+    plain = {}
+    for p in read(base / "plain.json") if (base / "plain.json").exists() else []:
+        k = index.get(p["building"][:8])
+        if k is None: die(f"{tid}: plain building {p['building']} is not in the downloaded area")
+        if k in owner: continue
+        vol = [(a, b, q.buffer(.5, join_style=2)) for a, b, q in volumes(k)]; x0, y0, x1, y1 = B[k][6].bounds
+        plain[p["building"]] = {"top": round(max(a for a, b, q in vol), 1), "center": [round((x0 + x1) / 2, 1), round((y0 + y1) / 2, 1)], "radius": round(math.hypot(x1 - x0, y1 - y0) / 2, 1),
+                                "volumes": [[round(a + .4, 1), round(b, 1), rings(r)] for a, b, q in vol for r in polys(q)]}
+    write(cache / "plain.json", plain)
 
     # The rest of the city as packed whole numbers: 1/6 m steps from the middle of the box, or coarser when the area is wide.
     w, so, e, n = T["bbox"]; (ax, ay), (bx, by) = G.to(w, so), G.to(e, n); mid = ((ax + bx) / 2, (ay + by) / 2)
@@ -353,6 +370,9 @@ def compile_():
             return s.get("activity") or lead.get("activity") or kinds[s["type"]].get("activity") or trade[lead["industries"][0]]["activity"]
         write(OUT / tid / "sites.json", [{**geo[s], **{k: v for k, v in rec2.items() if k in ("name", "type", "address", "features")}, "activity": activity(s, rec2), **({"toward": rec2["play"]["toward"]} if rec2.get("play") else {})} for s, rec2 in t["sites"].items()])
         write(OUT / tid / "orgs.json", list(here.values()))
+        shell = read(cache / "plain.json") if (cache / "plain.json").exists() else {}
+        plain = [{**{k: v for k, v in p.items() if v not in (None, [])}, **shell[p["building"]]} for p in t["plain"] if p["building"] in shell]
+        write(OUT / tid / "plain.json", plain)
         shutil.copy(cache / "city.bin", OUT / tid / "city.bin")
         if (cache / "transit.json").exists(): shutil.copy(cache / "transit.json", OUT / tid / "transit.json")
         print(f"{tid}: {len(t['sites'])} sites, {len(here)} organizations -> public/atlas/{tid}")

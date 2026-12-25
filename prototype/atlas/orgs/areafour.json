@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "areafour",
+  "name": "Area Four",
+  "legalName": "Area Four",
+  "industries": [
+    "venue"
+  ],
+  "domain": "areafour.com",
+  "founded": 2011,
+  "logo": {
+    "file": "areafour.png",
+    "aspect": 1.6
+  },
+  "presences": [
+    {
+      "site": "boston:areafour",
+      "role": "Restaurant and cafe",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.areafour.com/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "locations",
+      "value": 2,
+      "approx": false,
+      "scope": "Cambridge restaurants at Technology Square and One Kendall Square",
+      "scopeLevel": "region",
+      "asOf": "2026",
+      "source": "https://www.areafour.com/",
+      "status": "corrected",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Michael Krupp",
+      "title": "Co-owner",
+      "group": "leader",
+      "source": "https://areafour.com/team-member/michael-krupp",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

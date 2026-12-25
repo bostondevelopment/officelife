@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "choate",
+  "name": "Choate Hall & Stewart",
+  "legalName": "Choate Hall & Stewart",
+  "industries": [
+    "services"
+  ],
+  "domain": "choate.com",
+  "founded": 1899,
+  "logo": {
+    "file": "choate.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:choate",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.choate.com/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 187,
+      "approx": true,
+      "scope": "attorneys, firm-wide",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.ilrg.com/largest-law-firms/firm/228",
+      "label": "lawyers",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rob Kole",
+      "title": "Co-Managing Partner",
+      "group": "leader",
+      "source": "https://www.choate.com/insights/choate-names-rob-kole-as-co-managing-partner/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Choate is headquartered at Two International Place in Boston and also has a New York office.",
+      "date": "2026",
+      "source": "https://www.choate.com/contact"
+    }
+  ]
+}

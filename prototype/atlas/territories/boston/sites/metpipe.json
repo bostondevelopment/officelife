@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "metpipe",
+  "name": null,
+  "type": "factory",
+  "address": "30 Inner Belt Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "96f71d30"
+    ]
+  }
+}

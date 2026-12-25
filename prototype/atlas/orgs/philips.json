@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "philips",
+  "name": "Philips",
+  "legalName": "Philips North America LLC",
+  "industries": [
+    "health",
+    "brand"
+  ],
+  "domain": "usa.philips.com",
+  "founded": 1891,
+  "logo": {
+    "file": "philips.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:philips",
+      "role": "North American headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.usa.philips.com/a-w/about/news/contacts.html"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Roy Jakobs",
+      "title": "CEO of Royal Philips, the parent company",
+      "group": "leader",
+      "source": "https://www.philips.com/about/who-we-are/executive-committee/roy-jakobs",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Philips announced in 2018 that it would move its North American headquarters to Cambridge Crossing.",
+      "date": "2018-01",
+      "source": "https://www.cambridgema.gov/CDD/News/2018/1/philipstomoveheadquarterstocambridgecrossing"
+    }
+  ]
+}

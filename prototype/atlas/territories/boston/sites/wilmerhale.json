@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wilmerhale",
+  "name": null,
+  "type": "office",
+  "address": "60 State Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "75a3d12e"
+    ]
+  }
+}

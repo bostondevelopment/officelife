@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cannistraro",
+  "name": null,
+  "type": "factory",
+  "address": "25 FID Kennedy Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "90c4146a"
+    ]
+  }
+}

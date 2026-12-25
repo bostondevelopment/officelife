@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "auerbach",
+  "name": "The Auerbach Center",
+  "type": "hall",
+  "address": "40 Guest Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "03bc193b"
+    ]
+  }
+}

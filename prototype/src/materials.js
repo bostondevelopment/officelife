@@ -7,10 +7,10 @@ export const city = {
 const INFO = `attribute vec4 info; vec4 unpackInfo(){ return vec4(info.xyz * vec3(.1, 1./65535., .1), mod(info.w, 2.)); }`;
 export const SCENES = { office: 0, hospital: 1, classroom: 2, lab: 3, crowd: 4, gallery: 5, robots: 6, studio: 7, hotel: 8 };
 
-export function buildingMaterial(tint, { scene = 'office', busy = .5 } = {}) {
+export function buildingMaterial(tint, { scene = 'office', busy = .5, lit = 1 } = {}) {
   return new THREE.ShaderMaterial({
     defines: tint ? { PEOPLE: 1, SCENE: SCENES[scene] } : {},
-    uniforms: { ...city, uOwn: { value: tint ? 1 : -1 }, uTint: { value: new THREE.Color(tint || '#000') }, uGlow: { value: tint ? 1 : 0 }, uOwnDim: { value: 1 }, uBusy: { value: busy } },
+    uniforms: { ...city, uOwn: { value: tint ? 1 : -1 }, uTint: { value: new THREE.Color(tint || '#000') }, uGlow: { value: tint ? 1 : 0 }, uOwnDim: { value: 1 }, uBusy: { value: busy }, uLit: { value: lit } },
     vertexShader: `
       attribute vec4 nor; attribute vec2 mid; ${INFO}
       uniform float uFlat, uFocusAmt, uOwn; uniform vec3 uFocus; uniform vec4 uFrame;
@@ -26,7 +26,7 @@ export function buildingMaterial(tint, { scene = 'office', busy = .5 } = {}) {
         gl_Position = projectionMatrix * modelViewMatrix * vec4(position.xy, position.z * s * mix(.25,1.,vEdge), 1.);
       }`,
     fragmentShader: `
-      uniform vec3 uTint; uniform float uGlow, uDim, uOwn, uOwnDim, uFar, uBusy;
+      uniform vec3 uTint; uniform float uGlow, uDim, uOwn, uOwnDim, uFar, uBusy, uLit;
       varying vec4 vInfo; varying float vZ, vLight, vEdge, vNear, vHome;
       float h(vec2 p){ p = fract(p*vec2(123.34,456.21)); p += dot(p,p+45.32); return fract(p.x*p.y); }
       #ifdef PEOPLE
@@ -157,7 +157,7 @@ export function buildingMaterial(tint, { scene = 'office', busy = .5 } = {}) {
         // Lit windows; up close they are panes, far away they average to a glow.
         vec2 g = vec2(vInfo.x / 3.4, vZ / 3.8), f = fract(g), w = fwidth(g) + 1e-4;
         float pane = smoothstep(.16-w.x,.16+w.x,f.x)*smoothstep(.84+w.x,.84-w.x,f.x)*smoothstep(.24-w.y,.24+w.y,f.y)*smoothstep(.80+w.y,.80-w.y,f.y);
-        float tall = smoothstep(10., 45., top), share = mix(.10, .34, tall) + uGlow*mix(.06, .24, uBusy);
+        float tall = smoothstep(10., 45., top), share = mix(.10, .34, tall) + uGlow*mix(.06, .24, uBusy); share *= uLit;
         float rnd = h(floor(g) + seed*91.7);
         float lit = step(1.-share, rnd) * (.45 + .55*h(floor(g)+7.3));
         float far = smoothstep(.35, 1.1, max(w.x, w.y));

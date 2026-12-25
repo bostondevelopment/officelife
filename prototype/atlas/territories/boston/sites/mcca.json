@@ -7,7 +7,9 @@
   "geometry": {
     "source": "buildings",
     "buildings": [
-      "ab557934"
+      "ab557934",
+      "ff26cdf0",
+      "85c80863"
     ]
   }
 }

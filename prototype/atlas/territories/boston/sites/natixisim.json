@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "natixisim",
+  "name": null,
+  "type": "office",
+  "address": "888 Boylston Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c5622fb5"
+    ]
+  }
+}

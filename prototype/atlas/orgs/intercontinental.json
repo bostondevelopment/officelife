@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "intercontinental",
+  "name": "InterContinental Boston",
+  "legalName": "InterContinental Boston",
+  "industries": [
+    "travel"
+  ],
+  "domain": "ihg.com",
+  "founded": 2006,
+  "presences": [
+    {
+      "site": "boston:intercontinental",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://guide.michelin.com/en/hotels-stays/boston/intercontinental-boston-8327"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Shane McWeeny",
+      "title": "General Manager",
+      "group": "leader",
+      "source": "https://www.hospitalitynet.org/appointment/79032145/shane-mcweeny",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Shane McWeeny, formerly of Hotel Commonwealth, was named general manager in 2026.",
+      "date": "2026-05",
+      "source": "https://www.hospitalitynet.org/appointment/79032145/shane-mcweeny"
+    },
+    {
+      "kind": "fact",
+      "text": "The hotel has 424 rooms.",
+      "date": "2026",
+      "source": "https://guide.michelin.com/en/hotels-stays/boston/intercontinental-boston-8327"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "amgen",
+  "name": "Amgen",
+  "legalName": "Amgen",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "amgen.com",
+  "founded": 1980,
+  "logo": {
+    "file": "amgen.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:amgen",
+      "role": "Cambridge research and operations center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.aiche.org/conferences/pd2m-ai-pharma/2026/venue-accomodations"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 36800000000,
+      "approx": true,
+      "scope": "Amgen worldwide total revenues",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Margaret Faul",
+      "title": "Cambridge site head",
+      "group": "leader",
+      "source": "https://www.amgen.com/stories/2026/10/innovation-lives-here-25-years-of-amgen-in-cambridge",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Amgen marked 25 years in Cambridge in 2026.",
+      "date": "2026-10",
+      "source": "https://www.amgen.com/stories/2026/10/innovation-lives-here-25-years-of-amgen-in-cambridge"
+    }
+  ]
+}

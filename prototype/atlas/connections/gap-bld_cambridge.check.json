@@ -1,0 +1,82 @@
+[
+ {
+  "i": 0,
+  "from": "ef",
+  "to": "hult",
+  "verdict": "corrected",
+  "source": "https://www.cambridgema.gov/-/media/Files/CDD/Planning/TownGown/tg2025/hulttowngownreport2025.pdf",
+  "how": "opened page",
+  "new": {
+   "detail": "EF founder Bertil Hult backed the business school, which took his name; it sits next to EF in Cambridge.",
+   "source": "https://www.cambridgema.gov/-/media/Files/CDD/Planning/TownGown/tg2025/hulttowngownreport2025.pdf",
+   "label": "family backer of"
+  },
+  "note": "Cited leadership page states no EF-Hult relationship."
+ },
+ {
+  "i": 1,
+  "from": "sanofi",
+  "to": "blueprint",
+  "verdict": "confirmed",
+  "source": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-07-18-05-00-00-3117709",
+  "how": "opened page",
+  "note": "Blueprint org is recommended for removal."
+ },
+ {
+  "i": 2,
+  "from": "thirdrock",
+  "to": "blueprint",
+  "verdict": "confirmed",
+  "source": "https://bio-itworld.com/news/2011/04/11/third-rock-bets-$40-million-on-blueprint-medicines",
+  "how": "search text only"
+ },
+ {
+  "i": 3,
+  "from": "novartis",
+  "to": "exo",
+  "verdict": "confirmed",
+  "source": "https://www.businesswire.com/news/home/20211005005207/en/Exo-Therapeutics-Raises-78-Million-Series-B-Financing",
+  "how": "search text only"
+ },
+ {
+  "i": 4,
+  "from": "amgen",
+  "to": "generate",
+  "verdict": "confirmed",
+  "source": "https://www.amgen.com/newsroom/press-releases/2022/01/amgen-and-generate-biomedicines-announce-multitarget-multimodality-research-collaboration-agreement",
+  "how": "opened page",
+  "note": "Announced 2022-01-06; no end found."
+ },
+ {
+  "i": 5,
+  "from": "gsk",
+  "to": "flagship",
+  "verdict": "confirmed",
+  "source": "https://www.gsk.com/en-gb/media/press-releases/gsk-and-flagship-pioneering-partner-to-discover-novel-medicines-and-vaccines/",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "mit",
+  "to": "novartis",
+  "verdict": "confirmed",
+  "source": "https://thetech.com/2010/10/29/novartis-v130-n49",
+  "how": "search text only",
+  "new": {
+   "source": "https://thetech.com/2010/10/29/novartis-v130-n49"
+  },
+  "note": "Cited MIT URL redirects to a 404."
+ },
+ {
+  "i": 7,
+  "from": "zealand",
+  "to": "generate",
+  "verdict": "corrected",
+  "source": "https://www.pharmaceutical-technology.com/news/zealand-pharma-pens-1-2bn-ai-obesity-drug-discovery-pact-with-generate/",
+  "how": "search text only",
+  "new": {
+   "since": "2026-10",
+   "source": "https://www.pharmaceutical-technology.com/news/zealand-pharma-pens-1-2bn-ai-obesity-drug-discovery-pact-with-generate/"
+  }
+ }
+]

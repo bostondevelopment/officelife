@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "merck",
+  "name": null,
+  "type": "lab",
+  "address": "33 Avenue Louis Pasteur",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7ff9d8be"
+    ]
+  }
+}

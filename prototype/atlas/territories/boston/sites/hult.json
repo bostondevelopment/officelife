@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hult",
+  "name": null,
+  "type": "university",
+  "address": "1 Education Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1099388d"
+    ]
+  }
+}

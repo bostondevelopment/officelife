@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "atrius",
+  "name": null,
+  "type": "hospital",
+  "address": "133 Brookline Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ef538b47"
+    ]
+  }
+}

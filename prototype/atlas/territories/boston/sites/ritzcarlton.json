@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ritzcarlton",
+  "name": "The Ritz-Carlton",
+  "type": "hotel",
+  "address": "10 Avery St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4d96bb97"
+    ]
+  }
+}

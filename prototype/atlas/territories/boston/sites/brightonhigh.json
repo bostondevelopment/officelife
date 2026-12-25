@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "brightonhigh",
+  "name": null,
+  "type": "school",
+  "address": "25 Warren Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7fe4f972"
+    ]
+  }
+}

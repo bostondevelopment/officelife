@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mbelibrary",
+  "name": "Mary Baker Eddy Library",
+  "legalName": "Mary Baker Eddy Library",
+  "industries": [
+    "venue"
+  ],
+  "domain": "mbelibrary.org",
+  "founded": 2002,
+  "presences": [
+    {
+      "site": "boston:csmonitor",
+      "role": "Library and museum",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Mary_Baker_Eddy_Library"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Mapparium is a three-story stained-glass globe you walk through on a bridge, showing the world of the early 1930s.",
+      "date": "2026",
+      "source": "https://en.wikipedia.org/wiki/Mary_Baker_Eddy_Library"
+    }
+  ]
+}

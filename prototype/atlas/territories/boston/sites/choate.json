@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "choate",
+  "name": null,
+  "type": "office",
+  "address": "Two International Place",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "77b60bac"
+    ]
+  }
+}

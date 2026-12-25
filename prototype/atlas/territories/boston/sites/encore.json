@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "encore",
+  "name": null,
+  "type": "hotel",
+  "address": "One Broadway, Everett",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e9663588"
+    ]
+  }
+}

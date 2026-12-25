@@ -17,6 +17,13 @@
       "status": "open",
       "source": "https://www.tdgarden.com/about-td-garden",
       "rank": 9
+    },
+    {
+      "site": "boston:auerbach",
+      "role": "Practice facility",
+      "status": "open",
+      "rank": 71,
+      "source": "https://seniorconnection.org/celtics-event-share-the-harvest/"
     }
   ],
   "domain": "nba.com/celtics",

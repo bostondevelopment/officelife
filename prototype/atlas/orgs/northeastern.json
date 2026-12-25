@@ -16,6 +16,13 @@
       "status": "open",
       "source": "https://graduate.northeastern.edu/global-campus-network/boston-campus",
       "rank": 11
+    },
+    {
+      "site": "boston:belvidere60",
+      "role": "Student housing",
+      "status": "open",
+      "rank": 71,
+      "source": "https://huntnewsnu.com/?p=76919"
     }
   ],
   "domain": "northeastern.edu",

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "atrius",
+  "name": "Atrius Health",
+  "legalName": "Atrius Health, Inc.",
+  "industries": [
+    "health"
+  ],
+  "domain": "atriushealth.org",
+  "founded": 2004,
+  "presences": [
+    {
+      "site": "boston:atrius",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.atriushealth.org/locations/kenmore"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Thad Schilling",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.atriushealth.org/about-us/leadership",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Atrius Health began in 2004 as HealthOne Care System, formed by practices including Harvard Vanguard and Dedham Medical.",
+      "date": "2026",
+      "source": "https://atriushealth.org/about-us/history"
+    }
+  ]
+}

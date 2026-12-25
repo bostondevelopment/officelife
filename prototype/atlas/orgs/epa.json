@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "epa",
+  "name": "EPA New England (Region 1)",
+  "legalName": "EPA New England (Region 1)",
+  "industries": [
+    "government"
+  ],
+  "domain": "epa.gov",
+  "founded": 1970,
+  "presences": [
+    {
+      "site": "boston:epa",
+      "role": "Regional headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.epa.gov/aboutepa/epa-region-1-new-england"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 640,
+      "approx": true,
+      "scope": "New England region staff in Feb 2025, before nearly a quarter left",
+      "scopeLevel": "territory",
+      "asOf": "February 2025",
+      "source": "https://www.congress.gov/119/meeting/house/118610/documents/HHRG-119-GO33-20250916-SD009.pdf",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mark Sanborn",
+      "title": "Regional Administrator",
+      "group": "leader",
+      "source": "https://epa.gov/newsreleases/epa-announces-appointment-mark-sanborn-regional-administrator-new-england",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

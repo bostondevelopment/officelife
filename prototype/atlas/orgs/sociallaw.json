@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sociallaw",
+  "name": "Social Law Library",
+  "legalName": "Social Law Library",
+  "industries": [
+    "education"
+  ],
+  "domain": "socialaw.com",
+  "founded": 1803,
+  "presences": [
+    {
+      "site": "boston:sociallaw",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://bostonbar.org/journal/the-social-law-library-an-illuminating-torch-in-our-government-of-laws/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "members",
+      "value": 256,
+      "approx": false,
+      "scope": "state executive and legislative bodies enrolled",
+      "scopeLevel": "territory",
+      "asOf": "August 2025",
+      "source": "https://bostonbar.org/journal/the-social-law-library-an-illuminating-torch-in-our-government-of-laws/",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kyle K. Courtney",
+      "title": "Executive Director",
+      "group": "leader",
+      "source": "https://law.northeastern.edu/?p=51344",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Boston's bar leaders formed the library in 1803; it now sits inside the John Adams Courthouse.",
+      "date": "2025-08",
+      "source": "https://bostonbar.org/journal/the-social-law-library-an-illuminating-torch-in-our-government-of-laws/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cabot",
+  "name": "Cabot Yard",
+  "type": "workshop",
+  "address": "275 Dorchester Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ee87053f"
+    ]
+  }
+}

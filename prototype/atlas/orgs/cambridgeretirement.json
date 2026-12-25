@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cambridgeretirement",
+  "name": "Cambridge Retirement Board",
+  "legalName": "Cambridge Retirement Board",
+  "industries": [
+    "government"
+  ],
+  "domain": "cambridgeretirementma.gov",
+  "logo": {
+    "file": "cambridgeretirement.png",
+    "aspect": 2.95,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:cambridgeretirement",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://cambridgeretirementma.gov/contact-us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Chris Burns",
+      "title": "Executive Director",
+      "group": "leader",
+      "source": "https://www.mass.gov/orgs/cambridge-retirement-board",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

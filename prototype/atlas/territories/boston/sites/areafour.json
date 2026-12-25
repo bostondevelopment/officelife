@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "areafour",
+  "name": "500 Technology Square",
+  "type": "lab",
+  "address": "500 Technology Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a717181c"
+    ]
+  }
+}

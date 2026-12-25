@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cambridgeretirement",
+  "name": null,
+  "type": "civic",
+  "address": "125 CambridgePark Drive, Suite 104",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "fbda29ec"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "indigo",
+  "name": "Hood Park",
+  "type": "office",
+  "address": "500 Rutherford Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e2a982a7"
+    ]
+  }
+}

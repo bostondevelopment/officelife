@@ -16,6 +16,13 @@
       "status": "open",
       "source": "https://www.aboutamazon.com/news/amazon-offices/amazons-new-boston-office-welcomes-employees",
       "rank": 33
+    },
+    {
+      "site": "boston:amazon-everett",
+      "role": "Delivery station",
+      "status": "open",
+      "rank": 71,
+      "source": "https://property.compstak.com/34-Market-Street-Everett/p/107399"
     }
   ],
   "domain": "amazon.com",

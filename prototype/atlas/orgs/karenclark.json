@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "karenclark",
+  "name": "Karen Clark & Company",
+  "legalName": "Karen Clark & Company",
+  "industries": [
+    "software",
+    "insurer"
+  ],
+  "domain": "karenclarkandco.com",
+  "logo": {
+    "file": "karenclark.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:karenclark",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.karenclarkandco.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Karen Clark",
+      "title": "Co-founder and CEO",
+      "group": "leader",
+      "source": "https://markets.financialcontent.com/stocks/article/bizwire-2025-8-6-karen-clark-named-to-forbes-2025-50-over-50-list-recognizing-innovation-and-global-impact",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Models hurricanes, floods, earthquakes and wildfires for insurers; in 2026 it expanded at 116 Huntington through at least 2032.",
+      "date": "2026-06",
+      "source": "https://nerej.com/columbia-property-trust-secures-50000-sf-at-116-huntington-ave"
+    }
+  ]
+}

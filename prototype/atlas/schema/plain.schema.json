@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Plain buildings",
+  "description": "Large buildings with no organization on the map, and the reason. A building drops out of the app by itself once a site claims it.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "building": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{8}"
+      },
+      "name": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "address": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "reason": {
+        "type": "string",
+        "description": "Id from taxonomy/plain-reasons.json"
+      },
+      "why": {
+        "type": "string",
+        "maxLength": 170
+      },
+      "built": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1650,
+        "maximum": 2030
+      },
+      "tenants": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "source": {
+        "type": "string",
+        "pattern": "^https?://"
+      },
+      "basis": {
+        "enum": [
+          "researched",
+          "tax-record"
+        ],
+        "description": "tax-record: taken from the public parcel record, not looked at by hand"
+      },
+      "asOf": {
+        "type": "string"
+      },
+      "checked": {
+        "type": "string"
+      },
+      "height": {
+        "type": "number",
+        "minimum": 2,
+        "maximum": 300,
+        "description": "Metres, only where the open building data is clearly wrong"
+      }
+    },
+    "required": [
+      "building",
+      "reason",
+      "why",
+      "source",
+      "basis"
+    ],
+    "additionalProperties": false
+  }
+}

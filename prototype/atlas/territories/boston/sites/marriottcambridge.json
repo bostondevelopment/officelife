@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "marriottcambridge",
+  "name": null,
+  "type": "hotel",
+  "address": "50 Broadway",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4cf0a374"
+    ]
+  }
+}

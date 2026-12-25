@@ -16,6 +16,20 @@
       "status": "open",
       "source": "https://dfci.widen.net/s/kzmbb6pfrb/dana-farber-facts-2026.pdf",
       "rank": 23
+    },
+    {
+      "site": "boston:longwoodcenter",
+      "role": "Research and patient programs",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.dana-farber.org/locations/longwood-center"
+    },
+    {
+      "site": "boston:brooklineplace",
+      "role": "Offices",
+      "status": "open",
+      "rank": 72,
+      "source": "https://www.bulfinch.com/property/10-brookline-place/"
     }
   ],
   "domain": "dana-farber.org",

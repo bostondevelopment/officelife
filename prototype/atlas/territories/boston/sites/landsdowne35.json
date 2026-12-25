@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "landsdowne35",
+  "name": "35 Landsdowne Street",
+  "type": "lab",
+  "address": "35 Landsdowne Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "19768b31"
+    ]
+  }
+}

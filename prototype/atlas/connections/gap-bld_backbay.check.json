@@ -1,0 +1,28 @@
+[
+ {
+  "i": 0,
+  "from": "rapdev",
+  "to": "datadog",
+  "verdict": "confirmed",
+  "source": "https://www.rapdev.io/resources/rapdev-wins-datadog-partner-of-the-year-for-record-fifth-consecutive-year",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "natixisim",
+  "to": "loomis",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.im.natixis.com/en-us/about/investment-managers-and-capabilities/loomis-sayles-and-company",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "rapdev",
+  "to": "wayfair",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://dash.datadoghq.com/2025/speakers/tameem-hourani",
+  "how": "opened page"
+ }
+]

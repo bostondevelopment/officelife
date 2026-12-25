@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "encore",
+  "name": "Encore Boston Harbor",
+  "legalName": "Encore Boston Harbor",
+  "industries": [
+    "venue",
+    "travel"
+  ],
+  "domain": "encorebostonharbor.com",
+  "founded": 2019,
+  "presences": [
+    {
+      "site": "boston:encore",
+      "role": "Casino resort",
+      "status": "open",
+      "rank": 60,
+      "source": "https://encorebostonharbor.com/celtics"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jenny Holaday",
+      "title": "President",
+      "group": "leader",
+      "source": "https://investors.wynnresorts.com/management/jenny-holaday",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "A 63-day strike ended in November 2026 when about 1,300 workers ratified a new contract.",
+      "date": "2026-11",
+      "source": "https://www.casino.org/news/encore-boston-harbor-revenue-fell-12-amid-october-strike/"
+    }
+  ]
+}

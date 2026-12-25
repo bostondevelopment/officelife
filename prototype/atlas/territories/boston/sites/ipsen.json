@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ipsen",
+  "name": null,
+  "type": "office",
+  "address": "One Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "506a036a"
+    ]
+  }
+}

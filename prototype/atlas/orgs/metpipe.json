@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "metpipe",
+  "name": "Metropolitan Pipe & Supply",
+  "legalName": "Metropolitan Pipe and Supply Company",
+  "industries": [
+    "brand",
+    "services"
+  ],
+  "domain": "metpipe.com",
+  "founded": 1934,
+  "logo": {
+    "file": "metpipe.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:metpipe",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.metpipe.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Kevin Brown",
+      "title": "President",
+      "group": "leader",
+      "source": "https://metpipe.com/about-metropolitan-pipe",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "This pipe supplier announced in 2017 it would move to Somerville after 50 years at its Cambridge site, less than a mile away.",
+      "date": "2017",
+      "source": "https://www.supplyht.com/articles/100488-pvf-news-metropolitan-pipe-supply-moving-headquarters"
+    }
+  ]
+}

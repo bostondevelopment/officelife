@@ -1,0 +1,99 @@
+{
+ "hubs": [
+  {
+   "id": "bilh",
+   "name": "Beth Israel Lahey Health",
+   "kind": "parent",
+   "source": "https://bilh.org/system/hospitals"
+  }
+ ],
+ "links": [
+  {
+   "from": "bu",
+   "to": "neidl",
+   "type": "family",
+   "label": "runs",
+   "detail": "The NEIDL is Boston University's infectious disease lab, led by a BU faculty member.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.bu.edu/articles/2026/robert-davey-director-national-infectious-diseases-lab/",
+   "how": "opened page"
+  },
+  {
+   "from": "bilh",
+   "to": "nebh",
+   "type": "family",
+   "label": "parent of",
+   "detail": "New England Baptist Hospital is part of Beth Israel Lahey Health.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/New_England_Baptist_Hospital",
+   "how": "opened page"
+  },
+  {
+   "from": "bu",
+   "to": "vaboston",
+   "type": "partner",
+   "label": "medical school affiliate of",
+   "detail": "Boston University's medicine department lists the Boston VA as an academic affiliate of its medical school.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.bumc.bu.edu/medicine/dom-introduction/boston-va-medical-center",
+   "how": "opened page"
+  },
+  {
+   "from": "lilly",
+   "to": "foghorn",
+   "type": "partner",
+   "label": "co-develops drugs with",
+   "detail": "Foghorn and Lilly collaborate on cancer drugs, including FHD-909.",
+   "since": "2021",
+   "until": null,
+   "current": true,
+   "source": "https://finviz.com/news/397564/foghorn-therapeutics-provides-update-on-fhd-909-and-strategic-priorities",
+   "how": "search text only"
+  },
+  {
+   "from": "newbalance",
+   "to": "celtics",
+   "type": "partner",
+   "label": "hosts practice facility of",
+   "detail": "The Celtics practice at the Auerbach Center at New Balance World Headquarters, named under a New Balance partnership.",
+   "since": "2018",
+   "until": null,
+   "current": true,
+   "source": "https://www.nba.com/celtics/news/sidebar/off-with-auerbach-center-cs-now-own-practice-facility-supremacy-in-nba",
+   "how": "opened page"
+  },
+  {
+   "from": "flagship",
+   "to": "foghorn",
+   "type": "family",
+   "detail": "Flagship Pioneering co-founded Foghorn Therapeutics in 2016.",
+   "year": 2016,
+   "source": "https://www.flagshippioneering.com/companies/foghorn-therapeutics",
+   "how": "opened page"
+  },
+  {
+   "from": "bilh",
+   "to": "bidmc",
+   "type": "family",
+   "detail": "Beth Israel Deaconess Medical Center is a Beth Israel Lahey Health hospital.",
+   "year": null,
+   "source": "https://bilh.org/system/hospitals",
+   "how": "opened page"
+  },
+  {
+   "from": "bilh",
+   "to": "mountauburn",
+   "type": "family",
+   "detail": "Mount Auburn Hospital is a Beth Israel Lahey Health hospital.",
+   "year": null,
+   "source": "https://bilh.org/system/hospitals",
+   "how": "opened page"
+  }
+ ]
+}

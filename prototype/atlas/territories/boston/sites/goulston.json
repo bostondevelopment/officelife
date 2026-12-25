@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "goulston",
+  "name": null,
+  "type": "office",
+  "address": "One Post Office Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "05f7c75f"
+    ]
+  }
+}

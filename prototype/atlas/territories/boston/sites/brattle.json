@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "brattle",
+  "name": null,
+  "type": "office",
+  "address": "One Beacon Street, Suite 2600",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "88742cf6"
+    ]
+  }
+}

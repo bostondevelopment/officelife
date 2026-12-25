@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hulthouse",
+  "name": "Hult House",
+  "type": "university",
+  "address": "10 Education Circle",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a1a062b7"
+    ]
+  }
+}

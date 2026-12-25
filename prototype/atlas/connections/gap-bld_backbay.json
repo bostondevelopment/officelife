@@ -1,0 +1,35 @@
+{
+ "hubs": [],
+ "links": [
+  {
+   "from": "rapdev",
+   "to": "datadog",
+   "type": "partner",
+   "label": "partner of",
+   "detail": "RapDev is a Datadog implementation partner and was Datadog's 2026 North American Partner of the Year.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.rapdev.io/resources/rapdev-wins-datadog-partner-of-the-year-for-record-fifth-consecutive-year",
+   "how": "search text only"
+  },
+  {
+   "from": "natixisim",
+   "to": "loomis",
+   "type": "family",
+   "detail": "Loomis Sayles is one of Natixis Investment Managers' affiliated investment managers.",
+   "year": null,
+   "source": "https://www.im.natixis.com/en-us/about/investment-managers-and-capabilities/loomis-sayles-and-company",
+   "how": "opened page"
+  },
+  {
+   "from": "rapdev",
+   "to": "wayfair",
+   "type": "people",
+   "detail": "RapDev founder Tameem Hourani previously led reliability and operations teams at Boston firms including Wayfair.",
+   "year": null,
+   "source": "https://dash.datadoghq.com/2025/speakers/tameem-hourani",
+   "how": "opened page"
+  }
+ ]
+}

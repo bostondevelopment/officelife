@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "aew",
+  "name": null,
+  "type": "office",
+  "address": "Two Seaport Lane",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ef5b6ae1"
+    ]
+  }
+}

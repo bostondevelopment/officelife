@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "belvidere60",
+  "name": "60 Belvidere",
+  "type": "university",
+  "address": "60 Belvidere Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7915836f"
+    ]
+  }
+}

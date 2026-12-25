@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "puma",
+  "name": "PUMA North America",
+  "legalName": "PUMA North America, Inc.",
+  "industries": [
+    "brand"
+  ],
+  "domain": "puma.com",
+  "logo": {
+    "file": "puma.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:puma",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://us-puma.zendesk.com/hc/en-us/articles/38819354926363-Imprint-and-Legal"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 450,
+      "approx": true,
+      "scope": "employees who moved into the headquarters from Boston and Westford in 2021",
+      "scopeLevel": "site",
+      "asOf": "2021",
+      "source": "https://nerej.com/puma-opens-150000sf-headquarters-at-federal-realtys-assembly-row",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Tara McRae",
+      "title": "President, PUMA North America",
+      "group": "leader",
+      "source": "https://about.puma.com/en/newsroom/corporate-news/2025/08-04-2025-puma-appoints-tara-mcrae-president-puma-north-america",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The 2021 headquarters brought staff from Boston and Westford together and has a 19,000 square foot roof deck.",
+      "date": "2021-11",
+      "source": "https://nerej.com/puma-opens-150000sf-headquarters-at-federal-realtys-assembly-row"
+    }
+  ]
+}

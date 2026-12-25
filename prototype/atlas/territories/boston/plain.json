@@ -1,0 +1,5467 @@
+[
+ {
+  "building": "471a779d",
+  "name": "Millennium Tower",
+  "address": "1 Franklin Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2016,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "eab449fd",
+  "name": "Montaje Apartments",
+  "address": "449 Canal Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2015,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c4fc4923",
+  "address": "48 Thorndike Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2021,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "aac8ebdd",
+  "name": "The Sudbury",
+  "address": "110 Sudbury Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2020,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "962610de",
+  "address": "75-83 Cambridge Parkway",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1989,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3b9d1aa4",
+  "address": "151 North First Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2020,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7db90023",
+  "name": "Vero Apartments",
+  "address": "255 Vale Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2020,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6cc0d970",
+  "name": "345 Harrison",
+  "address": "345 Harrison Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2016,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3c75cbaa",
+  "name": "Fenway Triangle Trilogy",
+  "address": null,
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2006,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f146002e",
+  "name": "Macallen Building",
+  "address": "9 W Broadway",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1906,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e286e28d",
+  "name": "Flagship Wharf",
+  "address": "197 Eighth Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1989,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "29b10a0d",
+  "name": "The Beverly",
+  "address": "101 Beverly Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2015,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8424b2da",
+  "name": "The Alcott",
+  "address": "1-4 Longfellow Place",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1976,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "71734cec",
+  "name": "Miscela Apartments",
+  "address": "301 Assembly Row",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2019,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b8ef3f6d",
+  "name": "Windsor at Cambridge Park",
+  "address": "160 Cambridgepark Drive",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2013,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c3b7e1dd",
+  "name": "NEMA Boston",
+  "address": "399 Congress Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2018,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "09652ea6",
+  "name": "VIA Seaport Residences",
+  "address": "23-55 Northern Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2013,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8f1af587",
+  "name": "Regatta Riverview Residences",
+  "address": "8-12 Museum Way",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1998,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e450e340",
+  "name": "Olmsted Place",
+  "address": "161 S Huntington Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1980,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "98d7c937",
+  "name": "Avalon North Station",
+  "address": "120 Nashua Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2014,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "deb847b5",
+  "name": "Market Central",
+  "address": "425 Massachusetts Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2018,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4a3d2199",
+  "name": "Archstone Northpoint",
+  "address": "1 Leighton Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2006,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c3772753",
+  "address": "1079 Commonwealth Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": null,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "adcc02e3",
+  "name": "Avenir Apartments",
+  "address": "89-183 Canal Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2007,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "795370e2",
+  "name": "Prospect Union Square",
+  "address": "20-50 Prospect Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2021,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "607a52e2",
+  "name": "Zinc Apartments",
+  "address": "22 Water Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2014,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "55931759",
+  "name": "Anthem Everett",
+  "address": "474-484 Second Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2023,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "42d00efc",
+  "name": "Watermark Kendall",
+  "address": "350 Third Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2004,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e05c7e59",
+  "name": "The Viridian",
+  "address": "1284-1282 Boylston Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": null,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4eb81eaa",
+  "name": "Millennium Place",
+  "address": "580 Washington Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2013,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5b655ff3",
+  "name": "Park Lane Seaport II",
+  "address": "1 Park Lane",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2006,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c9e5425a",
+  "name": "AVA Theater District",
+  "address": "24-58 Lagrange Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2013,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2123c4c2",
+  "name": "AVA Somerville",
+  "address": "445 Artisan Way",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2012,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d31b773a",
+  "name": "Lofts at Kendall Square",
+  "address": "265 Third Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1915,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "82604dfd",
+  "name": "Four Longfellow Place",
+  "address": "1-4 Longfellow Place",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1976,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "13a88037",
+  "name": "Cambridge Park Apartments",
+  "address": "30 Cambridgepark Drive",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2003,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1bbe3a06",
+  "name": "The Pioneer",
+  "address": "1760 Revere Beach Parkway",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2018,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f5f7f333",
+  "address": "105 S Huntington Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2018,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "eedb4054",
+  "name": "100 Pier 4",
+  "address": "142 Northern Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2013,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "284d22de",
+  "name": "Pierce Boston",
+  "address": "188 Brookline Avenue",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2018,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d9225c04",
+  "address": "408-826 Border Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1975,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "332e0ca7",
+  "name": "Alta Revolution Apartments",
+  "address": "290 Revolution Drive",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2020,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c91488de",
+  "address": "42 Eighth Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": null,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ee106564",
+  "address": "85 E India Row",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1972,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f45985d3",
+  "name": "Alder",
+  "address": "56 Guest Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": null,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b4b41999",
+  "address": "65 E India Row",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1972,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "db5a5c01",
+  "name": "Wilkes Passage Lofts Condominium",
+  "address": "1313 Washington Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2002,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a10d05d9",
+  "name": "The Kensington",
+  "address": "659-677 Washington Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2012,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "04dc8a43",
+  "name": "Miller's River Apartments",
+  "address": "3 Lambert Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1970,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f4f7a708",
+  "name": "100 Landsdowne",
+  "address": "100 Landsdowne Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2004,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "576c5dc3",
+  "name": "One Back Bay",
+  "address": "400 Stuart Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2009,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "af4a84db",
+  "name": "Troy Boston",
+  "address": "55-57 Traveler Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2013,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "481ec78c",
+  "name": "One Charles",
+  "address": "1 Charles Street South",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2004,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3ea9cf63",
+  "name": "One Longfellow Place",
+  "address": "1-4 Longfellow Place",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1976,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a10a8393",
+  "name": "Third Square Apartments",
+  "address": "303 Third Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2008,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "868ccb60",
+  "address": "357 Commercial Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1987,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f32ec088",
+  "name": "The Metropolitan Boston",
+  "address": "1 Nassau Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2004,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9fd3797e",
+  "address": "1731 Beacon Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1984,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0199d06c",
+  "name": "Atmark Cambridge",
+  "address": "80-90 Fawcett Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2012,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7cd7b5d3",
+  "address": "58 Ninth Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1987,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9da5b089",
+  "name": "Tremont on the Common",
+  "address": "151 Tremont Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1968,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7825e29f",
+  "address": "219 Western Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2014,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2127e300",
+  "name": "100 Shawmut Luxury Condominiums",
+  "address": "100 Shawmut Avenue",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2019,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e310f48a",
+  "name": "Pond View Tower",
+  "address": "33 Pond Avenue",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1970,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9f218c84",
+  "name": "Park Lane Seaport I",
+  "address": "225 Northern Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2006,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e0022432",
+  "name": "Fuse Cambridge",
+  "address": "165 Cambridgepark Drive",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2014,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4d9097ae",
+  "address": "362-364 Rindge Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1980,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "359d914f",
+  "address": "408-826 Border Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1975,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ffeb8002",
+  "address": "808-812 Memorial Dr Ram",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1969,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7e6bef22",
+  "name": "The Victor by Windsor",
+  "address": "95 Haverhill Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2011,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8c2304f0",
+  "name": "The Atrium",
+  "address": "33 Pond Avenue",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1970,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d73bf7c6",
+  "name": "West Square Apartments",
+  "address": "320 D Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2012,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e09b8a3a",
+  "name": "Waterside Place",
+  "address": "505 Congress Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2012,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8eca2f7e",
+  "name": "Packard Crossing",
+  "address": "45-55 Brighton Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2020,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f6685d43",
+  "name": "Radian",
+  "address": "120 Kingston Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2012,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "73796242",
+  "name": "45 Province Boston Condos",
+  "address": "45 Province Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2007,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "11cfc978",
+  "name": "Gables Seaport",
+  "address": "501 Congress Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2020,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a91bdbbf",
+  "name": "The Heritage on The Garden",
+  "address": "300 Boylston Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1988,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4587b718",
+  "name": "Kennedy Biscuit Lofts",
+  "address": "96-152 Green Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1920,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7432db99",
+  "address": "303 Third Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2008,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "26b8ae60",
+  "name": "Church Park Luxury Apartments",
+  "address": "189-277 Massachusetts Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1973,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f1dc2742",
+  "name": "Eight Whittier Place",
+  "address": "6 Whittier Place",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1964,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "15517edc",
+  "name": "Rivercourt Condos",
+  "address": "10 Rogers Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1989,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b7d7e086",
+  "name": "The Smith",
+  "address": "100-112 E Canton Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2020,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "473d0368",
+  "name": "One Emerson Place",
+  "address": "1-25 Emerson Place",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1960,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e59823f0",
+  "name": "Ora",
+  "address": "295-315 Northern Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2018,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6e39a958",
+  "name": "Avalon at Assembly Row",
+  "address": "333 Great River Road",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2012,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "eedb02cc",
+  "name": "Atelier 505",
+  "address": "505 Tremont Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2003,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a821568a",
+  "name": "West End Place",
+  "address": "150 Staniford Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1916,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6e2c8165",
+  "address": "402 Rindge Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1970,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7a663177",
+  "name": "Emerson Place Apartments",
+  "address": "1-25 Emerson Place",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1960,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "37d97e43",
+  "name": "Urbane at Alewife",
+  "address": "50 Cambridgepark Drive",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2020,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "28248434",
+  "name": "Two Hawthorne Place",
+  "address": "2 Hawthorne Place",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": null,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7c13ed4c",
+  "name": "Nine Hawthorne Place",
+  "address": "2 Hawthorne Place",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": null,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "37e8ed7b",
+  "address": "2-26 New Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2015,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e13fc25b",
+  "address": "50 Liberty Drive",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": null,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2f4b173b",
+  "name": "One North",
+  "address": "100 Heard Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2014,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5891e354",
+  "address": "65 Egremont Road",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1978,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "88a2a5cb",
+  "name": "Tango",
+  "address": "2 Earhart Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2006,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "52c21622",
+  "address": "20 Inner Belt Rd Club",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2021,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1bca424f",
+  "address": "131 Coolidge Avenue",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1981,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7c1e55dc",
+  "name": "1330 Boylston",
+  "address": "1304-1330 Boylston St Comm",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": null,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b9266077",
+  "address": "130 Cambridgepark Drive",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2017,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "48857f20",
+  "address": "125 Guest Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2018,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "087083a0",
+  "address": "325 Commandants Way",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2009,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c60c9d5f",
+  "name": "Babcock Tower Apartments",
+  "address": "195 Gardner Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1974,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9d402a60",
+  "address": "362-364 Rindge Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1980,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e816770e",
+  "name": "Charlesbank Apartments",
+  "address": "650 Huntington Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1961,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "caf49f82",
+  "address": "20 Webster Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1986,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "38555e6d",
+  "name": "The Harvey",
+  "address": "480-570 Rutherford Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 1920,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "de09fe2d",
+  "address": "300 Pier 4 Boulevard",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2017,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3e98b233",
+  "name": "Whittier Place",
+  "address": "6 Whittier Place",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1964,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5d1b6544",
+  "address": "159-199 Washington Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2019,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6a11a084",
+  "address": "1515 Commonwealth Avenue",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": null,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c0f1eb2e",
+  "name": "Thomas Graves Landing",
+  "address": "6 Canal Park",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 1986,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "51898451",
+  "address": "223 Concord Tpke",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2012,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "06998acd",
+  "name": "315 on A",
+  "address": "319R A Street",
+  "reason": "homes",
+  "why": "Apartments, according to the public tax record.",
+  "built": 2012,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1f52161d",
+  "address": "45 Lewis Street",
+  "reason": "homes",
+  "why": "Condominiums, according to the public tax record.",
+  "built": 2020,
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "040556dc",
+  "name": "Longwood Galleria",
+  "address": "400 Brookline Avenue, Boston",
+  "reason": "shops",
+  "why": "A retail and food court complex with many small shops, so no single company names it.",
+  "built": 1966,
+  "tenants": [
+   "CVS Pharmacy",
+   "Dunkin'"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fbe7efe6",
+  "name": "The TRACK at New Balance",
+  "address": "91 Guest Street, Boston",
+  "reason": "multi",
+  "why": "New Balance's indoor track, sports and music venue at Boston Landing.",
+  "tenants": [
+   "New Balance"
+  ],
+  "source": "https://www.thetrackatnewbalance.com/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0fc2f56f",
+  "name": "BMC Brighton",
+  "address": "736 Cambridge Street, Boston",
+  "reason": "multi",
+  "why": "Main campus of Boston Medical Center - Brighton, formerly St. Elizabeth's Medical Center.",
+  "built": 1968,
+  "tenants": [
+   "Boston Medical Center - Brighton"
+  ],
+  "source": "https://www.bmchealthsystem.org/bmc-brighton/about/senior-leadership-team",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7c1094de",
+  "name": "421 Park",
+  "address": "421 Park Drive, Boston",
+  "reason": "empty",
+  "why": "A lab tower finished in 2026 without a tenant; Boston Children's agreed to buy the rest of it and has not reported moving in.",
+  "built": 2026,
+  "tenants": [],
+  "source": "https://bankerandtradesman.com/alexandria-sells-fenway-lab-tower-to-childrens/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "93bd3eea",
+  "name": "Center for Life Science Boston",
+  "address": "3 Blackfan Circle, Boston",
+  "reason": "multi",
+  "why": "A large shared lab tower rented to several Longwood research institutions.",
+  "built": 2008,
+  "tenants": [
+   "Beth Israel Deaconess Medical Center",
+   "Boston Children's Hospital"
+  ],
+  "source": "https://hemostasis.bidmc.org/contact/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7ff9d8be",
+  "name": "Merck Research Laboratories",
+  "address": "33 Avenue Louis Pasteur, Boston",
+  "reason": "multi",
+  "why": "Merck's Boston drug discovery center.",
+  "built": 2004,
+  "tenants": [
+   "Merck"
+  ],
+  "source": "https://maps.apple.com/place?place-id=I4095405570385AE0",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f10f9b83",
+  "name": "176 Lincoln Street",
+  "address": "176 Lincoln St, Boston",
+  "reason": "changing",
+  "why": "A never-finished telecom hotel, vacant for over 20 years; new owners plan 257 apartments, with work due by late 2027.",
+  "built": 2002,
+  "tenants": [],
+  "source": "https://newzino.com/story/boston-berkeley-buys-long-delayed-allston-development-site-f45c74",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4e303968",
+  "name": "VA Boston Jamaica Plain",
+  "address": "150 South Huntington Avenue, Boston",
+  "reason": "public",
+  "why": "A U.S. Department of Veterans Affairs medical center.",
+  "tenants": [
+   "VA Boston Healthcare System"
+  ],
+  "source": "https://www.va.gov/boston-health-care/locations/jamaica-plain-va-medical-center/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ef538b47",
+  "name": "133 Brookline Avenue",
+  "address": "133 Brookline Av, Boston",
+  "reason": "multi",
+  "why": "A medical office building that houses Atrius Health's Kenmore practice.",
+  "built": 1999,
+  "tenants": [
+   "Atrius Health"
+  ],
+  "source": "https://www.atriushealth.org/locations/kenmore",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8ef4bb07",
+  "name": "610 Albany Street Garage",
+  "address": "610 Albany St, Boston",
+  "reason": "garage",
+  "why": "A parking garage on the Boston University medical campus.",
+  "built": 2006,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f1cc8e6e",
+  "name": "Allston Landing biomanufacturing plant",
+  "address": "500 Soldiers Field Road, Boston",
+  "reason": "unknown",
+  "why": "A former Genzyme drug plant; Resilience announced in 2025 it would wind it down, and no new user is confirmed.",
+  "built": 1991,
+  "tenants": [],
+  "source": "https://www.biopharmadive.com/news/national-resilience-manufacturing-operations-wind-down/750246/",
+  "basis": "researched",
+  "asOf": "2025",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6808ddab",
+  "name": "Brookline High School",
+  "address": "115 Greenough St, Brookline",
+  "reason": "public",
+  "why": "Brookline's public high school.",
+  "built": 1922,
+  "tenants": [
+   "Brookline High School"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0f2f5aa5",
+  "name": "Suffolk County House of Correction",
+  "address": "20 Bradston Street, Boston",
+  "reason": "public",
+  "why": "The county jail run by the Suffolk County Sheriff's Department.",
+  "built": 1990,
+  "tenants": [
+   "Suffolk County Sheriff's Department"
+  ],
+  "source": "https://scsdma.org/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0b393840",
+  "name": "Boston Water and Sewer Commission",
+  "address": "980 Harrison Avenue, Boston",
+  "reason": "public",
+  "why": "Headquarters of the agency that runs Boston's water and sewer pipes.",
+  "tenants": [
+   "Boston Water and Sewer Commission"
+  ],
+  "source": "https://www.boston.gov/node/16577141",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "74d0af98",
+  "name": "10 Guest Street",
+  "address": "10 Guest St, Boston",
+  "reason": "multi",
+  "why": "A WGBH-owned office building at Boston Landing with several tenants.",
+  "tenants": [
+   "BR+A Consulting Engineers",
+   "Boston Book Festival"
+  ],
+  "source": "https://www.loopnet.com/Listing/10-Guest-St-Brighton-MA/40530356/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2296b2e0",
+  "name": "Madison Park Technical Vocational High School",
+  "address": "55 Malcolm X Blvd, Boston",
+  "reason": "public",
+  "why": "Boston's public vocational-technical high school.",
+  "built": 1976,
+  "tenants": [
+   "Madison Park Technical Vocational High School"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "57321f4f",
+  "name": "BU medical school instructional building",
+  "address": "72 East Concord Street, Boston",
+  "reason": "multi",
+  "why": "Teaching building of Boston University's medical school.",
+  "tenants": [
+   "Boston University"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b6f0b3ab",
+  "name": "Crosstown Center Garage",
+  "address": "811 Massachusetts Av, Boston",
+  "reason": "garage",
+  "why": "The parking garage for the Crosstown Center complex.",
+  "built": 2003,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "30631352",
+  "name": "15 Guest Street Garage",
+  "address": "15 Guest St, Boston",
+  "reason": "garage",
+  "why": "A parking garage at Boston Landing.",
+  "built": 2000,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4a92c8d4",
+  "name": "J Vue at the LMA",
+  "address": "75 St Alphonsus St, Boston",
+  "reason": "homes",
+  "why": "An apartment tower next to the Longwood medical area.",
+  "built": 1970,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4158cd74",
+  "name": "DoubleTree Suites Boston-Cambridge",
+  "address": "400 Soldiers Field Rd, Boston",
+  "reason": "hotel",
+  "why": "A riverside hotel; Scullers Jazz Club plays on its ground floor.",
+  "built": 1985,
+  "tenants": [
+   "DoubleTree Suites by Hilton",
+   "Scullers Jazz Club"
+  ],
+  "source": "https://www.scullersjazz.com/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "810b2ac9",
+  "name": "Widett Circle warehouse",
+  "address": "100 Widett Ci, Boston",
+  "reason": "unknown",
+  "why": "A warehouse at Widett Circle, where the MBTA plans a train yard; its current user is not confirmed.",
+  "built": 1969,
+  "tenants": [],
+  "source": "https://mass.streetsblog.org/2026/09/03/mbta-reveals-its-plans-for-phase-1-of-new-widett-circle-rail-yard",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "47309a58",
+  "name": "Florida Ruffin Ridley School",
+  "address": "345 Harvard St, Brookline",
+  "reason": "public",
+  "why": "A Brookline public elementary and middle school.",
+  "built": 1913,
+  "tenants": [
+   "Florida Ruffin Ridley School"
+  ],
+  "source": "https://www.hmfh.com/project/florida-ruffin-ridley-school/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "24901fdc",
+  "name": "New England Baptist Hospital",
+  "address": "125 Parker Hill Avenue, Boston",
+  "reason": "multi",
+  "why": "Part of the campus of New England Baptist, an orthopedic hospital on Parker Hill.",
+  "tenants": [
+   "New England Baptist Hospital"
+  ],
+  "source": "https://www.nebh.org/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "745d455e",
+  "name": "NEIDL",
+  "address": "620 Albany St, Boston",
+  "reason": "multi",
+  "why": "Boston University's high-containment infectious disease lab.",
+  "built": 2007,
+  "tenants": [
+   "Boston University"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6a637cd6",
+  "name": "Foodmart Road warehouses",
+  "address": "1 63 Foodmart Rd, Boston",
+  "reason": "industrial",
+  "why": "Wholesale food warehouses at Widett Circle, next to the MBTA's planned train yard.",
+  "built": 1969,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f44f7098",
+  "name": "FORUM Boston Landing",
+  "address": "60 Guest St, Boston",
+  "reason": "empty",
+  "why": "A new lab building that was still offering all its lab floors for lease in December 2026.",
+  "tenants": [],
+  "source": "https://www.propertyshark.com/cre/commercial-property/us/ma/brighton/boston-landing-60-guest-street/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "29c01741",
+  "name": "East Newton Pavilion",
+  "address": "88 East Newton Street, Boston",
+  "reason": "changing",
+  "why": "A former Boston Medical Center building being rebuilt as the new home of Shattuck Hospital.",
+  "built": 1973,
+  "tenants": [],
+  "source": "https://shattuckhospitalrelocation.gilbaneco.com/Project-Updates",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d2232de5",
+  "name": "99 Kent Street",
+  "address": "99 Kent Street, Brookline",
+  "reason": "homes",
+  "why": "An affordable senior apartment building run by WinnCompanies, so no business sign.",
+  "built": 1975,
+  "tenants": [
+   "WinnCompanies"
+  ],
+  "source": "https://brookline.news/town-commits-4-million-to-help-keep-a-brookline-village-apartment-building-affordable/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e2b24bdf",
+  "name": "20 Overland",
+  "address": "20 Overland Street, Boston",
+  "reason": "multi",
+  "why": "A renovated office and lab building near Fenway Park with several tenants.",
+  "tenants": [
+   "Dana-Farber Cancer Institute"
+  ],
+  "source": "https://www.cityfeet.com/cont/listing/20-overland-st-boston-ma-02215/cs34424034",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6dc14f31",
+  "name": "Reggie Lewis Track and Athletic Center",
+  "address": "1350 Tremont Street, Boston",
+  "reason": "public",
+  "why": "A public indoor track and athletic center at Roxbury Community College.",
+  "tenants": [
+   "Roxbury Community College"
+  ],
+  "source": "https://rcc.mass.edu/explore/news-updates/2026-commencement-speaker.html",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "81242844",
+  "name": "Solomon Carter Fuller Mental Health Center",
+  "address": "85 East Newton Street, Boston",
+  "reason": "public",
+  "why": "A state mental health center.",
+  "built": 1978,
+  "tenants": [
+   "Massachusetts Department of Mental Health"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c12f55f2",
+  "name": "Lubin-O'Donnell Center",
+  "address": "103 Pilgrim Road, Boston",
+  "reason": "multi",
+  "why": "The Winsor School's center for performing arts, athletics and wellness.",
+  "built": 2015,
+  "tenants": [
+   "The Winsor School"
+  ],
+  "source": "https://rawnarch.com/projects/winsor-lubin-center.html",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6129872f",
+  "name": "Levinson Tower",
+  "address": "15 37 St Albans Rd, Boston",
+  "reason": "homes",
+  "why": "A residential tower in the Mission Park housing community.",
+  "built": 1977,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fdd50cfe",
+  "name": "Center for Advanced Biomedical Research",
+  "address": "700 Albany St, Boston",
+  "reason": "multi",
+  "why": "A Boston University medical campus research building.",
+  "tenants": [
+   "Boston University"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0a3d0753",
+  "name": "Amtrak Southampton Yard",
+  "address": "400 Southampton St, Boston",
+  "reason": "public",
+  "why": "Amtrak's train maintenance facility.",
+  "built": 1985,
+  "tenants": [
+   "Amtrak"
+  ],
+  "source": "https://mass.streetsblog.org/2025/11/11/photos-amtraks-583-million-project-to-upgrade-its-boston-maintenance-facilities",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d02111c4",
+  "name": "Herb Chambers Jaguar Land Rover",
+  "address": "1188 Commonwealth Av, Boston",
+  "reason": "shops",
+  "why": "A car dealership.",
+  "built": 2020,
+  "tenants": [
+   "Herb Chambers"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "03bc193b",
+  "name": "The Auerbach Center",
+  "address": "40 Guest St, Boston",
+  "reason": "multi",
+  "why": "The Boston Celtics' practice facility at New Balance's Boston Landing.",
+  "built": 2018,
+  "tenants": [
+   "Boston Celtics"
+  ],
+  "source": "https://seniorconnection.org/celtics-event-share-the-harvest/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "38d390ab",
+  "name": "Longwood Center",
+  "address": "360 Longwood Av, Boston",
+  "reason": "multi",
+  "why": "Home of Dana-Farber's Longwood Center, where several of its patient programs see people.",
+  "tenants": [
+   "Dana-Farber Cancer Institute"
+  ],
+  "source": "https://www.dana-farber.org/locations/longwood-center",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8510d985",
+  "name": "10 Brookline Place",
+  "address": "10 Brookline Pl West, Brookline",
+  "reason": "multi",
+  "why": "An office building by Brookline Village T stop, fully leased to Dana-Farber Cancer Institute.",
+  "built": 1971,
+  "tenants": [
+   "Dana-Farber Cancer Institute"
+  ],
+  "source": "https://www.bulfinch.com/property/10-brookline-place/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b8f4039f",
+  "name": "Crosstown Center",
+  "address": "801 Massachusetts Av, Boston",
+  "reason": "multi",
+  "why": "A hotel and office complex where Boston Medical Center runs clinics.",
+  "built": 2006,
+  "tenants": [
+   "Boston Medical Center"
+  ],
+  "source": "https://www.bmc.org/adult-primary-care",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e4e3eb58",
+  "name": "99 Coolidge Avenue",
+  "address": "99 Coolidge Avenue, Watertown",
+  "reason": "multi",
+  "why": "A shared lab building in Watertown rented to several biotech companies.",
+  "built": 2021,
+  "tenants": [
+   "Foghorn Therapeutics"
+  ],
+  "source": "https://foghorntx.com/contact/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a8825b66",
+  "name": "Building at Guest and North Beacon Streets",
+  "address": "145 N Beacon St, Boston",
+  "reason": "unknown",
+  "why": "The old tax address does not match what stands here now at Boston Landing.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "08915f96",
+  "name": "Orchard Gardens K-8 School",
+  "address": "906 Albany St, Boston",
+  "reason": "public",
+  "why": "A Boston public school.",
+  "built": 2001,
+  "tenants": [
+   "Orchard Gardens K-8 School"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7fe4f972",
+  "name": "Brighton High School",
+  "address": "25 Warren St, Boston",
+  "reason": "public",
+  "why": "A Boston public high school.",
+  "tenants": [
+   "Brighton High School"
+  ],
+  "source": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=250279000208",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fd9bbfad",
+  "name": "South Bay shopping center stores",
+  "address": "7 Allstate Rd, Boston",
+  "reason": "shops",
+  "why": "Big-box retail at South Bay.",
+  "built": 1993,
+  "tenants": [
+   "The Home Depot",
+   "Target"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6a28a99d",
+  "name": "Brookline Place Garage",
+  "address": "1 Brookline Pl, Brookline",
+  "reason": "garage",
+  "why": "A parking garage serving Brookline Place.",
+  "built": 1986,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0e193e38",
+  "name": "Alewife Station Parking Garage",
+  "address": "Alewife Station, Cambridge",
+  "reason": "garage",
+  "why": "Parking garage at the Red Line's Alewife station, so there is no company to show.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c4c14e09",
+  "name": "Technology Square Garage",
+  "address": "595 Technology Sq, Cambridge",
+  "reason": "garage",
+  "why": "The parking garage for the Technology Square lab campus.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5462875d",
+  "name": "Novartis Amenities Building",
+  "address": "254 Massachusetts Ave, Cambridge",
+  "reason": "multi",
+  "why": "Part of Novartis's Massachusetts Avenue research campus.",
+  "tenants": [
+   "Novartis"
+  ],
+  "source": "https://www.vhb.com/real-estate/biomedical-research/novartis/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4cf0a374",
+  "name": "Boston Marriott Cambridge",
+  "address": "50 Broadway, Cambridge",
+  "reason": "hotel",
+  "why": "A Kendall Square hotel rather than an office building.",
+  "tenants": [
+   "Boston Marriott Cambridge"
+  ],
+  "source": "https://www.marriott.com/en-us/hotels/boscb-boston-marriott-cambridge/overview/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e7bee79c",
+  "name": "75-125 Binney Street",
+  "address": "75-125 Binney St, Cambridge",
+  "reason": "multi",
+  "why": "Takeda lab and office buildings; some of the space at 75 Binney has been put up for sublease.",
+  "built": 2014,
+  "tenants": [
+   "Takeda"
+  ],
+  "source": "https://bankerandtradesman.com/takeda-offers-four-cambridge-buildings-for-sublease/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f6244755",
+  "name": "Cambridge Riverview",
+  "address": "245 First Street, Cambridge",
+  "reason": "multi",
+  "why": "A multi-tenant office tower, including flexible offices run by Regus.",
+  "tenants": [
+   "Regus"
+  ],
+  "source": "https://www.commercialcafe.com/coworking-property/us/ma/cambridge/ma-cambridge-kendall-square/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a9057c1c",
+  "name": "Fresh Pond Mall",
+  "address": "168-210 Alewife Brook Pkwy, Cambridge",
+  "reason": "shops",
+  "why": "A shopping center anchored by Whole Foods Market.",
+  "built": 1978,
+  "tenants": [
+   "Whole Foods Market"
+  ],
+  "source": "https://www.commercialsearch.com/commercial-property/us/ma/cambridge/fresh-pond-mall",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6c9def77",
+  "name": "50-60 Binney Street",
+  "address": "54-64 Binney St, Cambridge",
+  "reason": "unknown",
+  "why": "Twin lab and office buildings on Binney Street; who uses them today could not be confirmed.",
+  "built": 2016,
+  "tenants": [],
+  "source": "https://www.sec.gov/Archives/edgar/data/1293971/000129397125000003/blue-20250213.htm",
+  "basis": "researched",
+  "asOf": "2024-08",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "af741e30",
+  "name": "One Kendall Square Garage",
+  "address": "1 Kendall Sq-2200, Cambridge",
+  "reason": "garage",
+  "why": "The parking garage for the One Kendall Square complex.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "aaddc9dd",
+  "name": "355 Main Street",
+  "address": "355 Main St, Cambridge",
+  "reason": "unknown",
+  "why": "A Kendall Center tower joined to Google's newer 325 Main; who uses 355 today is not confirmed.",
+  "built": 1982,
+  "tenants": [],
+  "source": "https://www.pickardchilton.com/work/google-cambridge",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "46e8ba9b",
+  "name": "360 Binney Street",
+  "address": "360 Binney St, Cambridge",
+  "reason": "multi",
+  "why": "Amgen's Cambridge research and operations center.",
+  "built": 2002,
+  "tenants": [
+   "Amgen"
+  ],
+  "source": "https://www.amgenbd.com/s/contact-us",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3a5b554f",
+  "name": "Twenty|20",
+  "address": "20 Child Street, Cambridge",
+  "reason": "homes",
+  "why": "An apartment building near North Point, so people live here rather than work.",
+  "built": 2013,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9588b5d2",
+  "name": "100 Binney Street",
+  "address": "100 Binney St, Cambridge",
+  "reason": "multi",
+  "why": "A shared lab and office building; Bristol Myers Squibb opened research labs here and later sublet much of its space.",
+  "built": 2016,
+  "tenants": [],
+  "source": "https://www.costar.com/article/708328416/this-could-be-a-sign-the-office-market-has-reached-peak-sublease-level",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8e199f58",
+  "name": "45-75 Sidney Street",
+  "address": "45-75 Sidney St, Cambridge",
+  "reason": "unknown",
+  "why": "Blueprint Medicines' former headquarters; owner Sanofi is closing it at the end of 2026 and moving staff out.",
+  "built": 1999,
+  "tenants": [],
+  "source": "https://pharmaphorum.com/news/sanofi-lay-229-blueprint-employees-close-offices",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "84e4a72b",
+  "name": "Tobin Montessori and Darby Vassall Upper School",
+  "address": "197-227 Vassal Ln, Cambridge",
+  "reason": "public",
+  "why": "Cambridge's new public school complex, opened in September 2025.",
+  "built": 2025,
+  "tenants": [
+   "Tobin Montessori School",
+   "Darby Vassall Upper School"
+  ],
+  "source": "https://www.cambridgema.gov/Departments/publicworks/news/2025/08/cambridgecelebratesopeningofnewtobinmontessoridarbyvassallupperschoolscommunitycomplex",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "786a6975",
+  "name": "181 Massachusetts Avenue",
+  "address": "181 Massachusetts Ave, Cambridge",
+  "reason": "multi",
+  "why": "Novartis research buildings on land leased from MIT.",
+  "built": 2014,
+  "tenants": [
+   "Novartis"
+  ],
+  "source": "https://web.mit.edu/css/projects/181-massachusetts-avenue.html",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3bff7bb5",
+  "name": "Hyatt Regency Boston/Cambridge",
+  "address": "575 Memorial Drive, Cambridge",
+  "reason": "hotel",
+  "why": "A riverfront hotel on Memorial Drive.",
+  "built": 1976,
+  "tenants": [
+   "Hyatt Regency Boston/Cambridge"
+  ],
+  "source": "https://www.hyatt.com/hyatt-regency/en-US/bosrc-hyatt-regency-boston-cambridge/faqs",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ac33b27d",
+  "name": "100 Technology Square",
+  "address": "545 Technology Sq, Cambridge",
+  "reason": "unknown",
+  "why": "A lab and office building with space offered for sublease; occupants not confirmed.",
+  "built": 2003,
+  "tenants": [],
+  "source": "https://www.loopnet.com/Listing/100-Technology-Sq-Cambridge-MA/35351212/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "84b42db9",
+  "name": "273 First Street",
+  "address": "273 First St, Cambridge",
+  "reason": "unknown",
+  "why": "No current occupant or project could be confirmed for this large building.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "122274d2",
+  "name": "650 East Kendall Street",
+  "address": "650 E Kendall St, Cambridge",
+  "reason": "multi",
+  "why": "A Kendall Square lab and office building that Takeda is keeping as it consolidates its Cambridge space.",
+  "built": 2007,
+  "tenants": [
+   "Takeda"
+  ],
+  "source": "https://bankerandtradesman.com/takeda-offers-four-cambridge-buildings-for-sublease/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9a860d52",
+  "name": "40 Landsdowne Street",
+  "address": "40 Landsdowne St, Cambridge",
+  "reason": "multi",
+  "why": "A Takeda lab building whose space has been offered for sublease during consolidation.",
+  "built": 2001,
+  "tenants": [
+   "Takeda"
+  ],
+  "source": "https://www.cushmanwakefield.com/en/united-states/properties/for-lease/life-sciences/ma/cambridge/40-landsdowne-street/s81726-262808-l",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2217eec7",
+  "name": "Museum of Science Parking Garage",
+  "address": "2-14 Monsignor Obrien Hwy, Cambridge",
+  "reason": "garage",
+  "why": "The parking garage that serves the Museum of Science.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "06e88f6a",
+  "name": "University Park Parking Garage",
+  "address": "80 Landsdowne St, Cambridge",
+  "reason": "garage",
+  "why": "A parking garage for the University Park development near MIT.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "03148385",
+  "name": "First Street Garage",
+  "address": "51-69 First St, Cambridge",
+  "reason": "garage",
+  "why": "A parking garage near the CambridgeSide area.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "506a036a",
+  "name": "One Main Street",
+  "address": "One Main Street, Cambridge",
+  "reason": "multi",
+  "why": "An office tower at the foot of the Longfellow Bridge, home to Ipsen's North American headquarters.",
+  "built": 1985,
+  "tenants": [
+   "Ipsen"
+  ],
+  "source": "https://www.ipsen.com/us/contact/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fbda29ec",
+  "name": "125 CambridgePark Drive",
+  "address": "125 Cambridgepark Dr, Cambridge",
+  "reason": "multi",
+  "why": "A shared Alewife office building; the city's Retirement Board is one occupant.",
+  "built": 1985,
+  "tenants": [
+   "Cambridge Retirement Board"
+  ],
+  "source": "https://cambridgeretirementma.gov/contact-us/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "99f13ddb",
+  "name": "EF Education First headquarters",
+  "address": "Two Education Circle, Cambridge",
+  "reason": "multi",
+  "why": "The North American headquarters of the education and travel company EF.",
+  "built": 2014,
+  "tenants": [
+   "EF Education First"
+  ],
+  "source": "https://www.ef.edu/contact/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "068121bb",
+  "name": "MIT Building NE18",
+  "address": "265-275 Main St, Cambridge",
+  "reason": "unknown",
+  "why": "A building listed as MIT's NE18; who uses it today could not be confirmed.",
+  "built": 1986,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "59aae1be",
+  "name": "The Royal Sonesta Boston",
+  "address": "23 Cambridge Pkwy, Cambridge",
+  "reason": "hotel",
+  "why": "The Royal Sonesta hotel beside the Charles River.",
+  "built": 1990,
+  "tenants": [
+   "Royal Sonesta Boston"
+  ],
+  "source": "https://www.cambridgema.gov/assess/PropertyDatabase/9-31",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "101fc4ff",
+  "name": "35 CambridgePark Drive",
+  "address": "35 Cambridgepark Dr, Cambridge",
+  "reason": "multi",
+  "why": "A shared lab building at Alewife; Zealand Pharma opened a research hub here in 2026.",
+  "built": 2017,
+  "tenants": [
+   "Zealand Pharma"
+  ],
+  "source": "https://www.costar.com/article/1362706963/weight-loss-drugmaker-zealand-pharma-selects-boston-to-anchor-us-growth",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "81fe9444",
+  "name": "115 Broadway",
+  "address": "115R Broadway, Cambridge",
+  "reason": "multi",
+  "why": "Part of Biogen's Kendall Square campus, with a company cafe at this address.",
+  "built": 2005,
+  "tenants": [
+   "Biogen"
+  ],
+  "source": "https://biogen.aramarkcafe.com/en/locationsandmenus/massachusetts/cambridgebuilding6cafe/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "80b9792a",
+  "name": "GENESIS 640 Memorial Drive",
+  "address": "640 Memorial Drive, Cambridge",
+  "reason": "multi",
+  "why": "A riverside lab building in a former Ford car factory, with some space offered for lease.",
+  "tenants": [],
+  "source": "https://www.propertyshark.com/cre/commercial-property/us/ma/cambridge/640-memorial-drive/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1099388d",
+  "name": "Hult International Business School",
+  "address": "1 Education St, Cambridge",
+  "reason": "multi",
+  "why": "The Boston-area campus of a private business school.",
+  "built": 1997,
+  "tenants": [
+   "Hult International Business School"
+  ],
+  "source": "https://www.hult.edu/mba/contact-us/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a717181c",
+  "name": "500 Technology Square",
+  "address": "575 Technology Sq, Cambridge",
+  "reason": "multi",
+  "why": "A lab building shared with MIT's soldier nanotechnology institute and the Area Four restaurant.",
+  "built": 2002,
+  "tenants": [
+   "MIT Institute for Soldier Nanotechnologies",
+   "Area Four"
+  ],
+  "source": "https://isn.mit.edu/partners",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7387230a",
+  "name": "Residence Inn Cambridge",
+  "address": "120 Broadway, Cambridge",
+  "reason": "hotel",
+  "why": "An extended-stay hotel in Kendall Square.",
+  "built": 1998,
+  "tenants": [
+   "Residence Inn Cambridge"
+  ],
+  "source": "https://www.marriott.com/en-us/hotels/boscm-residence-inn-boston-cambridge/overview/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ec4948e1",
+  "name": "200 CambridgePark Drive",
+  "address": "200 Cambridgepark Dr, Cambridge",
+  "reason": "multi",
+  "why": "A lab building that GSK took over in full in late 2025.",
+  "built": 2000,
+  "tenants": [
+   "GSK"
+  ],
+  "source": "https://www.bizjournals.com/boston/news/2025/12/05/gsk-takes-over-entire-cambridge-building.html",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f22f3bc8",
+  "name": "20 Sidney Street Garage",
+  "address": "20 Sidney St #Gu, Cambridge",
+  "reason": "garage",
+  "why": "A parking garage serving University Park.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c829c0d6",
+  "name": "320 Bent Street",
+  "address": "320 Bent St, Cambridge",
+  "reason": "multi",
+  "why": "Merck's Cambridge drug discovery labs.",
+  "built": 2001,
+  "tenants": [
+   "Merck"
+  ],
+  "source": "https://www.compbiojobs.com/jobs/4463/senior-scientist-biomarker-discovery-complex-model-systems",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b41ec7c0",
+  "name": "591 Concord Avenue",
+  "address": "591 Concord Ave, Cambridge",
+  "reason": "unknown",
+  "why": "An office and lab building; a listing offers space, and no occupant could be confirmed.",
+  "built": 2017,
+  "tenants": [],
+  "source": "https://www.loopnet.com/property/591-concord-ave-cambridge-ma-02138/25017-000419530/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fe2c6762",
+  "name": "50 Hampshire Street",
+  "address": "205 Broadway, Cambridge",
+  "reason": "unknown",
+  "why": "A lab and office building with a floor offered for sublease; occupants not confirmed.",
+  "tenants": [],
+  "source": "https://www.cresa.com/locations/north-america/massachusetts/boston-ma/subleases-and-sales/50-hampshire-street",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "19768b31",
+  "name": "35 Landsdowne Street",
+  "address": "35 Landsdowne St, Cambridge",
+  "reason": "multi",
+  "why": "A Takeda building whose space has been offered for sublease during consolidation.",
+  "built": 2001,
+  "tenants": [
+   "Takeda"
+  ],
+  "source": "https://www.costar.com/article/1804614243/takeda-looks-to-offload-nearly-half-a-million-square-feet-of-office-space-near-boston",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "42905700",
+  "name": "150 CambridgePark Drive",
+  "address": "150 Cambridgepark Dr, Cambridge",
+  "reason": "multi",
+  "why": "A shared Alewife office and lab building where Exo Therapeutics works.",
+  "built": 1986,
+  "tenants": [
+   "Exo Therapeutics"
+  ],
+  "source": "https://exo-therapeutics.com/contact/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6c47de57",
+  "name": "25 First Street",
+  "address": "25 First Street, Cambridge",
+  "reason": "unknown",
+  "why": "The Davenport, long home to HubSpot offices; today's use could not be confirmed.",
+  "tenants": [],
+  "source": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4982c8bc",
+  "name": "Courtyard Boston Cambridge",
+  "address": "777 Memorial Drive, Cambridge",
+  "reason": "hotel",
+  "why": "A riverfront hotel on Memorial Drive.",
+  "built": 1968,
+  "tenants": [
+   "Courtyard by Marriott"
+  ],
+  "source": "https://www.marriott.com/en-us/hotels/boscy-courtyard-boston-cambridge/overview/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b601a09e",
+  "name": "300 Massachusetts Avenue",
+  "address": "294-310 Massachusetts Ave, Cambridge",
+  "reason": "multi",
+  "why": "A Takeda building whose space has been offered for sublease during consolidation.",
+  "built": 2014,
+  "tenants": [
+   "Takeda"
+  ],
+  "source": "https://www.costar.com/article/1804614243/takeda-looks-to-offload-nearly-half-a-million-square-feet-of-office-space-near-boston",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c45f8c7a",
+  "name": "South Station Tower",
+  "address": "680 Atlantic Ave, Boston",
+  "reason": "multi",
+  "why": "A 51-story tower that opened in 2025 above South Station, with offices below Ritz-Carlton condos.",
+  "built": 2025,
+  "tenants": [
+   "Jones Day",
+   "FM"
+  ],
+  "source": "https://bankerandtradesman.com/downtown-law-firm-relocating-to-south-station-tower/",
+  "basis": "researched",
+  "asOf": "2026-07",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "98846a38",
+  "name": "InterContinental Boston",
+  "address": "510 Atlantic Ave, Boston",
+  "reason": "hotel",
+  "why": "A waterfront hotel of 424 rooms, with private residences in the same building.",
+  "built": 2006,
+  "tenants": [
+   "InterContinental Boston"
+  ],
+  "source": "https://guide.michelin.com/en/hotels-stays/boston/intercontinental-boston-8327",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f79ceb4f",
+  "name": "Saltonstall Building (100 Cambridge Street)",
+  "address": "100 Cambridge St, Boston",
+  "reason": "multi",
+  "why": "A state office tower rebuilt in the early 2000s and now leased by the state and others.",
+  "built": 1965,
+  "tenants": [
+   "Massachusetts Department of Revenue",
+   "Sattler College"
+  ],
+  "source": "https://en.wikipedia.org/wiki/100_Cambridge_Street",
+  "basis": "researched",
+  "asOf": "2026-05",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a5cbff60",
+  "name": "EchelonSeaport residences",
+  "address": "133 Seaport Blvd, Boston",
+  "reason": "homes",
+  "why": "One of the Echelon Seaport condominium towers, homes over ground-floor shops.",
+  "tenants": [],
+  "source": "https://www.apartments.com/building/echelonseaport-towers-1-2-boston-ma/wm7tv0h/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1eed24ac",
+  "name": "165 Main Street (MIT Kendall Square Site 1)",
+  "address": "165 Main St, Cambridge",
+  "reason": "homes",
+  "why": "An MIT-developed apartment tower with about 300 homes over shops, finished in 2022.",
+  "built": 2022,
+  "tenants": [],
+  "source": "https://capitalprojects.mit.edu/projects/165-main-street-kendall-square",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c11fbd5d",
+  "name": "Ted and Vada Stanley Building",
+  "address": "75 Ames St, Cambridge",
+  "reason": "multi",
+  "why": "Broad Institute research building, home of its Stanley Center for Psychiatric Research.",
+  "built": 2014,
+  "tenants": [
+   "Broad Institute"
+  ],
+  "source": "https://brain.broadinstitute.org/contact",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0e7115c6",
+  "name": "One Dalton (Four Seasons)",
+  "address": "1 Dalton St, Boston",
+  "reason": "hotel",
+  "why": "A 61-story tower with a Four Seasons hotel below private residences.",
+  "built": 2019,
+  "tenants": [
+   "Four Seasons Hotel One Dalton Street"
+  ],
+  "source": "https://rebusinessonline.com/carpenter-co-completes-61-story-hotel-residential-tower-in-boston/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "82be4794",
+  "name": "Cambridge Center Garage",
+  "address": "73-77 Ames St, Cambridge",
+  "reason": "garage",
+  "why": "A Kendall Square parking garage next to the Broad Institute.",
+  "tenants": [],
+  "source": "https://www.cambridgema.gov/-/media/Files/CDD/ZoningDevel/SpecialPermits/sp206/sp206_decision_20090604.pdf",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ce05b6d4",
+  "name": "Mandarin Oriental, Boston",
+  "address": "776 Boylston St, Boston",
+  "reason": "hotel",
+  "why": "A Back Bay luxury hotel with residences and street-level shops.",
+  "built": 2008,
+  "tenants": [
+   "Mandarin Oriental, Boston"
+  ],
+  "source": "https://www.mandarinoriental.com/en/boston/back-bay",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "97971455",
+  "name": "Four Seasons Hotel Boston",
+  "address": "200 Boylston St, Boston",
+  "reason": "hotel",
+  "why": "A hotel and residences facing the Public Garden.",
+  "built": 1985,
+  "tenants": [
+   "Four Seasons Hotel Boston"
+  ],
+  "source": "https://press.fourseasons.com/boston/hotel-facts/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "733ad5f2",
+  "name": "Lyra",
+  "address": "258 Huntington Ave, Boston",
+  "reason": "homes",
+  "why": "A new apartment tower of 432 homes beside the Huntington Theatre.",
+  "built": 2026,
+  "tenants": [],
+  "source": "https://www.bozzuto.com/apartments-for-rent/ma/boston/lyra",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3ead8bc7",
+  "name": "PUMA North America headquarters",
+  "address": "455 Grand Union Blvd, Somerville",
+  "reason": "multi",
+  "why": "PUMA moved its North American headquarters to this Assembly Row building in 2021.",
+  "built": 2021,
+  "tenants": [
+   "PUMA North America"
+  ],
+  "source": "https://us-puma.zendesk.com/hc/en-us/articles/38819354926363-Imprint-and-Legal",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4d96bb97",
+  "name": "The Ritz-Carlton, Boston",
+  "address": "10 Avery St, Boston",
+  "reason": "hotel",
+  "why": "A Ritz-Carlton hotel across from Boston Common.",
+  "tenants": [
+   "The Ritz-Carlton, Boston"
+  ],
+  "source": "https://www.ritzcarlton.com/en/hotels/boston",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f661529b",
+  "name": "W Boston",
+  "address": "100 Stuart St, Boston",
+  "reason": "hotel",
+  "why": "A Theatre District hotel with condominiums above.",
+  "built": 2009,
+  "tenants": [
+   "W Boston"
+  ],
+  "source": "https://www.marriott.com/en-us/hotels/boswh-w-boston/overview/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f3b830fd",
+  "name": "Watermark Seaport",
+  "address": "85 Seaport Blvd, Boston",
+  "reason": "homes",
+  "why": "An apartment tower with shops and restaurants at street level.",
+  "tenants": [],
+  "source": "https://group.skanska.com/projects/203184/Watermark-Seaport",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "150042cc",
+  "name": "226 Causeway Street",
+  "address": "226 Causeway St, Boston",
+  "reason": "multi",
+  "why": "Its office floors were 26% leased when new owners bought them in 2025. Homes sit above.",
+  "tenants": [],
+  "source": "https://northcolony.com/portfolio/226-causeway-street/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0121f5ce",
+  "name": "Government Center Garage (remaining section)",
+  "address": "50 Sudbury St, Boston",
+  "reason": "garage",
+  "why": "What is left of the Government Center Garage, much of it demolished for the Bulfinch Crossing towers.",
+  "tenants": [],
+  "source": "https://www.axios.com/local/boston/2026/04/08/haymarket-station-mbta-bus-terminal-closure-government-center-garage-demolition-bulfinch-crossing-boston-construction",
+  "basis": "researched",
+  "asOf": "2026-04",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5e8f4fd3",
+  "name": "EchelonSeaport (lower building)",
+  "address": "133 Seaport Blvd, Boston",
+  "reason": "homes",
+  "why": "Part of the Echelon Seaport condominium complex, homes over shops.",
+  "tenants": [],
+  "source": "https://www.apartments.com/building/echelonseaport-towers-1-2-boston-ma/wm7tv0h/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a1a062b7",
+  "name": "Hult House",
+  "address": "10 Education Circle, Cambridge",
+  "reason": "homes",
+  "why": "A student residence of Hult International Business School, opened in 2019.",
+  "built": 2019,
+  "tenants": [
+   "Hult International Business School"
+  ],
+  "source": "https://www.hult.edu/housing/boston/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c9fa1a47",
+  "name": "Youville House",
+  "address": "1573 Cambridge St, Cambridge",
+  "reason": "homes",
+  "why": "An assisted living residence for older people near Harvard Square.",
+  "tenants": [
+   "Youville House"
+  ],
+  "source": "https://cambridgema.gov/PropertyDatabase/11310",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fc938ee2",
+  "name": "Bowdoin Place",
+  "address": "10 Bowdoin St, Boston",
+  "reason": "homes",
+  "why": "Condominiums built in the early 2000s as part of the Saltonstall redevelopment.",
+  "built": 2003,
+  "tenants": [],
+  "source": "https://en.wikipedia.org/wiki/100_Cambridge_Street",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e0c71f4d",
+  "name": "One North",
+  "address": "150 Heard St, Chelsea",
+  "reason": "homes",
+  "why": "The second phase of the One North of Boston apartments, opened in 2016.",
+  "built": 2016,
+  "tenants": [],
+  "source": "https://www.boston.com/real-estate/luxury-homes/2016/02/02/222-new-luxury-rental-units-hit-the-market-in-chelsea/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "da3d37dd",
+  "name": "St. Julie Hall",
+  "address": "300 Brookline Ave, Boston",
+  "reason": "homes",
+  "why": "An Emmanuel College residence hall for students, opened in 2018.",
+  "built": 2018,
+  "tenants": [
+   "Emmanuel College"
+  ],
+  "source": "https://www.emmanuel.edu/student-life/campus-commuter-experience/residences-housing/residence-halls/st-julie-hall",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ed0c0bf8",
+  "name": "Idyl Fenway",
+  "address": "60 Kilmarnock St, Boston",
+  "reason": "homes",
+  "why": "An apartment building in the Fenway.",
+  "built": 2024,
+  "tenants": [],
+  "source": "https://bozzuto.com/apartments-for-rent/ma/boston/idyl/feed",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1c275017",
+  "name": "Porter 156 Lofts",
+  "address": "156 Porter St, Boston",
+  "reason": "homes",
+  "why": "A former factory in East Boston converted into more than 200 loft condos.",
+  "built": 1910,
+  "tenants": [],
+  "source": "https://apartments.com/building/porter-156-lofts-east-boston-ma/dxldqvj",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "aac16e74",
+  "name": "The St. Regis Residences, Boston",
+  "address": "150 Seaport Blvd, Boston",
+  "reason": "homes",
+  "why": "A waterfront condominium building.",
+  "built": 2022,
+  "tenants": [],
+  "source": "https://bostonmagazine.com/?p=2730246",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ed3f4015",
+  "name": "The Row Hotel at Assembly Row",
+  "address": "360 Foley St, Somerville",
+  "reason": "hotel",
+  "why": "A hotel in the Assembly Row shopping district.",
+  "built": 2018,
+  "tenants": [
+   "The Row Hotel at Assembly Row"
+  ],
+  "source": "https://hospitalitynet.org/announcement/41001399.html",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "85efa081",
+  "name": "One Harbor Shore",
+  "address": "1 Harbor Shore Drive, Boston",
+  "reason": "homes",
+  "why": "A condominium tower completed in 2026, the last building in the Fan Pier development.",
+  "built": 2026,
+  "tenants": [],
+  "source": "https://www.falloncompany.com/projects/one-harbor-shore",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e2bfed21",
+  "name": "Lovejoy Wharf residences",
+  "address": "100 Lovejoy Place, Boston",
+  "reason": "homes",
+  "why": "Condominiums on the waterfront near North Station.",
+  "built": 2017,
+  "tenants": [],
+  "source": "https://www.apartments.com/building/lovejoy-wharf-boston-ma/d87q93j",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7915836f",
+  "name": "60 Belvidere Street (former Sheraton tower)",
+  "address": "60 Belvidere St, Boston",
+  "reason": "homes",
+  "why": "A former Sheraton hotel tower converted into Northeastern University student housing.",
+  "tenants": [
+   "Northeastern University"
+  ],
+  "source": "https://housing.northeastern.edu/60belvidere",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9475c93c",
+  "name": "Winthrop Center",
+  "address": "115 Federal Street",
+  "reason": "multi",
+  "why": "A new tower of offices and residences shared by several occupants.",
+  "built": 2023,
+  "tenants": [
+   "Income Research + Management"
+  ],
+  "source": "https://www.incomeresearch.com/contact-us",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d5fc152c",
+  "name": "50 Post Office Square",
+  "address": "50 Post Office Square",
+  "reason": "multi",
+  "why": "The 1947 telephone company headquarters, renovated as Brown Brothers Harriman's Boston office.",
+  "built": 1947,
+  "tenants": [
+   "Brown Brothers Harriman"
+  ],
+  "source": "https://www.bbh.com/us/en/bbh-who-we-are/office-locations/boston-office.html",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "88742cf6",
+  "name": "One Beacon Street",
+  "address": "1 Beacon Street",
+  "reason": "multi",
+  "why": "A shared office tower with several firms' offices and some floors listed for lease.",
+  "built": 1973,
+  "tenants": [
+   "The Brattle Group",
+   "Boston Trust Walden"
+  ],
+  "source": "https://www.brattle.com/locations/boston/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e49152d0",
+  "name": "One Summer Street (Macy's block)",
+  "address": "1 Summer Street",
+  "reason": "multi",
+  "why": "Upper floors are Markley's data center, with a Macy's store below, so no office sign showed.",
+  "built": 1978,
+  "tenants": [
+   "Markley Group",
+   "Macy's"
+  ],
+  "source": "https://www.markleygroup.com/data-center",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ba8ce818",
+  "name": "One Federal",
+  "address": "1 Federal Street",
+  "reason": "multi",
+  "why": "A tower shared by law firms, state agencies and others.",
+  "built": 1976,
+  "tenants": [
+   "Morgan Lewis"
+  ],
+  "source": "https://www.morganlewis.com/locations/boston",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "387a30c4",
+  "name": "One International Place",
+  "address": "1 International Place",
+  "reason": "multi",
+  "why": "A multi-tenant office tower; law firm McCarter & English is due to move in during 2027.",
+  "built": 1985,
+  "tenants": [],
+  "source": "https://nerej.com/chiofaro-pgim-sign-mccarter-english-47466-sf-one-international-place",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "05f7c75f",
+  "name": "One Post Office Square",
+  "address": "1 Post Office Square",
+  "reason": "multi",
+  "why": "A tower rebuilt with a new glass facade and shared by several firms.",
+  "built": 1982,
+  "tenants": [
+   "Goulston & Storrs"
+  ],
+  "source": "https://www.businesswire.com/news/home/20260401922659/en",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "590db9ba",
+  "name": "McCormack Building",
+  "address": "1 Ashburton Place",
+  "reason": "public",
+  "why": "A Massachusetts state office building housing government agencies, including the Attorney General.",
+  "built": 1960,
+  "tenants": [
+   "Commonwealth of Massachusetts",
+   "Massachusetts Attorney General's Office"
+  ],
+  "source": "https://www.mass.gov/locations/attorney-generals-office-boston",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "75a3d12e",
+  "name": "60 State Street",
+  "address": "60 State Street",
+  "reason": "multi",
+  "why": "A shared office tower; law firm WilmerHale is its best-known tenant.",
+  "built": 1977,
+  "tenants": [
+   "WilmerHale"
+  ],
+  "source": "https://www.wilmerhale.com/en/insights/news/20260925-wilmerhale-named-a-law360-2026-massachusetts-powerhouse",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fe2d203f",
+  "name": "Lafayette City Center",
+  "address": "2 Avenue de Lafayette",
+  "reason": "multi",
+  "why": "A low, wide office complex leased to several tenants, with sublease space listed.",
+  "built": 1984,
+  "tenants": [],
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/lafayette-city-center/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "77b60bac",
+  "name": "Two International Place",
+  "address": "2 International Place",
+  "reason": "multi",
+  "why": "A multi-tenant office tower; law firm Choate is one of its occupants.",
+  "built": 1990,
+  "tenants": [
+   "Choate Hall & Stewart"
+  ],
+  "source": "https://www.choate.com/contact",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2fae1c90",
+  "name": "High Street Tower (125 High Street)",
+  "address": "125 High Street",
+  "reason": "multi",
+  "why": "A shared office complex with investment, law and finance tenants.",
+  "built": 1989,
+  "tenants": [
+   "Breckinridge Capital Advisors",
+   "MG+M The Law Firm"
+  ],
+  "source": "https://www.mgmlaw.com/boston",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "61d232ee",
+  "name": "Thomas P. O'Neill Jr. Federal Building",
+  "address": "10 Causeway Street",
+  "reason": "public",
+  "why": "A federal government office building; it was briefly listed for possible sale in 2025.",
+  "built": 1986,
+  "tenants": [
+   "U.S. federal agencies"
+  ],
+  "source": "https://wgbh.org/news/local/2025-03-04/jfk-tip-oneill-federal-buildings-slated-for-potential-sale",
+  "basis": "researched",
+  "asOf": "2025-03",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "aeb4f1d8",
+  "name": "101 Federal Street",
+  "address": "101 Federal Street",
+  "reason": "multi",
+  "why": "A multi-tenant tower with coworking offices and sublease space.",
+  "built": 1987,
+  "tenants": [
+   "Regus"
+  ],
+  "source": "https://www.loopnet.com/Listing/101-Federal-St-Boston-MA/4427525/",
+  "basis": "researched",
+  "asOf": "2026-05",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a64124e5",
+  "name": "John W. McCormack Post Office and Courthouse",
+  "address": "5 Post Office Square",
+  "reason": "public",
+  "why": "A federal building that includes the EPA's New England headquarters.",
+  "tenants": [
+   "U.S. EPA Region 1"
+  ],
+  "source": "https://www.epa.gov/aboutepa/epa-region-1-new-england",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d2c71c3b",
+  "name": "28 State Street",
+  "address": "28 State Street",
+  "reason": "multi",
+  "why": "A multi-tenant tower; a national cancer research group runs its operations office here.",
+  "built": 1968,
+  "tenants": [
+   "ECOG-ACRIN Cancer Research Group"
+  ],
+  "source": "https://ecog-acrin.org/contact-us",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b57f29af",
+  "name": "John F. Kennedy Federal Building",
+  "address": "15 New Sudbury Street",
+  "reason": "public",
+  "why": "A federal office building at Government Center, due for major repairs starting in 2027.",
+  "built": 1966,
+  "tenants": [
+   "U.S. federal agencies"
+  ],
+  "source": "https://www.gsa.gov/system/files/FY%202027%20Prospectus%20Boston%20MA%20John%20F.%20Kennedy%20Federal%20Building.pdf",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9419d14e",
+  "name": "Richard B. Simches Research Center",
+  "address": "185 Cambridge Street",
+  "reason": "multi",
+  "why": "A Massachusetts General Hospital research building, home to its Center for Genomic Medicine.",
+  "tenants": [
+   "Massachusetts General Hospital"
+  ],
+  "source": "https://cgm.massgeneral.org/?p=58",
+  "basis": "researched",
+  "asOf": "2026-03",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ab2811b0",
+  "name": "Charles F. Hurley Building",
+  "address": "19 Staniford Street",
+  "reason": "changing",
+  "why": "An empty state office building; Massachusetts is seeking a developer to turn it into housing.",
+  "built": 1971,
+  "tenants": [],
+  "source": "https://mass.gov/forms/comment-form-charels-f-hurley-redevelopment",
+  "basis": "researched",
+  "asOf": "2026-06",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c18e7998",
+  "name": "John Joseph Moakley US Courthouse",
+  "address": "1 Courthouse Way",
+  "reason": "public",
+  "why": "The federal courthouse on Fan Pier, home of the District Court and the First Circuit appeals court.",
+  "built": 1998,
+  "tenants": [
+   "U.S. District Court for Massachusetts",
+   "U.S. Court of Appeals for the First Circuit"
+  ],
+  "source": "https://www.mad.uscourts.gov/history/history-boston.htm",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "aa9d8649",
+  "name": "350 Water Street (Cambridge Crossing)",
+  "address": "350 Water Street",
+  "reason": "multi",
+  "why": "Part of Sanofi's Cambridge Crossing campus, whose lease was extended in 2026.",
+  "built": 2019,
+  "tenants": [
+   "Sanofi"
+  ],
+  "source": "https://www.costar.com/article/1793651980/sanofi-extends-deal-for-massive-boston-area-campus",
+  "basis": "researched",
+  "asOf": "2026-07",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "eee2e889",
+  "name": "Edward W. Brooke Courthouse",
+  "address": "24 New Chardon Street",
+  "reason": "public",
+  "why": "A state courthouse holding Boston's municipal, housing and juvenile courts.",
+  "tenants": [
+   "Massachusetts Trial Court"
+  ],
+  "source": "https://www.mass.gov/info-details/trial-court-public-construction-notice-brooke-cooling-tower-repairs-project",
+  "basis": "researched",
+  "asOf": "2026-02",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1321c771",
+  "name": "John Adams Courthouse",
+  "address": "1 Pemberton Square",
+  "reason": "public",
+  "why": "Home of the state's two highest courts and the Social Law Library.",
+  "tenants": [
+   "Supreme Judicial Court",
+   "Appeals Court",
+   "Social Law Library"
+  ],
+  "source": "https://www.mass.gov/locations/john-adams-courthouse",
+  "basis": "researched",
+  "asOf": "2025-08",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4acc460f",
+  "name": "One Devonshire Place",
+  "address": "1 Devonshire Place",
+  "reason": "homes",
+  "why": "A rental apartment tower, so there is no company sign.",
+  "built": 1983,
+  "tenants": [],
+  "source": "https://www.bozzuto.com/apartments/boston/ma/devonshire",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f5416ed5",
+  "name": "Harbor Garage",
+  "address": "70 East India Row",
+  "reason": "garage",
+  "why": "A waterfront parking garage.",
+  "built": 1972,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "374c99ea",
+  "name": "101 Arch Street",
+  "address": "101 Arch Street",
+  "reason": "multi",
+  "why": "A shared office tower with several tenants.",
+  "built": 1987,
+  "tenants": [
+   "Mott MacDonald"
+  ],
+  "source": "https://www.boston.gov/sites/default/files/file/2026/08/2Q26%20Downtown%20Boston%20Alliance-Quarterly%20Report-FINAL.pdf",
+  "basis": "researched",
+  "asOf": "2026-08",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "36b99a57",
+  "name": "One Canal",
+  "address": "1 Canal Street",
+  "reason": "homes",
+  "why": "An apartment building with a rooftop pool, so there is no company sign.",
+  "built": 2013,
+  "tenants": [],
+  "source": "https://www.apartments.com/one-canal-boston-ma/z17ct3x/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2a91ee9e",
+  "name": "265 Franklin Street",
+  "address": "265 Franklin Street",
+  "reason": "multi",
+  "why": "A shared office building with many small and mid-size tenants.",
+  "built": 1983,
+  "tenants": [
+   "McCarter & English (leaving 2027)"
+  ],
+  "source": "https://www.mccarter.com/insights/mccarter-english-announces-boston-office-move-to-one-international-place/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "05e5e745",
+  "name": "Suffolk County Courthouse",
+  "address": "3 Pemberton Square",
+  "reason": "public",
+  "why": "The courthouse tower where Suffolk Superior Court sits.",
+  "tenants": [
+   "Massachusetts Trial Court"
+  ],
+  "source": "https://www.bostonglobe.com/2026/12/02/metro/suffolk-court-internet-outage/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "48f2ff4f",
+  "name": "260 Franklin Street",
+  "address": "260 Franklin Street",
+  "reason": "multi",
+  "why": "A multi-tenant office building with space listed for lease.",
+  "built": 1983,
+  "tenants": [],
+  "source": "https://www.propertyshark.com/cre/commercial-property/us/ma/boston/260-franklin-st/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "bc77fdf1",
+  "name": "Erich Lindemann Building",
+  "address": "25 Staniford Street",
+  "reason": "changing",
+  "why": "The state is seeking developers to turn this Government Center complex into housing.",
+  "built": 1971,
+  "tenants": [
+   "Erich Lindemann Mental Health Center"
+  ],
+  "source": "https://www.bisnow.com/boston/news/adaptive-reuse/state-seeks-developer-to-redevelop-government-center-buildings-housing-134986",
+  "basis": "researched",
+  "asOf": "2026-06",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "41dc7d92",
+  "name": "Boston Marriott Long Wharf",
+  "address": "296 State Street",
+  "reason": "hotel",
+  "why": "A waterfront Marriott hotel.",
+  "built": 1981,
+  "tenants": [
+   "Boston Marriott Long Wharf"
+  ],
+  "source": "https://www.marriott.com/en-us/hotels/boslw-boston-marriott-long-wharf/overview/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fac91501",
+  "name": "Washington-Essex Building",
+  "address": "600 Washington Street",
+  "reason": "empty",
+  "why": "Vacant since state agencies left in 2024; marketed as a redevelopment site in 2026.",
+  "tenants": [],
+  "source": "https://bankerandtradesman.com/developer-lists-downtown-block-under-new-skyline-zoning/",
+  "basis": "researched",
+  "asOf": "2026-05",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4cc65b8d",
+  "name": "Josiah Quincy Elementary School",
+  "address": "885 Washington Street",
+  "reason": "public",
+  "why": "A Boston public elementary school.",
+  "built": 1976,
+  "tenants": [
+   "Josiah Quincy Elementary School"
+  ],
+  "source": "https://sah-archipedia.org/node/14203",
+  "basis": "researched",
+  "asOf": "2025-09",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7bfcfe5c",
+  "name": "Tufts University School of Dental Medicine",
+  "address": "1 Kneeland Street",
+  "reason": "multi",
+  "why": "Tufts' dental school and teaching clinics.",
+  "built": 1971,
+  "tenants": [
+   "Tufts University School of Dental Medicine"
+  ],
+  "source": "https://dental.tufts.edu/about/leadership-team",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b4891b52",
+  "name": "100 High Street",
+  "address": "100 High Street",
+  "reason": "multi",
+  "why": "A shared office tower; law firm Reed Smith is opening its first Boston office here.",
+  "built": 1970,
+  "tenants": [
+   "Reed Smith"
+  ],
+  "source": "https://www.costar.com/article/520264531/one-of-nations-largest-law-firms-plants-a-stake-in-boston-office-market",
+  "basis": "researched",
+  "asOf": "2026-03",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c779e120",
+  "name": "660 Washington Apartments",
+  "address": "660 Washington Street",
+  "reason": "homes",
+  "why": "Apartments, including some affordable units, so there is no company sign.",
+  "tenants": [],
+  "source": "https://equityapartments.com/boston/boston-common/660-washington-apartments",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0eaa289f",
+  "name": "The Towers at Longfellow",
+  "address": "4 Longfellow Place",
+  "reason": "homes",
+  "why": "A West End apartment tower, so there is no company sign.",
+  "built": 1976,
+  "tenants": [],
+  "source": "https://equityapartments.com/boston/west-end/the-towers-at-longfellow-apartments",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5e9474c3",
+  "name": "One Greenway",
+  "address": "66 Hudson Street",
+  "reason": "homes",
+  "why": "Mixed-income housing in Chinatown, so there is no company sign.",
+  "built": 2013,
+  "tenants": [],
+  "source": "https://apartments.com/one-greenway-boston-ma/vpt8zze",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1416721f",
+  "name": "50 Milk Street",
+  "address": "50 Milk Street",
+  "reason": "multi",
+  "why": "A shared office building that includes CIC's flexible workspace.",
+  "built": 1982,
+  "tenants": [
+   "CIC"
+  ],
+  "source": "https://cic.com/boston",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f5a704cc",
+  "name": "99 Summer Street",
+  "address": "99 Summer Street",
+  "reason": "multi",
+  "why": "A multi-tenant office tower with space listed for lease.",
+  "built": 1986,
+  "tenants": [],
+  "source": "https://property.jll.com/listings/99-summer-99-summer-st-downtown",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "cfad3ad8",
+  "name": "50 Staniford Street",
+  "address": "50 Staniford Street",
+  "reason": "multi",
+  "why": "A medical office building on the Mass General campus, so no single company sign.",
+  "built": 1976,
+  "tenants": [],
+  "source": "https://nerej.com/cushman-wakefield-handle-123-3-million-sale-of-50-staniford-street",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b3b4247d",
+  "name": "350 Washington Street",
+  "address": "350 Washington Street",
+  "reason": "multi",
+  "why": "A multi-tenant retail and office block with space listed for lease.",
+  "tenants": [],
+  "source": "https://www.commercialsearch.com/commercial-property/us/ma/boston/350-washington-street/",
+  "basis": "researched",
+  "asOf": "2026-11",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0837fe3a",
+  "name": "DoubleTree by Hilton Boston Downtown",
+  "address": "821 Washington Street",
+  "reason": "hotel",
+  "why": "A Chinatown hotel.",
+  "built": 1999,
+  "tenants": [
+   "DoubleTree by Hilton"
+  ],
+  "source": "https://www.hilton.com/en/hotels/boscodt-doubletree-boston-downtown/rooms/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a4a16d31",
+  "name": "Nashua Street Jail",
+  "address": "200 Nashua Street",
+  "reason": "public",
+  "why": "The Suffolk County jail for people awaiting trial.",
+  "built": 1987,
+  "tenants": [
+   "Suffolk County Sheriff's Department"
+  ],
+  "source": "https://scsdma.org/contact-us/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1a09fadc",
+  "name": "75-101 Federal Street",
+  "address": "75 Federal Street",
+  "reason": "multi",
+  "why": "Part of the 75-101 Federal office complex, with space listed for several tenants.",
+  "built": 1925,
+  "tenants": [],
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/75-federal-street/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "99b1279c",
+  "name": "65 Cambridge Street",
+  "address": "65 Cambridge Street",
+  "reason": "unknown",
+  "why": "We could not confirm what this building is used for today.",
+  "built": 1932,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a85ea4b6",
+  "name": "The Dagny",
+  "address": "89 Broad Street",
+  "reason": "hotel",
+  "why": "A downtown hotel.",
+  "built": 1926,
+  "tenants": [
+   "The Dagny"
+  ],
+  "source": "https://guide.michelin.com/en/hotels-stays/boston/the-dagny-boston-15667",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "cd368708",
+  "name": "Burnham Building",
+  "address": "10 Summer Street",
+  "reason": "multi",
+  "why": "The 1912 former Filene's store, now shops and offices.",
+  "built": 1912,
+  "tenants": [],
+  "source": "https://www.connectcre.com/stories/primark-expands-u-s-headquarters-in-bostons-downtown-crossing/",
+  "basis": "researched",
+  "asOf": "2025-05",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6612e877",
+  "name": "Dock Square Parking Garage",
+  "address": "20 Clinton Street",
+  "reason": "garage",
+  "why": "A parking garage near Faneuil Hall.",
+  "built": 1980,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0829b14d",
+  "name": "Insurance Exchange Building",
+  "address": "40 Broad Street",
+  "reason": "multi",
+  "why": "A 1920s office building where several Massachusetts state agencies now have offices.",
+  "built": 1923,
+  "tenants": [
+   "Commonwealth of Massachusetts agencies",
+   "Massachusetts School Building Authority"
+  ],
+  "source": "https://www.mass.gov/locations/dys-central-office",
+  "basis": "researched",
+  "asOf": "2025",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "86cdd5ad",
+  "name": "1000 Washington Street",
+  "address": "1000 Washington Street",
+  "reason": "unknown",
+  "why": "Lenders took over this office building in mid-2026; who rents here now could not be confirmed.",
+  "built": 1914,
+  "tenants": [],
+  "source": "https://bankerandtradesman.com/lender-takes-over-south-end-properties-from-lab-mega-landlord/",
+  "basis": "researched",
+  "asOf": "2026-07",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "33b7ed81",
+  "name": "255 State Street",
+  "address": "255 State Street",
+  "reason": "multi",
+  "why": "A waterfront office building shared by several firms.",
+  "built": 1916,
+  "tenants": [],
+  "source": "https://bankerandtradesman.com/hot-property-255-state-st/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "17486498",
+  "name": "Hudson Building",
+  "address": "75 Kneeland Street",
+  "reason": "multi",
+  "why": "A 1930 building with offices, medical suites and small warehouse bays.",
+  "built": 1930,
+  "tenants": [
+   "Arena Care & Wellness",
+   "Portal Warehousing"
+  ],
+  "source": "https://www.arenacare.org/post/our-boston-office-is-moving-to-75-kneeland-street",
+  "basis": "researched",
+  "asOf": "2026-10",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "80ed738d",
+  "name": "Two Oliver Street",
+  "address": "2 Oliver Street",
+  "reason": "multi",
+  "why": "A renovated multi-tenant office and retail building.",
+  "built": 1920,
+  "tenants": [],
+  "source": "https://nerej.com/synergy-investments-sells-11-story-2-oliver-st-to-ntt-urban-development-for-79-million",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7d3a0085",
+  "name": "Hynes Convention Center",
+  "address": "900 Boylston Street",
+  "reason": "public",
+  "why": "State-owned convention hall, run by the Massachusetts Convention Center Authority and under renovation while still hosting events.",
+  "tenants": [
+   "Massachusetts Convention Center Authority"
+  ],
+  "source": "https://www.bostonglobe.com/2026/04/19/business/hynes-convention-center-renovation/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "352ca0cb",
+  "name": "Shops at Prudential Center",
+  "address": "800 Boylston Street",
+  "reason": "shops",
+  "why": "The Prudential Center's indoor mall and food market; many storefronts rather than one company.",
+  "tenants": [
+   "Eataly"
+  ],
+  "source": "https://www.eataly.com/us_en/stores/boston",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "492315bc",
+  "name": "Christian Science Publishing House",
+  "address": "210 Massachusetts Avenue",
+  "reason": "multi",
+  "why": "The church's 1930s-era publishing building, home to The Christian Science Monitor and the Mary Baker Eddy Library.",
+  "tenants": [
+   "The Christian Science Monitor",
+   "Mary Baker Eddy Library"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Mary_Baker_Eddy_Library",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ed8122b9",
+  "name": "131 Dartmouth Street",
+  "address": "131 Dartmouth Street",
+  "reason": "multi",
+  "why": "Office building beside Back Bay station, shared by several firms and a coworking operator.",
+  "tenants": [
+   "Openly",
+   "Gardiner & Theobald",
+   "Industrious"
+  ],
+  "source": "https://www.gardiner.com/locations/boston",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1e3ec8de",
+  "name": "100 Clarendon Street Garage",
+  "address": "100 Clarendon Street",
+  "reason": "garage",
+  "why": "A parking garage operated by BXP next to Back Bay station.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1ec9909c",
+  "name": "500 Boylston Street",
+  "address": "500 Boylston Street",
+  "reason": "multi",
+  "why": "Multi-tenant office tower; Wayfair is moving its headquarters into this building and 222 Berkeley in 2027.",
+  "built": 1989,
+  "tenants": [
+   "Skadden"
+  ],
+  "source": "https://bankerandtradesman.com/wayfair-draftkings-hqs-relocating-in-office-shakeup",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3b80cedb",
+  "name": "Liberty Mutual Tower",
+  "address": "157 Berkeley Street",
+  "reason": "multi",
+  "why": "Liberty Mutual's 22-story headquarters tower; the insurer proposed an expansion in October 2026.",
+  "built": 2013,
+  "tenants": [
+   "Liberty Mutual"
+  ],
+  "source": "https://www.bostonglobe.com/2026/10/20/business/liberty-mutual-back-bay-expansion/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c5622fb5",
+  "name": "888 Boylston Street",
+  "address": "888 Boylston Street",
+  "reason": "multi",
+  "why": "Office tower at the Prudential Center shared by investment firms, with shops below.",
+  "built": 2016,
+  "tenants": [
+   "Natixis Investment Managers",
+   "Bracebridge Capital"
+  ],
+  "source": "https://www.reit.com/news/articles/888-boylston-takes-sustainability-to-new-level-for-boston-properties",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a7bec6b4",
+  "name": "Revere Hotel Boston Common",
+  "address": "200 Stuart Street",
+  "reason": "hotel",
+  "why": "A hotel, so no company sign.",
+  "tenants": [
+   "Revere Hotel Boston Common"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b374bb71",
+  "address": "350 Newbury Street",
+  "reason": "unknown",
+  "why": "Mapped as part of the Hynes subway station area; its occupier could not be confirmed.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25",
+  "height": 12
+ },
+ {
+  "building": "0c8e0b24",
+  "name": "Park Square Building",
+  "address": "31 St. James Avenue",
+  "reason": "changing",
+  "why": "Sold in December 2026 to Vanbarton, which plans to turn the office floors into 476 apartments.",
+  "tenants": [
+   "Roche Bobois",
+   "Fire + Ice"
+  ],
+  "source": "https://www.commercialsearch.com/blog/boston-park-square-building-conversion/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "00f5e457",
+  "name": "Raffles Boston",
+  "address": "40 Trinity Place",
+  "reason": "hotel",
+  "why": "A tower holding the Raffles hotel and private residences, opened in 2023.",
+  "built": 2023,
+  "tenants": [
+   "Raffles Boston"
+  ],
+  "source": "https://www.hospitalitynet.org/announcement/41010056/raffles-boston-opened-in-bostonas-back-bay-marking-the-first-raffles-hotel-residences-in-north-america.html",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f446e2c4",
+  "name": "Motor Mart Garage",
+  "address": "201 Stuart Street",
+  "reason": "garage",
+  "why": "A historic parking garage; a residential tower addition was approved in 2019.",
+  "tenants": [],
+  "source": "https://www.bostonplans.org/Projects/Development-Projects/Motor-Mart-Garage",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ba080496",
+  "name": "The Newbry",
+  "address": "501 Boylston Street",
+  "reason": "multi",
+  "why": "The former New England Life headquarters, now shared by many office and retail tenants.",
+  "built": 1941,
+  "tenants": [
+   "RapDev"
+  ],
+  "source": "https://en.wikipedia.org/wiki/New_England_Mutual_Life_Insurance_Building_(Boston)",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f3ca6723",
+  "name": "The Westin Copley Place",
+  "address": "10 Huntington Avenue",
+  "reason": "hotel",
+  "why": "A Westin hotel, so no company sign.",
+  "tenants": [
+   "The Westin Copley Place"
+  ],
+  "source": "https://www.marriott.com/en-us/hotels/boswi-the-westin-copley-place-boston/overview/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e249cbba",
+  "name": "116 Huntington Avenue",
+  "address": "116 Huntington Avenue",
+  "reason": "multi",
+  "why": "Multi-tenant office building with investment, insurance-modeling and AI firms.",
+  "tenants": [
+   "Karen Clark & Company",
+   "Longpoint Partners",
+   "Silversmith Capital Partners",
+   "OnCorps AI"
+  ],
+  "source": "https://nerej.com/columbia-property-trust-secures-50000-sf-at-116-huntington-ave",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7b802908",
+  "name": "177 Huntington",
+  "address": "177 Huntington Avenue",
+  "reason": "multi",
+  "why": "Built in 1972 as Christian Science church offices, now a multi-tenant office tower.",
+  "built": 1972,
+  "tenants": [],
+  "source": "https://en.wikipedia.org/wiki/177_Huntington",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9cc2134b",
+  "name": "Avalon Exeter",
+  "address": "77 Exeter Street",
+  "reason": "homes",
+  "why": "An apartment tower.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d7f9236b",
+  "name": "30 Dalton",
+  "address": "30 Dalton Street",
+  "reason": "homes",
+  "why": "An apartment tower of about 218 homes.",
+  "built": 2016,
+  "tenants": [],
+  "source": "https://www.skyscrapercenter.com/building/30-dalton/15241",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e1325c94",
+  "name": "South Station Postal Annex (USPS)",
+  "address": "25 Dorchester Avenue",
+  "reason": "public",
+  "why": "The Postal Service's mail sorting plant; officials want it moved so South Station can add tracks.",
+  "tenants": [
+   "United States Postal Service"
+  ],
+  "source": "https://www.bostonglobe.com/2026/06/18/business/south-station-post-office-moving/",
+  "basis": "researched",
+  "asOf": "2026-06",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ff26cdf0",
+  "name": "Thomas M. Menino Convention and Exhibition Center",
+  "address": "415 Summer Street",
+  "reason": "public",
+  "why": "Part of the city's big convention center, a public hall with changing events rather than company tenants.",
+  "built": 2004,
+  "tenants": [
+   "Massachusetts Convention Center Authority"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ab6a81ef",
+  "name": "Fidelity Investments, 245 Summer Street",
+  "address": "245 Summer Street",
+  "reason": "multi",
+  "why": "A main Fidelity office, kept even after the company opened new space in the Seaport in 2026.",
+  "built": 1974,
+  "tenants": [
+   "Fidelity Investments"
+  ],
+  "source": "https://www.boston.com/news/the-boston-globe/2026/09/11/take-a-look-inside-fidelitys-new-headquarters-workers-are-full-time-in-office-starting-this-week/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "608b2acb",
+  "name": "Seaport West",
+  "address": "155 Seaport Boulevard",
+  "reason": "multi",
+  "why": "Office building where law firm Foley Hoag has its Boston office.",
+  "tenants": [
+   "Foley Hoag",
+   "Fidelity Investments"
+  ],
+  "source": "https://foleyhoag.com/our-firm/offices/boston/overview",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2a63c90d",
+  "address": "647 Summer Street",
+  "reason": "unknown",
+  "why": "We could not find a reliable current source for this building.",
+  "built": 1960,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "438bc874",
+  "name": "1 Boston Wharf Road",
+  "address": "1 Boston Wharf Road",
+  "reason": "changing",
+  "why": "Amazon's second Seaport tower: not yet occupied, and more than half its office space is offered for sublease.",
+  "tenants": [
+   "Amazon"
+  ],
+  "source": "https://www.bostonglobe.com/2026/10/07/business/amazon-seaport-office-building-sublease/",
+  "basis": "researched",
+  "asOf": "2026-10",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b6559f13",
+  "name": "The Westin Boston Seaport District",
+  "address": "425 Summer Street",
+  "reason": "hotel",
+  "why": "A convention hotel beside the exhibition center.",
+  "tenants": [
+   "Westin"
+  ],
+  "source": "https://www.marriott.com/en-us/hotels/bosow-the-westin-boston-seaport-district/overview/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b82b4784",
+  "name": "One Channel Center",
+  "address": "1 Channel Center Street",
+  "reason": "empty",
+  "why": "State Street said it would move out to One Congress in fall 2025; no new tenant has been announced.",
+  "built": 2012,
+  "tenants": [],
+  "source": "https://www.boston.com/news/real-estate-news/2025/08/02/state-street-pullout-could-leave-11-story-fort-point-building-vacant/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f4355dc5",
+  "name": "88 Black Falcon Avenue",
+  "address": "88 Black Falcon Avenue",
+  "reason": "multi",
+  "why": "A long pier building on Massport land, with office, research and industrial space and some for sublease.",
+  "tenants": [],
+  "source": "https://loopnet.com/Listing/88-Black-Falcon-Ave-Boston-MA/30496708",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b41172ec",
+  "name": "Seaport Science Center",
+  "address": "601 Congress Street",
+  "reason": "empty",
+  "why": "Converted to lab space by 2023; as of mid-2026 no tenants had been announced.",
+  "built": 2002,
+  "tenants": [],
+  "source": "https://www.bisnow.com/news/boston/life-sciences/mistimed-construction-puts-boston-life-sciences-developers-at-risk-as-buildings-sit-empty-125697",
+  "basis": "researched",
+  "asOf": "2026-07",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ef5b6ae1",
+  "name": "Seaport East",
+  "address": "2 Seaport Lane",
+  "reason": "multi",
+  "why": "Office building shared by AEW, law firm Seyfarth, Curium, Citizens Energy and others.",
+  "built": 2000,
+  "tenants": [
+   "AEW Capital Management",
+   "Seyfarth",
+   "Curium",
+   "Citizens Energy"
+  ],
+  "source": "https://bankerandtradesman.com/french-biotech-establishes-seaport-hq/",
+  "basis": "researched",
+  "asOf": "2025-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "69f9d8f2",
+  "name": "Boston Design Center",
+  "address": "1 Design Center Place",
+  "reason": "multi",
+  "why": "Home design showrooms plus company offices, including Boston Beer's headquarters.",
+  "built": 1918,
+  "tenants": [
+   "Boston Design Center",
+   "Kravet",
+   "The Boston Beer Company",
+   "Scavolini",
+   "Osborne & Little",
+   "Cowtan & Tout",
+   "Quadrille",
+   "Ferrell Mittman"
+  ],
+  "source": "https://nerej.com/related-beal-and-jamestown-lease-over-225000-sf-at-idb-in-last-year",
+  "basis": "researched",
+  "asOf": "2026-06",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "bb0418fb",
+  "name": "Barnes Building",
+  "address": "495 Summer Street",
+  "reason": "public",
+  "why": "A federal building at 495 Summer Street housing military enlistment processing and Navy recruiting.",
+  "tenants": [
+   "Boston Military Entrance Processing Station",
+   "Navy Talent Acquisition Group New England"
+  ],
+  "source": "https://www.cnrc.navy.mil/New-England/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "90c4146a",
+  "name": "The FID",
+  "address": "25 FID Kennedy Avenue",
+  "reason": "industrial",
+  "why": "Cannistraro's fabrication shop for pipe and ductwork, in a 1940 Navy machine shop.",
+  "built": 1940,
+  "tenants": [
+   "J.C. Cannistraro"
+  ],
+  "source": "https://www.cannistraro.com/contact",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8fd29551",
+  "name": "The Benjamin Seaport Residences",
+  "address": "25 Northern Avenue",
+  "reason": "homes",
+  "why": "A 22-story apartment tower, so there is no company sign.",
+  "built": 2017,
+  "tenants": [],
+  "source": "https://www.skyscrapercenter.com/building/the-benjamin-seaport-residences/23035",
+  "basis": "researched",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e02d17fb",
+  "name": "5-11 Drydock Avenue",
+  "address": "5-11 Drydock Avenue",
+  "reason": "multi",
+  "why": "Marine park building where seafood processor North Coast Seafoods is based.",
+  "tenants": [
+   "North Coast Seafoods"
+  ],
+  "source": "https://www.northcoastseafoods.com/contact-us/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "88c2e58a",
+  "name": "Renaissance Boston Seaport District",
+  "address": "606 Congress Street",
+  "reason": "hotel",
+  "why": "A waterfront hotel.",
+  "tenants": [
+   "Renaissance"
+  ],
+  "source": "https://www.marriott.com/en-us/hotels/boswf-renaissance-boston-seaport-district/overview/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "85c80863",
+  "name": "Thomas M. Menino Convention and Exhibition Center",
+  "address": "415 Summer Street",
+  "reason": "public",
+  "why": "Part of the convention center complex, a public venue.",
+  "built": 2004,
+  "tenants": [
+   "Massachusetts Convention Center Authority"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4717c306",
+  "name": "Hampton Inn and Homewood Suites Seaport",
+  "address": "670 Summer Street",
+  "reason": "hotel",
+  "why": "Two hotel brands sharing one building.",
+  "built": 2018,
+  "tenants": [
+   "Hampton Inn",
+   "Homewood Suites"
+  ],
+  "source": "https://www.hilton.com/en/hotels/bosbahx-hampton-boston-seaport-district/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "78eeb2e8",
+  "name": "Former Edison power station (776 Summer)",
+  "address": "776 Summer Street",
+  "reason": "changing",
+  "why": "A former Edison power plant being redeveloped in phases into homes, offices, labs and shops.",
+  "tenants": [],
+  "source": "https://www.boston.com/real-estate/new-developments/2024/07/18/massport-greenlights-development-former-edison-plant/",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "22f381d4",
+  "address": "Summer Street",
+  "reason": "garage",
+  "why": "A parking garage for the convention center and hotel area.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3a1848a7",
+  "name": "Channel Center Garage",
+  "address": "116 West First Street",
+  "reason": "garage",
+  "why": "Parking garage serving Channel Center.",
+  "built": 2012,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ee87053f",
+  "name": "MBTA Cabot Carhouse",
+  "address": "275 Dorchester Avenue",
+  "reason": "public",
+  "why": "Where Red Line trains are stored and maintained.",
+  "tenants": [
+   "MBTA"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "b8ee0596",
+  "name": "Innovation Square II",
+  "address": "316-318 Northern Avenue",
+  "reason": "multi",
+  "why": "A research building leased in full to Vertex Pharmaceuticals.",
+  "built": 2021,
+  "tenants": [
+   "Vertex Pharmaceuticals"
+  ],
+  "source": "https://www.relatedbeal.com/our-company/properties/innovation-square-ii",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a55919ca",
+  "name": "Innovation and Design Building",
+  "address": "21 Drydock Avenue",
+  "reason": "multi",
+  "why": "A long former Army warehouse shared by many companies.",
+  "built": 1918,
+  "tenants": [
+   "Autodesk",
+   "America's Test Kitchen",
+   "Elkus Manfredi Architects",
+   "Ratio Therapeutics",
+   "Reebok",
+   "Ginkgo Bioworks",
+   "EPAM"
+  ],
+  "source": "https://nerej.com/related-beal-and-jamestown-lease-over-225000-sf-at-idb-in-last-year",
+  "basis": "researched",
+  "asOf": "2026-06",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f135faa6",
+  "name": "Innovation and Design Building",
+  "address": "25 Drydock Avenue",
+  "reason": "multi",
+  "why": "Part of a long former Army warehouse shared by many companies.",
+  "built": 1918,
+  "tenants": [
+   "Elkus Manfredi Architects",
+   "Reebok"
+  ],
+  "source": "https://www.elkus-manfredi.com/contact/",
+  "basis": "researched",
+  "asOf": "2026-06",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "514ec61b",
+  "name": "Innovation and Design Building",
+  "address": "23 Drydock Avenue",
+  "reason": "multi",
+  "why": "Part of the shared warehouse complex, where Autodesk runs its build workshop.",
+  "built": 1918,
+  "tenants": [
+   "Autodesk"
+  ],
+  "source": "https://www.costar.com/article/742872078/autodesk-recommits-to-boston-hub-after-years-of-office-cuts",
+  "basis": "researched",
+  "asOf": "2026-05",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1df31b66",
+  "name": "Hyatt Place Boston Seaport District",
+  "address": "295 Northern Avenue",
+  "reason": "hotel",
+  "why": "A hotel built alongside the Ora apartments.",
+  "built": 2018,
+  "tenants": [
+   "Hyatt Place"
+  ],
+  "source": "https://www.hyatt.com/hyatt-place/en-US/boszs-hyatt-place-boston-seaport-district",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "51bab122",
+  "name": "Two Drydock",
+  "address": "2 Drydock Avenue",
+  "reason": "multi",
+  "why": "A 2019 office building shared by several tenants.",
+  "built": 2019,
+  "tenants": [],
+  "source": "https://www.loopnet.com/Listing/2-Drydock-Ave-Boston-MA/38309043",
+  "basis": "researched",
+  "asOf": "2025-11",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "29083d58",
+  "name": "South Boston Waterfront Transportation Center",
+  "address": "500 D Street",
+  "reason": "garage",
+  "why": "A large garage and bus hub.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "587a370d",
+  "name": "27 Drydock Avenue",
+  "address": "27 Drydock Avenue",
+  "reason": "multi",
+  "why": "A 1918 warehouse turned into shared lab and office space.",
+  "built": 1918,
+  "tenants": [
+   "Ginkgo Bioworks",
+   "GoToKnow",
+   "Arcaea",
+   "Tomopath",
+   "MedChem Imaging"
+  ],
+  "source": "https://bankerandtradesman.com/drydock-lab-complex-refinanced-for-149m",
+  "basis": "researched",
+  "asOf": "2025-10",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "63cf6f91",
+  "name": "10-20 Channel Center",
+  "address": "10-20 Channel Center Street",
+  "reason": "multi",
+  "why": "Converted brick offices, about half leased when sold in late 2025.",
+  "built": 1922,
+  "tenants": [
+   "Gilbane",
+   "Medtronic"
+  ],
+  "source": "https://northcolony.com/portfolio/10-20-channel-center/",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0d17f84a",
+  "name": "175 Federal Street",
+  "address": "175 Federal Street",
+  "reason": "multi",
+  "why": "A 1977 downtown office building shared by many smaller firms.",
+  "built": 1977,
+  "tenants": [
+   "Dain, Torpy, Le Ray, Wiest & Garner",
+   "United Security"
+  ],
+  "source": "https://daintorpy.com/contact-us/",
+  "basis": "researched",
+  "asOf": "2026-04",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ebeea540",
+  "name": "2 Harbor",
+  "address": "2 Harbor Street",
+  "reason": "empty",
+  "why": "A new lab building with no announced tenants as of mid-2026.",
+  "tenants": [],
+  "source": "https://propmodo.com/?p=180809",
+  "basis": "researched",
+  "asOf": "2026-07",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4c9cc863",
+  "address": "1 Harbor Street",
+  "reason": "unknown",
+  "why": "A low Marine Park warehouse with no publicly named occupant.",
+  "built": 2005,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e1c8f2bb",
+  "name": "The 105",
+  "address": "105 West First Street",
+  "reason": "multi",
+  "why": "CRISPR Therapeutics' research headquarters, a gene-editing lab building.",
+  "built": 2021,
+  "tenants": [
+   "CRISPR Therapeutics"
+  ],
+  "source": "https://crisprtx.com/about-us/contact",
+  "basis": "researched",
+  "asOf": "2026-12",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c16a93a0",
+  "name": "DHL, 420 E Street",
+  "address": "420 E Street",
+  "reason": "industrial",
+  "why": "A DHL shipping depot.",
+  "built": 1983,
+  "tenants": [
+   "DHL"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0ed38cd4",
+  "name": "MBTA Cabot Bus Facility",
+  "address": "275 Dorchester Avenue",
+  "reason": "public",
+  "why": "Where MBTA buses are serviced.",
+  "tenants": [
+   "MBTA"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9005b6ed",
+  "name": "Aloft Boston Seaport District",
+  "address": "401-403 D Street",
+  "reason": "hotel",
+  "why": "A hotel near the convention center.",
+  "built": 2016,
+  "tenants": [
+   "Aloft"
+  ],
+  "source": "https://www.marriott.com/en-us/hotels/bosal-aloft-boston-seaport-district/photos",
+  "basis": "researched",
+  "asOf": "2026",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9c611d21",
+  "name": "Central Parking",
+  "address": "East Boston, Logan Airport",
+  "reason": "garage",
+  "why": "Logan's Central Parking garage for travelers.",
+  "tenants": [],
+  "source": "https://www.massport.com/logan-airport/getting-to-logan/parking/terminal-parking",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3a09173f",
+  "name": "Terminal E",
+  "address": "East Boston, Logan Airport",
+  "reason": "public",
+  "why": "Logan's international terminal, run by Massport; airlines share it.",
+  "tenants": [
+   "Massport",
+   "Delta Air Lines"
+  ],
+  "source": "https://news.delta.com/mediakit/boston-logan-international-airport",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "9c2218ce",
+  "name": "Mystic Generating Station",
+  "address": "39 Rover St, Everett",
+  "reason": "changing",
+  "why": "Retired Mystic power station, Units 8 and 9. Eversource bought the site in 2024 to reuse it for the power grid.",
+  "tenants": [],
+  "source": "https://www.bostonglobe.com/2024/12/24/business/eversource-mystic-river-plant-energy/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2b2b783f",
+  "name": "Rental Car Center",
+  "address": "15 Transportation Way, East Boston",
+  "reason": "garage",
+  "why": "Logan's Rental Car Center, where the rental companies keep their fleets.",
+  "tenants": [],
+  "source": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "dbdcde5a",
+  "address": "60 Commercial St, Everett",
+  "reason": "unknown",
+  "why": "A large building in Everett's industrial waterfront; no current occupant could be confirmed.",
+  "built": 1975,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e8a5af10",
+  "name": "Terminal A",
+  "address": "East Boston, Logan Airport",
+  "reason": "public",
+  "why": "Logan's Terminal A, a Massport passenger terminal used mainly by Delta.",
+  "tenants": [
+   "Delta Air Lines"
+  ],
+  "source": "https://news.delta.com/mediakit/boston-logan-international-airport",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "5b18378c",
+  "name": "MBTA Commuter Rail Maintenance Facility",
+  "address": "Inner Belt Rd, Somerville",
+  "reason": "public",
+  "why": "The Boston Engine Terminal, where the MBTA repairs its commuter rail trains.",
+  "built": 1998,
+  "tenants": [
+   "MBTA"
+  ],
+  "source": "https://en.wikipedia.org/wiki/MBTA_Commuter_Rail_Maintenance_Facility",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e9663588",
+  "name": "Encore Boston Harbor",
+  "address": "One Broadway, Everett",
+  "reason": "multi",
+  "why": "Encore Boston Harbor, Wynn's casino resort and hotel.",
+  "built": 2019,
+  "tenants": [
+   "Encore Boston Harbor"
+  ],
+  "source": "https://www.wbur.org/news/2019/06/23/encore-boston-habor-casino-wynn-resorts-everett-grand-opening",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3ba689b1",
+  "name": "The Schrafft Center",
+  "address": "529 Main St, Charlestown",
+  "reason": "multi",
+  "why": "A former candy factory turned office building with many tenants.",
+  "built": 1928,
+  "tenants": [
+   "R.W. Sullivan Engineering",
+   "GreenSight"
+  ],
+  "source": "https://www.rwsullivan.com/who-we-are/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "cf872a74",
+  "name": "Mystic Generating Station",
+  "address": "39 Rover St, Everett",
+  "reason": "changing",
+  "why": "Retired Mystic power station, Units 8 and 9. Eversource bought the site in 2024 to reuse it for the power grid.",
+  "tenants": [],
+  "source": "https://www.bostonglobe.com/2024/12/24/business/eversource-mystic-river-plant-energy/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "271b5153",
+  "name": "Mass General Brigham",
+  "address": "399 Revolution Dr, Somerville",
+  "reason": "multi",
+  "why": "Mass General Brigham's administrative headquarters at Assembly Row.",
+  "tenants": [
+   "Mass General Brigham"
+  ],
+  "source": "https://www.massgeneralbrigham.org/en/about/for-employees/global-professionals-scholars/contact",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8a8d40e4",
+  "address": "Grand Union Blvd, Somerville",
+  "reason": "garage",
+  "why": "A parking garage serving Assembly Row.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2c492b82",
+  "name": "Building 149",
+  "address": "149 Thirteenth St, Charlestown",
+  "reason": "multi",
+  "why": "Navy Yard Building 149, a 1919 Navy storehouse now used largely for Mass General research.",
+  "built": 1919,
+  "tenants": [
+   "Massachusetts General Hospital"
+  ],
+  "source": "https://www.martinos.org/contact/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3acc91c1",
+  "name": "Mystic Generating Station",
+  "address": "39 Rover St, Everett",
+  "reason": "changing",
+  "why": "Retired Mystic power station, Units 8 and 9. Eversource bought the site in 2024 to reuse it for the power grid.",
+  "tenants": [],
+  "source": "https://www.bostonglobe.com/2024/12/24/business/eversource-mystic-river-plant-energy/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "37250a1a",
+  "name": "Economy Parking",
+  "address": "East Boston, Logan Airport",
+  "reason": "garage",
+  "why": "Logan's Economy Parking garage.",
+  "tenants": [],
+  "source": "https://www.massport.com/logan-airport/getting-to-logan/parking/economy-parking",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "bfa132d4",
+  "address": "84 Broadway, Everett",
+  "reason": "unknown",
+  "why": "A large Everett building; no current occupant could be confirmed.",
+  "built": 1997,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f0248807",
+  "name": "Terminal A Satellite",
+  "address": "East Boston, Logan Airport",
+  "reason": "public",
+  "why": "Gate building of Logan's Terminal A, reached by tunnel; used mainly by Delta.",
+  "tenants": [
+   "Delta Air Lines"
+  ],
+  "source": "https://news.delta.com/mediakit/boston-logan-international-airport",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8fabf0ef",
+  "name": "Assembly Square Marketplace",
+  "address": "133 Middlesex Ave, Somerville",
+  "reason": "shops",
+  "why": "Assembly Square Marketplace, a strip of big-box and chain stores.",
+  "built": 1975,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c92cf1bc",
+  "name": "Station Landing Garage",
+  "address": "15 Presidents Landing, Medford",
+  "reason": "garage",
+  "why": "The parking garage for Station Landing by Wellington station.",
+  "built": 2008,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d7dadebb",
+  "address": "101 Commercial Street, Everett",
+  "reason": "unknown",
+  "why": "We could not find a reliable current source for this building.",
+  "built": 1940,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "4cc02aec",
+  "address": "Thirteenth St, Charlestown",
+  "reason": "garage",
+  "why": "A parking garage in the Charlestown Navy Yard.",
+  "built": 1985,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f9820af2",
+  "address": "34 Market St, Everett",
+  "reason": "multi",
+  "why": "An Amazon delivery station, built in 2022, where drivers pick up packages.",
+  "built": 2022,
+  "tenants": [
+   "Amazon"
+  ],
+  "source": "https://property.compstak.com/34-Market-Street-Everett/p/107399",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d657c142",
+  "address": "Assembly Park Dr, Somerville",
+  "reason": "garage",
+  "why": "A parking garage at Assembly Row.",
+  "built": 2022,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e2a982a7",
+  "address": "500 Rutherford Ave, Charlestown",
+  "reason": "multi",
+  "why": "A Hood Park building shared by tenants including Indigo Ag and Cambridge College.",
+  "tenants": [
+   "Indigo Ag",
+   "Cambridge College"
+  ],
+  "source": "https://www.indigoag.com/contact",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c1870407",
+  "address": "425 Medford St, Charlestown",
+  "reason": "industrial",
+  "why": "A flex and warehouse building on the Schrafft campus; a redevelopment plan was approved in 2024.",
+  "tenants": [],
+  "source": "https://www.commercialcafe.com/commercial-property/us/ma/boston/schrafft-s-city-center-425-medford-street/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "ec39467d",
+  "name": "HarborView at the Navy Yard",
+  "address": "250 First Ave, Charlestown",
+  "reason": "homes",
+  "why": "HarborView at the Navy Yard, an apartment building.",
+  "built": 2005,
+  "tenants": [],
+  "source": "https://harborviewnavyyard.com/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "fa89171e",
+  "address": "100 Hood Park Dr, Charlestown",
+  "reason": "multi",
+  "why": "A Hood Park building for shops and labs; lab company Finch Therapeutics moved to drop its lease in bankruptcy.",
+  "tenants": [],
+  "source": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47593/cbcfbbaf-db55-4b15-94df-a415fc848abf_140.pdf",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0cabb3d0",
+  "name": "Delta Hangar",
+  "address": "East Boston, Logan Airport",
+  "reason": "industrial",
+  "why": "An aircraft hangar at Logan known as the Delta Hangar.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "96f71d30",
+  "address": "30 Inner Belt Rd, Somerville",
+  "reason": "multi",
+  "why": "Headquarters and warehouse of Metropolitan Pipe & Supply.",
+  "built": 1968,
+  "tenants": [
+   "Metropolitan Pipe & Supply"
+  ],
+  "source": "https://www.metpipe.com/contact/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "bd7d78e3",
+  "address": "100 Justin Dr, Chelsea",
+  "reason": "empty",
+  "why": "A large warehouse that was being marketed for lease, almost entirely, in 2026.",
+  "built": 1968,
+  "tenants": [],
+  "source": "https://www.propertyshark.com/cre/commercial-property/us/ma/chelsea/100-justin-drive/",
+  "basis": "researched",
+  "asOf": "2026-09",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3adb8a32",
+  "address": "201 Beacham St, Everett",
+  "reason": "industrial",
+  "why": "A warehouse in Everett's produce and food distribution district.",
+  "built": 1970,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f536f0ae",
+  "address": "222 Jacobs St, Cambridge",
+  "reason": "multi",
+  "why": "A Cambridge Crossing lab and office building, home to Philips North America.",
+  "built": 2019,
+  "tenants": [
+   "Philips",
+   "AbbVie"
+  ],
+  "source": "https://divcowest.com/property/222-jacobs-street/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "906cf454",
+  "address": "808 Windsor St, Somerville",
+  "reason": "empty",
+  "why": "A new Boynton Yards lab tower that drew no tenants; its lender took it over in September 2026.",
+  "tenants": [],
+  "source": "https://www.bisnow.com/news/boston/life-sciences/somerville-lab-building-moves-to-foreclosure-following-failed-sale",
+  "basis": "researched",
+  "asOf": "2026-11",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1666162f",
+  "name": "Somerville High School",
+  "address": "81 Highland Ave, Somerville",
+  "reason": "public",
+  "why": "Somerville High School.",
+  "tenants": [],
+  "source": "https://www.somervillema.gov/buildings/somerville-high-school",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "c5d01237",
+  "address": "Mystic View Rd, Everett",
+  "reason": "shops",
+  "why": "A store building at Everett's Gateway Center shopping area.",
+  "built": 2001,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "3ce6db8c",
+  "name": "CoreSite BO1",
+  "address": "70 Inner Belt Rd, Somerville",
+  "reason": "multi",
+  "why": "CoreSite's BO1 data center: mostly servers, few people, no big sign.",
+  "built": 1968,
+  "tenants": [
+   "CoreSite"
+  ],
+  "source": "https://www.coresite.com/data-center/bo1-boston-ma",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7d0d1cbf",
+  "name": "Mario Umana Academy",
+  "address": "312 Border St, East Boston",
+  "reason": "public",
+  "why": "Mario Umana Academy, a Boston public school on the East Boston waterfront.",
+  "tenants": [
+   "Mario Umana Academy"
+  ],
+  "source": "https://www.boston.gov/departments/climate-resilience/project/resilient-mario-umana-academy-project",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8bc83b94",
+  "name": "Hilton Boston Logan Airport",
+  "address": "One Hotel Drive, East Boston",
+  "reason": "hotel",
+  "why": "The Hilton hotel at Logan, linked by covered walkway to Terminals A and E.",
+  "tenants": [],
+  "source": "https://www.hilton.com/en/hotels/boslhhh-hilton-boston-logan-airport/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "cfce3d0c",
+  "name": "Wellington Carhouse",
+  "address": "Revere Beach Pkwy, Medford",
+  "reason": "public",
+  "why": "Wellington Carhouse, where the MBTA keeps and repairs Orange Line trains.",
+  "built": 1975,
+  "tenants": [
+   "MBTA"
+  ],
+  "source": "https://www.mbta.com/news/2017-05-15/fmcb-approves-construction-contract-rehabilitate-wellington-maintenance-facility",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d4d04586",
+  "name": "JetBlue Hangar",
+  "address": "East Boston, Logan Airport",
+  "reason": "unknown",
+  "why": "An aircraft hangar at Logan; no recent source confirms which airline uses it today.",
+  "built": 1933,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "31ae50e0",
+  "address": "Artisan Way, Somerville",
+  "reason": "shops",
+  "why": "A retail and entertainment block at Assembly Row.",
+  "built": 2012,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "da32c4de",
+  "name": "Target",
+  "address": "Gateway Center, Everett",
+  "reason": "shops",
+  "why": "A Target store.",
+  "built": 2001,
+  "tenants": [
+   "Target"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2fcd500a",
+  "name": "Rental Car Center",
+  "address": "15 Transportation Way, East Boston",
+  "reason": "public",
+  "why": "Customer building of Logan's Rental Car Center.",
+  "tenants": [],
+  "source": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "66d7c085",
+  "address": "299 Everett Ave, Chelsea",
+  "reason": "public",
+  "why": "Chelsea High School.",
+  "built": 2002,
+  "tenants": [],
+  "source": "https://chs.chelseaschools.com/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "1e694631",
+  "address": "143 Williams St, Chelsea",
+  "reason": "unknown",
+  "why": "A large industrial building in Chelsea; no current occupant could be confirmed.",
+  "built": 1911,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "a9d14128",
+  "address": "202 Rover St, Everett",
+  "reason": "unknown",
+  "why": "A tall industrial structure on the Everett waterfront; its current use could not be confirmed.",
+  "built": 1997,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "63ba6ca2",
+  "name": "The Home Depot",
+  "address": "75 Mystic Ave, Somerville",
+  "reason": "shops",
+  "why": "A Home Depot store.",
+  "built": 1993,
+  "tenants": [
+   "The Home Depot"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "91507c39",
+  "address": "Terminal St, Charlestown",
+  "reason": "industrial",
+  "why": "An industrial building in Charlestown's working port.",
+  "built": 2014,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "0c2e101c",
+  "name": "FBI Boston",
+  "address": "201 Maple St, Chelsea",
+  "reason": "multi",
+  "why": "The FBI's Boston field office, here since 2016; the lease runs to 2036.",
+  "built": 2016,
+  "tenants": [
+   "FBI Boston"
+  ],
+  "source": "https://chelsearecord.com/2026/04/09/fbi-headquarters-property-in-chelsea-acquired-by-allan-bailey-johnson-group-for-134-million/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "6ad5c13a",
+  "address": "200 Arlington St, Chelsea",
+  "reason": "public",
+  "why": "A state government building with technology and environmental police offices.",
+  "built": 1994,
+  "tenants": [
+   "Massachusetts Executive Office of Technology Services and Security",
+   "Massachusetts Environmental Police"
+  ],
+  "source": "https://www.mass.gov/locations/executive-office-of-technology-services-and-security-chelsea",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "39b1c9bd",
+  "name": "Airport Employee Lot",
+  "address": "270 Central Ave, Chelsea",
+  "reason": "garage",
+  "why": "A parking garage for airport employees.",
+  "built": 1994,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e45c652c",
+  "address": "240 Medford St, Charlestown",
+  "reason": "public",
+  "why": "Charlestown High School.",
+  "built": 1978,
+  "tenants": [],
+  "source": "https://www.bostonpublicschools.org/bps-departments/multilingual-and-multicultural-education/instructional-programs",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "02970a49",
+  "address": "22 McGrath Hwy, Somerville",
+  "reason": "shops",
+  "why": "Stores at Twin City Plaza shopping center.",
+  "built": 1980,
+  "tenants": [],
+  "source": "https://www.regencycenters.com/property/detail/60062/Twin-City-Plaza",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "cefabb5a",
+  "name": "The Home Depot",
+  "address": "Gateway Center, Everett",
+  "reason": "shops",
+  "why": "A Home Depot store.",
+  "built": 2001,
+  "tenants": [
+   "The Home Depot"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "691a7eb0",
+  "address": "Mystic View Rd, Everett",
+  "reason": "shops",
+  "why": "A store building at Everett's Gateway Center shopping area.",
+  "built": 2001,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e0da2347",
+  "address": "Everett",
+  "reason": "unknown",
+  "why": "A large building in Everett's industrial area; no address or occupant could be confirmed.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "8d9865a1",
+  "address": "200 Terminal St, Charlestown",
+  "reason": "unknown",
+  "why": "A port-area building in Charlestown; no current occupant could be confirmed.",
+  "built": 1930,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "43cb1df7",
+  "address": "86 White St, East Boston",
+  "reason": "public",
+  "why": "East Boston High School.",
+  "tenants": [],
+  "source": "https://www.bostonpublicschools.org/bps-departments/multilingual-and-multicultural-education/instructional-programs",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "99c10273",
+  "address": "22 Willow St, Chelsea",
+  "reason": "unknown",
+  "why": "We could not find a reliable current source for this building.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "d8e42ff0",
+  "address": "180 Somerville Ave, Somerville",
+  "reason": "shops",
+  "why": "A store building on Somerville Avenue near Union Square, home to a Target.",
+  "built": 1970,
+  "tenants": [
+   "Target"
+  ],
+  "source": "https://www.somervillema.gov/events/2026/05/04/neighborhood-meeting-180-somerville-ave",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "e74cb12f",
+  "name": "Restaurant Depot",
+  "address": "82 Boston St, Everett",
+  "reason": "shops",
+  "why": "Restaurant Depot, a wholesale store for food businesses, not the public.",
+  "built": 2010,
+  "tenants": [
+   "Restaurant Depot"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "cf08a599",
+  "name": "Building 57",
+  "address": "Logan Airport, East Boston",
+  "reason": "industrial",
+  "why": "Logan cargo building 57, used for air freight.",
+  "tenants": [
+   "FedEx"
+  ],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "f729a76f",
+  "name": "Building 58",
+  "address": "Logan Airport, East Boston",
+  "reason": "industrial",
+  "why": "Logan cargo building 58, beside the air freight operations.",
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "7c16199b",
+  "address": "50 Terminal St, Charlestown",
+  "reason": "unknown",
+  "why": "An old brick port warehouse in Charlestown; its current use could not be confirmed.",
+  "built": 1920,
+  "tenants": [],
+  "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+  "basis": "tax-record",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "2db18402",
+  "address": "188 Assembly Park Dr, Somerville",
+  "reason": "changing",
+  "why": "Lab tower leased entirely to TransMedics, being fitted out to open as its headquarters by 2028.",
+  "built": 2024,
+  "tenants": [
+   "TransMedics"
+  ],
+  "source": "https://www.nasdaq.com/press-release/transmedics-announces-new-global-headquarters-and-expansion-assembly-innovation-park",
+  "basis": "researched",
+  "asOf": "2026-01",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "59370250",
+  "name": "New England Produce Center",
+  "address": "New England Produce Center, Chelsea",
+  "reason": "multi",
+  "why": "A wholesale produce market where many family firms sell fruit and vegetables to grocers.",
+  "built": 1968,
+  "tenants": [
+   "New England Produce Center"
+  ],
+  "source": "https://communitysuffolkinc.com/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ },
+ {
+  "building": "04b72584",
+  "name": "Market Basket",
+  "address": "170 Everett Ave, Chelsea",
+  "reason": "shops",
+  "why": "A Market Basket supermarket.",
+  "built": 2009,
+  "tenants": [
+   "Market Basket"
+  ],
+  "source": "https://bankerandtradesman.com/chelsea-welcomes-new-market-basket-supermarket/",
+  "basis": "researched",
+  "asOf": "2026-12-25",
+  "checked": "2026-12-25"
+ }
+]

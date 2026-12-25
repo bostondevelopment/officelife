@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "zealand",
+  "name": "Zealand Pharma",
+  "legalName": "Zealand Pharma",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "zealandpharma.com",
+  "founded": 1998,
+  "presences": [
+    {
+      "site": "boston:zealand",
+      "role": "US research hub (headquarters is in Copenhagen)",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.biospace.com/press-releases/zealand-pharma-establishes-u-s-research-hub-in-cambridge-massachusetts-to-expand-drug-discovery-capabilities-and-accelerate-medicine-creation"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 9215000000,
+      "approx": true,
+      "scope": "company-wide, in Danish kroner, mostly a Roche upfront payment",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.biospace.com/press-releases/zealand-pharma-announces-financial-results-for-the-full-year-2025",
+      "label": "DKK revenue",
+      "status": "confirmed",
+      "checked": "2026-12-25",
+      "currency": "DKK"
+    }
+  ],
+  "people": [
+    {
+      "name": "Adam Steensberg",
+      "title": "President and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.biospace.com/press-releases/zealand-pharma-announces-financial-results-for-the-full-year-2025",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The obesity drug developer opened a roughly 5,000 square metre Cambridge research hub in September 2026.",
+      "date": "2026-09",
+      "source": "https://www.globenewswire.com/news-release/2026/10/01/3373018/0/en/zealand-pharma-announces-opening-of-new-research-hub-in-cambridge-massachusetts.html"
+    }
+  ]
+}

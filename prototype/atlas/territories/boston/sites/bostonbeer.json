@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bostonbeer",
+  "name": null,
+  "type": "office",
+  "address": "One Design Center Place, Suite 850",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "69f9d8f2"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "csmonitor",
+  "name": null,
+  "type": "office",
+  "address": "210 Massachusetts Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "492315bc"
+    ]
+  }
+}

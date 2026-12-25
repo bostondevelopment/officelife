@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "delta",
+  "name": "Delta Air Lines",
+  "legalName": "Delta Air Lines",
+  "industries": [
+    "travel"
+  ],
+  "domain": "delta.com",
+  "founded": 1925,
+  "presences": [
+    {
+      "site": "boston:delta",
+      "role": "Airline hub",
+      "status": "open",
+      "rank": 60,
+      "source": "https://news.delta.com/mediakit/boston-logan-international-airport"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2000,
+      "approx": true,
+      "scope": "Delta employees living in Massachusetts",
+      "scopeLevel": "region",
+      "asOf": "2025",
+      "source": "https://news.delta.com/mediakit/boston-logan-international-airport",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ed Bastian",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://fortune.com/2025/03/31/delta-ceo-ed-bastian-successor/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Delta lists more than 172 peak-day departures from Boston to 63 destinations.",
+      "date": "2025-09",
+      "source": "https://news.delta.com/mediakit/boston-logan-international-airport"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "tide6",
+  "name": "6 Tide Street",
+  "type": "lab",
+  "address": "6 Tide Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b8ee0596"
+    ]
+  }
+}

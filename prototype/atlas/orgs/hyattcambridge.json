@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hyattcambridge",
+  "name": "Hyatt Regency Boston/Cambridge",
+  "legalName": "Hyatt Regency Boston/Cambridge",
+  "industries": [
+    "travel"
+  ],
+  "domain": "hyatt.com",
+  "founded": 1957,
+  "presences": [
+    {
+      "site": "boston:hyattcambridge",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.hospitalitynet.org/appointment/79028796/matthew-huss"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Matthew Huss",
+      "title": "General Manager",
+      "group": "leader",
+      "source": "https://www.hospitalitynet.org/appointment/79028796/matthew-huss",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

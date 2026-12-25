@@ -16,6 +16,13 @@
       "status": "open",
       "rank": 60,
       "source": "https://www.massport.com/sites/default/files/2025-12/b251016.pdf"
+    },
+    {
+      "site": "boston:terminale",
+      "role": "Runs the terminal",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.passengerterminaltoday.com/news/construction-architecture/boston-logan-airport-reopens-modernized-terminal-e.html"
     }
   ],
   "facts": [

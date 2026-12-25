@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cls",
+  "name": "Center for Life Science Boston",
+  "type": "lab",
+  "address": "3 Blackfan Circle",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "93bd3eea"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "reedsmith",
+  "name": "Reed Smith",
+  "legalName": "Reed Smith",
+  "industries": [
+    "services"
+  ],
+  "domain": "reedsmith.com",
+  "logo": {
+    "file": "reedsmith.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:reedsmith",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.reedsmith.com/locations/boston/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 17,
+      "approx": true,
+      "scope": "lawyers in the Boston office",
+      "scopeLevel": "site",
+      "asOf": "April 2026",
+      "source": "https://www.reedsmith.com/news/reed-smith-builds-on-boston-momentum-with-six-lawyer-litigation-team/",
+      "label": "lawyers",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ian Hohmeister",
+      "title": "Boston Office Managing Partner",
+      "group": "leader",
+      "source": "https://www.reedsmith.com/news/reed-smith-names-ian-hohmeister-inaugural-managing-partner-of-boston-office/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Reed Smith opened its first Boston office in March 2026 with 12 lawyers.",
+      "date": "2026-03",
+      "source": "https://www.reedsmith.com/news/reed-smith-expands-footprint-with-new-boston-office/"
+    }
+  ]
+}

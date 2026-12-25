@@ -21,6 +21,27 @@
       "status": "open",
       "rank": 60,
       "source": "https://www.mbta.com/customer-support"
+    },
+    {
+      "site": "boston:cabot",
+      "role": "Red Line rail yard",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels"
+    },
+    {
+      "site": "boston:engineterminal",
+      "role": "Commuter rail repair shop",
+      "status": "open",
+      "rank": 72,
+      "source": "https://www.mbta.com/projects/south-side-maintenance-and-layover-facility"
+    },
+    {
+      "site": "boston:wellington",
+      "role": "Orange Line carhouse",
+      "status": "open",
+      "rank": 73,
+      "source": "https://www.mbta.com/news/2017-05-15/fmcb-approves-construction-contract-rehabilitate-wellington-maintenance-facility"
     }
   ],
   "facts": [

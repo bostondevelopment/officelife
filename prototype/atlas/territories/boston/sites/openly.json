@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "openly",
+  "name": null,
+  "type": "office",
+  "address": "131 Dartmouth Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ed8122b9"
+    ]
+  }
+}

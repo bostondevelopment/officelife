@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "usdcma",
+  "name": null,
+  "type": "civic",
+  "address": "1 Courthouse Way",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c18e7998"
+    ]
+  }
+}

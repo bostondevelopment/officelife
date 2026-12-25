@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "usdcma",
+  "name": "U.S. District Court for Massachusetts",
+  "legalName": "U.S. District Court for Massachusetts",
+  "industries": [
+    "government"
+  ],
+  "domain": "mad.uscourts.gov",
+  "founded": 1789,
+  "presences": [
+    {
+      "site": "boston:usdcma",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mad.uscourts.gov/boston/casper.htm"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Denise J. Casper",
+      "title": "Chief Judge",
+      "group": "leader",
+      "source": "https://www.mad.uscourts.gov/boston/casper.htm",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The court dates to the Judiciary Act of 1789; its Fan Pier courthouse was completed in 1998.",
+      "date": "1998",
+      "source": "https://www.mad.uscourts.gov/history/history-boston.htm"
+    }
+  ]
+}

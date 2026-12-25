@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nebh",
+  "name": null,
+  "type": "hospital",
+  "address": "125 Parker Hill Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "24901fdc"
+    ]
+  }
+}

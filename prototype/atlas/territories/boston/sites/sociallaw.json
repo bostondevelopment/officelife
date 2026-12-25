@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sociallaw",
+  "name": null,
+  "type": "library",
+  "address": "John Adams Courthouse, One Pemberton Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1321c771"
+    ]
+  }
+}

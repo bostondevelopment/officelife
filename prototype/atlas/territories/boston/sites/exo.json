@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "exo",
+  "name": null,
+  "type": "lab",
+  "address": "150 CambridgePark Drive, Suite 300",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "42905700"
+    ]
+  }
+}

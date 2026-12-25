@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mgb",
+  "name": null,
+  "type": "office",
+  "address": "399 Revolution Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "271b5153"
+    ]
+  }
+}

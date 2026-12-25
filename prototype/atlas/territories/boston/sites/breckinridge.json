@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "breckinridge",
+  "name": null,
+  "type": "office",
+  "address": "125 High Street, Suite 431",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2fae1c90"
+    ]
+  }
+}

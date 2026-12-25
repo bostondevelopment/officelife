@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "vaboston",
+  "name": null,
+  "type": "hospital",
+  "address": "150 South Huntington Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4e303968"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "simches",
+  "name": "Simches Research Center",
+  "type": "lab",
+  "address": "185 Cambridge Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9419d14e"
+    ]
+  }
+}

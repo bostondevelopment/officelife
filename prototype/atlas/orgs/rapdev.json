@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "rapdev",
+  "name": "RapDev",
+  "legalName": "RapDev",
+  "industries": [
+    "software",
+    "services"
+  ],
+  "domain": "rapdev.io",
+  "logo": {
+    "file": "rapdev.png",
+    "aspect": 1.84
+  },
+  "presences": [
+    {
+      "site": "boston:rapdev",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.rapdev.io/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Tameem Hourani",
+      "title": "Founder",
+      "group": "leader",
+      "source": "https://www.rapdev.io/resources/rapdev-wins-datadog-partner-of-the-year-for-record-fifth-consecutive-year",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "RapDev was named Datadog's North American Partner of the Year for the fifth year running in June 2026.",
+      "date": "2026-06",
+      "source": "https://www.rapdev.io/resources/rapdev-wins-datadog-partner-of-the-year-for-record-fifth-consecutive-year"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ef",
+  "name": "EF Education First",
+  "legalName": "EF Education First",
+  "industries": [
+    "education",
+    "travel"
+  ],
+  "domain": "ef.com",
+  "founded": 1965,
+  "logo": {
+    "file": "ef.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:ef",
+      "role": "North American headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.ef.edu/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Philip Hult",
+      "title": "Chairman",
+      "group": "leader",
+      "source": "https://www.ef.edu/about-us/press/articles/2025/ef-celebrates-60-years-of-opening-the-world-through-education/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Edward Hult",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.ef.edu/about-us/press/articles/2025/ef-celebrates-60-years-of-opening-the-world-through-education/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "EF opened its North American headquarters in the North Point area as a purpose-built home.",
+      "date": "2014",
+      "source": "https://www.prnewswire.com/news-releases/ef-education-first-opens-iconic-new-north-american-headquarters-in-north-point-area-of-cambridge-279430202.html"
+    }
+  ]
+}

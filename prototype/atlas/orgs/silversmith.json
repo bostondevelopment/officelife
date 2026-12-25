@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "silversmith",
+  "name": "Silversmith Capital Partners",
+  "legalName": "Silversmith Capital Partners",
+  "industries": [
+    "investing"
+  ],
+  "domain": "silversmith.com",
+  "logo": {
+    "file": "silversmith.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:karenclark",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.silversmith.com/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 1700000000,
+      "approx": true,
+      "scope": "commitments to its fifth fund",
+      "scopeLevel": "world",
+      "asOf": "July 2025",
+      "source": "https://www.silversmith.com/news/silversmith-capital-partners-closes-1-7-billion-fifth-fund",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sri Rao",
+      "title": "Managing Partner",
+      "group": "leader",
+      "source": "https://www.silversmith.com/team",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

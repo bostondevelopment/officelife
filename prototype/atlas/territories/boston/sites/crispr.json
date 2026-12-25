@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "crispr",
+  "name": null,
+  "type": "lab",
+  "address": "105 West First Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e1c8f2bb"
+    ]
+  }
+}

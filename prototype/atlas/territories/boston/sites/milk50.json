@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "milk50",
+  "name": "50 Milk Street",
+  "type": "office",
+  "address": "50 Milk Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1416721f"
+    ]
+  }
+}

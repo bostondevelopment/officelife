@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "northcoast",
+  "name": null,
+  "type": "factory",
+  "address": "5 Drydock Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e02d17fb"
+    ]
+  }
+}

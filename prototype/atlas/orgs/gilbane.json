@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "gilbane",
+  "name": "Gilbane",
+  "legalName": "Gilbane Building Company",
+  "industries": [
+    "services"
+  ],
+  "domain": "gilbaneco.com",
+  "founded": 1870,
+  "logo": {
+    "file": "gilbane.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:gilbane",
+      "role": "Boston office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://northcolony.com/portfolio/10-20-channel-center/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Adam R. Jelen",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.gilbaneco.com/about/whats-new/news/adam-r-jelen-appointed-president-and-ceo-of-gilbane-building-company/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The builder moved its Boston office to 10 Channel Center in 2014.",
+      "date": "2014",
+      "source": "https://nerej.com/integrated-interiors-completes-installation-for-gilbane-building-co-headquarters"
+    }
+  ]
+}

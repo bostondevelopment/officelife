@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ef",
+  "name": null,
+  "type": "office",
+  "address": "Two Education Circle",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "99f13ddb"
+    ]
+  }
+}

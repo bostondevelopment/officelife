@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "amazon-everett",
+  "name": "Everett delivery station",
+  "type": "workshop",
+  "address": "34 Market Street, Everett",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f9820af2"
+    ]
+  }
+}

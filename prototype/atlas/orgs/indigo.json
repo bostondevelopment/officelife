@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "indigo",
+  "name": "Indigo Ag",
+  "legalName": "Indigo Ag, Inc.",
+  "industries": [
+    "energy",
+    "software"
+  ],
+  "domain": "indigoag.com",
+  "founded": 2013,
+  "logo": {
+    "file": "indigo.png",
+    "aspect": 2.62,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:indigo",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.indigoag.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Ignacio Martinez",
+      "title": "Interim CEO and Chairman",
+      "group": "leader",
+      "source": "https://www.indigoag.com/leadership",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Pedro Langa",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.indigoag.com/leadership",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Microsoft agreed in January 2026 to buy 2.85 million soil carbon removal credits from Indigo over 12 years.",
+      "date": "2026-01",
+      "source": "https://www.indigoag.com/pages/news/tag/press-release"
+    }
+  ]
+}

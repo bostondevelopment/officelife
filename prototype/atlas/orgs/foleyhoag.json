@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "foleyhoag",
+  "name": "Foley Hoag",
+  "legalName": "Foley Hoag LLP",
+  "industries": [
+    "services"
+  ],
+  "domain": "foleyhoag.com",
+  "founded": 1943,
+  "logo": {
+    "file": "foleyhoag.png",
+    "aspect": 1.04
+  },
+  "presences": [
+    {
+      "site": "boston:foleyhoag",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://foleyhoag.com/our-firm/offices/boston/overview"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Hathaway Russell",
+      "title": "Managing Partner",
+      "group": "leader",
+      "source": "https://foleyhoag.com/news-and-insights/news/2026/december/foley-hoag-announces-2027-partner-class/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Jim Bucking",
+      "title": "Managing Partner",
+      "group": "leader",
+      "source": "https://foleyhoag.com/news-and-insights/news/2026/february/foley-hoag-names-new-leaders-for-key-practice-and-industry-groups/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The firm named 10 new partners in December 2026.",
+      "date": "2026-12",
+      "source": "https://foleyhoag.com/news-and-insights/news/2026/december/foley-hoag-announces-2027-partner-class/"
+    }
+  ]
+}

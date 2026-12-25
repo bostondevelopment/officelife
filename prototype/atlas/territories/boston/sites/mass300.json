@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mass300",
+  "name": "300 Massachusetts Avenue",
+  "type": "lab",
+  "address": "300 Massachusetts Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b601a09e"
+    ]
+  }
+}

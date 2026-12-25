@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "natixisim",
+  "name": "Natixis Investment Managers",
+  "legalName": "Natixis Investment Managers",
+  "industries": [
+    "investing"
+  ],
+  "domain": "im.natixis.com",
+  "logo": {
+    "file": "natixisim.png",
+    "aspect": 3.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:natixisim",
+      "role": "Headquarters (shared with Paris)",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.im.natixis.com/en-us/about/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Philippe Setbon",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.businesswire.com/news/home/20260204101622/en/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

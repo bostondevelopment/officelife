@@ -16,6 +16,13 @@
       "status": "open",
       "source": "https://www.bmchealthsystem.org/about/leadership",
       "rank": 24
+    },
+    {
+      "site": "boston:bmc-brighton",
+      "role": "Brighton hospital campus",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.bmchealthsystem.org/bmc-brighton/about/senior-leadership-team"
     }
   ],
   "domain": "bmc.org",

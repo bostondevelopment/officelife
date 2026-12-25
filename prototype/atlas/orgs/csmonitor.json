@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "csmonitor",
+  "name": "The Christian Science Monitor",
+  "legalName": "The Christian Science Monitor",
+  "industries": [
+    "media"
+  ],
+  "domain": "csmonitor.com",
+  "founded": 1908,
+  "logo": {
+    "file": "csmonitor.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:csmonitor",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/The_Christian_Science_Monitor"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Kurt Shillinger",
+      "title": "Editor",
+      "group": "leader",
+      "source": "https://www.csmonitor.com/usa/2026/1013/new-editor-named",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Founded in 1908, the Monitor's journalists and staff have won seven Pulitzer Prizes.",
+      "date": "1908",
+      "source": "https://en.wikipedia.org/wiki/The_Christian_Science_Monitor"
+    }
+  ]
+}

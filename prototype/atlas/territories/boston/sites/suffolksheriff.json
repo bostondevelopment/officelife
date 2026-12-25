@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "suffolksheriff",
+  "name": null,
+  "type": "civic",
+  "address": "20 Bradston Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0f2f5aa5"
+    ]
+  }
+}

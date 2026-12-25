@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "navy149",
+  "name": "Building 149, Navy Yard",
+  "type": "lab",
+  "address": "149 Thirteenth Street, Charlestown",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2c492b82"
+    ]
+  }
+}

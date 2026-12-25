@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "intercontinental",
+  "name": "InterContinental Boston",
+  "type": "hotel",
+  "address": "510 Atlantic Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "98846a38"
+    ]
+  }
+}

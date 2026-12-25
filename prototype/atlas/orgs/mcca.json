@@ -20,6 +20,13 @@
       "status": "open",
       "rank": 60,
       "source": "https://www.massconvention.com/about-us/contact-us/boston-convention-exhibition-center"
+    },
+    {
+      "site": "boston:hynes",
+      "role": "Convention center",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.bostonglobe.com/2026/04/19/business/hynes-convention-center-renovation/"
     }
   ],
   "facts": [],

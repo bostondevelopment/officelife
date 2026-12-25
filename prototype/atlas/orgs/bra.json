@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bra",
+  "name": "BR+A Consulting Engineers",
+  "legalName": "BR+A Consulting Engineers",
+  "industries": [
+    "services"
+  ],
+  "domain": "brplusa.com",
+  "founded": 1975,
+  "logo": {
+    "file": "bra.png",
+    "aspect": 2.39
+  },
+  "presences": [
+    {
+      "site": "boston:bra",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.brplusa.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Allan Ames",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.brplusa.com/team/leadership/allan-ames",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "BR+A, an engineering firm, lists its Boston office on the fourth floor of 10 Guest Street.",
+      "date": "2026",
+      "source": "https://www.brplusa.com/contact"
+    }
+  ]
+}

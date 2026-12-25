@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "rcc",
+  "name": null,
+  "type": "stadium",
+  "address": "1350 Tremont Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6dc14f31"
+    ]
+  }
+}

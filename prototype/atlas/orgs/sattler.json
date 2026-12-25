@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sattler",
+  "name": "Sattler College",
+  "legalName": "Sattler College",
+  "industries": [
+    "education"
+  ],
+  "domain": "sattler.edu",
+  "logo": {
+    "file": "sattler.png",
+    "aspect": 2.86
+  },
+  "presences": [
+    {
+      "site": "boston:massdor",
+      "role": "Campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://sattler.edu/visit/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Finny Kuruvilla",
+      "title": "Founder and Interim President",
+      "group": "leader",
+      "source": "https://sattler.edu/?p=1016100",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "This college's campus is on the 17th floor of the Saltonstall Building, a tower full of state offices.",
+      "date": "2017-10",
+      "source": "https://sattler.edu/visit/"
+    }
+  ]
+}

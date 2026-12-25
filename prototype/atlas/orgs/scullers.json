@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "scullers",
+  "name": "Scullers Jazz Club",
+  "legalName": "Scullers Jazz Club",
+  "industries": [
+    "venue"
+  ],
+  "domain": "scullersjazz.com",
+  "founded": 1989,
+  "logo": {
+    "file": "scullers.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:scullers",
+      "role": "Venue",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.scullersjazz.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Marla Kleman",
+      "title": "Artistic Director",
+      "group": "leader",
+      "source": "https://scullersjazz.com/about-scullers/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Scullers plays jazz on the ground floor of the DoubleTree Suites by the Charles River.",
+      "date": "2026",
+      "source": "https://www.scullersjazz.com/"
+    }
+  ]
+}

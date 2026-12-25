@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ecogacrin",
+  "name": "ECOG-ACRIN Cancer Research Group",
+  "legalName": "ECOG-ACRIN Cancer Research Group",
+  "industries": [
+    "health"
+  ],
+  "domain": "ecog-acrin.org",
+  "logo": {
+    "file": "ecogacrin.png",
+    "aspect": 3.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:ecogacrin",
+      "role": "Operations office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://ecog-acrin.org/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "members",
+      "value": 1400,
+      "approx": true,
+      "scope": "participating institutions (over 1,400)",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://ecog-acrin.org/about-ecog-acrin-cancer-research-group/membership/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Donna M. Marinucci",
+      "title": "Executive Director",
+      "group": "leader",
+      "source": "https://ecog-acrin.org/about-us/ecog-acrin-leadership",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

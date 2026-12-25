@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "skadden",
+  "name": null,
+  "type": "office",
+  "address": "500 Boylston Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1ec9909c"
+    ]
+  }
+}

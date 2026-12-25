@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "merck",
+  "name": "Merck",
+  "legalName": "Merck & Co., Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "merck.com",
+  "logo": {
+    "file": "merck.png",
+    "aspect": 2.85
+  },
+  "presences": [
+    {
+      "site": "boston:merck",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://arlo.riseforanimals.org/entity/merck-sharp-dohme-llc-ma-5017"
+    },
+    {
+      "site": "boston:bent320",
+      "role": "Drug discovery labs",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.compbiojobs.com/jobs/4463/senior-scientist-biomarker-discovery-complex-model-systems"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 450,
+      "approx": true,
+      "scope": "Merck's Boston research center",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://jobs.merck.com/usa-mrl",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Dean Y. Li",
+      "title": "President, Merck Research Laboratories",
+      "group": "leader",
+      "source": "https://www.merck.com/research/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Merck's Boston research center opened in 2004 and focuses on immunology, oncology and neuroscience.",
+      "date": "2026",
+      "source": "https://jobs.merck.com/usa-mrl"
+    }
+  ]
+}

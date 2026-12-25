@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "foghorn",
+  "name": null,
+  "type": "lab",
+  "address": "99 Coolidge Avenue, Suite 500",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e4e3eb58"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "fbi",
+  "name": "FBI Boston",
+  "legalName": "Federal Bureau of Investigation, Boston Division",
+  "industries": [
+    "government"
+  ],
+  "domain": "fbi.gov",
+  "founded": 1908,
+  "presences": [
+    {
+      "site": "boston:fbi",
+      "role": "Field office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://chelsearecord.com/2026/04/09/fbi-headquarters-property-in-chelsea-acquired-by-allan-bailey-johnson-group-for-134-million/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Ted E. Docks",
+      "title": "Special Agent in Charge",
+      "group": "leader",
+      "source": "https://www.justice.gov/usao-ma/pr/boston-man-pleads-guilty-threatening-federal-law-enforcement-officer",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The FBI's Chelsea building sold for $134 million in April 2026; the bureau's lease runs to 2036.",
+      "date": "2026-04",
+      "source": "https://chelsearecord.com/2026/04/09/fbi-headquarters-property-in-chelsea-acquired-by-allan-bailey-johnson-group-for-134-million/"
+    }
+  ]
+}

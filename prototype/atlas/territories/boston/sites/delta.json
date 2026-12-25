@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "delta",
+  "name": "Terminal A",
+  "type": "station",
+  "address": "Terminal A, Logan Airport, East Boston",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e8a5af10"
+    ]
+  }
+}

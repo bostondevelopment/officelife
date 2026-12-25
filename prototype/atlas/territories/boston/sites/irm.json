@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "irm",
+  "name": null,
+  "type": "office",
+  "address": "115 Federal Street, 22nd Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9475c93c"
+    ]
+  }
+}

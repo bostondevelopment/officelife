@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "gsk",
+  "name": "GSK",
+  "legalName": "GSK",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "gsk.com",
+  "founded": 2000,
+  "logo": {
+    "file": "gsk.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:gsk",
+      "role": "Research and development site",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.thecrimson.com/article/2025/2/20/gsk-cambridge-expansion/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 32700000000,
+      "approx": true,
+      "scope": "GSK worldwide total sales, in British pounds",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.gsk.com/en-gb/media/press-releases/gsk-delivers-strong-2025-performance-and-re-affirms-long-term-outlooks/",
+      "label": "GBP sales",
+      "status": "confirmed",
+      "checked": "2026-12-25",
+      "currency": "GBP"
+    }
+  ],
+  "people": [
+    {
+      "name": "Luke Miels",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.gsk.com/en-gb/media/press-releases/gsk-delivers-strong-2025-performance-and-re-affirms-long-term-outlooks/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "GSK took over all of 200 CambridgePark Drive, moving vaccine research up from Maryland.",
+      "date": "2025-12",
+      "source": "https://www.bizjournals.com/boston/news/2025/12/05/gsk-takes-over-entire-cambridge-building.html"
+    }
+  ]
+}

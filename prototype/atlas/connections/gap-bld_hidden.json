@@ -1,0 +1,14 @@
+{
+ "hubs": [],
+ "links": [
+  {
+   "from": "jonesday",
+   "to": "pinestreet",
+   "type": "partner",
+   "detail": "Jones Day lists Pine Street Inn among local organizations its Boston lawyers have worked with.",
+   "year": 2026,
+   "source": "https://www.jonesday.com/en/locations/united-states/boston",
+   "how": "opened page"
+  }
+ ]
+}

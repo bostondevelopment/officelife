@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "neidl",
+  "name": "National Emerging Infectious Diseases Laboratories",
+  "legalName": "National Emerging Infectious Diseases Laboratories",
+  "industries": [
+    "health"
+  ],
+  "domain": "bu.edu",
+  "founded": 2009,
+  "presences": [
+    {
+      "site": "boston:neidl",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bu.edu/researchsupport/forms-policies/national-emerging-infectious-diseases-laboratories-comprehensive-emergency-management-plan/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Robert A. Davey",
+      "title": "Director",
+      "group": "leader",
+      "source": "https://www.bu.edu/articles/2026/robert-davey-director-national-infectious-diseases-lab/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It is one of two U.S. national biocontainment labs with Biosafety Level 4 space.",
+      "date": "2026-11",
+      "source": "https://www.bu.edu/articles/2026/robert-davey-director-national-infectious-diseases-lab/"
+    },
+    {
+      "kind": "news",
+      "text": "NIH awarded the lab $57.5 million over five years.",
+      "date": "2026-11",
+      "source": "https://www.bu.edu/articles/2026/robert-davey-director-national-infectious-diseases-lab/"
+    }
+  ]
+}

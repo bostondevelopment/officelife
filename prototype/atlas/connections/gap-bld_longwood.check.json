@@ -1,0 +1,81 @@
+[
+ {
+  "i": 0,
+  "from": "bu",
+  "to": "neidl",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bu.edu/articles/2026/robert-davey-director-national-infectious-diseases-lab/",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "bilh",
+  "to": "nebh",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://bilh.org/system/hospitals",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "bu",
+  "to": "vaboston",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bumc.bu.edu/medicine/dom-introduction/boston-va-medical-center",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "lilly",
+  "to": "foghorn",
+  "verdict": "ended",
+  "new": {
+   "label": "co-developed drugs with",
+   "detail": "Lilly and Foghorn worked on cancer drugs from 2021 until ending the collaboration in October 2026.",
+   "until": "2026-10",
+   "current": false
+  },
+  "source": "https://www.emjreviews.com/emj-gold/news/forghorn-slashes-workforce-by-40-after-deal-with-eli-lilly-ends/",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "newbalance",
+  "to": "celtics",
+  "verdict": "corrected",
+  "new": {
+   "detail": "The Celtics practice at the Auerbach Center at New Balance World Headquarters, in Boston Landing."
+  },
+  "source": "https://www.nba.com/celtics/news/sidebar/off-with-auerbach-center-cs-now-own-practice-facility-supremacy-in-nba",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "flagship",
+  "to": "foghorn",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.flagshippioneering.com/companies/foghorn-therapeutics",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "bilh",
+  "to": "bidmc",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://bilh.org/system/hospitals",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "bilh",
+  "to": "mountauburn",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://bilh.org/system/hospitals",
+  "how": "opened page"
+ }
+]

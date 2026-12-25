@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "curium",
+  "name": "Curium",
+  "legalName": "Curium Pharma",
+  "industries": [
+    "biotech",
+    "health"
+  ],
+  "domain": "curiumpharma.com",
+  "founded": 2017,
+  "logo": {
+    "file": "curium.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:aew",
+      "role": "Global headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.curiumpharma.com/2025/11/17/boston-headquarters-biopharma/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Renaud Dehareng",
+      "title": "CEO, Curium Group",
+      "group": "leader",
+      "source": "https://www.curiumpharma.com/about/management-team/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The nuclear medicine company set up its global headquarters in Boston in late 2025.",
+      "date": "2025-11",
+      "source": "https://www.curiumpharma.com/2025/11/17/boston-headquarters-biopharma/"
+    }
+  ]
+}

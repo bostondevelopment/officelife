@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "rapdev",
+  "name": null,
+  "type": "office",
+  "address": "501 Boylston Street, #3102",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ba080496"
+    ]
+  }
+}

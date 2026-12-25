@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wellington",
+  "name": "Wellington Carhouse",
+  "type": "workshop",
+  "address": "Revere Beach Parkway, Medford",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cfce3d0c"
+    ]
+  }
+}

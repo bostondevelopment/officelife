@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "coresite",
+  "name": null,
+  "type": "office",
+  "address": "70 Inner Belt Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3ce6db8c"
+    ]
+  }
+}

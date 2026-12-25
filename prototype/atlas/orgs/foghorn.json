@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "foghorn",
+  "name": "Foghorn Therapeutics",
+  "legalName": "Foghorn Therapeutics Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "foghorntx.com",
+  "founded": 2016,
+  "presences": [
+    {
+      "site": "boston:foghorn",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://foghorntx.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 65,
+      "approx": true,
+      "scope": "Foghorn after the October 2026 cut, down from 106",
+      "scopeLevel": "world",
+      "asOf": "October 2026",
+      "source": "https://www.emjreviews.com/emj-gold/news/forghorn-slashes-workforce-by-40-after-deal-with-eli-lilly-ends/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Adrian Gottschalk",
+      "title": "President and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://ir.foghorntx.com/news-releases/news-release-details/foghorn-therapeutics-strengthens-financial-leadership-0",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Foghorn said in October 2026 it would cut about 40% of staff after it and Lilly ended their cancer drug collaboration.",
+      "date": "2026-10",
+      "source": "https://www.emjreviews.com/emj-gold/news/forghorn-slashes-workforce-by-40-after-deal-with-eli-lilly-ends/"
+    }
+  ]
+}

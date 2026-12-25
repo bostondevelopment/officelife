@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "neidl",
+  "name": null,
+  "type": "lab",
+  "address": "620 Albany Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "745d455e"
+    ]
+  }
+}

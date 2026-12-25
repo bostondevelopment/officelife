@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "breckinridge",
+  "name": "Breckinridge Capital Advisors",
+  "legalName": "Breckinridge Capital Advisors",
+  "industries": [
+    "investing"
+  ],
+  "domain": "breckinridge.com",
+  "founded": 1993,
+  "logo": {
+    "file": "breckinridge.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:breckinridge",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.breckinridge.com/about-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "managed-assets",
+      "value": 54000000000,
+      "approx": true,
+      "scope": "firm-wide assets under management",
+      "scopeLevel": "world",
+      "asOf": "30 September 2026",
+      "source": "https://www.breckinridge.com/about-us",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 89,
+      "approx": false,
+      "scope": "firm-wide, including San Diego",
+      "scopeLevel": "world",
+      "asOf": "22 December 2026",
+      "source": "https://www.breckinridge.com/about-us",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ognjen Sosa",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://breckinridge.com/people/directory/details/ognjen-sosa",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Peter Coffin",
+      "title": "Founder and Executive Chair",
+      "group": "executive",
+      "source": "https://www.breckinridge.com/about-us",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

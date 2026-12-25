@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bostonbeer",
+  "name": "Boston Beer Company",
+  "legalName": "The Boston Beer Company, Inc.",
+  "industries": [
+    "brand"
+  ],
+  "domain": "bostonbeer.com",
+  "founded": 1984,
+  "logo": {
+    "file": "bostonbeer.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:bostonbeer",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonbeer.com/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Phil Hodges",
+      "title": "President and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.foodbev.com/news/boston-beer-names-phil-hodges-ceo-as-jim-koch-moves-to-executive-chairman-role",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The brewer behind Samuel Adams runs its headquarters from the Seaport design building.",
+      "date": "2026",
+      "source": "https://www.jamestownlp.com/properties/the-innovation-and-design-building"
+    }
+  ]
+}

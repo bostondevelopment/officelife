@@ -3,15 +3,14 @@
   "id": "idb",
   "name": "Innovation and Design Building",
   "type": "studio",
-  "address": "21 Drydock Avenue",
+  "address": "19-27 Drydock Avenue",
   "geometry": {
     "source": "buildings",
     "buildings": [
-      "46d7a434"
-    ],
-    "heights": {
-      "46d7a434": 34
-    }
-  },
-  "notes": "Height estimated from 8 floors; the map data had 4."
+      "a55919ca",
+      "514ec61b",
+      "f135faa6",
+      "587a370d"
+    ]
+  }
 }

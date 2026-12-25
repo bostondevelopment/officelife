@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "northcoast",
+  "name": "North Coast Seafoods",
+  "legalName": "North Coast Sea-Foods Corp.",
+  "industries": [
+    "brand"
+  ],
+  "domain": "northcoastseafoods.com",
+  "founded": 1957,
+  "logo": {
+    "file": "northcoast.png",
+    "aspect": 1.8
+  },
+  "presences": [
+    {
+      "site": "boston:northcoast",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.northcoastseafoods.com/contact-us/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 600,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.northcoastseafoods.com/our-story",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A third-generation family seafood processor, on Drydock Avenue since 2000.",
+      "date": "2026",
+      "source": "https://www.northcoastseafoods.com/our-story"
+    }
+  ]
+}

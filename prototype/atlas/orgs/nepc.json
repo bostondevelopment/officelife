@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "nepc",
+  "name": "New England Produce Center",
+  "legalName": "New England Produce Center",
+  "industries": [
+    "brand",
+    "services"
+  ],
+  "founded": 1968,
+  "presences": [
+    {
+      "site": "boston:nepc",
+      "role": "Wholesale market",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/New_England_Produce_Center"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Built in 1968, this wholesale market is where many family firms sell produce to New England grocers.",
+      "date": "1968",
+      "source": "https://theproducenews.com/headlines/produce-companies-enjoy-big-business-new-england-produce-center?page=0"
+    }
+  ]
+}

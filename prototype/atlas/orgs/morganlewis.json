@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "morganlewis",
+  "name": "Morgan Lewis",
+  "legalName": "Morgan Lewis",
+  "industries": [
+    "services"
+  ],
+  "domain": "morganlewis.com",
+  "founded": 1873,
+  "logo": {
+    "file": "morganlewis.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:morganlewis",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.morganlewis.com/locations/boston"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 3360000000,
+      "approx": true,
+      "scope": "firm-wide gross revenue, as reported by The American Lawyer",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.nonbillable.co.uk/law-firms/morgan-lewis",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rachelle A. Dubow",
+      "title": "Boston Office Managing Partner",
+      "group": "leader",
+      "source": "https://www.morganlewis.com/locations/boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

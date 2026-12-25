@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bracebridge",
+  "name": "Bracebridge Capital",
+  "legalName": "Bracebridge Capital",
+  "industries": [
+    "investing"
+  ],
+  "domain": "bracebridgecapital.com",
+  "founded": 1994,
+  "presences": [
+    {
+      "site": "boston:natixisim",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.savills.us/research_articles/256536/389304-0"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Nancy Zimmerman",
+      "title": "Co-founder",
+      "group": "leader",
+      "source": "https://en.wikipedia.org/wiki/Bracebridge_Capital",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Bracebridge renewed and expanded to 34,000 square feet at 888 Boylston in early 2026.",
+      "date": "2026-03",
+      "source": "https://www.savills.us/research_articles/256536/389304-0"
+    }
+  ]
+}

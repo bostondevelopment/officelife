@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mandarinoriental",
+  "name": "Mandarin Oriental",
+  "type": "hotel",
+  "address": "776 Boylston St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ce05b6d4"
+    ]
+  }
+}

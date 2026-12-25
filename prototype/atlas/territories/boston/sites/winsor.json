@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "winsor",
+  "name": null,
+  "type": "school",
+  "address": "103 Pilgrim Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c12f55f2"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bent320",
+  "name": "320 Bent Street",
+  "type": "lab",
+  "address": "320 Bent Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c829c0d6"
+    ]
+  }
+}

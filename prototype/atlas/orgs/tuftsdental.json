@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tuftsdental",
+  "name": "Tufts University School of Dental Medicine",
+  "legalName": "Tufts University School of Dental Medicine",
+  "industries": [
+    "education",
+    "health"
+  ],
+  "domain": "dental.tufts.edu",
+  "founded": 1868,
+  "logo": {
+    "file": "tuftsdental.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:tuftsdental",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://dental.tufts.edu/about/leadership-team"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 900,
+      "approx": true,
+      "scope": "students and residents",
+      "scopeLevel": "site",
+      "asOf": "2019",
+      "source": "https://now.tufts.edu/2019/05/16/nadeem-karimbux-named-dean-school-dental-medicine",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Nadeem Karimbux",
+      "title": "Dean",
+      "group": "leader",
+      "source": "https://dental.tufts.edu/about/leadership-team",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Pamela Yelick of Tufts dental school served as president of the International Association for Dental Research in 2025-2026.",
+      "date": "2026-05",
+      "source": "https://now.tufts.edu/2026/05/06/pamela-yelick-phd-honored-president-international-association-dental-research"
+    }
+  ]
+}

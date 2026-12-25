@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "massdor",
+  "name": "Saltonstall Building",
+  "type": "civic",
+  "address": "100 Cambridge St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f79ceb4f"
+    ]
+  }
+}

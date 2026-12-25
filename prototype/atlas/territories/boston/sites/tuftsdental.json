@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "tuftsdental",
+  "name": null,
+  "type": "university",
+  "address": "1 Kneeland Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7bfcfe5c"
+    ]
+  }
+}

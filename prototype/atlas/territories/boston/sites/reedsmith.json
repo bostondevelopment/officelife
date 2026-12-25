@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "reedsmith",
+  "name": null,
+  "type": "office",
+  "address": "100 High Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b4891b52"
+    ]
+  }
+}

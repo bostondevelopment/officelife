@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "longpoint",
+  "name": "Longpoint Partners",
+  "legalName": "Longpoint Partners",
+  "industries": [
+    "investing"
+  ],
+  "domain": "longpoint.com",
+  "logo": {
+    "file": "longpoint.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:karenclark",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://longpoint.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Dwight Angelini",
+      "title": "Founding and Managing Partner",
+      "group": "leader",
+      "source": "https://www.businesswire.com/news/home/20260609425827/en/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The real estate investor expanded and extended its 12th-floor lease at 116 Huntington in 2026.",
+      "date": "2026-06",
+      "source": "https://nerej.com/columbia-property-trust-secures-50000-sf-at-116-huntington-ave"
+    }
+  ]
+}

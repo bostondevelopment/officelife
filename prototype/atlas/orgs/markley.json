@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "markley",
+  "name": "Markley Group",
+  "legalName": "Markley Group",
+  "industries": [
+    "services"
+  ],
+  "domain": "markleygroup.com",
+  "founded": 1992,
+  "logo": {
+    "file": "markley.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:markley",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.markleygroup.com/data-center"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jeff Markley",
+      "title": "Founder, President and CEO",
+      "group": "leader",
+      "source": "https://www.markleygroup.com/jeff-markley-bio",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Above a downtown Macy's sits a 920,000 square foot data center, a major New England internet hub.",
+      "date": "2026",
+      "source": "https://www.markleygroup.com/data-center"
+    }
+  ]
+}

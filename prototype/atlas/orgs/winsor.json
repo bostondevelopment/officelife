@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "winsor",
+  "name": "The Winsor School",
+  "legalName": "The Winsor School",
+  "industries": [
+    "education"
+  ],
+  "domain": "winsor.edu",
+  "founded": 1886,
+  "logo": {
+    "file": "winsor.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:winsor",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.winsor.edu/about/leadership"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Meredith Legg",
+      "title": "Head of School",
+      "group": "leader",
+      "source": "https://www.winsor.edu/about/leadership",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Winsor began in 1886 as a six-month school for eight girls in Back Bay.",
+      "date": "2026",
+      "source": "https://www.winsor.edu/"
+    }
+  ]
+}

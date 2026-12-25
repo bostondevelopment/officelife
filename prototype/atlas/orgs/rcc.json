@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "rcc",
+  "name": "Roxbury Community College",
+  "legalName": "Roxbury Community College",
+  "industries": [
+    "education"
+  ],
+  "domain": "rcc.mass.edu",
+  "founded": 1973,
+  "logo": {
+    "file": "rcc.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:rcc",
+      "role": "Athletic center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://rcc.mass.edu/explore/news-updates/2026-commencement-speaker.html"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jonathan K. Jefferson",
+      "title": "President",
+      "group": "leader",
+      "source": "https://rcc.mass.edu/explore/news-updates/2026-commencement-speaker.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "RCC held its 2026 commencement at its Reggie Lewis Track and Athletic Center.",
+      "date": "2026-05",
+      "source": "https://rcc.mass.edu/explore/news-updates/2026-commencement-speaker.html"
+    }
+  ]
+}

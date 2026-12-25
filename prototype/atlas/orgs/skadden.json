@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "skadden",
+  "name": "Skadden",
+  "legalName": "Skadden",
+  "industries": [
+    "services"
+  ],
+  "domain": "skadden.com",
+  "logo": {
+    "file": "skadden.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:skadden",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.skadden.com/locations/americas/boston"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Moshe Spinowitz",
+      "title": "Head of Boston office",
+      "group": "leader",
+      "source": "https://www.skadden.com/about/news-and-rankings/news/2026/05/skadden-adds-drew-barber-as-ma-partner-in-boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

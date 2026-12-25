@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "irm",
+  "name": "Income Research + Management",
+  "legalName": "Income Research + Management",
+  "industries": [
+    "investing"
+  ],
+  "domain": "incomeresearch.com",
+  "founded": 1987,
+  "logo": {
+    "file": "irm.png",
+    "aspect": 1.78
+  },
+  "presences": [
+    {
+      "site": "boston:irm",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.incomeresearch.com/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 218,
+      "approx": true,
+      "scope": "firm-wide, from an undated regulatory-filing summary",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.privatefunddata.com/fund-companies/income-research-management/",
+      "status": "corrected",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "managed-assets",
+      "value": 75000000000,
+      "approx": true,
+      "scope": "firm-wide assets under management",
+      "scopeLevel": "world",
+      "asOf": "May 2026",
+      "source": "https://www.businesswire.com/news/home/20260519581583/en/Income-Research-Management-Names-Erinn-King-President",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Bill O'Malley",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.incomeresearch.com/income-research-appoints-bill-omalley-chief-executive-officer/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "John Sommers started the bond manager in 1987 with his son Jack.",
+      "date": "1987",
+      "source": "https://en.wikipedia.org/wiki/Income_Research_%2B_Management"
+    }
+  ]
+}

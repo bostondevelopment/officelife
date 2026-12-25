@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "coresite",
+  "name": "CoreSite",
+  "legalName": "CoreSite",
+  "industries": [
+    "services",
+    "software"
+  ],
+  "domain": "coresite.com",
+  "founded": 2001,
+  "logo": {
+    "file": "coresite.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:coresite",
+      "role": "Data center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.coresite.com/data-center/bo1-boston-ma"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Juan Font",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.businesswire.com/news/home/20260507580372/en/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Somerville data center offers more than 273,000 square feet of space for other companies' servers.",
+      "date": "2026",
+      "source": "https://www.coresite.com/data-center/bo1-boston-ma"
+    },
+    {
+      "kind": "fact",
+      "text": "American Tower bought CoreSite in December 2021, in a deal of about $10.1 billion.",
+      "date": "2021-12",
+      "source": "https://www.businesswire.com/news/home/20211115005557/en/"
+    }
+  ]
+}

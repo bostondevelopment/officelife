@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ritzcarlton",
+  "name": "The Ritz-Carlton, Boston",
+  "legalName": "The Ritz-Carlton, Boston",
+  "industries": [
+    "travel"
+  ],
+  "domain": "ritzcarlton.com",
+  "presences": [
+    {
+      "site": "boston:ritzcarlton",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.ritzcarlton.com/en/hotels/boston"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Adam Beer",
+      "title": "General Manager",
+      "group": "leader",
+      "source": "https://hotelsmag.com/news/the-ritz-carlton-boston-adds-new-gm/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The hotel has 193 rooms.",
+      "date": "2026",
+      "source": "https://guide.michelin.com/en/hotels-stays/boston/the-ritz-carlton-boston-14740"
+    }
+  ]
+}

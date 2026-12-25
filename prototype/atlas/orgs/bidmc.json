@@ -17,6 +17,13 @@
       "status": "open",
       "source": "https://www.bidmc.org/about-bidmc",
       "rank": 17
+    },
+    {
+      "site": "boston:cls",
+      "role": "Research labs",
+      "status": "open",
+      "rank": 71,
+      "source": "https://hemostasis.bidmc.org/contact/"
     }
   ],
   "domain": "bidmc.org",

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "elkusmanfredi",
+  "name": "Elkus Manfredi Architects",
+  "legalName": "Elkus Manfredi Architects",
+  "industries": [
+    "services"
+  ],
+  "domain": "elkus-manfredi.com",
+  "founded": 1988,
+  "logo": {
+    "file": "elkusmanfredi.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:idb",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.elkus-manfredi.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "David P. Manfredi",
+      "title": "CEO and Founding Principal",
+      "group": "leader",
+      "source": "https://www.elkus-manfredi.com/firm/leadership/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The architecture firm renewed about 47,000 square feet in the former Army warehouse.",
+      "date": "2026-06",
+      "source": "https://nerej.com/related-beal-and-jamestown-lease-over-225000-sf-at-idb-in-last-year"
+    }
+  ]
+}

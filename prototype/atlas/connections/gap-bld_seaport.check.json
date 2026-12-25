@@ -1,0 +1,70 @@
+[
+ {
+  "i": 0,
+  "from": "fidelity",
+  "to": "curium",
+  "verdict": "unsupported",
+  "source": "https://bankerandtradesman.com/french-biotech-establishes-seaport-hq/",
+  "how": "opened page",
+  "note": "Curium SUBLET its space from another tenant; Pembroke (Fidelity) does not lease to Curium on this evidence."
+ },
+ {
+  "i": 1,
+  "from": "fidelity",
+  "to": "citizensenergy",
+  "verdict": "confirmed",
+  "source": "https://pembroke.com/news/two-new-leases-signed-at-seaport-west-east",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "elkusmanfredi",
+  "to": "aew",
+  "verdict": "confirmed",
+  "source": "https://nerej.com/aew-capital-management-names-elkus-manfredi-to-renovate-expand-seaport-district-offices",
+  "how": "opened page",
+  "note": "Design engagement from 2020; current=true means little for a one-off project."
+ },
+ {
+  "i": 3,
+  "from": "elkusmanfredi",
+  "to": "foleyhoag",
+  "verdict": "confirmed",
+  "source": "https://nerej.com/elkus-manfredi-to-design-foley-hoag-offices",
+  "how": "opened page",
+  "note": "Design engagement from 2019."
+ },
+ {
+  "i": 4,
+  "from": "crispr",
+  "to": "vertex",
+  "verdict": "confirmed",
+  "source": "https://www.biospace.com/business/vertex-crispr-set-lofty-goal-for-casgevy-gene-therapy-as-patient-starts-ramp",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "bms",
+  "to": "ratio",
+  "verdict": "confirmed",
+  "source": "https://www.biospace.com/press-releases/ratio-therapeutics-closes-70-million-series-c-financing-to-advance-clinical-development-of-targeted-radiotherapeutics-pipeline-and-expand-manufacturing-infrastructure",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "lilly",
+  "to": "ratio",
+  "verdict": "confirmed",
+  "source": "https://www.biospace.com/press-releases/ratio-therapeutics-closes-70-million-series-c-financing-to-advance-clinical-development-of-targeted-radiotherapeutics-pipeline-and-expand-manufacturing-infrastructure",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "elkusmanfredi",
+  "to": "newbalance",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.elkus-manfredi.com/project/new-balance-headquarters/",
+  "how": "opened page"
+ }
+]

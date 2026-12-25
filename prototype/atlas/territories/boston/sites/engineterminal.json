@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "engineterminal",
+  "name": "Boston Engine Terminal",
+  "type": "workshop",
+  "address": "Inner Belt, Somerville",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5b18378c"
+    ]
+  }
+}

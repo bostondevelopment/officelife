@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "vaboston",
+  "name": "VA Boston Healthcare System",
+  "legalName": "VA Boston Healthcare System",
+  "industries": [
+    "health"
+  ],
+  "domain": "va.gov",
+  "founded": 1999,
+  "logo": {
+    "file": "vaboston.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:vaboston",
+      "role": "Medical center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.va.gov/boston-health-care/locations/jamaica-plain-va-medical-center/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Leslie Pierson",
+      "title": "Executive Director",
+      "group": "leader",
+      "source": "https://www.va.gov/boston-health-care/news-releases/va-new-england-announces-new-executive-director/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Jamaica Plain campus opened in 1952 as a 1,000-bed hospital.",
+      "date": "2026",
+      "source": "https://www.va.gov/boston-health-care/about-us/history/"
+    },
+    {
+      "kind": "news",
+      "text": "VA announced funding to replace the fire alarm system at its Jamaica Plain campus.",
+      "date": "2026-05",
+      "source": "https://www.va.gov/boston-health-care/news-releases/va-boston-healthcare-system-receives-funding-for-continued-infrastructure-improvements/"
+    }
+  ]
+}

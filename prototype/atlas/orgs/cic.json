@@ -20,6 +20,13 @@
       "status": "open",
       "rank": 50,
       "source": "https://cic.com/cambridge/"
+    },
+    {
+      "site": "boston:milk50",
+      "role": "Shared offices",
+      "status": "open",
+      "rank": 71,
+      "source": "https://cic.com/boston"
     }
   ],
   "facts": [],

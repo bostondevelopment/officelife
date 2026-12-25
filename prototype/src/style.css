@@ -39,6 +39,17 @@ h1{margin:0 6px 0 0;font-size:22px;font-weight:800;letter-spacing:-.01em;white-s
 #chips button[aria-pressed=true]{background:var(--c);color:#10161c;border-color:var(--c)}
 #chips button[aria-pressed=true]::before{background:#10161c}
 #legend{position:absolute;left:50%;bottom:calc(var(--chips,46px) + 38px);transform:translateX(-50%);margin:0;width:max-content;max-width:min(620px,calc(100vw - 28px));text-align:center;font-size:15px;line-height:1.4;color:var(--text);text-shadow:0 0 8px var(--ink),0 0 3px var(--ink);text-wrap:balance}
+#plainKey{position:absolute;left:50%;bottom:calc(var(--chips,46px) + 40px);transform:translateX(-50%);width:max-content;max-width:min(900px,calc(100vw - 28px));text-align:center;font-size:14px;z-index:1;pointer-events:none}
+#plainKey button{pointer-events:auto}
+#plainKey p{margin:0 0 6px;font-size:15px;text-shadow:0 0 8px var(--ink),0 0 3px var(--ink)}
+#plainKey div{display:flex;flex-wrap:wrap;justify-content:center;gap:5px}
+#plainKey button{display:flex;align-items:center;gap:6px;padding:5px 9px 3px;min-height:30px;background:var(--plate);border:1px solid var(--line);border-radius:6px;font-size:13px;font-weight:600}
+#plainKey button::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--c);margin-top:-2px}
+#plainKey button b{font-weight:500;color:var(--soft)}
+#plainKey button[aria-pressed=true]{border-color:var(--c);color:var(--c)}
+.chosen #plainKey,.linking #plainKey{display:none}
+#panel .plain .reason{margin:0;font-size:22px;font-weight:750;line-height:1.2;color:var(--c)}
+#panel .plain .story b{font-weight:600;color:var(--soft);font-size:14px}
 #counts{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 #counts span{position:absolute;left:0;top:0;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;text-shadow:0 0 6px var(--ink),0 0 2px var(--ink),0 0 2px var(--ink);white-space:nowrap}
 #panel{position:absolute;right:20px;top:18px;width:340px;max-height:calc(100dvh - var(--chips,46px) - 74px);overflow:auto;background:var(--plate);border:1px solid var(--line);border-radius:8px;padding:20px;z-index:2;scrollbar-color:var(--line) transparent}

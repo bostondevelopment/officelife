@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bostontrust",
+  "name": "Boston Trust Walden",
+  "legalName": "Boston Trust Walden",
+  "industries": [
+    "investing",
+    "bank"
+  ],
+  "domain": "bostontrustwalden.com",
+  "logo": {
+    "file": "bostontrust.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:brattle",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostontrustwalden.com/contact-us/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "managed-assets",
+      "value": 16600000000,
+      "approx": false,
+      "scope": "client assets, firm-wide",
+      "scopeLevel": "world",
+      "asOf": "30 September 2025",
+      "source": "https://www.prnewswire.com/news-releases/boston-trust-walden-company-to-convert-to-national-trust-bank-302627071.html",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Stephen Amyouny",
+      "title": "Co-CEO",
+      "group": "leader",
+      "source": "https://www.prnewswire.com/news-releases/boston-trust-walden-company-to-convert-to-national-trust-bank-302627071.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The employee-owned firm converted to a national trust bank on January 1, 2026.",
+      "date": "2026-01",
+      "source": "https://www.prnewswire.com/news-releases/boston-trust-walden-company-to-convert-to-national-trust-bank-302627071.html"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "brightonhigh",
+  "name": "Brighton High School",
+  "legalName": "Brighton High School",
+  "industries": [
+    "education"
+  ],
+  "domain": "bostonpublicschools.org",
+  "presences": [
+    {
+      "site": "boston:brightonhigh",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=250279000208"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Andrew Bott",
+      "title": "Head of School",
+      "group": "leader",
+      "source": "https://reportcards.doe.mass.edu/2025/00350505",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Brighton High is a Boston public school at 25 Warren Street.",
+      "date": "2026",
+      "source": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=250279000208"
+    }
+  ]
+}

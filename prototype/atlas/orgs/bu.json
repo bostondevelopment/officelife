@@ -16,6 +16,20 @@
       "status": "open",
       "source": "https://www.bu.edu/president/boston-university-facts-stats",
       "rank": 8
+    },
+    {
+      "site": "boston:bu-cabr",
+      "role": "Research building",
+      "status": "open",
+      "rank": 71,
+      "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels"
+    },
+    {
+      "site": "boston:bu-med",
+      "role": "Medical school",
+      "status": "open",
+      "rank": 72,
+      "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels"
     }
   ],
   "domain": "bu.edu",

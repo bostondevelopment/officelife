@@ -16,6 +16,13 @@
       "status": "open",
       "source": "https://en.wikipedia.org/wiki/Boston_Children%27s_Hospital",
       "rank": 12
+    },
+    {
+      "site": "boston:cls",
+      "role": "Research labs",
+      "status": "open",
+      "rank": 71,
+      "source": "https://research.childrenshospital.org/research-units/do-laboratory-research/contact-us"
     }
   ],
   "domain": "childrenshospital.org",

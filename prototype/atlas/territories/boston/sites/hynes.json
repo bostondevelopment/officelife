@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hynes",
+  "name": "Hynes Convention Center",
+  "type": "hall",
+  "address": "900 Boylston Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7d3a0085"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "suffolksheriff",
+  "name": "Suffolk County Sheriff's Department",
+  "legalName": "Suffolk County Sheriff's Department",
+  "industries": [
+    "government"
+  ],
+  "domain": "scsdma.org",
+  "founded": 1692,
+  "logo": {
+    "file": "suffolksheriff.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:suffolksheriff",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://scsdma.org/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Steven W. Tompkins",
+      "title": "Sheriff",
+      "group": "leader",
+      "source": "https://scsdma.org/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The state Attorney General opened a civil rights investigation into use of force at the House of Correction.",
+      "date": "2026-12",
+      "source": "https://www.mass.gov/news/ag-campbell-announces-civil-rights-investigation-into-use-of-force-practices-at-suffolk-county-house-of-correction"
+    },
+    {
+      "kind": "fact",
+      "text": "The department lists Samuel Gookin, who served from 1692, as its earliest sheriff.",
+      "date": "2026",
+      "source": "https://scsdma.org/history-of-sheriffs/"
+    }
+  ]
+}

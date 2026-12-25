@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "crispr",
+  "name": "CRISPR Therapeutics",
+  "legalName": "CRISPR Therapeutics AG",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "crisprtx.com",
+  "founded": 2013,
+  "logo": {
+    "file": "crispr.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:crispr",
+      "role": "US research headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://crisprtx.com/about-us/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Samarth Kulkarni",
+      "title": "Chairman and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://biospace.com/press-releases/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The gene-editing company leased the whole lab building, which opened in 2022.",
+      "date": "2022-10",
+      "source": "https://nerej.com/breakthrough-and-crispr-celebrate-completion-of-the-105"
+    }
+  ]
+}

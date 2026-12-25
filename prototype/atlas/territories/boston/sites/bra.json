@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bra",
+  "name": null,
+  "type": "office",
+  "address": "10 Guest Street, 4th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "74d0af98"
+    ]
+  }
+}

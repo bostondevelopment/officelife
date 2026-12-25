@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "rwsullivan",
+  "name": "Schrafft's City Center",
+  "type": "office",
+  "address": "529 Main Street, Suite 203",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3ba689b1"
+    ]
+  }
+}

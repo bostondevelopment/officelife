@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "terminale",
+  "name": "Terminal E, Logan Airport",
+  "type": "station",
+  "address": "Terminal E, Logan Airport",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3a09173f"
+    ]
+  }
+}

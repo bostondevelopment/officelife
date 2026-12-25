@@ -1,0 +1,164 @@
+{
+ "hubs": [],
+ "links": [
+  {
+   "from": "massport",
+   "to": "delta",
+   "type": "client",
+   "label": "hosts at Logan",
+   "detail": "Delta flies from Terminals A and E at Massport's Logan Airport.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://news.delta.com/mediakit/boston-logan-international-airport",
+   "how": "opened page"
+  },
+  {
+   "from": "mgb",
+   "to": "mgh",
+   "type": "family",
+   "label": "is the parent of",
+   "detail": "Massachusetts General Hospital is a founding member of Mass General Brigham.",
+   "since": "1994",
+   "until": null,
+   "current": true,
+   "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates",
+   "how": "opened page"
+  },
+  {
+   "from": "mgb",
+   "to": "brigham",
+   "type": "family",
+   "label": "is the parent of",
+   "detail": "Brigham and Women's Hospital is a founding member of Mass General Brigham.",
+   "since": "1994",
+   "until": null,
+   "current": true,
+   "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates",
+   "how": "opened page"
+  },
+  {
+   "from": "mgb",
+   "to": "mee",
+   "type": "family",
+   "label": "is the parent of",
+   "detail": "Mass Eye and Ear joined the health system in 2018.",
+   "since": "2018",
+   "until": null,
+   "current": true,
+   "source": "https://www.massgeneralbrigham.org/en/about/our-story/history",
+   "how": "opened page"
+  },
+  {
+   "from": "mgb",
+   "to": "spaulding",
+   "type": "family",
+   "label": "is the parent of",
+   "detail": "Spaulding Rehabilitation is a specialty hospital member of Mass General Brigham.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates",
+   "how": "opened page"
+  },
+  {
+   "from": "flagship",
+   "to": "indigo",
+   "type": "family",
+   "label": "founded",
+   "detail": "Indigo is one of the companies founded by Flagship Pioneering, launched in 2013.",
+   "since": "2013",
+   "until": null,
+   "current": true,
+   "source": "https://www.flagshippioneering.com/stories/pioneering-a-sustainable-future-for-food",
+   "how": "opened page"
+  },
+  {
+   "from": "philips",
+   "to": "mgb",
+   "type": "partner",
+   "label": "building bedside AI with",
+   "detail": "Philips and Mass General Brigham are combining live device data with patient records to build AI tools.",
+   "since": "2025-02",
+   "until": null,
+   "current": true,
+   "source": "https://www.philips.com/about/news-and-insights/press-release/philips-and-mass-general-brigham-announce-collaboration-to-improve-patient-care-with-live-ai-powered-insights",
+   "how": "opened page"
+  },
+  {
+   "from": "philips",
+   "to": "mit",
+   "type": "partner",
+   "label": "research alliance with",
+   "detail": "Philips and MIT signed a five-year, $25 million health care and lighting research alliance in 2015.",
+   "since": "2015-05",
+   "until": "2020",
+   "current": false,
+   "source": "https://news.mit.edu/2015/philips-alliance-mit-0519",
+   "how": "opened page"
+  },
+  {
+   "from": "encore",
+   "to": "celtics",
+   "type": "partner",
+   "label": "official resort and casino of",
+   "detail": "Encore Boston Harbor is the official resort and casino of the Boston Celtics.",
+   "since": "2022-03",
+   "until": null,
+   "current": true,
+   "source": "https://encorebostonharbor.com/celtics",
+   "how": "opened page"
+  },
+  {
+   "from": "encore",
+   "to": "bruins",
+   "type": "partner",
+   "label": "official resort and casino of",
+   "detail": "Encore Boston Harbor is the official resort and casino of the Boston Bruins.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.encorebostonharbor.com/bruins",
+   "how": "opened page"
+  },
+  {
+   "from": "encore",
+   "to": "redsox",
+   "type": "partner",
+   "label": "partners with",
+   "detail": "Encore and the Red Sox signed a multi-year partnership that includes game-night shuttles from Fenway.",
+   "since": "2023-03",
+   "until": null,
+   "current": true,
+   "source": "https://charlestownbridge.com/2023/04/13/encore-announces-red-sox-partnership/",
+   "how": "opened page"
+  },
+  {
+   "from": "indigo",
+   "to": "microsoft",
+   "type": "client",
+   "detail": "Microsoft agreed to buy 2.85 million soil carbon removal credits from Indigo over 12 years.",
+   "year": 2026,
+   "source": "https://www.indigoag.com/pages/news/tag/press-release",
+   "how": "opened page"
+  },
+  {
+   "from": "delta",
+   "to": "childrens",
+   "type": "partner",
+   "detail": "Delta names Boston Children's Hospital as one of its community partners in Boston.",
+   "year": 2025,
+   "source": "https://news.delta.com/built-boston-delta-marks-100-years-head-charles",
+   "how": "opened page"
+  },
+  {
+   "from": "delta",
+   "to": "gbfb",
+   "type": "partner",
+   "detail": "Delta names the Greater Boston Food Bank as one of its community partners in Boston.",
+   "year": 2025,
+   "source": "https://news.delta.com/built-boston-delta-marks-100-years-head-charles",
+   "how": "opened page"
+  }
+ ]
+}

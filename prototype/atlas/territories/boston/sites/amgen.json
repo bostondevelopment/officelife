@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "amgen",
+  "name": null,
+  "type": "lab",
+  "address": "360 Binney Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "46e8ba9b"
+    ]
+  }
+}

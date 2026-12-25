@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bmc-brighton",
+  "name": "BMC Brighton",
+  "type": "hospital",
+  "address": "736 Cambridge Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0fc2f56f"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bu-cabr",
+  "name": "Center for Advanced Biomedical Research",
+  "type": "lab",
+  "address": "700 Albany Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "fdd50cfe"
+    ]
+  }
+}

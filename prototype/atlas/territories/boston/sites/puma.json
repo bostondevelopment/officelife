@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "puma",
+  "name": "Puma Headquarters",
+  "type": "office",
+  "address": "455 Grand Union Blvd",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3ead8bc7"
+    ]
+  }
+}

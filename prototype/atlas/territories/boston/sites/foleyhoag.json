@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "foleyhoag",
+  "name": null,
+  "type": "office",
+  "address": "155 Seaport Boulevard",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "608b2acb"
+    ]
+  }
+}

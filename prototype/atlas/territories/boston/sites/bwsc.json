@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bwsc",
+  "name": null,
+  "type": "civic",
+  "address": "980 Harrison Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0b393840"
+    ]
+  }
+}

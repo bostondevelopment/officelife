@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hyattcambridge",
+  "name": null,
+  "type": "hotel",
+  "address": "575 Memorial Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3bff7bb5"
+    ]
+  }
+}

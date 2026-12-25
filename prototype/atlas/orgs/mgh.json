@@ -17,6 +17,20 @@
       "status": "open",
       "source": "https://en.wikipedia.org/wiki/Massachusetts_General_Hospital",
       "rank": 0
+    },
+    {
+      "site": "boston:simches",
+      "role": "Research center",
+      "status": "open",
+      "rank": 71,
+      "source": "https://cgm.massgeneral.org/?p=58"
+    },
+    {
+      "site": "boston:navy149",
+      "role": "Research labs",
+      "status": "open",
+      "rank": 72,
+      "source": "https://www.martinos.org/contact/"
     }
   ],
   "domain": "massgeneral.org",

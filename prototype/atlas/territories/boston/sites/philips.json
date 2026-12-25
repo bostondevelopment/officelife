@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "philips",
+  "name": "Cambridge Crossing",
+  "type": "office",
+  "address": "222 Jacobs Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f536f0ae"
+    ]
+  }
+}

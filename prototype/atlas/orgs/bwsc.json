@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bwsc",
+  "name": "Boston Water and Sewer Commission",
+  "legalName": "Boston Water and Sewer Commission",
+  "industries": [
+    "government"
+  ],
+  "domain": "bwsc.org",
+  "founded": 1977,
+  "logo": {
+    "file": "bwsc.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:bwsc",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bwsc.org/sites/default/files/2025-11/BWSC%20Taste%20Test%20Win_0.pdf"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Henry F. Vitale",
+      "title": "Executive Director and Treasurer",
+      "group": "leader",
+      "source": "https://www.bwsc.org/about/our-organization/board-commissioners",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The state legislature created the commission in 1977 to run Boston's water and sewers.",
+      "date": "2026",
+      "source": "https://bwsc.org/about"
+    }
+  ]
+}

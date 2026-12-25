@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "marriottcambridge",
+  "name": "Boston Marriott Cambridge",
+  "legalName": "Boston Marriott Cambridge",
+  "industries": [
+    "travel"
+  ],
+  "domain": "marriott.com",
+  "founded": 1927,
+  "presences": [
+    {
+      "site": "boston:marriottcambridge",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.marriott.com/hotels/maps/travel/boscb-boston-marriott-cambridge/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 5400000000,
+      "approx": true,
+      "scope": "Marriott International gross fee revenues",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://marriott.gcs-web.com/news-releases/news-release-details/marriott-international-reports-fourth-quarter-and-full-year-2025",
+      "label": "fee revenue",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Tony Capuano",
+      "title": "President and Chief Executive Officer, Marriott International",
+      "group": "leader",
+      "source": "https://finance.yahoo.com/news/marriott-international-q4-earnings-call-205001178.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

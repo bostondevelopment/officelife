@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "gilbane",
+  "name": null,
+  "type": "office",
+  "address": "10 Channel Center Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "63cf6f91"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nepc",
+  "name": null,
+  "type": "shop",
+  "address": "New England Produce Center, Chelsea",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "59370250"
+    ]
+  }
+}

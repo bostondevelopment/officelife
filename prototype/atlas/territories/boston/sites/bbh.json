@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bbh",
+  "name": null,
+  "type": "office",
+  "address": "50 Post Office Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d5fc152c"
+    ]
+  }
+}

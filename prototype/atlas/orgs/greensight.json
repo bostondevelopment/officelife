@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "greensight",
+  "name": "GreenSight",
+  "legalName": "GreenSight Inc.",
+  "industries": [
+    "robotics",
+    "software"
+  ],
+  "domain": "greensightag.com",
+  "founded": 2015,
+  "logo": {
+    "file": "greensight.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:rwsullivan",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.greensightag.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "James Peverill",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.cbinsights.com/company/greensight-agronomics/people",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "This drone company moved from the Seaport into about 14,000 square feet of the old Schrafft's factory.",
+      "date": "2023-11",
+      "source": "https://www.avisonyoung.us/w/avison-young-arranges-relocation-and-expansion-for-greensight"
+    }
+  ]
+}

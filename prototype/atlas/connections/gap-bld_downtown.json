@@ -1,0 +1,65 @@
+{
+ "hubs": [],
+ "links": [
+  {
+   "from": "choate",
+   "to": "baincapital",
+   "type": "client",
+   "label": "represented in a lease",
+   "detail": "Choate represented Bain Capital in a 378,000 square foot lease renewal and expansion.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.choate.com/insights/choate-represents-bain-capital-in-378000-square-foot-lease-renewal-and-expansion/?output=pdf",
+   "how": "search text only"
+  },
+  {
+   "from": "mit",
+   "to": "brattle",
+   "type": "people",
+   "label": "professor co-founded",
+   "detail": "MIT finance professor Stewart C. Myers was a co-founder of The Brattle Group.",
+   "since": "1990",
+   "until": null,
+   "current": false,
+   "source": "https://umbrex.com/resources/profiles-of-the-top-consulting-firms/overview-profile-and-history-of-the-brattle-group/",
+   "how": "search text only"
+  },
+  {
+   "from": "choate",
+   "to": "summit",
+   "type": "client",
+   "detail": "Choate represented Summit Partners in its $122 million growth investment in Stay22.",
+   "year": 2026,
+   "source": "https://www.choate.com/insights/choate-represents-summit-partners-in-122m-growth-investment-in-stay22/",
+   "how": "opened page"
+  },
+  {
+   "from": "choate",
+   "to": "greathill",
+   "type": "client",
+   "detail": "Choate represented Great Hill Partners in the sale of its company Mission Cloud Services to CDW.",
+   "year": 2024,
+   "source": "https://www.choate.com/insights/mission-cloud-services-a-great-hill-partners-portfolio-company-acquired-by-cdw/",
+   "how": "opened page"
+  },
+  {
+   "from": "ecogacrin",
+   "to": "danafarber",
+   "type": "partner",
+   "detail": "ECOG-ACRIN lists one of its biostatistics centers within the Dana-Farber/Harvard Cancer Center.",
+   "year": 2026,
+   "source": "https://ecog-acrin.org/contact-us",
+   "how": "opened page"
+  },
+  {
+   "from": "markley",
+   "to": "redsox",
+   "type": "client",
+   "detail": "Markley says it has supported the Boston Red Sox with data center services for over 11 years.",
+   "year": 2026,
+   "source": "https://markleygroup.com/",
+   "how": "opened page"
+  }
+ ]
+}

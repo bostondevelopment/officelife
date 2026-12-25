@@ -1,0 +1,118 @@
+[
+ {
+  "i": 0,
+  "from": "massport",
+  "to": "delta",
+  "verdict": "confirmed",
+  "source": "https://news.delta.com/mediakit/boston-logan-international-airport",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "mgb",
+  "to": "mgh",
+  "verdict": "confirmed",
+  "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "mgb",
+  "to": "brigham",
+  "verdict": "confirmed",
+  "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "mgb",
+  "to": "mee",
+  "verdict": "confirmed",
+  "source": "https://www.massgeneralbrigham.org/en/about/our-story/history",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "mgb",
+  "to": "spaulding",
+  "verdict": "confirmed",
+  "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "flagship",
+  "to": "indigo",
+  "verdict": "confirmed",
+  "source": "https://www.flagshippioneering.com/stories/pioneering-a-sustainable-future-for-food",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "philips",
+  "to": "mgb",
+  "verdict": "confirmed",
+  "source": "https://www.philips.com/about/news-and-insights/press-release/philips-and-mass-general-brigham-announce-collaboration-to-improve-patient-care-with-live-ai-powered-insights",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "philips",
+  "to": "mit",
+  "verdict": "unsupported",
+  "source": "https://news.mit.edu/2015/philips-alliance-mit-0519",
+  "how": "opened page",
+  "note": "2015 five-year alliance confirmed; nothing shows it ended in 2020 (until is inferred). Drop, or keep current:false with until null."
+ },
+ {
+  "i": 8,
+  "from": "encore",
+  "to": "celtics",
+  "verdict": "confirmed",
+  "source": "https://encorebostonharbor.com/celtics",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "encore",
+  "to": "bruins",
+  "verdict": "confirmed",
+  "source": "https://www.encorebostonharbor.com/bruins",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "encore",
+  "to": "redsox",
+  "verdict": "confirmed",
+  "source": "https://charlestownbridge.com/2023/04/13/encore-announces-red-sox-partnership/",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "indigo",
+  "to": "microsoft",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.indigoag.com/pages/news/tag/press-release",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "delta",
+  "to": "childrens",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://news.delta.com/built-boston-delta-marks-100-years-head-charles",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "delta",
+  "to": "gbfb",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://news.delta.com/built-boston-delta-marks-100-years-head-charles",
+  "how": "opened page"
+ }
+]

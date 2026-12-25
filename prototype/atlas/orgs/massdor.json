@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "massdor",
+  "name": "Massachusetts Department of Revenue",
+  "legalName": "Massachusetts Department of Revenue",
+  "industries": [
+    "government"
+  ],
+  "domain": "mass.gov",
+  "presences": [
+    {
+      "site": "boston:massdor",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mass.gov/doc/department-of-revenue-offices-may-2026/download"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Geoffrey E. Snyder",
+      "title": "Commissioner",
+      "group": "leader",
+      "source": "https://www.mass.gov/info-details/massachusetts-department-of-revenue-dor",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The state reported fiscal 2026 revenue collections of $45.542 billion.",
+      "date": "2026-07",
+      "source": "https://www.mass.gov/news/fiscal-year-2026-revenue-collections-totaled-45542-billion"
+    }
+  ]
+}
