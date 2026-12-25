@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kenmore",
+  "name": "One Kenmore Square",
+  "type": "office",
+  "address": "1 Kenmore Sq",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d3d2b378"
+    ]
+  }
+}

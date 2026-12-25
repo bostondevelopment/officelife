@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "draper",
+  "name": null,
+  "type": "lab",
+  "address": "555 Technology Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "8e5a1e44"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "google",
+  "name": "325 Main Street",
+  "type": "office",
+  "address": "325 Main St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b9fb3790"
+    ]
+  }
+}

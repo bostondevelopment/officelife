@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "harvard",
+  "name": "Harvard University",
+  "industries": [
+    "education"
+  ],
+  "logo": {
+    "file": "harvard.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:harvard",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://www.harvard.edu/president/contact/",
+      "rank": 2
+    }
+  ],
+  "domain": "harvard.edu",
+  "founded": 1636,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 20117,
+      "scope": "university-wide (faculty and staff)",
+      "scopeLevel": "world",
+      "asOf": "undated",
+      "source": "https://www.harvard.edu/about/",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "endowment",
+      "value": 68000000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 June 2026",
+      "source": "https://www.harvardmagazine.com/university-finances/harvard-endowment-financial-report-fiscal-year-2026",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "students",
+      "value": 24317,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "undated",
+      "source": "https://www.harvard.edu/about/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Alan M. Garber",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.harvardmagazine.com/university-finances/harvard-endowment-financial-report-fiscal-year-2026",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John F. Manning",
+      "title": "Provost",
+      "group": "executive",
+      "source": "https://www.harvard.edu/about/leadership-and-governance/harvard-corporation",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Meredith Weenick",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.harvard.edu/about/leadership-and-governance/harvard-corporation",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Penny Pritzker",
+      "title": "Senior Fellow, Harvard Corporation",
+      "group": "board",
+      "source": "https://www.harvard.edu/about/leadership-and-governance/harvard-corporation",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Timothy R. Barakett",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.harvard.edu/about/leadership-and-governance/harvard-corporation",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Harvard was founded in 1636 by a vote of the Great and General Court of the Massachusetts Bay Colony.",
+      "source": "https://www.harvard.edu/about/"
+    },
+    {
+      "kind": "news",
+      "text": "In December 2025 Harvard said Garber will stay as president beyond the 2026-27 academic year."
+    }
+  ]
+}

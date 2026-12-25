@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "rapid7",
+  "name": "Rapid7",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "rapid7.png",
+    "aspect": 2.6
+  },
+  "presences": [
+    {
+      "site": "boston:rapid7",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 97,
+      "source": "https://www.rapid7.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2613,
+      "scope": "worldwide (full-time)",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000008/rp-20251231.htm",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "revenue",
+      "value": 860000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.globenewswire.com/news-release/2026/02/10/3235775/36514/en/rapid7-announces-fourth-quarter-and-full-year-2025-financial-results.html",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Wael Mohamed",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Rafe Brown",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dan Deklich",
+      "title": "Chief Product and Technology Officer",
+      "group": "executive",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Allan Peters",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Katie Kulikoski",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Corey Thomas",
+      "title": "Executive Chair",
+      "group": "board",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Benjamin Nye",
+      "title": "Lead Independent Director",
+      "group": "board",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Wael Mohamed",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Marc Brown",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Judy Bruner",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Maria Barrett",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.rapid7.com/about/leadership/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Rapid7 owns Metasploit, one of the most widely used tools for testing how systems can be hacked.",
+      "source": "https://en.wikipedia.org/wiki/Rapid7"
+    },
+    {
+      "kind": "news",
+      "text": "June 2026: Wael Mohamed replaced Corey Thomas as CEO. August 2026: Rapid7 announced plans to cut about 12% of its workforce."
+    }
+  ],
+  "domain": "rapid7.com",
+  "founded": 2000
+}

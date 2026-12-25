@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lego",
+  "name": "LEGO Group",
+  "industries": [
+    "brand"
+  ],
+  "logo": {
+    "file": "lego.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:b1001",
+      "role": "US headquarters (group headquarters is in Billund, Denmark)",
+      "status": "open",
+      "source": "https://lego.com/en-us/aboutus/news/2025/may/the-lego-group-officially-opens-new-world-class-boston-hub",
+      "rank": 97
+    }
+  ],
+  "domain": "lego.com",
+  "founded": 1932,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 33801,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://www.lego.com/cdn/cs/aboutus/assets/blte543dd46714c9226/The_LEGO_Group_2025_Annual_Report.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 240,
+      "scope": "this site",
+      "scopeLevel": "site",
+      "asOf": "undated careers page",
+      "source": "https://www.lego.com/en-us/careers/boston-usa",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 314,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 83500000000,
+      "currency": "DKK",
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.lego.com/en-us/aboutus/news/2026/march/the-lego-group-delivers-record-results-in-2025-driven-by-strong-brand-and-innovative-portfolio",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Niels B. Christiansen",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://lego.com/en-us/aboutus/lego-group/management",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jesper Andersen",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.lego.com/en-us/aboutus/news/2026/may/vincent-warnery-appointed-to-lego-group-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Colette Burke",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.lego.com/en-us/aboutus/news/2026/may/vincent-warnery-appointed-to-lego-group-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Thomas Kirk Kristiansen",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.lego.com/en-us/aboutus/news/2026/may/vincent-warnery-appointed-to-lego-group-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Søren Thorup Sørensen",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.lego.com/en-us/aboutus/news/2026/may/vincent-warnery-appointed-to-lego-group-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Vincent Warnery",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.lego.com/en-us/aboutus/news/2026/may/vincent-warnery-appointed-to-lego-group-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ebi Atawodi",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.lego.com/en-us/aboutus/news/2026/may/vincent-warnery-appointed-to-lego-group-board-of-directors",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "LEGO's US headquarters moved to Boston from Enfield, Connecticut.",
+      "source": "https://www.enr.com/articles/60757-structure-tone-completes-lego-groups-new-us-headquarters"
+    },
+    {
+      "kind": "news",
+      "text": "Boston hub opened 15 May 2025; the move from Enfield, Connecticut, is due to finish at the end of 2026."
+    }
+  ]
+}

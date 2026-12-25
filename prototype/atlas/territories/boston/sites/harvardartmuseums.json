@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "harvardartmuseums",
+  "name": "Harvard Art Museums",
+  "type": "museum",
+  "address": "32 Quincy Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "83a25236"
+    ]
+  }
+}

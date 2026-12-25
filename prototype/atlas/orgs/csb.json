@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "csb",
+  "name": "Cambridge Savings Bank",
+  "industries": [
+    "bank"
+  ],
+  "logo": {
+    "file": "csb.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:csb",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 106,
+      "source": "https://www.cambridgesavings.com/about-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 522,
+      "scope": "worldwide (full-time equivalent)",
+      "scopeLevel": "world",
+      "asOf": "date not stated; page current to September 2026",
+      "source": "https://www.bankregreports.com/banks/758703/cambridge-savings-bank/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "assets",
+      "value": 7090000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 September 2026",
+      "source": "https://www.bankregreports.com/banks/758703/cambridge-savings-bank/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ryan Bailey",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.cambridgesavings.com/about-us/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Daniel Carey",
+      "title": "Executive Vice President, Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.cambridgesavings.com/about-us/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kevin McGuire",
+      "title": "Executive Vice President, Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.cambridgesavings.com/about-us/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ian Brandon",
+      "title": "Executive Vice President, Chief Commercial Banking Officer",
+      "group": "executive",
+      "source": "https://www.cambridgesavings.com/about-us/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Stephen J. Coukos",
+      "title": "Executive Vice President and General Counsel",
+      "group": "executive",
+      "source": "https://www.cambridgesavings.com/about-us/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "C. Brendan Noonan III",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.cambridgesavings.com/about-us/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ryan A. Bailey",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.cambridgesavings.com/about-us/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Carolyn Volpe Cunningham",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.cambridgesavings.com/about-us/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Robert Delhome",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.cambridgesavings.com/about-us/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jayne K. Donahue",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.cambridgesavings.com/about-us/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Neal Hesler",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.cambridgesavings.com/about-us/directors",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The bank has been serving customers since 1834, before the Civil War.",
+      "source": "https://www.cambridgesavings.com/newsroom/cambridge-savings-bank-appoints-ryan-bailey-president-and-chief-executive-officer"
+    },
+    {
+      "kind": "news",
+      "text": "First Seacoast Bank of New Hampshire merged into Cambridge Savings Bank on 1 October 2026."
+    }
+  ],
+  "domain": "cambridgesavings.com",
+  "founded": 1834
+}

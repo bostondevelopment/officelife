@@ -1,0 +1,147 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "statestreet",
+  "name": "State Street",
+  "industries": [
+    "bank"
+  ],
+  "logo": {
+    "file": "statestreet.png",
+    "aspect": 2.4
+  },
+  "presences": [
+    {
+      "site": "boston:congress",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 4,
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=93751"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 52000,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "openings",
+      "value": 911,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://statestreet.wd1.myworkdayjobs.com/Global",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "assets",
+      "value": 366000000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "custody-assets",
+      "value": 53800000000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24",
+      "status": "single-source"
+    },
+    {
+      "metric": "managed-assets",
+      "value": 5670000000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24",
+      "status": "single-source"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ron O'Hanley",
+      "title": "Chairman, CEO and President",
+      "group": "leader",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Woods",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ann Fogarty",
+      "title": "Enterprise Chief Operating Officer",
+      "group": "executive",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ronald P. O'Hanley",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sara Mathew",
+      "title": "Independent Lead Director",
+      "group": "board",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Marie A. Chandoha",
+      "title": "Director",
+      "group": "board",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "DonnaLee A. DeMaio",
+      "title": "Director",
+      "group": "board",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Amelia C. Fawcett",
+      "title": "Director",
+      "group": "board",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "William C. Freda",
+      "title": "Director",
+      "group": "board",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "State Street Bank traces its beginnings to 1792 and the founding of Union Bank.",
+      "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf"
+    }
+  ],
+  "domain": "statestreet.com",
+  "founded": 1792
+}

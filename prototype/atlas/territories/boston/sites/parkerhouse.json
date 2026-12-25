@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "parkerhouse",
+  "name": "Omni Parker House",
+  "type": "hotel",
+  "address": "60 School Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "884f28ab"
+    ]
+  }
+}

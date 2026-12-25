@@ -1,0 +1,608 @@
+[
+ {
+  "i": 0,
+  "from": "whoop",
+  "to": "redsox",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.mlb.com/press-release/whoop-named-official-health-and-fitness-wearable-of-the-boston-red-sox",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "blitzy",
+  "to": "celtics",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.nba.com/celtics/news/press-release-20260917-boston-celtics-and-blitzy-announce-multi-year-partnership",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "rapid7",
+  "to": "bruins",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Rapid7 became the Bruins' first jersey patch sponsor in 2022 and was still the official patch sponsor in the 2025-26 season.",
+   "label": "jersey patch sponsor of"
+  },
+  "source": "https://www.nhl.com/bruins/news/bruins-unveil-new-brand-identity-with-refreshed-logos-and-uniforms",
+  "how": "opened page",
+  "also": "https://www.nhl.com/bruins/news/boston-bruins-announce-rapid7-as-first-ever-official-jersey-patch-part-335687854 (search text)"
+ },
+ {
+  "i": 3,
+  "from": "newbalance",
+  "to": "celtics",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2016 the Celtics agreed to name their practice facility the Auerbach Center at New Balance World Headquarters."
+  },
+  "source": "https://www.nba.com/celtics/news/pressrelease/groundbreaking-held-new-world-class-practice-facility",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "danafarber",
+  "to": "redsox",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.jimmyfund.org/about/partnerships/boston-red-sox",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "mit",
+  "to": "ibm",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://news.mit.edu/2026/mit-ibm-computing-research-lab-launches-0429",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "amazon",
+  "to": "mit",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2021 MIT and Amazon set up a Science Hub that funds AI and robotics research.",
+   "source": "https://www.amazon.science/academic-engagements/amazon-and-mit-establish-science-hub"
+  },
+  "source": "https://www.amazon.science/academic-engagements/amazon-and-mit-establish-science-hub",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "tri",
+  "to": "mit",
+  "verdict": "corrected",
+  "new": {
+   "since": null,
+   "detail": "MIT is one of the universities in Toyota Research Institute's research funding program that began a new five-year phase in 2026."
+  },
+  "source": "https://www.tri.global/news/advancing-collaborative-research-introducing-urp-30",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "massrobotics",
+  "to": "amazon",
+  "verdict": "corrected",
+  "new": {
+   "detail": "MassRobotics runs a Physical AI Fellowship for robotics startups with Amazon Web Services and Nvidia."
+  },
+  "source": "https://press.aboutamazon.com/aws/2026/3/massrobotics-aws-and-nvidia-announce-second-cohort-of-physical-ai-fellowship",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "ragon",
+  "to": "mit",
+  "verdict": "corrected",
+  "new": {
+   "detail": "The Ragon Institute, which studies the immune system, was founded in 2009 by Mass General, MIT and Harvard.",
+   "source": "https://news.mit.edu/2024/new-ragon-institute-building-opens-in-kendall-square-0621"
+  },
+  "source": "https://news.mit.edu/2024/new-ragon-institute-building-opens-in-kendall-square-0621",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "ragon",
+  "to": "harvard",
+  "verdict": "corrected",
+  "new": {
+   "detail": "The Ragon Institute, which studies the immune system, was founded in 2009 by Mass General, MIT and Harvard.",
+   "source": "https://news.mit.edu/2024/new-ragon-institute-building-opens-in-kendall-square-0621"
+  },
+  "source": "https://news.mit.edu/2024/new-ragon-institute-building-opens-in-kendall-square-0621",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "broad",
+  "to": "childrens",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In July 2026 Broad, Boston Children's and Jackson Laboratory launched a center to make genetic medicines for rare diseases.",
+   "source": "https://www.jax.org/news-and-insights/2026/july/jax-launches-the-center-for-therapeutic-genetics"
+  },
+  "source": "https://www.jax.org/news-and-insights/2026/july/jax-launches-the-center-for-therapeutic-genetics",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "danafarber",
+  "to": "bidmc",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.dana-farber.org/newsroom/news-releases/2026/dana-farber-breaks-ground-on-lavine-bekenstein-cancer-hospital",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "lila",
+  "to": "amazon",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "moderna",
+  "to": "vertex",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Moderna and Vertex began cystic fibrosis mRNA research in 2016; Vertex ended the trial of their inhaled drug in May 2026."
+  },
+  "source": "https://www.modernatx.com/media-center/all-media/blogs/update-cystic-fibrosis-collaboration-vertex",
+  "how": "opened page",
+  "also": "https://investors.modernatx.com/news/news-details/2016/vertex-and-moderna-establish-exclusive-collaboration-to-discover-and-develop-mrna-therapeutics-for-cystic-fibrosis (search text)"
+ },
+ {
+  "i": 15,
+  "from": "ginkgo",
+  "to": "pfizer",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2023 Ginkgo and Pfizer announced an RNA drug discovery collaboration worth up to $331 million."
+  },
+  "source": "https://www.prnewswire.com/news-releases/ginkgo-bioworks-announces-multi-target-rna-discovery-collaboration-with-pfizer-301939570.html",
+  "how": "opened page"
+ },
+ {
+  "i": 16,
+  "from": "redhat",
+  "to": "childrens",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Red Hat has worked with Boston Children's on ChRIS medical imaging software since 2018; in December 2026 it joined a platform built on it.",
+   "source": "https://www.hpcwire.com/bigdatawire/this-just-in/red-hat-joins-harbor-to-advance-federated-ai-for-medical-imaging/",
+   "how": "search text only"
+  },
+  "source": "https://www.hpcwire.com/bigdatawire/this-just-in/red-hat-joins-harbor-to-advance-federated-ai-for-medical-imaging/",
+  "how": "search text only"
+ },
+ {
+  "i": 17,
+  "from": "redhat",
+  "to": "bu",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Red Hat and BU have run a joint open-source and cloud research lab since 2017, renewed for five years in 2021."
+  },
+  "source": "https://www.bu.edu/articles/2021/bu-and-red-hat-extend-expand-partnership-for-cloud-research",
+  "how": "opened page"
+ },
+ {
+  "i": 18,
+  "from": "pfizer",
+  "to": "labcentral",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2025 Pfizer co-sponsored LabCentral's Ignite Golden Tickets, which give biotech startups credit for lab space."
+  },
+  "source": "https://www.labcentral.org/events-and-media/press-releases/labcentral-launches-five-ignite-golden-tickets",
+  "how": "opened page"
+ },
+ {
+  "i": 19,
+  "from": "takeda",
+  "to": "labcentral",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2025 Takeda co-sponsored LabCentral's Ignite Golden Tickets, which give biotech startups credit for lab space."
+  },
+  "source": "https://www.labcentral.org/events-and-media/press-releases/labcentral-launches-five-ignite-golden-tickets",
+  "how": "opened page"
+ },
+ {
+  "i": 20,
+  "from": "lilly",
+  "to": "labcentral",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2025 Lilly co-sponsored LabCentral's Ignite Golden Tickets, which give biotech startups credit for lab space."
+  },
+  "source": "https://www.labcentral.org/events-and-media/press-releases/labcentral-launches-five-ignite-golden-tickets",
+  "how": "opened page"
+ },
+ {
+  "i": 21,
+  "from": "amazon",
+  "to": "moderna",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2023 Moderna said it had standardized its real-world health data work on Amazon Web Services."
+  },
+  "source": "https://aws.amazon.com/solutions/case-studies/moderna-case-study/",
+  "how": "opened page"
+ },
+ {
+  "i": 22,
+  "from": "amazon",
+  "to": "ginkgo",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2019 Ginkgo moved its large computing workloads to Amazon Web Services."
+  },
+  "source": "https://aws.amazon.com/solutions/case-studies/ginkgo-bioworks-case-study/",
+  "how": "opened page"
+ },
+ {
+  "i": 23,
+  "from": "amazon",
+  "to": "draftkings",
+  "verdict": "corrected",
+  "new": {
+   "detail": "As of 2024, DraftKings ran its financial ledger on Amazon's Aurora database."
+  },
+  "source": "https://aws.amazon.com/solutions/case-studies/draftkings-aurora-case-study/",
+  "how": "opened page"
+ },
+ {
+  "i": 24,
+  "from": "amazon",
+  "to": "liberty",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Liberty Mutual began moving to serverless software on Amazon Web Services in 2015 and ran 50% of its workloads there in 2020."
+  },
+  "source": "https://aws.amazon.com/solutions/case-studies/liberty-mutual-case-study/",
+  "how": "opened page"
+ },
+ {
+  "i": 25,
+  "from": "amazon",
+  "to": "lila",
+  "verdict": "corrected",
+  "new": {
+   "detail": "As of December 2026, Lila Sciences uses Amazon Web Services as its primary cloud provider."
+  },
+  "source": "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster",
+  "how": "opened page"
+ },
+ {
+  "i": 26,
+  "from": "amazon",
+  "to": "whoop",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In a 2026 Amazon blog, WHOOP credits AWS support staff with helping a new device launch stay fully available.",
+   "how": "opened page"
+  },
+  "source": "https://aws.amazon.com/blogs/mt/aws-unified-operations-building-resilient-operations-for-mission-critical-workloads/",
+  "how": "opened page"
+ },
+ {
+  "i": 27,
+  "from": "amazon",
+  "to": "fidelity",
+  "verdict": "corrected",
+  "new": {
+   "detail": "A 2024 Amazon blog says Fidelity moved live trade execution and order routing from Oracle to Amazon's DynamoDB.",
+   "how": "opened page"
+  },
+  "source": "https://aws.amazon.com/blogs/database/common-financial-services-use-cases-for-amazon-dynamodb/",
+  "how": "opened page"
+ },
+ {
+  "i": 28,
+  "from": "google",
+  "to": "wayfair",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2022 Wayfair finished moving its data center applications to Google Cloud."
+  },
+  "source": "https://www.googlecloudpresscorner.com/2022-10-11-Wayfair-Selects-Google-Cloud-in-Shift-from-Hybrid-Cloud-to-Unified-Public-Cloud-Strategy",
+  "how": "opened page"
+ },
+ {
+  "i": 29,
+  "from": "google",
+  "to": "ginkgo",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2023 Ginkgo signed a five-year Google Cloud deal; it later paid to be released from the deal's minimum spending."
+  },
+  "source": "https://www.googlecloudpresscorner.com/2023-08-29-Ginkgo-Bioworks-and-Google-Cloud-Partner-to-Build-Next-Generation-AI-Platform-for-Biological-Engineering-and-Biosecurity",
+  "how": "opened page",
+  "also": "https://www.sec.gov/Archives/edgar/data/1830214/000162828026012346/dna-20251231.htm (search text)"
+ },
+ {
+  "i": 30,
+  "from": "datadog",
+  "to": "wayfair",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In a talk published in 2018, a Wayfair engineer showed Wayfair sending business data to Datadog to trigger alerts."
+  },
+  "source": "https://www.datadoghq.com/videos/accelerating-incident-response-with-real-time-business-data-at-wayfair/",
+  "how": "opened page"
+ },
+ {
+  "i": 31,
+  "from": "datadog",
+  "to": "draftkings",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In a talk published in 2018, DraftKings' technology chief said it had used Datadog's monitoring software since 2014."
+  },
+  "source": "https://www.datadoghq.com/videos/how-draftkings-solves-the-microservices-murder-mystery-with-circuit-breakers/",
+  "how": "opened page"
+ },
+ {
+  "i": 32,
+  "from": "akamai",
+  "to": "liberty",
+  "verdict": "corrected",
+  "new": {
+   "detail": "A customer story using 2020-21 company figures shows Liberty Mutual using Akamai's app security, attack protection and DNS tools.",
+   "how": "search text only"
+  },
+  "source": "https://www.akamai.com/resources/customer-story/liberty-mutual",
+  "how": "search text only"
+ },
+ {
+  "i": 33,
+  "from": "vicinity",
+  "to": "emerson",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2024 Emerson College renewed with Vicinity Energy to heat its campus with carbon-free steam.",
+   "source": "https://nerej.com/emerson-college-and-vicinity-energy-form-partnership-to-revolutionize-campus-sustainability"
+  },
+  "source": "https://nerej.com/emerson-college-and-vicinity-energy-form-partnership-to-revolutionize-campus-sustainability",
+  "how": "opened page"
+ },
+ {
+  "i": 34,
+  "from": "nexamp",
+  "to": "microsoft",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2025 Microsoft agreed to buy clean energy credits from about 300 MW of community solar projects Nexamp is developing.",
+   "source": "https://www.nexamp.com/article/nexamp-collaborates-with-microsoft-on-300-mw-community-solar-portfolio-to-advance-clean-energy-nationwide"
+  },
+  "source": "https://www.nexamp.com/article/nexamp-collaborates-with-microsoft-on-300-mw-community-solar-portfolio-to-advance-clean-energy-nationwide",
+  "how": "opened page"
+ },
+ {
+  "i": 35,
+  "from": "liberty",
+  "to": "bostonfed",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+  "how": "opened page"
+ },
+ {
+  "i": 36,
+  "from": "statestreet",
+  "to": "bostonfed",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+  "how": "opened page"
+ },
+ {
+  "i": 37,
+  "from": "newbalance",
+  "to": "bostonfed",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+  "how": "opened page"
+ },
+ {
+  "i": 38,
+  "from": "rapid7",
+  "to": "bostonfed",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+  "how": "opened page"
+ },
+ {
+  "i": 39,
+  "from": "tbf",
+  "to": "bostonfed",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Betty Francisco is a director of both the Boston Foundation and the Federal Reserve Bank of Boston."
+  },
+  "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+  "how": "opened page",
+  "also": "https://www.tbf.org/who-we-are/people/board-of-directors (opened)"
+ },
+ {
+  "i": 40,
+  "from": "eastern",
+  "to": "bostonfed",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Robert Rivers is Eastern Bank's executive chair and, in 2026, the Boston area's banker on a Federal Reserve advisory council."
+  },
+  "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+  "how": "opened page",
+  "also": "https://www.fool.com/earnings/call-transcripts/2026/10/23/eastern-bankshares-ebc-q3-2026-earnings-call-transcript/ (search text)"
+ },
+ {
+  "i": 41,
+  "from": "rapid7",
+  "to": "bcbsma",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://newsroom.bluecrossma.com/2025-12-09-KATE-WALSH-ELECTED-TO-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-BOARD-OF-DIRECTORS",
+  "how": "opened page"
+ },
+ {
+  "i": 42,
+  "from": "moderna",
+  "to": "flagship",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://investors.modernatx.com/leadership-team",
+  "how": "opened page"
+ },
+ {
+  "i": 43,
+  "from": "moderna",
+  "to": "lila",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.lila.ai/team",
+  "how": "opened page"
+ },
+ {
+  "i": 44,
+  "from": "cic",
+  "to": "massrobotics",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.massrobotics.org/about/",
+  "how": "opened page"
+ },
+ {
+  "i": 45,
+  "from": "cic",
+  "to": "labcentral",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Tim Rowe is executive chair of office and lab space company CIC and co-founder and chairman of startup lab LabCentral."
+  },
+  "source": "https://www.massrobotics.org/about/",
+  "how": "opened page"
+ },
+ {
+  "i": 46,
+  "from": "amazon",
+  "to": "massrobotics",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.massrobotics.org/about/",
+  "how": "opened page"
+ },
+ {
+  "i": 47,
+  "from": "mit",
+  "to": "massrobotics",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.massrobotics.org/about/",
+  "how": "opened page"
+ },
+ {
+  "i": 48,
+  "from": "harvard",
+  "to": "microsoft",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.harvard.edu/about/leadership-and-governance/harvard-corporation",
+  "how": "opened page"
+ },
+ {
+  "i": 49,
+  "from": "harvard",
+  "to": "vertex",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.boardroomalpha.com/sec/vrtx-8-k-2026-05-13-0000875320-26-000204",
+  "how": "opened page"
+ },
+ {
+  "i": 50,
+  "from": "broad",
+  "to": "mcca",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://massconvention.com/about-us/director/emme-handy1",
+  "how": "opened page",
+  "also": "https://www.bostonglobe.com/2026/12/01/newsletters/power-play-giving-tuesday-charities-boston/ (search text)"
+ },
+ {
+  "i": 51,
+  "from": "wayfair",
+  "to": "cargurus",
+  "verdict": "corrected",
+  "new": {
+   "how": "search text only"
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/0001494259/000119312526170400/carg-20260422.htm",
+  "how": "search text only"
+ },
+ {
+  "i": 52,
+  "from": "mos",
+  "to": "whitehead",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://wi.mit.edu/sites/default/files/2025-12/About%20Whitehead%20FNL%2012-04-2025-1.pdf",
+  "how": "opened page",
+  "also": "https://www.mos.org/about/trustees-and-museum-advisors (opened)"
+ },
+ {
+  "i": 53,
+  "from": "childrens",
+  "to": "whitehead",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://wi.mit.edu/sites/default/files/2025-12/About%20Whitehead%20FNL%2012-04-2025-1.pdf",
+  "how": "opened page"
+ },
+ {
+  "i": 54,
+  "from": "danafarber",
+  "to": "broad",
+  "verdict": "corrected",
+  "new": {
+   "how": "search text only"
+  },
+  "source": "https://www.broadinstitute.org/people/board-directors",
+  "how": "search text only"
+ },
+ {
+  "i": 55,
+  "from": "google",
+  "to": "broad",
+  "verdict": "corrected",
+  "new": {
+   "how": "search text only"
+  },
+  "source": "https://www.broadinstitute.org/people/board-directors",
+  "how": "search text only"
+ },
+ {
+  "i": 56,
+  "from": "hms",
+  "to": "broad",
+  "verdict": "corrected",
+  "new": {
+   "how": "search text only"
+  },
+  "source": "https://www.broadinstitute.org/people/board-directors",
+  "how": "search text only",
+  "also": "https://hms.harvard.edu/about-hms/office-dean (opened)"
+ }
+]

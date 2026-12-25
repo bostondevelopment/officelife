@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "loomis",
+  "name": "Loomis Sayles",
+  "industries": [
+    "investing"
+  ],
+  "logo": {
+    "file": "loomis.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:ofc",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.connectcre.com/stories/loomis-sayles-co-inks-232k-sf-lease-extension-at-bostons-one-financial-center/",
+      "rank": 93
+    }
+  ],
+  "domain": "loomissayles.com",
+  "founded": 1926,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 842,
+      "scope": "firm including subsidiaries",
+      "scopeLevel": "world",
+      "asOf": "30 September 2026",
+      "source": "https://loomissayles.com/website/about-us",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "managed-assets",
+      "value": 423500000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 September 2026",
+      "source": "https://loomissayles.com/website/about-us",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kevin P. Charleston",
+      "title": "Chairman and CEO",
+      "group": "leader",
+      "source": "https://www.im.natixis.com/us/investment-managers-and-capabilities/loomis-sayles-and-company",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kevin P. Charleston",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.im.natixis.com/us/investment-managers-and-capabilities/loomis-sayles-and-company",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The firm's 232,000-square-foot lease extension at One Financial Center runs to 2037.",
+      "source": "https://rebusinessonline.com/loomis-sayles-co-signs-232000-sf-office-lease-extension-in-downtown-boston/"
+    }
+  ]
+}

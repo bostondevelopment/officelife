@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wellington",
+  "name": "Wellington Management",
+  "industries": [
+    "investing"
+  ],
+  "logo": {
+    "file": "wellington.png",
+    "aspect": 3.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Wellington_Management_logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:atlanticwharf",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.wellington.com/en/about-us/office-locations/boston",
+      "rank": 85
+    }
+  ],
+  "domain": "wellington.com",
+  "founded": 1928,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2800,
+      "approx": true,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "30 September 2026",
+      "source": "https://www.hartfordfunds.com/about-us/AboutWellingtonManagement.html",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "employees",
+      "value": 1250,
+      "approx": true,
+      "scope": "Boston office",
+      "scopeLevel": "territory",
+      "asOf": "current",
+      "source": "https://www.wellington.com/en/about-us/office-locations/boston",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "managed-assets",
+      "value": 1300000000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 September 2026",
+      "source": "https://www.hartfordfunds.com/about-us/AboutWellingtonManagement.html",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jean Hynes",
+      "title": "CEO, President and Managing Partner",
+      "group": "leader",
+      "source": "https://secure.businesswire.com/news/home/20251020822676/en/Wellington-Management-President-Managing-Partner-and-Head-of-the-Client-Platform-Announces-Retirement-Samantha-Schoen-Named-Next-Head-of-the-Client-Platform",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Samantha Schoen",
+      "title": "Head of the Client Platform",
+      "group": "executive",
+      "source": "https://secure.businesswire.com/news/home/20251020822676/en/Wellington-Management-President-Managing-Partner-and-Head-of-the-Client-Platform-Announces-Retirement-Samantha-Schoen-Named-Next-Head-of-the-Client-Platform",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The firm traces its start to 1928, when Philadelphia accountant Walter L. Morgan set up the Wellington Fund; it merged with a Boston firm in 1967.",
+      "source": "https://en.wikipedia.org/wiki/Wellington_Management_Company"
+    },
+    {
+      "kind": "news",
+      "text": "Has agreed to acquire Hartford Funds from The Hartford."
+    }
+  ]
+}

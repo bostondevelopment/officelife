@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cambridgecity",
+  "name": "Cambridge City Hall",
+  "legalName": "City of Cambridge",
+  "industries": [
+    "government"
+  ],
+  "domain": "cambridgema.gov",
+  "logo": {
+    "file": "cambridgecity.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:cambridgecity",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.cambridgema.gov/Departments/citymanagersoffice"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "budget",
+      "value": 1032959502,
+      "approx": false,
+      "scope": "City operating budget, fiscal 2027",
+      "scopeLevel": "territory",
+      "asOf": "FY2027",
+      "source": "https://www.cambridgema.gov/news/2026/04/cambridgecitymanageryianhuangsubmitsproposedfy27budgettocitycouncil",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "employees",
+      "value": 2017.62,
+      "scope": "City full-time equivalents, FY27 submitted budget position list (schools not included)",
+      "scopeLevel": "territory",
+      "asOf": "FY2027",
+      "source": "https://www.cambridgema.gov/Departments/Finance/publications/2026/fy27submittedbudget",
+      "status": "single-source",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Yi-An Huang",
+      "title": "City Manager",
+      "group": "leader",
+      "source": "https://www.cambridgema.gov/Departments/citymanagersoffice",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Sumbul Siddiqui",
+      "title": "Mayor",
+      "group": "board",
+      "source": "https://www.cambridgeday.com/2026/01/05/city-council-sworn-in-siddiqui-mayor/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Burhan Azeem",
+      "title": "Vice Mayor",
+      "group": "board",
+      "source": "https://www.cambridgeday.com/2026/01/05/city-council-sworn-in-siddiqui-mayor/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Marc McGovern",
+      "title": "City Councillor",
+      "group": "board",
+      "source": "https://www.cambridgeday.com/2026/01/05/city-council-sworn-in-siddiqui-mayor/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Catherine Zusy",
+      "title": "City Councillor",
+      "group": "board",
+      "source": "https://www.cambridgeday.com/2026/01/05/city-council-sworn-in-siddiqui-mayor/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Ayah Al-Zubi",
+      "title": "City Councillor",
+      "group": "board",
+      "source": "https://www.cambridgeday.com/2026/01/05/city-council-sworn-in-siddiqui-mayor/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Jivan Sobrinho-Wheeler",
+      "title": "City Councillor",
+      "group": "board",
+      "source": "https://www.cambridgeday.com/2026/01/05/city-council-sworn-in-siddiqui-mayor/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The City Council passed Cambridge's first operating budget above $1 billion.",
+      "date": "2026-06",
+      "source": "https://www.cambridgeday.com/2026/06/03/cambridge-sidesteps-financial-headwinds-but-tax-hikes/"
+    }
+  ]
+}

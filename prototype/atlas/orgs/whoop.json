@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "whoop",
+  "name": "WHOOP",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "whoop.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:kenmore",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.builtinboston.com/company/whoop/offices",
+      "rank": 111
+    }
+  ],
+  "domain": "whoop.com",
+  "founded": 2012,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 800,
+      "approx": true,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://en.wikipedia.org/wiki/Whoop_(company)",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "openings",
+      "value": 71,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://api.ashbyhq.com/posting-api/job-board/whoop",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "raised",
+      "value": 575000000,
+      "scope": "Series G round",
+      "scopeLevel": "world",
+      "asOf": "March 2026",
+      "source": "https://www.bostonglobe.com/2026/03/31/business/whoop-10-billion-valuation-ipo/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "valuation",
+      "value": 10100000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "March 2026",
+      "source": "https://www.bostonglobe.com/2026/03/31/business/whoop-10-billion-valuation-ipo/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Will Ahmed",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://en.wikipedia.org/wiki/Whoop_(company)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Mich Chandlee",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://en.wikipedia.org/wiki/Whoop_(company)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Garrett Bastable",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://en.wikipedia.org/wiki/Whoop_(company)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dirk-Jan van Hameren",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://en.wikipedia.org/wiki/Whoop_(company)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kyle Leahy",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://en.wikipedia.org/wiki/Whoop_(company)",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "WHOOP was incubated at the Harvard Innovation Labs.",
+      "source": "https://en.wikipedia.org/wiki/Whoop_(company)"
+    },
+    {
+      "kind": "news",
+      "text": "August 2026: plans reported to lease about 107,000 more square feet next to headquarters."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lila",
+  "name": null,
+  "type": "lab",
+  "address": "1 Alewife Park",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1349b119"
+    ]
+  }
+}

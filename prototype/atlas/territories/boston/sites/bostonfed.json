@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bostonfed",
+  "name": "Federal Reserve Bank of Boston",
+  "type": "office",
+  "address": "600 Atlantic Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "74990ee2"
+    ]
+  }
+}

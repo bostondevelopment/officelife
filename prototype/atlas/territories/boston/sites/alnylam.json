@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "alnylam",
+  "name": "675 West Kendall Street",
+  "type": "lab",
+  "address": "675 W Kendall St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c0a45550"
+    ]
+  }
+}

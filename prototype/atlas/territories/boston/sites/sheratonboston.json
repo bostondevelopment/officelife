@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sheratonboston",
+  "name": "Sheraton Boston Hotel",
+  "type": "hotel",
+  "address": "39 Dalton Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "736db28e"
+    ]
+  }
+}

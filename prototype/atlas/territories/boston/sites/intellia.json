@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "intellia",
+  "name": "Technology Square",
+  "type": "lab",
+  "address": "400 Technology Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "eed1c9d4"
+    ]
+  }
+}

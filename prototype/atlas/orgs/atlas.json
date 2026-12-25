@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "atlas",
+  "name": "Atlas Venture",
+  "legalName": "Atlas Venture",
+  "industries": [
+    "investing",
+    "biotech"
+  ],
+  "domain": "atlasventure.com",
+  "logo": {
+    "file": "atlas.png",
+    "aspect": 1.03,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:atlas",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://atlasventure.com/contact-us/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 400000000,
+      "approx": false,
+      "scope": "third Opportunity Fund only",
+      "scopeLevel": "world",
+      "asOf": "September 2025",
+      "source": "https://www.businesswire.com/news/home/20250904269555/en",
+      "label": "Latest fund",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Bruce Booth",
+      "title": "Partner",
+      "group": "executive",
+      "source": "https://atlasventure.com/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Jean-François Formela",
+      "title": "Partner",
+      "group": "executive",
+      "source": "https://atlasventure.com/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Jason Rhodes",
+      "title": "Partner",
+      "group": "executive",
+      "source": "https://atlasventure.com/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Kevin Bitterman",
+      "title": "Partner",
+      "group": "executive",
+      "source": "https://atlasventure.com/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Ommer Chohan",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://atlasventure.com/team/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Atlas hosts entrepreneurs-in-residence who build stealth biotech startups with the firm.",
+      "source": "https://atlasventure.com/team/"
+    },
+    {
+      "kind": "news",
+      "text": "Atlas closed a $400 million fund to keep backing its own biotech startups.",
+      "source": "https://www.businesswire.com/news/home/20250904269555/en",
+      "date": "2025-09"
+    }
+  ]
+}

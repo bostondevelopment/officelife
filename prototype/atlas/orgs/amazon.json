@@ -1,0 +1,147 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "amazon",
+  "name": "Amazon",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "amazon.png",
+    "aspect": 2.61
+  },
+  "presences": [
+    {
+      "site": "boston:amazon",
+      "role": "Boston tech hub",
+      "status": "open",
+      "source": "https://www.aboutamazon.com/news/amazon-offices/amazons-new-boston-office-welcomes-employees",
+      "rank": 33
+    }
+  ],
+  "domain": "amazon.com",
+  "founded": 1994,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1576000,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://en.wikipedia.org/wiki/Amazon_(company)",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 24000,
+      "approx": true,
+      "scope": "Massachusetts (all sites, full and part time)",
+      "scopeLevel": "region",
+      "asOf": "October 2026",
+      "source": "https://www.aboutamazon.com/news/community/amazon-investment-massachusetts-jobs-infrastructure-small-business",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "revenue",
+      "value": 716900000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://aboutamazon.com/news/company-news/amazon-earnings-q4-2025-report",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Andy Jassy",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://aboutamazon.com/news/company-news/amazon-earnings-q4-2025-report",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Brian Olsavsky",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Matt Garman",
+      "title": "CEO, Amazon Web Services",
+      "group": "executive",
+      "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Doug Herrington",
+      "title": "CEO, Worldwide Amazon Stores",
+      "group": "executive",
+      "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "David Zapolsky",
+      "title": "Chief Global Affairs and Legal Officer",
+      "group": "executive",
+      "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jeff Bezos",
+      "title": "Executive Chair",
+      "group": "board",
+      "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jamie Gorelick",
+      "title": "Lead Independent Director",
+      "group": "board",
+      "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Edith Cooper",
+      "title": "Director",
+      "group": "board",
+      "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Daniel Huttenlocher",
+      "title": "Director",
+      "group": "board",
+      "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Andrew Ng",
+      "title": "Director",
+      "group": "board",
+      "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Indra Nooyi",
+      "title": "Director",
+      "group": "board",
+      "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Amazon was first called Cadabra.",
+      "source": "https://en.wikipedia.org/wiki/Amazon_(company)"
+    },
+    {
+      "kind": "news",
+      "text": "October 2026: Amazon was reported to be giving up about half of another Seaport office, at 1 Boston Wharf Road."
+    }
+  ]
+}

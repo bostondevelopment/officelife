@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mintz",
+  "name": "Mintz",
+  "legalName": "Mintz, Levin, Cohn, Ferris, Glovsky and Popeo, P.C.",
+  "industries": [
+    "services"
+  ],
+  "domain": "mintz.com",
+  "logo": {
+    "file": "mintz.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:ofc",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mintz.com/offices/boston"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 780000000,
+      "approx": false,
+      "scope": "gross revenue, whole firm",
+      "scopeLevel": "world",
+      "asOf": "fiscal year 2026",
+      "source": "https://www.mintz.com/insights-center/news-press/mintz-names-mike-fantozzi-next-managing-member-bob-bodian-transitions",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Bob Bodian",
+      "title": "Managing Member",
+      "group": "leader",
+      "source": "https://www.mintz.com/insights-center/news-press/mintz-names-mike-fantozzi-next-managing-member-bob-bodian-transitions",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michael L. Fantozzi",
+      "title": "Boston Office Managing Member",
+      "group": "executive",
+      "source": "https://www.mintz.com/insights-center/news-press/mintz-names-mike-fantozzi-next-managing-member-bob-bodian-transitions",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alan M. Hertz",
+      "title": "Chief Administrative Officer",
+      "group": "executive",
+      "source": "https://www.mintz.com/offices/boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Mike Fantozzi will succeed Bob Bodian as Mintz's Managing Member on 1 July 2027.",
+      "source": "https://www.mintz.com/insights-center/news-press/mintz-names-mike-fantozzi-next-managing-member-bob-bodian-transitions",
+      "date": "2026-09"
+    }
+  ]
+}

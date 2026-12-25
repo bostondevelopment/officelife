@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mbta",
+  "name": "State Transportation Building",
+  "type": "office",
+  "address": "10 Park Plaza, Suite 5610",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cfa508ed"
+    ],
+    "heights": {
+      "cfa508ed": 34
+    }
+  },
+  "notes": "Height estimated from 9 floors."
+}

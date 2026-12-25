@@ -1,0 +1,124 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cha",
+  "name": "Cambridge Health Alliance",
+  "industries": [
+    "health"
+  ],
+  "logo": {
+    "file": "cha.png",
+    "aspect": 2.33,
+    "quality": "placeholder"
+  },
+  "presences": [
+    {
+      "site": "boston:cha",
+      "role": "Hospital",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cambridge_Health_Alliance",
+      "rank": 94
+    }
+  ],
+  "domain": "challiance.org",
+  "founded": 1996,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 4600,
+      "scope": "whole Cambridge Health Alliance system, non-physician employees",
+      "scopeLevel": "system",
+      "asOf": "fiscal year 2025",
+      "source": "https://www.challiance.org/file%20library/about%20cha/brand_fact-sheet.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "operating-revenue",
+      "value": 988000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/cambr-ha.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "patients",
+      "value": 154000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal year 2025",
+      "source": "https://www.challiance.org/file%20library/about%20cha/brand_fact-sheet.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "staffed-beds",
+      "value": 331,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/cambr-ha.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Assaad Sayah",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.challiance.org/about-cha/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Renée Kessler",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.challiance.org/about/board-of-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jill Batty",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.challiance.org/about/board-of-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Joy Curtis",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.challiance.org/about/board-of-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jeannette Currie",
+      "title": "Chief Information and Digital Officer",
+      "group": "executive",
+      "source": "https://www.challiance.org/about/board-of-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Claire Laporte",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.challiance.org/about/board-of-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Bryan Simmons",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.challiance.org/about/board-of-trustees",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It is an independent public authority created by the Massachusetts legislature, joining the Cambridge and Somerville hospitals.",
+      "source": "https://www.challiance.org/about/about-cha"
+    }
+  ]
+}

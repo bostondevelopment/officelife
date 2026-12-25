@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "pier",
+  "name": "Commonwealth Pier",
+  "type": "office",
+  "address": "200 Seaport Blvd",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "eed6aec1"
+    ]
+  }
+}

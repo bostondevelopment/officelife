@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bms",
+  "name": "Bristol Myers Squibb",
+  "legalName": "Bristol-Myers Squibb Company",
+  "industries": [
+    "biotech",
+    "health"
+  ],
+  "domain": "bms.com",
+  "logo": {
+    "file": "bms.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:bms",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.schrodinger.com/life-science/resources/event/schrodinger-medicinal-chemistry-symposium-2026/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 32500,
+      "approx": true,
+      "scope": "Bristol Myers Squibb worldwide",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://stockanalysis.com/stocks/bmy/employees/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 48194000000,
+      "approx": false,
+      "scope": "Bristol Myers Squibb worldwide total revenues, FY2025",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Christopher Boerner",
+      "title": "Board Chair and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.barchart.com/story/news/1843182/bristol-myers-squibb-touts-pipeline-gains-as-shareholders-back-board-at-annual-meeting",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Emma Lees",
+      "title": "SVP and Cambridge Site Head",
+      "group": "executive",
+      "source": "https://www.bms.com/our-company/locations/massachusetts/pioneering-innovative-drug-development-at-cambridge-crossing-site.html",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Robert Plenge",
+      "title": "Executive Vice President, Chief Research Officer",
+      "group": "executive",
+      "source": "https://www.bms.com/our-company/locations/massachusetts/pioneering-innovative-drug-development-at-cambridge-crossing-site.html",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Theodore Samuels",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.barchart.com/story/news/1843182/bristol-myers-squibb-touts-pipeline-gains-as-shareholders-back-board-at-annual-meeting",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "About 10 to 15% of BMS research is done in this one Cambridge Crossing building, per its research chief.",
+      "date": "2026",
+      "source": "https://www.bms.com/our-company/locations/massachusetts/pioneering-innovative-drug-development-at-cambridge-crossing-site.html"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "draftkings",
+  "name": "DraftKings",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "draftkings.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:dk",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 20,
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1883685"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 5500,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1883685/000188368526000013/dkng-20251231.htm",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 6050000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.barchart.com/story/news/192572/draftkings-reports-fourth-quarter-revenue-growth-of-43",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jason Robins",
+      "title": "CEO and Chairman",
+      "group": "leader",
+      "source": "https://quartr.com/events/draftkings-inc-dkng-proxy-filing_3gygpSSA",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alan Ellingson",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://ir.aboutdraftkings.com/governance/board-of-directors/default.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jason Robins",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://ir.aboutdraftkings.com/governance/board-of-directors/default.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Harry Sloan",
+      "title": "Director",
+      "group": "board",
+      "source": "https://ir.aboutdraftkings.com/governance/board-of-directors/default.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Paul Liberman",
+      "title": "Director",
+      "group": "board",
+      "source": "https://ir.aboutdraftkings.com/governance/board-of-directors/default.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Matthew Kalish",
+      "title": "Director",
+      "group": "board",
+      "source": "https://ir.aboutdraftkings.com/governance/board-of-directors/default.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jocelyn Moore",
+      "title": "Director",
+      "group": "board",
+      "source": "https://ir.aboutdraftkings.com/governance/board-of-directors/default.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Valerie Mosley",
+      "title": "Director",
+      "group": "board",
+      "source": "https://ir.aboutdraftkings.com/governance/board-of-directors/default.aspx",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "DraftKings started out working from a co-founder's house.",
+      "source": "https://en.wikipedia.org/wiki/DraftKings"
+    },
+    {
+      "kind": "news",
+      "text": "Headquarters is due to move to 225 Franklin Street, with the new lease starting 1 January 2027."
+    }
+  ],
+  "domain": "draftkings.com",
+  "founded": 2012
+}

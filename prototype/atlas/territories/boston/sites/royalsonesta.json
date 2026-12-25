@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "royalsonesta",
+  "name": "Royal Sonesta Boston",
+  "type": "hotel",
+  "address": "40 Edwin H. Land Boulevard",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ca662941"
+    ]
+  }
+}

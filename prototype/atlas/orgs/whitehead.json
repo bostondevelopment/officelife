@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "whitehead",
+  "name": "Whitehead Institute",
+  "legalName": "Whitehead Institute for Biomedical Research",
+  "industries": [
+    "biotech",
+    "education"
+  ],
+  "domain": "wi.mit.edu",
+  "founded": 1982,
+  "logo": {
+    "file": "whitehead.png",
+    "aspect": 1.07,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:whitehead",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://wi.mit.edu/administration"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "people-engaged",
+      "value": 300,
+      "approx": true,
+      "scope": "Visiting scientists, postdocs and students; plus 24 principal investigators",
+      "scopeLevel": "site",
+      "asOf": "December 2025",
+      "source": "https://wi.mit.edu/sites/default/files/2025-12/About%20Whitehead%20FNL%2012-04-2025-1.pdf",
+      "label": "Researchers in training",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 184785883,
+      "approx": false,
+      "scope": "Total operating revenues and other support, fiscal 2026 (year to June 30, 2026)",
+      "scopeLevel": "site",
+      "asOf": "June 2026",
+      "source": "https://annualreport.wi.mit.edu/sites/default/files/2025-11/2025_WHITEHEAD_AR_Financials_final.pdf",
+      "status": "corrected",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ruth Lehmann",
+      "title": "President and Director",
+      "group": "leader",
+      "source": "https://wi.mit.edu/administration",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Martin Mullins",
+      "title": "Vice President and Chief Operating Officer",
+      "group": "executive",
+      "source": "https://wi.mit.edu/administration",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Laura Sander",
+      "title": "Chief Financial Officer and Treasurer",
+      "group": "executive",
+      "source": "https://wi.mit.edu/administration",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Margaret Fala",
+      "title": "Vice President, External Relations",
+      "group": "executive",
+      "source": "https://wi.mit.edu/administration",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Sarah Keohane Williamson",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://wi.mit.edu/sites/default/files/2025-12/About%20Whitehead%20FNL%2012-04-2025-1.pdf",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Paul Joskow",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://wi.mit.edu/sites/default/files/2025-12/About%20Whitehead%20FNL%2012-04-2025-1.pdf",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Peter Grauer",
+      "title": "Director",
+      "group": "board",
+      "source": "https://wi.mit.edu/sites/default/files/2025-12/About%20Whitehead%20FNL%2012-04-2025-1.pdf",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Kevin Churchwell",
+      "title": "Director",
+      "group": "board",
+      "source": "https://wi.mit.edu/sites/default/files/2025-12/About%20Whitehead%20FNL%2012-04-2025-1.pdf",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Deborah Dunsire",
+      "title": "Director",
+      "group": "board",
+      "source": "https://wi.mit.edu/sites/default/files/2025-12/About%20Whitehead%20FNL%2012-04-2025-1.pdf",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Micho Spring",
+      "title": "Director",
+      "group": "board",
+      "source": "https://wi.mit.edu/sites/default/files/2025-12/About%20Whitehead%20FNL%2012-04-2025-1.pdf",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Whitehead's genome center made the largest single contribution to the Human Genome Project.",
+      "date": "2025",
+      "source": "https://wi.mit.edu/about"
+    },
+    {
+      "kind": "news",
+      "text": "Peter Grauer, longtime chairman of Bloomberg LP, joined Whitehead's board for a six-year term.",
+      "date": "2025-12",
+      "source": "https://wi.mit.edu/news/fintech-leader-peter-grauer-joins-whitehead-institute-board-directors"
+    }
+  ]
+}

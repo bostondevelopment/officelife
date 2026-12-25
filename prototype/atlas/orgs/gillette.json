@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "gillette",
+  "name": "Gillette",
+  "industries": [
+    "brand"
+  ],
+  "logo": {
+    "file": "gillette.png",
+    "aspect": 3.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Gillette.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:gillette",
+      "role": "Headquarters (owned by Procter & Gamble)",
+      "status": "open",
+      "source": "https://www.boston.com/news/business/2026/03/11/heres-what-to-know-about-the-new-1-billion-gillette-headquarters-planned-for-fort-point/",
+      "rank": 15
+    }
+  ],
+  "domain": "gillette.com",
+  "founded": 1901,
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 7000000000,
+      "approx": true,
+      "scope": "not Gillette alone",
+      "scopeLevel": "world",
+      "asOf": "fiscal year to 30 June 2026",
+      "source": "https://us.pg.com/annualreport2026/financial-highlights/",
+      "checked": "2026-12-24",
+      "status": "corrected",
+      "label": "Revenue, P&G grooming business"
+    }
+  ],
+  "people": [
+    {
+      "name": "Juliana Azevedo",
+      "title": "CEO, Grooming",
+      "group": "leader",
+      "source": "https://fortune.com/2026/11/29/leader-of-billiondollar-gillette-juliana-azevedo-only-planned-stick-around-two-years-spent-30-years-climbing-ladder-intern-to-ceo/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In its first year of operation Gillette sold just 51 razors.",
+      "source": "https://en.wikipedia.org/wiki/Gillette"
+    },
+    {
+      "kind": "news",
+      "text": "Blade and razor manufacturing moves from South Boston to Andover from 2026. New headquarters planned next door at 232 A Street (announced March 2026); the headquarters stays in South Boston."
+    }
+  ]
+}

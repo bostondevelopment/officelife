@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "faneuil",
+  "name": "Quincy Market",
+  "type": "shop",
+  "address": "4 South Market, 3rd Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "dbdc82ba",
+      "eea73d89"
+    ]
+  }
+}

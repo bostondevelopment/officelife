@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "vertex",
+  "name": "Vertex Pharmaceuticals",
+  "industries": [
+    "biotech"
+  ],
+  "logo": {
+    "file": "vertex.png",
+    "aspect": 1.73,
+    "source": "https://commons.wikimedia.org/wiki/File:Vertex_logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:vertex",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://investors.vrtx.com/static-files/ee741e5e-ad45-499b-9e61-e239f34ec3b7",
+      "rank": 16
+    }
+  ],
+  "domain": "vrtx.com",
+  "founded": 1989,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 6400,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "employees",
+      "value": 4500,
+      "scope": "Massachusetts",
+      "scopeLevel": "region",
+      "asOf": "2026 (MassBio member survey)",
+      "source": "https://media.wbur.org/wp/2026/08/2026_MassBio_IndustrySnapshot_Final_.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 264,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 12000000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.businesswire.com/news/home/20260212596146/en/Vertex-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    }
+  ],
+  "people": [
+    {
+      "name": "Reshma Kewalramani",
+      "title": "CEO and President",
+      "group": "leader",
+      "source": "https://investors.vrtx.com/static-files/9f0a2b25-61d4-4427-afe8-203981195fef",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Charles F. Wagner Jr.",
+      "title": "Chief Operating and Financial Officer",
+      "group": "executive",
+      "source": "https://vrtx.com/about-us/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Mark Bunnage",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://vrtx.com/about-us/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jeffrey Leiden",
+      "title": "Executive Chairman",
+      "group": "board",
+      "source": "https://vrtx.com/about-us/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sangeeta Bhatia",
+      "title": "Director",
+      "group": "board",
+      "source": "https://vrtx.com/about-us/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Lloyd Carney",
+      "title": "Director",
+      "group": "board",
+      "source": "https://vrtx.com/about-us/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alan Garber",
+      "title": "Director",
+      "group": "board",
+      "source": "https://vrtx.com/about-us/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michel Lagarde",
+      "title": "Director",
+      "group": "board",
+      "source": "https://vrtx.com/about-us/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Diana McKenzie",
+      "title": "Director",
+      "group": "board",
+      "source": "https://vrtx.com/about-us/leadership",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In January 2025 Vertex became the first drugmaker in 25 years to win US approval for a new type of pain medicine.",
+      "source": "https://en.wikipedia.org/wiki/Vertex_Pharmaceuticals"
+    }
+  ]
+}

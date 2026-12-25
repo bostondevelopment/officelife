@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sanofi",
+  "name": "Cambridge Crossing",
+  "type": "lab",
+  "address": "450 Water St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b2c9b99a"
+    ]
+  }
+}

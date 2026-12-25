@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tbf",
+  "name": "The Boston Foundation",
+  "industries": [
+    "services"
+  ],
+  "domain": "tbf.org",
+  "founded": 1915,
+  "logo": {
+    "file": "tbf.png",
+    "aspect": 3.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:tbf",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.tbf.org/who-we-are/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "assets",
+      "value": 2800000000,
+      "approx": true,
+      "scope": "foundation total assets, fiscal 2026",
+      "scopeLevel": "territory",
+      "asOf": "2026",
+      "source": "https://www.wbur.org/news/2026/12/03/boston-foundation-michael-curry-president-pelton-grogan",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "openings",
+      "value": 2,
+      "approx": false,
+      "scope": "positions listed on the foundation careers page",
+      "scopeLevel": "territory",
+      "asOf": "December 2026",
+      "source": "https://www.tbf.org/who-we-are/careers",
+      "status": "single-source",
+      "place": "boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Brian Douglas",
+      "title": "Interim CEO and Chief Financial Officer",
+      "group": "leader",
+      "source": "https://www.bostonglobe.com/2026/08/18/newsletters/boston-foundation-ceo-search-pelton/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Natalie Herter",
+      "title": "Chief Investment Officer",
+      "group": "executive",
+      "source": "https://www.tbf.org/news-and-insights/press-releases/2026/august/natalie-herter-named-chief-investment-officer",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dwight Poler",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://www.tbf.org/who-we-are/people/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Elyse Cherry",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.tbf.org/who-we-are/people/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Betty Francisco",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.tbf.org/who-we-are/people/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tracy Palandjian",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.tbf.org/who-we-are/people/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Pam Y. Eddinger",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.tbf.org/who-we-are/people/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "C.A. Webb",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.tbf.org/who-we-are/people/board-of-directors",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Michael Curry was named the next president and CEO and takes over on February 1, 2027.",
+      "date": "2026-12",
+      "source": "https://www.wbur.org/news/2026/12/03/boston-foundation-michael-curry-president-pelton-grogan"
+    },
+    {
+      "kind": "fact",
+      "text": "Since 1915, donors have made it one of the largest community foundations in the country.",
+      "date": "1915",
+      "source": "https://tbf.org/news-and-insights/videos/2013/september/there-at-the-beginning"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "atk",
+  "name": "America's Test Kitchen",
+  "legalName": "America's Test Kitchen",
+  "industries": [
+    "media"
+  ],
+  "domain": "americastestkitchen.com",
+  "logo": {
+    "file": "atk.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:idb",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.americastestkitchen.com/foodtruck"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 200,
+      "approx": true,
+      "scope": "company careers page: a group of 200+ (undated)",
+      "scopeLevel": "world",
+      "asOf": "undated, read December 2026",
+      "source": "http://www.americastestkitchen.com/about-us/careers-at-atk",
+      "status": "corrected",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Dan Suratt",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "http://www.americastestkitchen.com/about-us/our-leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Evan Silverman",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "http://www.americastestkitchen.com/about-us/our-leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dan Souza",
+      "title": "Chief Content Officer",
+      "group": "executive",
+      "source": "http://www.americastestkitchen.com/about-us/our-leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Patrick Kelly",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "http://www.americastestkitchen.com/about-us/our-leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Colleen Zelina",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "http://www.americastestkitchen.com/about-us/our-leadership-team",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Seaport home has about 17,000 square feet of test kitchens.",
+      "source": "https://www.boston.com/news/the-boston-globe/2026/07/15/why-has-americas-test-kitchen-been-laying-off-staff-heres-what-happened-under-the-companys-private-equity-owner/"
+    },
+    {
+      "kind": "news",
+      "text": "America's Test Kitchen laid off 24 employees in May 2026.",
+      "source": "https://www.boston.com/news/the-boston-globe/2026/07/15/why-has-americas-test-kitchen-been-laying-off-staff-heres-what-happened-under-the-companys-private-equity-owner/",
+      "date": "2026-05"
+    }
+  ]
+}

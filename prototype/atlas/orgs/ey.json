@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ey",
+  "name": "EY",
+  "legalName": "Ernst & Young LLP",
+  "industries": [
+    "services"
+  ],
+  "domain": "ey.com",
+  "logo": {
+    "file": "ey.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:clarendon200",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonglobe.com/2026/11/30/business/brendan-mccorry-boston-leader-ernst-young/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2300,
+      "approx": true,
+      "scope": "people in the Boston office",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.bostonglobe.com/2026/11/30/business/brendan-mccorry-boston-leader-ernst-young/",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Brendan McCorry",
+      "title": "Boston Office Managing Partner",
+      "group": "leader",
+      "source": "https://www.bostonglobe.com/2026/11/30/business/brendan-mccorry-boston-leader-ernst-young/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Brendan McCorry took over as EY's Boston managing partner in October 2026, succeeding Jane Steinmetz.",
+      "source": "https://www.bostonglobe.com/2026/11/30/business/brendan-mccorry-boston-leader-ernst-young/",
+      "date": "2026-10"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "longroad",
+  "name": "Longroad Energy",
+  "industries": [
+    "energy"
+  ],
+  "domain": "longroadenergy.com",
+  "logo": {
+    "file": "longroad.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:eastern",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.longroadenergy.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Paul Gaynor",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.longroadenergy.com/longroad-energy-broadens-executive-leadership-team-to-capitalize-on-market-momentum-and-accelerate-next-phase-of-growth/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Pete Keel",
+      "title": "President and Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.longroadenergy.com/longroad-energy-broadens-executive-leadership-team-to-capitalize-on-market-momentum-and-accelerate-next-phase-of-growth/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Charles Spiliotis",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.longroadenergy.com/longroad-energy-broadens-executive-leadership-team-to-capitalize-on-market-momentum-and-accelerate-next-phase-of-growth/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jeremy Law",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.longroadenergy.com/longroad-energy-broadens-executive-leadership-team-to-capitalize-on-market-momentum-and-accelerate-next-phase-of-growth/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jessica Kelley",
+      "title": "Chief People & Sustainability Officer",
+      "group": "executive",
+      "source": "https://www.longroadenergy.com/longroad-energy-broadens-executive-leadership-team-to-capitalize-on-market-momentum-and-accelerate-next-phase-of-growth/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Longroad said it now owns 5.8 gigawatts of wind, solar and storage projects.",
+      "date": "2026-07",
+      "source": "https://www.longroadenergy.com/longroad-energy-broadens-executive-leadership-team-to-capitalize-on-market-momentum-and-accelerate-next-phase-of-growth/"
+    }
+  ]
+}

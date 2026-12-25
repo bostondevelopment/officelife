@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "brigham",
+  "name": "Brigham and Women's Hospital",
+  "type": "hospital",
+  "address": "75 Francis St",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "411f15a5"
+    ],
+    "defaultHeight": 24
+  }
+}

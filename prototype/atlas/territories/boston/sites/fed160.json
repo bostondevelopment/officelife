@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "fed160",
+  "name": null,
+  "type": "office",
+  "address": "160 Federal St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b829488f"
+    ]
+  }
+}

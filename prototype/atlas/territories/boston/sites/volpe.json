@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "volpe",
+  "name": "Volpe Center",
+  "type": "civic",
+  "address": "220 Binney Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cd2e0de0"
+    ]
+  }
+}

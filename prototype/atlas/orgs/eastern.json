@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "eastern",
+  "name": "Eastern Bank",
+  "industries": [
+    "bank"
+  ],
+  "logo": {
+    "file": "eastern.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:eastern",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 108,
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1810546"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2450,
+      "scope": "worldwide",
+      "scopeLevel": "system",
+      "asOf": "31 December 2025",
+      "source": "https://stockanalysis.com/stocks/ebc/employees/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "assets",
+      "value": 31700000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 September 2026",
+      "source": "https://finviz.com/news/406899/eastern-bankshares-inc-reports-third-quarter-2026-financial-results",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Denis Sheahan",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://finviz.com/news/406899/eastern-bankshares-inc-reports-third-quarter-2026-financial-results",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Quincy Miller",
+      "title": "Vice Chair, President and Chief Operating Officer",
+      "group": "executive",
+      "source": "https://finviz.com/news/422768/eastern-bankshares-inc-announces-board-leadership-transition-peter-k-markell-elected-lead-independent-director",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Bob Rivers",
+      "title": "Executive Chair",
+      "group": "board",
+      "source": "https://finviz.com/news/422768/eastern-bankshares-inc-announces-board-leadership-transition-peter-k-markell-elected-lead-independent-director",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Peter K. Markell",
+      "title": "Lead Independent Director (from 1 January 2027)",
+      "group": "board",
+      "source": "https://finviz.com/news/422768/eastern-bankshares-inc-announces-board-leadership-transition-peter-k-markell-elected-lead-independent-director",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Deborah C. Jackson",
+      "title": "Lead Director (until 31 December 2026)",
+      "group": "board",
+      "source": "https://finviz.com/news/422768/eastern-bankshares-inc-announces-board-leadership-transition-peter-k-markell-elected-lead-independent-director",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Eastern was founded in 1818 and, before it went public in 2020, was the oldest and largest mutual bank in the United States.",
+      "source": "https://en.wikipedia.org/wiki/Eastern_Bank"
+    }
+  ],
+  "domain": "easternbank.com",
+  "founded": 1818
+}

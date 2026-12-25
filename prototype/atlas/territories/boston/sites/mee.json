@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mee",
+  "name": "Massachusetts Eye and Ear",
+  "type": "hospital",
+  "address": "243 Charles St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "53e96b36"
+    ],
+    "heights": {
+      "53e96b36": 70
+    }
+  }
+}

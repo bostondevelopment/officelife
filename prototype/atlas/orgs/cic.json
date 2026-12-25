@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cic",
+  "name": "CIC (Cambridge Innovation Center)",
+  "legalName": "Cambridge Innovation Center",
+  "industries": [
+    "services"
+  ],
+  "domain": "cic.com",
+  "founded": 1999,
+  "logo": {
+    "file": "cic.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:cic",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://cic.com/cambridge/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Denyse Medlenka",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://cic.com/blog/cic-announces-denyse-medlenka-as-chief-executive-officer/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Tim Rowe",
+      "title": "Founder and Executive Chair",
+      "group": "board",
+      "source": "https://cic.com/about",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "HubSpot was founded in CIC, and early Android teams worked there too.",
+      "source": "https://cic.com/cambridge/"
+    },
+    {
+      "kind": "news",
+      "text": "Denyse Medlenka became CEO and founder Tim Rowe moved to Executive Chair.",
+      "source": "https://cic.com/blog/cic-announces-denyse-medlenka-as-chief-executive-officer/",
+      "date": "2025-12"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "crls",
+  "name": "Cambridge Rindge and Latin School",
+  "legalName": "Cambridge Rindge and Latin School",
+  "industries": [
+    "education"
+  ],
+  "domain": "crls.cpsd.us",
+  "logo": {
+    "file": "crls.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:crls",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=00490506&orgtypecode=6"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 2114,
+      "approx": false,
+      "scope": "Enrollment, 2026-27",
+      "scopeLevel": "site",
+      "asOf": "2026-27",
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=00490506&orgtypecode=6",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Allan Gately Gehant",
+      "title": "Principal",
+      "group": "leader",
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=00490506&orgtypecode=6",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Allan Gately Gehant, the interim head, was named permanent principal of CRLS.",
+      "date": "2026-05",
+      "source": "https://www.cambridgeday.com/2026/05/29/cps-names-new-school-leaders-and-administrators/"
+    }
+  ]
+}

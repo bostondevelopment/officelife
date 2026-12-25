@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lovejoy",
+  "name": "Lovejoy Wharf",
+  "type": "office",
+  "address": "One Lovejoy Wharf",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0c678c88"
+    ]
+  }
+}

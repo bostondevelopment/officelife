@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "gradientai",
+  "name": null,
+  "type": "office",
+  "address": "One Marina Park Drive, Suite 305",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9abe4988"
+    ]
+  }
+}

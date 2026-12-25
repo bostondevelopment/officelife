@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "labcentral",
+  "name": "LabCentral 700",
+  "type": "lab",
+  "address": "700 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "17dc467c"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cambridgelibrary",
+  "name": "Main Library",
+  "type": "library",
+  "address": "449 Broadway",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f205b6a3"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "onekendall200",
+  "name": "One Kendall Square",
+  "type": "office",
+  "address": "1 Kendall Square, Suite 200",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "71a70950"
+    ]
+  },
+  "notes": "Building 200 is a best guess from \"Suite 200\"; not yet confirmed."
+}

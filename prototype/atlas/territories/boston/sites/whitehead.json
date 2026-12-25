@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "whitehead",
+  "name": null,
+  "type": "lab",
+  "address": "455 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d8f6cf2e"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "forrester",
+  "name": null,
+  "type": "office",
+  "address": "60 Acorn Park Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1269c74f"
+    ]
+  }
+}

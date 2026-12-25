@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "tbf",
+  "name": null,
+  "type": "office",
+  "address": "75 Arlington Street, 3rd Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0e4f3702"
+    ]
+  }
+}

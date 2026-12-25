@@ -1,0 +1,156 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "toast",
+  "name": "Toast",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "toast.png",
+    "aspect": 2.4
+  },
+  "presences": [
+    {
+      "site": "boston:toast",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 26,
+      "source": "https://careers.toasttab.com/locations-toast"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 6500,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://finance.yahoo.com/news/inside-toast-2025-hiring-binge-103800066.html",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "openings",
+      "value": 307,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/toast/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 6150000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://stockanalysis.com/stocks/tost/financials/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "locations",
+      "value": 164000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://www.businesswire.com/news/home/20260212058106/en/Toast-Announces-Fourth-Quarter-and-Full-Year-2025-Financial-Results",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Aman Narang",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://stockanalysis.com/stocks/tost/company/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Stephen Fredette",
+      "title": "President and Co-Founder",
+      "group": "executive",
+      "source": "https://proxyanalyst.com/companies/tost/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Elena Gomez",
+      "title": "Chief Financial Officer and President",
+      "group": "executive",
+      "source": "https://proxyanalyst.com/companies/tost/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jonathan Vassil",
+      "title": "Chief Revenue Officer",
+      "group": "executive",
+      "source": "https://proxyanalyst.com/companies/tost/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Brian Elworthy",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://proxyanalyst.com/companies/tost/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Mark Hawkins",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://proxyanalyst.com/companies/tost/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Aman Narang",
+      "title": "Director",
+      "group": "board",
+      "source": "https://proxyanalyst.com/companies/tost/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Stephen Fredette",
+      "title": "Director",
+      "group": "board",
+      "source": "https://proxyanalyst.com/companies/tost/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Deval Patrick",
+      "title": "Director",
+      "group": "board",
+      "source": "https://proxyanalyst.com/companies/tost/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Paul Bell",
+      "title": "Director",
+      "group": "board",
+      "source": "https://proxyanalyst.com/companies/tost/directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Hilarie Koplow-McAdams",
+      "title": "Director",
+      "group": "board",
+      "source": "https://proxyanalyst.com/companies/tost/directors",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Toast began as a consumer app for mobile payments before it became a restaurant system.",
+      "source": "https://en.wikipedia.org/wiki/Toast,_Inc."
+    },
+    {
+      "kind": "news",
+      "text": "November 2026: Toast said Michael Senno will replace Elena Gomez as CFO on 1 January 2027."
+    }
+  ],
+  "domain": "toasttab.com",
+  "founded": 2012
+}

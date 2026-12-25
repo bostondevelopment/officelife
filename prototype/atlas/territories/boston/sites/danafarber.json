@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "danafarber",
+  "name": "Dana-Farber Cancer Institute",
+  "type": "hospital",
+  "address": "450 Brookline Ave",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "0596c474"
+    ],
+    "landmark": "c203f958"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "name": {
+        "type": "string"
+      },
+      "plural": {
+        "type": "string"
+      },
+      "color": {
+        "type": "string",
+        "pattern": "^#[0-9a-f]{6}$"
+      },
+      "parent": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "order": {
+        "type": "integer"
+      },
+      "activity": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$",
+        "description": "Id from taxonomy/activities.json"
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "color",
+      "activity",
+      "order"
+    ],
+    "additionalProperties": false
+  }
+}

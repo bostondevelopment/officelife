@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "broad",
+  "name": "Broad Institute",
+  "industries": [
+    "biotech"
+  ],
+  "logo": {
+    "file": "broad.png",
+    "aspect": 3.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Broad_Institute_logo.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:broad",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://www.broadinstitute.org/connect-with-us",
+      "rank": 74
+    }
+  ],
+  "domain": "broadinstitute.org",
+  "founded": 2004,
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 748000000,
+      "scope": "sum of listed sources",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2026",
+      "source": "https://www.broadinstitute.org/node/5559736",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "people-engaged",
+      "value": 6000,
+      "approx": true,
+      "scope": "includes partner-institution researchers",
+      "scopeLevel": "world",
+      "asOf": "September 2026",
+      "source": "https://www.broadinstitute.org/node/5559736",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Todd Golub",
+      "title": "Director",
+      "group": "leader",
+      "source": "https://www.broadinstitute.org/people/executive-leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dan Shore",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.broadinstitute.org/people/board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Emme Handy",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.broadinstitute.org/people/board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michael Christiano",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://www.broadinstitute.org/people/board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Stacey Gabriel",
+      "title": "EVP, Platforms and Scientific Execution",
+      "group": "executive",
+      "source": "https://www.broadinstitute.org/people/board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Seth Klarman",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.broadinstitute.org/people/board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Mark Nunnelly",
+      "title": "Vice-Chair",
+      "group": "board",
+      "source": "https://www.broadinstitute.org/people/board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Gerun Riley",
+      "title": "Vice-Chair",
+      "group": "board",
+      "source": "https://www.broadinstitute.org/people/board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Cliff Asness",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.broadinstitute.org/people/board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "R. Martin Chavez",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.broadinstitute.org/people/board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "George Daley",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.broadinstitute.org/people/board-directors",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "More than 6,000 people from MIT, Harvard, hospitals and industry take part in the Broad's work.",
+      "source": "https://www.broadinstitute.org/node/5559736"
+    }
+  ]
+}

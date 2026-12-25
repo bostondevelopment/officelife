@@ -1,0 +1,128 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "google",
+  "name": "Google",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "google.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:google",
+      "role": "Cambridge office",
+      "status": "open",
+      "source": "https://www.bldup.com/us/ma/cambridge/325-main-street",
+      "rank": 19
+    }
+  ],
+  "domain": "google.com",
+  "founded": 1998,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 190820,
+      "scope": "worldwide (Alphabet)",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/2025q4-alphabet-earnings-release.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 2100,
+      "scope": "Cambridge (city principal employers table)",
+      "scopeLevel": "territory",
+      "asOf": "2025",
+      "source": "https://www.cambridgema.gov/-/media/files/auditingdepartment/fy25annualcomprehensivefinancialreport.pdf",
+      "checked": "2026-12-24",
+      "status": "corrected",
+      "place": "boston"
+    },
+    {
+      "metric": "revenue",
+      "value": 402800000000,
+      "scope": "Alphabet",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/2025q4-alphabet-earnings-release.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sundar Pichai",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/2025q4-alphabet-earnings-release.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Anat Ashkenazi",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://abc.xyz/investor/board-and-governance/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ruth Porat",
+      "title": "President and Chief Investment Officer",
+      "group": "executive",
+      "source": "https://abc.xyz/investor/board-and-governance/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Hennessy",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://abc.xyz/investor/board-and-governance/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Larry Page",
+      "title": "Director",
+      "group": "board",
+      "source": "https://abc.xyz/investor/board-and-governance/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sergey Brin",
+      "title": "Director",
+      "group": "board",
+      "source": "https://abc.xyz/investor/board-and-governance/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sundar Pichai",
+      "title": "Director",
+      "group": "board",
+      "source": "https://abc.xyz/investor/board-and-governance/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Frances Arnold",
+      "title": "Director",
+      "group": "board",
+      "source": "https://abc.xyz/investor/board-and-governance/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Doerr",
+      "title": "Director",
+      "group": "board",
+      "source": "https://abc.xyz/investor/board-and-governance/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The name Google is a deliberate misspelling of googol, the number 1 followed by 100 zeros.",
+      "source": "https://en.wikipedia.org/wiki/Google"
+    }
+  ]
+}

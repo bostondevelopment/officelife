@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "pathai",
+  "name": null,
+  "type": "office",
+  "address": "1325 Boylston Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1c2018dc"
+    ]
+  }
+}

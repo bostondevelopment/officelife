@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "northeastern",
+  "name": "Northeastern University",
+  "type": "university",
+  "address": "360 Huntington Ave",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "608b0447"
+    ],
+    "landmark": "78d3fbed"
+  }
+}

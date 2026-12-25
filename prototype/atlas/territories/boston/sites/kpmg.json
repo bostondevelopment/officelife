@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kpmg",
+  "name": "Two Financial Center",
+  "type": "office",
+  "address": "Two Financial Center, 60 South Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7e62a38d"
+    ]
+  }
+}

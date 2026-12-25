@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "statehouse",
+  "name": "Massachusetts State House",
+  "type": "civic",
+  "address": "24 Beacon Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d129c564"
+    ]
+  }
+}

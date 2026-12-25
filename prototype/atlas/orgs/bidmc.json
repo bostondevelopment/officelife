@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bidmc",
+  "name": "Beth Israel Deaconess Medical Center",
+  "industries": [
+    "health"
+  ],
+  "logo": {
+    "file": "bidmc.png",
+    "aspect": 2.42,
+    "source": "https://commons.wikimedia.org/wiki/File:Beth_Israel_Deaconess_Medical_Center_logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:bidmc",
+      "role": "Hospital",
+      "status": "open",
+      "source": "https://www.bidmc.org/about-bidmc",
+      "rank": 17
+    }
+  ],
+  "domain": "bidmc.org",
+  "founded": 1896,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 9566,
+      "scope": "this hospital only, counted as full-time jobs",
+      "scopeLevel": "site",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/bi-deac.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 601,
+      "scope": "postings under this hospital's employer name on the Beth Israel Lahey Health job board",
+      "scopeLevel": "site",
+      "asOf": "24 December 2026",
+      "source": "https://bilh.wd1.myworkdayjobs.com/External",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "operating-revenue",
+      "value": 3100000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/bi-deac.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "beds",
+      "value": 766,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "current page, seen December 2026",
+      "source": "https://www.bidmc.org/about-bidmc",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "research",
+      "value": 300000000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "current page, seen December 2026",
+      "source": "https://bidmc.org/research/research-and-academic-affairs/research-facts",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Peter Healy",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.bidmc.org/about/leadership/senior-leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Satish Bhogadi",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.bidmc.org/about/leadership/trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Matthew Larkin",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.bidmc.org/about/leadership/trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Mary T. LaSalvia",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.bidmc.org/about/leadership/trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Gyongyi Szabo",
+      "title": "Chief Academic Officer",
+      "group": "executive",
+      "source": "https://www.bidmc.org/about/leadership/trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ann E. Berman",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.bidmc.org/about/leadership/trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Pamela S. Lesser",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.bidmc.org/about/leadership/trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Danielle F. Remis Hackel",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.bidmc.org/about/leadership/trustees",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The first insulin treatment in the United States was given in 1922 at New England Deaconess Hospital, one of its predecessors.",
+      "source": "https://www.bidmc.org/about/history"
+    },
+    {
+      "kind": "news",
+      "text": "Parent Beth Israel Lahey Health gets a new CEO, Peter Shorett, in January 2027."
+    }
+  ]
+}

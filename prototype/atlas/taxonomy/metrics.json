@@ -1,0 +1,236 @@
+[
+  {
+    "id": "employees",
+    "label": "Employees",
+    "unit": "count",
+    "group": "people"
+  },
+  {
+    "id": "students",
+    "label": "Students",
+    "unit": "count",
+    "group": "people"
+  },
+  {
+    "id": "openings",
+    "label": "Open jobs",
+    "unit": "count",
+    "group": "jobs"
+  },
+  {
+    "id": "revenue",
+    "label": "Revenue",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "operating-revenue",
+    "label": "Operating revenue",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "assets",
+    "label": "Total assets",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "premiums",
+    "label": "Premiums written",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "managed-assets",
+    "label": "Assets managed",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "custody-assets",
+    "label": "Assets in custody",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "endowment",
+    "label": "Endowment",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "budget",
+    "label": "Annual budget",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "research",
+    "label": "Research funding",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "raised",
+    "label": "Money raised",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "team-value",
+    "label": "Team value",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "market-value",
+    "label": "Market value",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "net-assets",
+    "label": "Net assets",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "patients",
+    "label": "Patients a year",
+    "unit": "count",
+    "group": "scale"
+  },
+  {
+    "id": "outpatient-visits",
+    "label": "Outpatient visits a year",
+    "unit": "count",
+    "group": "scale"
+  },
+  {
+    "id": "beds",
+    "label": "Licensed beds",
+    "unit": "count",
+    "group": "scale"
+  },
+  {
+    "id": "seats",
+    "label": "Seats",
+    "unit": "count",
+    "group": "scale"
+  },
+  {
+    "id": "visitors",
+    "label": "Visitors a year",
+    "unit": "count",
+    "group": "scale"
+  },
+  {
+    "id": "members",
+    "label": "Members",
+    "unit": "count",
+    "group": "scale"
+  },
+  {
+    "id": "customers",
+    "label": "Customers",
+    "unit": "count",
+    "group": "scale"
+  },
+  {
+    "id": "opened",
+    "label": "Opened",
+    "unit": "year",
+    "group": "scale"
+  },
+  {
+    "id": "gross-sales",
+    "label": "Retail sales",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "valuation",
+    "label": "Valuation",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "expenses",
+    "label": "Annual expenses",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "administered-assets",
+    "label": "Assets administered",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "faculty",
+    "label": "Faculty",
+    "unit": "count",
+    "group": "people"
+  },
+  {
+    "id": "undergraduates",
+    "label": "Undergraduates",
+    "unit": "count",
+    "group": "people"
+  },
+  {
+    "id": "graduates",
+    "label": "Graduate students",
+    "unit": "count",
+    "group": "people"
+  },
+  {
+    "id": "mba-students",
+    "label": "New MBA students",
+    "unit": "count",
+    "group": "people"
+  },
+  {
+    "id": "md-students",
+    "label": "MD students",
+    "unit": "count",
+    "group": "people"
+  },
+  {
+    "id": "locations",
+    "label": "Customer locations",
+    "unit": "count",
+    "group": "scale"
+  },
+  {
+    "id": "staffed-beds",
+    "label": "Staffed beds",
+    "unit": "count",
+    "group": "scale"
+  },
+  {
+    "id": "inpatient-stays",
+    "label": "Inpatient stays a year",
+    "unit": "count",
+    "group": "scale"
+  },
+  {
+    "id": "people-engaged",
+    "label": "People involved",
+    "unit": "count",
+    "group": "people"
+  },
+  {
+    "id": "deposits",
+    "label": "Deposits",
+    "unit": "money",
+    "group": "money"
+  },
+  {
+    "id": "income",
+    "label": "Annual income",
+    "unit": "money",
+    "group": "money"
+  }
+]

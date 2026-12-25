@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "klaviyo",
+  "name": "Klaviyo",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "klaviyo.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:klaviyo",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 81,
+      "source": "https://www.klaviyo.com/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2368,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1835830/000183583026000007/kvyo-20251231.htm",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "openings",
+      "value": 114,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/klaviyo/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 1230000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.fool.com/earnings/call-transcripts/2026/02/11/klaviyo-kvyo-q4-2025-earnings-call-transcript/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Andrew Bialecki",
+      "title": "Co-CEO",
+      "group": "leader",
+      "source": "https://www.klaviyo.com/about",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Chano Fernandez",
+      "title": "Co-CEO",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/kvyo/transcripts/687717-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Erica Smith",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/kvyo/transcripts/687717-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ed Hallen",
+      "title": "Co-Founder and Chief Strategy Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/kvyo/transcripts/687717-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Surabhi Gupta",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/kvyo/transcripts/687717-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Andrew Bialecki",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/kvyo/transcripts/687717-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tony Weisman",
+      "title": "Lead Independent Director",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/kvyo/transcripts/687717-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Susan St. Ledger",
+      "title": "Director",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/kvyo/transcripts/687717-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jennifer Ceran",
+      "title": "Director",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/kvyo/transcripts/687717-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Chano Fernandez",
+      "title": "Director",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/kvyo/transcripts/687717-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ed Hallen",
+      "title": "Director",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/kvyo/transcripts/687717-agm-2026/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Shopify owns about 11% of Klaviyo.",
+      "source": "https://en.wikipedia.org/wiki/Klaviyo"
+    }
+  ],
+  "domain": "klaviyo.com",
+  "founded": 2012
+}

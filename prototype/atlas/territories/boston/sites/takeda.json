@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "takeda",
+  "name": "500 Kendall Street",
+  "type": "lab",
+  "address": "500 Kendall St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c0d1d86c",
+      "a1aea345"
+    ]
+  }
+}

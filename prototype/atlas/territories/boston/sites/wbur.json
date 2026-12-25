@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wbur",
+  "name": null,
+  "type": "studio",
+  "address": "890 Commonwealth Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b4368de1"
+    ]
+  }
+}

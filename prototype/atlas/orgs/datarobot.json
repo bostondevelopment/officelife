@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "datarobot",
+  "name": "DataRobot",
+  "legalName": "DataRobot, Inc.",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "datarobot.com",
+  "logo": {
+    "file": "datarobot.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:datarobot",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.datarobot.com/privacy/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Debanjan Saha",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://analyticsindiamag.com/debanjan-saha-appointed-new-ceo-of-datarobot/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "DataRobot announced features that give companies control over where and how their AI runs.",
+      "date": "2026-07",
+      "source": "https://www.datarobot.com/newsroom/press/datarobot-gives-enterprises-full-control-over-where-and-how-their-ai-runs/"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hubspot",
+  "name": "HubSpot",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "hubspot.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:hubspot",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 7,
+      "source": "https://www.hubspot.com/company/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 8882,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.stocktitan.net/sec-filings/HUBS/10-k-hubspot-inc-files-annual-report-3433f73247aa.html",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "openings",
+      "value": 33,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/hubspotjobs/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 3130000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.businesswire.com/news/home/20260211469584/en/HubSpot-Reports-Strong-Q4-and-Full-Year-2025-Results",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "customers",
+      "value": 311000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "November 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001404655/000119312526457055/d77303dex991.htm",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Brian Halligan",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001404655/000119312526457055/d77303dex991.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dharmesh Shah",
+      "title": "Co-Founder and CTO",
+      "group": "executive",
+      "source": "https://www.hubspot.com/company/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Karen Burgess",
+      "title": "EVP Finance, CFO designate",
+      "group": "executive",
+      "source": "https://www.hubspot.com/company/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Duncan Lennox",
+      "title": "President of Product",
+      "group": "executive",
+      "source": "https://www.hubspot.com/company/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Helen Russell",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.hubspot.com/company/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Lorrie Norrington",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.hubspot.com/company/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Brian Halligan",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.hubspot.com/company/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dharmesh Shah",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.hubspot.com/company/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Claire Hughes Johnson",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.hubspot.com/company/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jay Simons",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.hubspot.com/company/board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jill Ward",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.hubspot.com/company/board-of-directors",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Google's parent Alphabet reportedly weighed buying HubSpot in 2024, then dropped the idea.",
+      "source": "https://en.wikipedia.org/wiki/HubSpot"
+    },
+    {
+      "kind": "news",
+      "text": "October 2026: about 660 layoffs (about 7%) announced. 12 November 2026: co-founder Brian Halligan replaced Yamini Rangan as CEO."
+    }
+  ],
+  "domain": "hubspot.com",
+  "founded": 2006
+}

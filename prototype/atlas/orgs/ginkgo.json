@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ginkgo",
+  "name": "Ginkgo Bioworks",
+  "industries": [
+    "biotech"
+  ],
+  "logo": {
+    "file": "ginkgo.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:idb",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://pitchbook.com/profiles/company/88111-54",
+      "rank": 113
+    }
+  ],
+  "domain": "ginkgobioworks.com",
+  "founded": 2008,
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 16,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/ginkgobioworks/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 170000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.prnewswire.com/news-releases/ginkgo-bioworks-reports-fourth-quarter-and-full-year-2025-financial-results-announces-focus-on-autonomous-labs-offerings-and-divestiture-of-its-non-core-biosecurity-business-302699023.html",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jason Kelly",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://s28.q4cdn.com/823357996/files/doc_news/2026/Sep/15/Ginkgo-Novo-Announcement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Reshma Shetty",
+      "title": "President",
+      "group": "executive",
+      "source": "https://www.boardroomalpha.com/sec/dna-8-k-2025-12-23-0001628280-25-058791",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Steven P. Coen",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.boardroomalpha.com/sec/dna-8-k-2025-12-23-0001628280-25-058791",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Ginkgo was the first biotechnology company to join the Y Combinator start-up accelerator, in 2014.",
+      "source": "https://en.wikipedia.org/wiki/Ginkgo_Bioworks"
+    },
+    {
+      "kind": "news",
+      "text": "Cut at least 35% of staff and gave up its planned South Boston move and Cambridge sites (2024)."
+    }
+  ]
+}

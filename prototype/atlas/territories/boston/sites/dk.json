@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "dk",
+  "name": null,
+  "type": "office",
+  "address": "222 Berkeley St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "066ce330"
+    ]
+  }
+}

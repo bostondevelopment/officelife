@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "nexamp",
+  "name": "Nexamp",
+  "legalName": "Nexamp, Inc.",
+  "industries": [
+    "energy"
+  ],
+  "domain": "nexamp.com",
+  "founded": 2007,
+  "logo": {
+    "file": "nexamp.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:nexamp",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.nexamp.com/terms-of-use"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 16,
+      "approx": false,
+      "scope": "all open job postings on the company job board; 5 list Boston",
+      "scopeLevel": "world",
+      "asOf": "December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/nexamp/jobs",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Zaid Ashai",
+      "title": "Chairman & CEO",
+      "group": "leader",
+      "source": "https://www.nexamp.com/careers",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Two U.S. Army veterans founded Nexamp in 2007.",
+      "date": "2026-12",
+      "source": "https://www.nexamp.com/about-us"
+    },
+    {
+      "kind": "news",
+      "text": "Nexamp named its Chicago office a second national headquarters alongside Boston.",
+      "date": "2024-01",
+      "source": "https://pv-magazine-usa.com/press-releases/nexamp-announces-second-headquarters-in-chicago-as-it-expands-community-solar-across-illinois-and-the-midwest/"
+    }
+  ]
+}

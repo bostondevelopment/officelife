@@ -1,0 +1,145 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cargurus",
+  "name": "CarGurus",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "cargurus.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:b1001",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://stockanalysis.com/stocks/carg/company/",
+      "rank": 110
+    }
+  ],
+  "domain": "cargurus.com",
+  "founded": 2006,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1218,
+      "scope": "worldwide (full-time)",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.stocktitan.net/sec-filings/CARG/10-k-car-gurus-inc-files-annual-report-3292d7fc8072.html",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "openings",
+      "value": 42,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/cargurus/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 907000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://en.wikipedia.org/wiki/CarGurus",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jason Trevisan",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://stockanalysis.com/stocks/carg/company/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Samuel Zales",
+      "title": "President and Chief Operating Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/carg/transcripts/683897-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Matthew Mandel",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/carg/transcripts/683897-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Matthew Quinn",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/carg/transcripts/683897-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dafna Sarnoff",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/carg/transcripts/683897-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Langley Steinert",
+      "title": "Executive Chair",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/carg/transcripts/683897-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jason Trevisan",
+      "title": "Director",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/carg/transcripts/683897-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Steve Conine",
+      "title": "Director",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/carg/transcripts/683897-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Lori Hickok",
+      "title": "Director",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/carg/transcripts/683897-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Steve Kaufer",
+      "title": "Director",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/carg/transcripts/683897-agm-2026/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Greg Schwartz",
+      "title": "Director",
+      "group": "board",
+      "source": "https://stockanalysis.com/stocks/carg/transcripts/683897-agm-2026/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "CarGurus founder Langley Steinert also co-founded TripAdvisor.",
+      "source": "https://en.wikipedia.org/wiki/CarGurus"
+    },
+    {
+      "kind": "news",
+      "text": "October 2026: New York City sued CarGurus over its price ratings; the company disputes the claims."
+    }
+  ]
+}

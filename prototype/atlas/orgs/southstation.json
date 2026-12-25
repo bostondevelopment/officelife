@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "southstation",
+  "name": "South Station",
+  "industries": [
+    "travel"
+  ],
+  "domain": "mbta.com",
+  "founded": 1899,
+  "logo": {
+    "file": "southstation.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:southstation",
+      "role": "Train and bus station",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mbta.com/stops/place-sstat"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The eagle above the station's hand-wound clock is 8 feet wide and weighs more than eight tons.",
+      "date": "2026-12",
+      "source": "https://en.wikipedia.org/wiki/South_Station"
+    },
+    {
+      "kind": "news",
+      "text": "A new intercity bus concourse with 12 berths opened above the tracks in November 2025.",
+      "date": "2025-11",
+      "source": "https://mass.streetsblog.org/2025/11/13/mbta-opens-new-intercity-bus-concourse-at-south-station"
+    },
+    {
+      "kind": "fact",
+      "text": "The bus terminal sees about 10,000 passengers a day, according to the MBTA.",
+      "date": "2025-11",
+      "source": "https://mass.streetsblog.org/2025/11/13/mbta-opens-new-intercity-bus-concourse-at-south-station"
+    }
+  ]
+}

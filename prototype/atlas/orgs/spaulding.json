@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "spaulding",
+  "name": "Spaulding Rehabilitation Hospital",
+  "industries": [
+    "health"
+  ],
+  "logo": {
+    "file": "spaulding.png",
+    "aspect": 2.16,
+    "source": "https://en.wikipedia.org/wiki/File:Spaulding_Rehabilitation_Logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:spaulding",
+      "role": "Hospital",
+      "status": "open",
+      "source": "https://payerprice.com/hospitals/spaulding-rehabilitation-hospital-223034",
+      "rank": 81
+    }
+  ],
+  "domain": "spauldingrehab.org",
+  "founded": 1971,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1069,
+      "scope": "this hospital only, counted as full-time jobs",
+      "scopeLevel": "site",
+      "asOf": "year to 30 September 2025",
+      "source": "https://payerprice.com/hospitals/spaulding-rehabilitation-hospital-223034",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 87,
+      "scope": "postings under this hospital's employer name on the Mass General Brigham job board",
+      "scopeLevel": "site",
+      "asOf": "24 December 2026",
+      "source": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "operating-revenue",
+      "value": 194000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "year to 30 September 2025",
+      "source": "https://payerprice.com/hospitals/spaulding-rehabilitation-hospital-223034",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "beds",
+      "value": 132,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "year to 30 September 2025",
+      "source": "https://payerprice.com/hospitals/spaulding-rehabilitation-hospital-223034",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "inpatient-stays",
+      "value": 2843,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "year to 30 September 2025",
+      "source": "https://payerprice.com/hospitals/spaulding-rehabilitation-hospital-223034",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Greg Jackson",
+      "title": "President and Chief Operating Officer",
+      "group": "leader",
+      "source": "https://spauldingrehab.org/about/news/greg-jackson-named-spaulding-rehabilitation-president",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Scott M. Sperling",
+      "title": "Chair, Mass General Brigham board",
+      "group": "board",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership-and-governance",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Fish",
+      "title": "Vice Chair, Mass General Brigham board",
+      "group": "board",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership-and-governance",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jonathan Kraft",
+      "title": "Vice Chair, Mass General Brigham board",
+      "group": "board",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership-and-governance",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Navy Yard building, opened in 2013, was designed with rising sea levels in mind.",
+      "source": "https://bostonplans.org/planning/climate-change-environmental-planning/climate-resilience-building-case-study/spaulding-rehabilitation-hospital"
+    },
+    {
+      "kind": "news",
+      "text": "Parent Mass General Brigham announced new layoffs on 22 October 2026, its second round in less than two years."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kendallstation",
+  "name": "Kendall Station",
+  "type": "factory",
+  "address": "265 First Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "869ab331"
+    ]
+  }
+}

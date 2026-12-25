@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "baincapital",
+  "name": "Bain Capital",
+  "industries": [
+    "investing"
+  ],
+  "logo": {
+    "file": "baincapital.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:clarendon200",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.bisnow.com/news/boston/deal-sheet/this-weeks-boston-deal-sheet-bain-capital-to-expand-hq-at-200-clarendon-125391",
+      "rank": 32
+    }
+  ],
+  "domain": "baincapital.com",
+  "founded": 1984,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1965,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://cdn-east2.baincapital.com/2026-07/Bain-Capital-Sustainability-Report-June2026_1.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "managed-assets",
+      "value": 225000000000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://cdn-east2.baincapital.com/2026-07/Bain-Capital-Sustainability-Report-June2026_1.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "David Gross",
+      "title": "Managing Partner",
+      "group": "leader",
+      "source": "https://pe-insights.com/bain-capital-completes-succession-as-david-gross-becomes-sole-managing-partner/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Connaughton",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://pe-insights.com/bain-capital-completes-succession-as-david-gross-becomes-sole-managing-partner/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The firm was started in 1984 by partners from the consulting firm Bain & Company, among them Mitt Romney.",
+      "source": "https://www.wikipedia.org/wiki/Bain_Capital"
+    },
+    {
+      "kind": "news",
+      "text": "January 2026: David Gross became sole managing partner; John Connaughton moved to chair."
+    }
+  ]
+}

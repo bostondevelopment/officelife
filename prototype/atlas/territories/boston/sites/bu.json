@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bu",
+  "name": "Boston University",
+  "type": "university",
+  "address": "One Silber Way",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "a133f83c"
+    ],
+    "landmark": "8f3ca324",
+    "heights": {
+      "8f3ca324": 93
+    }
+  },
+  "notes": "Data sciences tower is 19 floors; the source height of 18 m is wrong, so it is set to 93 m."
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "rapid7",
+  "name": "The Hub on Causeway",
+  "type": "office",
+  "address": "120 Causeway St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "902508f6"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "atlas",
+  "name": null,
+  "type": "office",
+  "address": "300 Technology Square, 8th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "42b4bc0e"
+    ]
+  }
+}

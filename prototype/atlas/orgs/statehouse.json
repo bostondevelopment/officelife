@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "statehouse",
+  "name": "Massachusetts State House",
+  "legalName": "Commonwealth of Massachusetts",
+  "industries": [
+    "government"
+  ],
+  "domain": "mass.gov",
+  "presences": [
+    {
+      "site": "boston:statehouse",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 20,
+      "source": "https://en.wikipedia.com/wiki/State_House_(Boston)"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "opened",
+      "value": 1798,
+      "approx": false,
+      "scope": "original Bulfinch building completed",
+      "scopeLevel": "site",
+      "asOf": "1798",
+      "source": "https://en.wikipedia.org/wiki/Massachusetts_State_House",
+      "status": "corrected",
+      "place": "boston",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "budget",
+      "value": 63400000000,
+      "approx": true,
+      "scope": "whole Commonwealth state budget, not the building",
+      "scopeLevel": "territory",
+      "asOf": "fiscal year 2027",
+      "source": "https://www.wgbh.org/news/politics/2026-07-09/healey-signs-63-4-billion-budget-with-no-vetoes",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "employees",
+      "value": 44838,
+      "approx": false,
+      "scope": "statewide executive branch full-time equivalents, not people in the building",
+      "scopeLevel": "territory",
+      "asOf": "30 September 2026",
+      "source": "https://mass.gov/info-details/state-employee-diversity-dashboard",
+      "status": "corrected",
+      "place": "boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Maura Healey",
+      "title": "Governor",
+      "group": "leader",
+      "source": "https://www.wbur.org/news/2026/11/03/massachusetts-healey-governor-race-election-result",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kim Driscoll",
+      "title": "Lieutenant Governor",
+      "group": "executive",
+      "source": "https://www.wbur.org/news/2026/11/03/massachusetts-healey-governor-race-election-result",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Karen Spilka",
+      "title": "Senate President",
+      "group": "executive",
+      "source": "https://www.statehousenews.com/news/legislature/senate/spilka-to-lead-senate-into-a-ninth-year-first-since-bulger/article_4734caf4-9893-4bff-a540-794cc9ce6bdf.html",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A carved Sacred Cod, given in 1784, hangs over the public gallery in the House chamber.",
+      "source": "https://en.wikipedia.org/wiki/Sacred_Cod"
+    },
+    {
+      "kind": "news",
+      "text": "Governor Maura Healey won a second term on 3 November 2026.",
+      "source": "https://www.wbur.org/news/2026/11/03/massachusetts-healey-governor-race-election-result",
+      "date": "2026-11"
+    }
+  ]
+}

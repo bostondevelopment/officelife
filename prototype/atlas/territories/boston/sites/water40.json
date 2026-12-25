@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "water40",
+  "name": null,
+  "type": "office",
+  "address": "40 Water Street, 5th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "fd8465eb"
+    ]
+  }
+}

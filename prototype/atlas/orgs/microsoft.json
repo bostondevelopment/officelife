@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "microsoft",
+  "name": "Microsoft",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "microsoft.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:onememorial",
+      "role": "Cambridge research and development center",
+      "status": "open",
+      "source": "https://www.bostonglobe.com/business/2016/01/20/microsoft-sending-workers-burlington/oFzKZHjfPVBrEiIvmws0nK/story.html",
+      "rank": 96
+    }
+  ],
+  "domain": "microsoft.com",
+  "founded": 1975,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 223000,
+      "scope": "worldwide (full-time)",
+      "scopeLevel": "world",
+      "asOf": "30 June 2026",
+      "source": "https://www.microsoft.com/investor/reports/ar26/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 331800000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal year to June 2026",
+      "source": "https://redmondmag.com/articles/2026/07/30/microsoft-tops-90b-quarterly-revenue.aspx",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Satya Nadella",
+      "title": "Chairman and CEO",
+      "group": "leader",
+      "source": "https://www.microsoft.com/investor/reports/ar26/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Amy Hood",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312526427849/d61756ddef14a.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Satya Nadella",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312526427849/d61756ddef14a.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sandra Peterson",
+      "title": "Lead Independent Director",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312526427849/d61756ddef14a.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Collison",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312526427849/d61756ddef14a.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Teri List",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312526427849/d61756ddef14a.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Penny Pritzker",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312526427849/d61756ddef14a.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Charles Scharf",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312526427849/d61756ddef14a.htm",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Microsoft was founded in Albuquerque, New Mexico, not in the Seattle area.",
+      "source": "https://en.wikipedia.org/wiki/Microsoft"
+    }
+  ]
+}

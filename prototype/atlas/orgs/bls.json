@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bls",
+  "name": "Boston Latin School",
+  "industries": [
+    "education"
+  ],
+  "logo": {
+    "file": "bls.png",
+    "aspect": 2.02,
+    "quality": "placeholder"
+  },
+  "presences": [
+    {
+      "site": "boston:bls",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Boston_Latin_School",
+      "rank": 75
+    }
+  ],
+  "domain": "bls.org",
+  "founded": 1635,
+  "facts": [
+    {
+      "metric": "students",
+      "value": 2401,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2023-24",
+      "source": "https://en.wikipedia.org/wiki/Boston_Latin_School",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jason P. Gallagher",
+      "title": "Head of School",
+      "group": "leader",
+      "source": "https://en.wikipedia.org/wiki/Boston_Latin_School",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Founded in 1635, it is the oldest public school in the United States.",
+      "source": "https://en.wikipedia.org/wiki/Boston_Latin_School"
+    }
+  ]
+}

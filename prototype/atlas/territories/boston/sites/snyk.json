@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "snyk",
+  "name": "100 Summer Street",
+  "type": "office",
+  "address": "100 Summer St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f570b401"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "childrensmuseum",
+  "name": "Boston Children's Museum",
+  "type": "museum",
+  "address": "308 Congress Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7b8ea734"
+    ]
+  }
+}

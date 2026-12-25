@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "gbh",
+  "name": "GBH",
+  "legalName": "WGBH Educational Foundation",
+  "industries": [
+    "media"
+  ],
+  "domain": "wgbh.org",
+  "founded": 1951,
+  "presences": [
+    {
+      "site": "boston:gbh",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://cdn.grove.wgbh.org/3e/6c/d193267f4329ae272efa161723c2/gbh-form-990-fy2025-public-copy.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 750,
+      "approx": true,
+      "scope": "GBH employees as reported at the June 2025 layoffs; further cuts followed in July and November 2025",
+      "scopeLevel": "world",
+      "asOf": "June 2025",
+      "source": "https://www.wgbh.org/news/local/2025-06-02/gbh-cuts-more-than-40-staffers-in-new-layoffs",
+      "status": "corrected",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "operating-revenue",
+      "value": 266389501,
+      "approx": false,
+      "scope": "total operating revenue, foundation and subsidiaries",
+      "scopeLevel": "world",
+      "asOf": "year ended 30 June 2025",
+      "source": "https://cdn.grove.wgbh.org/19/4b/cdd328774277af778fd733a575e9/fy2025-consolidated-financial-statements.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Susan Goldberg",
+      "title": "President & CEO",
+      "group": "leader",
+      "source": "https://www.wgbh.org/foundation/annual-report",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Martha Minow",
+      "title": "Chair, Board of Trustees",
+      "group": "board",
+      "source": "https://www.wgbh.org/foundation/annual-report",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "GBH makes Nova, Frontline, Masterpiece, Antiques Roadshow and American Experience for PBS.",
+      "source": "https://www.wgbh.org/about"
+    },
+    {
+      "kind": "news",
+      "text": "GBH laid off 45 employees, about 6% of staff, in June 2025.",
+      "source": "https://www.boston.com/news/local-news/2025/06/02/gbh-lays-off-45-employees/",
+      "date": "2025-06"
+    }
+  ]
+}

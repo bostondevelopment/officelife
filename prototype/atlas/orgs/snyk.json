@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "snyk",
+  "name": "Snyk",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "snyk.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:snyk",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 87,
+      "source": "https://snyk.io/contact-us/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 990,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "end of 2025 (full-time)",
+      "source": "https://www.calcalistech.com/ctechnews/article/avq0a9l5n",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 309000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.calcalistech.com/ctechnews/article/avq0a9l5n",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ken MacAskill",
+      "title": "Interim CEO",
+      "group": "leader",
+      "source": "https://www.calcalistech.com/ctechnews/article/avq0a9l5n",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Manoj Nair",
+      "title": "Chief Innovation Officer and CTO",
+      "group": "executive",
+      "source": "https://www.thestack.technology/snyk-ceo-steps-down-better-ai-knowledge/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tom Nielsen",
+      "title": "Chief Revenue Officer",
+      "group": "executive",
+      "source": "https://www.thestack.technology/snyk-ceo-steps-down-better-ai-knowledge/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Diana Brunelle",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.thestack.technology/snyk-ceo-steps-down-better-ai-knowledge/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Carey Stanton",
+      "title": "SVP, Corporate and Business Development",
+      "group": "executive",
+      "source": "https://www.thestack.technology/snyk-ceo-steps-down-better-ai-knowledge/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Guy Podjarny",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.thestack.technology/snyk-ceo-steps-down-better-ai-knowledge/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Mike Scarpelli",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.thestack.technology/snyk-ceo-steps-down-better-ai-knowledge/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sanjay Poonen",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.thestack.technology/snyk-ceo-steps-down-better-ai-knowledge/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ken Fox",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.thestack.technology/snyk-ceo-steps-down-better-ai-knowledge/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ping Li",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.thestack.technology/snyk-ceo-steps-down-better-ai-knowledge/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Philippe Botteri",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.thestack.technology/snyk-ceo-steps-down-better-ai-knowledge/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Snyk was founded out of Tel Aviv and London but is headquartered in Boston.",
+      "source": "https://en.wikipedia.org/wiki/Snyk"
+    },
+    {
+      "kind": "news",
+      "text": "2026: CEO Peter McKay left; an interim CEO is in place. About 90 layoffs in June 2026, with more reported later."
+    }
+  ],
+  "domain": "snyk.io",
+  "founded": 2015
+}

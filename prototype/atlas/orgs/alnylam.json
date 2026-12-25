@@ -1,0 +1,158 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "alnylam",
+  "name": "Alnylam",
+  "industries": [
+    "biotech"
+  ],
+  "logo": {
+    "file": "alnylam.png",
+    "aspect": 3.0,
+    "source": "https://en.wikipedia.org/wiki/File:Alnylam_Pharmaceuticals_logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:alnylam",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alnylam-2025-annual-report.pdf",
+      "rank": 104
+    }
+  ],
+  "domain": "alnylam.com",
+  "founded": 2002,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2500,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alnylam-2025-annual-report.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 2096,
+      "scope": "Massachusetts",
+      "scopeLevel": "region",
+      "asOf": "2026 (MassBio member survey)",
+      "source": "https://media.wbur.org/wp/2026/08/2026_MassBio_IndustrySnapshot_Final_.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 96,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 3710000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.biospace.com/press-releases/alnylam-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-financial-results-and-highlights-recent-period-progress",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Yvonne Greenstreet",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jeff Poulton",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Pushkal Garg",
+      "title": "Chief Research and Development Officer",
+      "group": "executive",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alisha Alaimo",
+      "title": "Chief Commercialization Officer",
+      "group": "executive",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Bryan A. Supran",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Amy W. Schulman",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Stuart A. Arbuckle",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dennis A. Ausiello",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Margaret A. Hamburg",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Peter N. Kellogg",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Elliott Sigal",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.alnylam.com/sites/default/files/pdfs/alny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Alnylam is named after Alnilam, a star in Orion's belt.",
+      "source": "https://en.wikipedia.org/wiki/Alnylam_Pharmaceuticals"
+    },
+    {
+      "kind": "news",
+      "text": "Alisha Alaimo's commercial role took effect 14 December 2026.",
+      "source": "https://finviz.com/news/429617/alnylam-appoints-alisha-alaimo-as-chief-commercialization-officer"
+    }
+  ]
+}

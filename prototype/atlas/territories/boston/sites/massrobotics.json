@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "massrobotics",
+  "name": null,
+  "type": "workshop",
+  "address": "12 Channel Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "92e97ca6"
+    ]
+  }
+}

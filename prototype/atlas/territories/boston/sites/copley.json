@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "copley",
+  "name": "Copley Place",
+  "type": "office",
+  "address": "4 Copley Pl",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "84339f80"
+    ]
+  }
+}

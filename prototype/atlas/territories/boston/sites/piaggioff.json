@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "piaggioff",
+  "name": null,
+  "type": "workshop",
+  "address": "52 Roland Street (Charlestown)",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "42f46706"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "southstation",
+  "name": "South Station",
+  "type": "station",
+  "address": "700 Atlantic Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b45fe175"
+    ],
+    "heights": {
+      "b45fe175": 22
+    }
+  },
+  "notes": "Height of the station is an estimate."
+}

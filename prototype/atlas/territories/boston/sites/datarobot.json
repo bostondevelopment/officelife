@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "datarobot",
+  "name": null,
+  "type": "office",
+  "address": "33 Arch Street, 17th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1a0604ba"
+    ]
+  }
+}

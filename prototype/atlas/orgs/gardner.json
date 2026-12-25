@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "gardner",
+  "name": "Isabella Stewart Gardner Museum",
+  "industries": [
+    "venue"
+  ],
+  "logo": {
+    "file": "gardner.png",
+    "aspect": 3.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Isabella_Stewart_Gardner_Museum_Logo.png"
+  },
+  "presences": [
+    {
+      "site": "boston:gardner",
+      "role": "Main museum",
+      "status": "open",
+      "source": "https://Www.wikipedia.org/wiki/Gardner_Museum",
+      "rank": 93
+    }
+  ],
+  "domain": "gardnermuseum.org",
+  "founded": 1903,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 287,
+      "scope": "this museum (Form 990 count)",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2024",
+      "source": "https://philanthropy.org/990/report/042104334/isabella-stewart-gardner-museum-inc/2023",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "assets",
+      "value": 332000000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2024",
+      "source": "https://philanthropy.org/990/report/042104334/isabella-stewart-gardner-museum-inc/2023",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    }
+  ],
+  "people": [
+    {
+      "name": "Peggy Fogelman",
+      "title": "Director",
+      "group": "leader",
+      "source": "https://www.wbur.org/news/2025/12/18/massachusetts-art-museums-2025-reflections",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Nathaniel Silver",
+      "title": "Associate Director and Chief Curator",
+      "group": "executive",
+      "source": "https://artdaily.com/news/164387/Nathaniel-Silver-returns-to-the-Isabella-Stewart-Gardner-Museum-as-Associate-Director-and-Chief-Curator",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "James E. Canales",
+      "title": "President",
+      "group": "board",
+      "source": "https://artdaily.com/news/164387/Nathaniel-Silver-returns-to-the-Isabella-Stewart-Gardner-Museum-as-Associate-Director-and-Chief-Curator",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Thieves took 13 works from the museum in March 1990, and they have not been recovered.",
+      "source": "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum"
+    }
+  ]
+}

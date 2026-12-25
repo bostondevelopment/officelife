@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bpd",
+  "name": "Boston Police Headquarters",
+  "type": "civic",
+  "address": "One Schroeder Plaza",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "96519be2"
+    ]
+  }
+}

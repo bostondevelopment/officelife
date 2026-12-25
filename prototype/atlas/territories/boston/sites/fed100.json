@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "fed100",
+  "name": "Bank of America Building",
+  "type": "office",
+  "address": "100 Federal St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d4c61e30"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "moderna",
+  "name": "Moderna",
+  "industries": [
+    "biotech"
+  ],
+  "logo": {
+    "file": "moderna.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:moderna",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.biospace.com/moderna-moves-cambridge-employees-into-new-headquarters",
+      "rank": 14
+    }
+  ],
+  "domain": "modernatx.com",
+  "founded": 2010,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 4700,
+      "scope": "worldwide (full-time)",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://materials.proxyvote.com/Approved/60770K/20260309/AR_626509.PDF",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "employees",
+      "value": 3042,
+      "scope": "Massachusetts",
+      "scopeLevel": "region",
+      "asOf": "2026 (Boston Business Journal Book of Lists, as reported by MassBio)",
+      "source": "https://media.wbur.org/wp/2026/08/2026_MassBio_IndustrySnapshot_Final_.pdf",
+      "checked": "2026-12-24",
+      "status": "corrected",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 254,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 1900000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.biospace.com/press-releases/moderna-reports-fourth-quarter-and-fiscal-year-2025-financial-results-and-provides-business-updates",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Stéphane Bancel",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Stephen Hoge",
+      "title": "President",
+      "group": "executive",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jamey Mock",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Juan Andres",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Shannon Thyme Klinger",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Noubar Afeyan",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sandra Horning",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Abbas Hussain",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michael McDonnell",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Elizabeth Nabel",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "François Nader",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.modernatx.com/leadership-team",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Moderna's headquarters building was designed to target LEED Zero Energy certification.",
+      "source": "https://www.prnewswire.com/news-releases/alexandria-real-estate-equities-inc-deepens-and-expands-strategic-relationship-with-moderna-for-new-462-000-rsf-hq-and-rd-facility-at-325-binney-street-designed-to-be-the-most-sustainable-laboratory-building-in-cambridge-301388514.html"
+    },
+    {
+      "kind": "news",
+      "text": "Chief Legal Officer Shannon Klinger is retiring by 31 March 2027 (announced November 2026)."
+    }
+  ]
+}

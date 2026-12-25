@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "spaulding",
+  "name": "Spaulding Rehabilitation Hospital",
+  "type": "hospital",
+  "address": "300 First Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ab4b5f0a"
+    ]
+  }
+}

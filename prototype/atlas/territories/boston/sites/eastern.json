@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "eastern",
+  "name": "High Street Tower",
+  "type": "office",
+  "address": "125 High St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6ae69b60"
+    ]
+  }
+}

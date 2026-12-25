@@ -1,0 +1,50 @@
+/* Only the new controls. The site's own styles are loaded untouched. */
+#linkBtn::before{content:"";display:inline-block;width:14px;height:14px;margin-right:9px;vertical-align:-1px;border:2.5px solid var(--line);border-bottom:0;border-radius:9px 9px 0 0;height:9px;vertical-align:1px}
+#linkBtn[aria-pressed=true]::before{border-color:#ffd166}
+#linkTray,#hubPanel{position:absolute;background:var(--plate);border:1px solid var(--line);border-radius:8px;overflow:auto;scrollbar-color:var(--line) transparent}
+#linkTray{left:20px;top:70px;width:320px;max-height:calc(100dvh - var(--chips,46px) - 114px);padding:10px 10px 14px;z-index:3}
+#linkTray button{display:flex;align-items:center;gap:10px;width:100%;min-height:36px;padding:7px 8px 5px;background:none;border:0;border-radius:5px;font-size:15px;text-align:left}
+#linkTray button:hover{background:#1c2935}
+#linkTypes button span{flex:1}
+#linkTypes em{font-style:normal;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+#linkTypes button[aria-pressed=false]{color:var(--soft)}
+#linkTypes button[aria-pressed=false] .kindline{opacity:.25}
+#linkTypes button[aria-pressed=false] span{text-decoration:line-through}
+.kindline{flex:none;width:34px;height:12px}
+#linkTray h2{margin:14px 8px 6px;font-size:14px;font-weight:650;color:var(--soft)}
+#linkPath label{display:flex;align-items:center;gap:10px;margin:6px 8px;font-size:14px;color:var(--soft)}
+#linkPath select{flex:1;min-width:0;font:inherit;font-size:15px;color:var(--text);background:var(--ink);border:1px solid var(--line);border-radius:5px;padding:8px 8px 6px}
+#linkPath label{display:grid;grid-template-columns:40px 1fr}
+#linkSteps{list-style:none;margin:10px 8px 0;padding:0}
+#linkSteps li{display:flex;gap:10px;padding:7px 0;font-size:14px;line-height:1.4;color:var(--soft)}
+#linkSteps b{display:block;color:var(--text)}
+#linkSteps .kindline{margin-top:4px}
+#linkNote{margin:12px 8px 0;font-size:13px;line-height:1.4;color:var(--soft)}
+#hubPanel{right:20px;top:18px;width:340px;max-height:calc(100dvh - var(--chips,46px) - 74px);padding:20px;z-index:2}
+#hubPanel h2{margin:0 36px 2px 0;font-size:24px;line-height:1.1;font-weight:780}
+#hubPanel p{margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--soft)}
+#hubPanel .shut{position:absolute;right:10px;top:10px;width:40px;height:40px;border:0;background:none;font-size:24px;line-height:1;color:var(--soft)}
+.linkCard{margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}
+#panel .linkCard h4{margin:0 0 4px;font-size:15px;font-weight:650;color:var(--text)}
+#panel .links,#hubPanel .links{list-style:none;margin:8px 0 0;padding:0}
+#panel .links li,#hubPanel .links li{display:flex;align-items:flex-start;gap:4px;padding:0}
+.links button{flex:1;min-width:0;display:flex;gap:10px;text-align:left;background:none;border:0;border-radius:5px;margin-left:-8px;padding:8px;font-size:14px;line-height:1.4}
+.links button:hover{background:#1c2935}
+.links .kindline{margin-top:4px}
+#panel .links span,#hubPanel .links span{color:var(--soft)}
+#panel .links b,#hubPanel .links b{display:block;color:var(--text);font-size:15px}
+.links i{display:block;font-size:12.5px}
+.links a{flex:none;margin-top:9px;font-size:13px;color:var(--soft)!important}
+#panel .none{margin:4px 0 0;font-size:14px;color:var(--soft)}
+#linkTip{position:absolute;left:0;top:0;z-index:4;margin:0;max-width:310px;padding:8px 11px 6px;background:var(--text);color:#10161c;font-size:14px;line-height:1.35;border-radius:5px;pointer-events:none}
+#linkTip b{display:block}
+@media(max-width:1180px){.chosen #linkBtn{display:none}}
+@media(max-width:720px){
+ #linkTray{left:8px;right:8px;width:auto;top:auto;bottom:70px;max-height:42dvh}
+ #linkTypes button{gap:7px;padding:6px 7px 4px}
+ #linkTypes .kindline{width:26px}
+ #linkTypes{display:flex;flex-wrap:wrap}
+ #linkTypes button{width:auto}
+ .chosen #linkTray{display:none}
+ #hubPanel{left:8px;right:8px;top:auto;bottom:70px;width:auto;max-height:40dvh;padding:16px}
+}

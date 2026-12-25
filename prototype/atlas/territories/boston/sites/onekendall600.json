@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "onekendall600",
+  "name": "One Kendall Square",
+  "type": "lab",
+  "address": "One Kendall Square, Building 600, Suite 6-501",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "19243ed0"
+    ]
+  }
+}

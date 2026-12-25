@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "santander",
+  "name": "Santander US",
+  "industries": [
+    "bank"
+  ],
+  "logo": {
+    "file": "santander.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:santander",
+      "role": "US headquarters",
+      "status": "open",
+      "rank": 30,
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=811830"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 10300,
+      "approx": true,
+      "scope": "United States (approximate, before the Webster purchase)",
+      "scopeLevel": "country",
+      "asOf": "end of 2025",
+      "source": "https://www.santanderus.com/wp-content/uploads/2026/03/Q425-SHUSA-Fixed-Income-Deck-Final-to-File.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "assets",
+      "value": 165000000000,
+      "approx": true,
+      "scope": "Santander Holdings USA",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.santanderus.com/wp-content/uploads/2026/03/Q425-SHUSA-Fixed-Income-Deck-Final-to-File.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Christiana Riley",
+      "title": "CEO, Santander US",
+      "group": "leader",
+      "source": "https://www.santander.com/en/press-room/press-releases/2026/08/santander-expands-us-presence-with-completion-of-webster-acquisition",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Ciulla",
+      "title": "CEO, Santander Bank, N.A.",
+      "group": "executive",
+      "source": "https://www.santander.com/en/press-room/press-releases/2026/08/santander-expands-us-presence-with-completion-of-webster-acquisition",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tim Ryan",
+      "title": "Chair, Santander Holdings USA",
+      "group": "board",
+      "source": "https://www.santander.com/en/press-room/press-releases/2026/08/santander-expands-us-presence-with-completion-of-webster-acquisition",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its purchase of Webster in August 2026 took Santander's US business to about $327 billion in assets, on year-end 2025 figures.",
+      "source": "https://www.santander.com/en/press-room/press-releases/2026/08/santander-expands-us-presence-with-completion-of-webster-acquisition"
+    },
+    {
+      "kind": "news",
+      "text": "Completed the purchase of Webster Financial in August 2026 (announced 20 August)."
+    }
+  ],
+  "domain": "santanderbank.com"
+}

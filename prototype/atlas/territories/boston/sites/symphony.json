@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "symphony",
+  "name": "Symphony Hall",
+  "type": "hall",
+  "address": "301 Massachusetts Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "12825221"
+    ],
+    "heights": {
+      "12825221": 24
+    }
+  },
+  "notes": "Source height of 12 m is low for the hall; 24 m is an estimate."
+}

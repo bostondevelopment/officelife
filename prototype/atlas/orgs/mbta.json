@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mbta",
+  "name": "MBTA",
+  "legalName": "Massachusetts Bay Transportation Authority",
+  "industries": [
+    "government",
+    "travel"
+  ],
+  "domain": "mbta.com",
+  "founded": 1964,
+  "logo": {
+    "file": "mbta.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:mbta",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mbta.com/customer-support"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 8250,
+      "approx": false,
+      "scope": "expected headcount for the whole transit system in FY27",
+      "scopeLevel": "system",
+      "asOf": "fiscal year 2027",
+      "source": "https://mbtaadvisoryboard.org/wp-content/uploads/2026/06/FY27MBTAOpsBudApprovedJune9-1.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "budget",
+      "value": 3401000000,
+      "approx": true,
+      "scope": "proposed total operating expense for the whole system",
+      "scopeLevel": "system",
+      "asOf": "fiscal year 2027",
+      "source": "https://mbtaadvisoryboard.org/wp-content/uploads/2026/06/FY27MBTAOpsBudApprovedJune9-1.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Phillip Eng",
+      "title": "MBTA General Manager and Interim MassDOT Secretary",
+      "group": "leader",
+      "source": "https://www.mbta.com/leadership",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The T's Tremont Street subway, opened in 1897, was North America's first subway tunnel and is still in use.",
+      "source": "https://www.mbta.com/history"
+    },
+    {
+      "kind": "news",
+      "text": "As of November 2026, Phil Eng was still running both the T and the state transportation department.",
+      "source": "https://www.bostonglobe.com/2026/11/23/opinion/phil-eng-mbta-transportation-secretary/",
+      "date": "2026-11"
+    }
+  ]
+}

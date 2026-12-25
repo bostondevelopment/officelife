@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mountauburn",
+  "name": "Mount Auburn Hospital",
+  "type": "hospital",
+  "address": "330 Mount Auburn St",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "9d9f1df3"
+    ]
+  }
+}

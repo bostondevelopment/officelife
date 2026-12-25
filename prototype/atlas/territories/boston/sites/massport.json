@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "massport",
+  "name": "Logan Office Center",
+  "type": "office",
+  "address": "One Harborside Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5ba12797"
+    ]
+  }
+}

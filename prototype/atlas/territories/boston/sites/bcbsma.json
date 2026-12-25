@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bcbsma",
+  "name": "101 Huntington",
+  "type": "office",
+  "address": "101 Huntington Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0fdc465f"
+    ]
+  }
+}

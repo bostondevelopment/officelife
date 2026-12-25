@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ica",
+  "name": "Institute of Contemporary Art",
+  "industries": [
+    "venue"
+  ],
+  "logo": {
+    "file": "ica.png",
+    "aspect": 1.7
+  },
+  "presences": [
+    {
+      "site": "boston:ica",
+      "role": "Main museum",
+      "status": "open",
+      "source": "https://Www.Wikipedia.org/wiki/ICA_Boston",
+      "rank": 95
+    }
+  ],
+  "domain": "icaboston.org",
+  "founded": 1936,
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 21300000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal year ending June 2025",
+      "source": "https://www.icaboston.org/wp-content/uploads/2026/03/AnnualReport_2024_25_04.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "visitors",
+      "value": 250000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2025",
+      "source": "https://www.icaboston.org/wp-content/uploads/2026/03/AnnualReport_2024_25_04.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Nora Burnett Abrams",
+      "title": "Director",
+      "group": "leader",
+      "source": "https://www.icaboston.org/wp-content/uploads/2026/03/AnnualReport_2024_25_04.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kelly Gifford",
+      "title": "Deputy Director",
+      "group": "executive",
+      "source": "https://www.icaboston.org/wp-content/uploads/2026/03/AnnualReport_2024_25_04.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Steven D. Corkin",
+      "title": "Co-Chair",
+      "group": "board",
+      "source": "https://www.icaboston.org/wp-content/uploads/2026/03/AnnualReport_2024_25_04.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Bridgitt Evans",
+      "title": "Co-Chair",
+      "group": "board",
+      "source": "https://www.icaboston.org/wp-content/uploads/2026/03/AnnualReport_2024_25_04.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Charlotte Wagner",
+      "title": "President",
+      "group": "board",
+      "source": "https://www.icaboston.org/wp-content/uploads/2026/03/AnnualReport_2024_25_04.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Fotene Demoulas",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.icaboston.org/wp-content/uploads/2026/03/AnnualReport_2024_25_04.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It was founded in 1936 as the Boston Museum of Modern Art.",
+      "source": "https://www.timeout.com/boston/things-to-do/where-to-see-art-in-boston"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hbs",
+  "name": "Harvard Business School",
+  "industries": [
+    "education"
+  ],
+  "logo": {
+    "file": "hbs.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:hbs",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://www.hbs.edu/about/contact",
+      "rank": 28
+    }
+  ],
+  "domain": "hbs.edu",
+  "founded": 1908,
+  "facts": [
+    {
+      "metric": "endowment",
+      "value": 5800000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 June 2025",
+      "source": "https://www.hbs.edu/about/annualreport/2025/financials/supplemental-financial-information",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "mba-students",
+      "value": 906,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fall 2026",
+      "source": "https://poetsandquants.com/2026/11/23/harvard-business-school-mba-applications-fall-18-as-hbs-chooses-a-smaller-class/",
+      "checked": "2026-12-24",
+      "status": "single-source"
+    },
+    {
+      "metric": "revenue",
+      "value": 1130000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2025",
+      "source": "https://www.hbs.edu/about/annualreport/2025/financials/from-the-cfo",
+      "checked": "2026-12-24",
+      "status": "single-source"
+    }
+  ],
+  "people": [
+    {
+      "name": "Srikant Datar",
+      "title": "Dean",
+      "group": "leader",
+      "source": "https://poetsandquants.com/2026/05/05/mba-roundup-berkeley-haas-names-assistant-deans-for-mba-admissions-mba-programs/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Harvard Business School was first conceived as a school for diplomacy and government service.",
+      "source": "https://en.wikipedia.org/wiki/Harvard_Business_School"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "klaviyo",
+  "name": "125 Summer Street",
+  "type": "office",
+  "address": "125 Summer St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6577d2a6"
+    ]
+  }
+}

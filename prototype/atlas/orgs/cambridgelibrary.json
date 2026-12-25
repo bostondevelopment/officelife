@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cambridgelibrary",
+  "name": "Cambridge Public Library",
+  "legalName": "Cambridge Public Library",
+  "industries": [
+    "government",
+    "education"
+  ],
+  "domain": "cambridgema.gov",
+  "logo": {
+    "file": "cambridgelibrary.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:cambridgelibrary",
+      "role": "Main library",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/aboutthedirector"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 166,
+      "approx": false,
+      "scope": "Library staff, all branches",
+      "scopeLevel": "system",
+      "asOf": "2026",
+      "source": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/aboutthedirector",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Maria McCauley",
+      "title": "Director of Libraries",
+      "group": "leader",
+      "source": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/aboutthedirector",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Hive, the library's makerspace, covers everything from sewing to 3D printing and video production.",
+      "date": "2025-12",
+      "source": "https://www.cambridgema.gov/-/media/Files/cambridgepubliclibrary/strategicframework/cplstrategicframework,accomplishments.pdf"
+    }
+  ]
+}

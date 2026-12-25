@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "matrix",
+  "name": null,
+  "type": "office",
+  "address": "101 Main Street, 17th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "31f62d6b"
+    ]
+  }
+}

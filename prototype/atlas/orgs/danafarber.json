@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "danafarber",
+  "name": "Dana-Farber Cancer Institute",
+  "industries": [
+    "health"
+  ],
+  "logo": {
+    "file": "danafarber.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:danafarber",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://dfci.widen.net/s/kzmbb6pfrb/dana-farber-facts-2026.pdf",
+      "rank": 23
+    }
+  ],
+  "domain": "dana-farber.org",
+  "founded": 1947,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 8386,
+      "scope": "Dana-Farber paid staff, full and part time, all sites (13,667 including sponsored staff)",
+      "scopeLevel": "site",
+      "asOf": "fiscal year 2025",
+      "source": "https://dfci.widen.net/s/kzmbb6pfrb/dana-farber-facts-2026.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "patients",
+      "value": 105885,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal year 2025",
+      "source": "https://dfci.widen.net/s/kzmbb6pfrb/dana-farber-facts-2026.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "outpatient-visits",
+      "value": 417867,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal year 2025",
+      "source": "https://dfci.widen.net/s/kzmbb6pfrb/dana-farber-facts-2026.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "income",
+      "value": 3900000000.0,
+      "approx": true,
+      "scope": "including gifts",
+      "scopeLevel": "site",
+      "asOf": "fiscal year 2025",
+      "source": "https://dfci.widen.net/s/kzmbb6pfrb/dana-farber-facts-2026.pdf",
+      "checked": "2026-12-24",
+      "status": "corrected",
+      "place": "boston"
+    }
+  ],
+  "people": [
+    {
+      "name": "Benjamin L. Ebert",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.dana-farber.org/about/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Joshua Bekenstein",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://dfci.widen.net/s/zxtdf6p6vf/trustees-062326.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its patient services volunteers gave 21,561 hours in one year.",
+      "source": "https://dfci.widen.net/s/kzmbb6pfrb/dana-farber-facts-2026.pdf"
+    },
+    {
+      "kind": "news",
+      "text": "Building a new cancer hospital with Beth Israel Deaconess, ending its long partnership with Mass General Brigham."
+    }
+  ]
+}

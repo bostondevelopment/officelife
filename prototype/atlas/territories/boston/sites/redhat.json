@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "redhat",
+  "name": null,
+  "type": "office",
+  "address": "300 A Street, 4th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2b62c4f5"
+    ]
+  }
+}

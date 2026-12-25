@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sheratonboston",
+  "name": "Sheraton Boston",
+  "industries": [
+    "travel"
+  ],
+  "domain": "marriott.com",
+  "presences": [
+    {
+      "site": "boston:sheratonboston",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://cvent.com/venues/-/hotel/sheraton-boston-hotel/venue-ce442061-6225-4985-aed5-621cc958ea17"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Dan Kakabeeke",
+      "title": "General Manager",
+      "group": "leader",
+      "source": "https://www.boston.com/travel/welcome-to-boston/2025/09/05/look-inside-back-bays-sheraton-boston-after-a-100-million-renovation/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its pool deck has a retractable roof and what is billed as Boston's largest hotel lap pool.",
+      "date": "2025-09",
+      "source": "https://www.boston.com/travel/welcome-to-boston/2025/09/05/look-inside-back-bays-sheraton-boston-after-a-100-million-renovation/"
+    },
+    {
+      "kind": "news",
+      "text": "A $100 million renovation of rooms, lobby and meeting space wrapped up for the hotel's 60th anniversary.",
+      "date": "2025-09",
+      "source": "https://www.boston.com/travel/welcome-to-boston/2025/09/05/look-inside-back-bays-sheraton-boston-after-a-100-million-renovation/"
+    }
+  ]
+}

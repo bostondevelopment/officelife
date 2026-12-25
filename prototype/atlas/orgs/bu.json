@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bu",
+  "name": "Boston University",
+  "industries": [
+    "education"
+  ],
+  "logo": {
+    "file": "bu.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:bu",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://www.bu.edu/president/boston-university-facts-stats",
+      "rank": 8
+    }
+  ],
+  "domain": "bu.edu",
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 11532,
+      "scope": "university-wide",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2025",
+      "source": "https://www.bu.edu/president/boston-university-facts-stats",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "endowment",
+      "value": 4700000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 June 2026",
+      "source": "https://www.bu.edu/cfo/files/2026/09/Boston-University-FY26-AFS-9.16.26_Final.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "students",
+      "value": 38093,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2025",
+      "source": "https://www.bu.edu/president/boston-university-facts-stats",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Melissa L. Gilliam",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.bu.edu/trustees/boardoftrustees/members",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ahmass L. Fakahany",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.bu.edu/trustees/boardoftrustees/members",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Cynthia R. Cohen",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.bu.edu/trustees/boardoftrustees/members",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Rod F. Hochman",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.bu.edu/trustees/boardoftrustees/members",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 1877 Boston University awarded the first PhD ever earned by a woman in the United States, to Helen Magill.",
+      "source": "https://www.bu.edu/timeline/1877/02/28/first-phd-awarded-to-a-woman"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bpl",
+  "name": "Boston Public Library",
+  "industries": [
+    "venue"
+  ],
+  "logo": {
+    "file": "bpl.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:bpl",
+      "role": "Central Library",
+      "status": "open",
+      "source": "https://www.bpl.org/news/mayor-wu-appoints-new-members-chair-of-bpl-board-of-trustees-2/",
+      "rank": 112
+    }
+  ],
+  "domain": "bpl.org",
+  "founded": 1848,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 424,
+      "scope": "city-funded full-time-equivalent positions only",
+      "scopeLevel": "world",
+      "asOf": "city FY2027 budget",
+      "source": "https://content.boston.gov/sites/default/files/file/2026/04/3-Volume%201%20-%20Operating%20Budget_0.pdf",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "budget",
+      "value": 50700000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2027",
+      "source": "https://www.bpl.org/wp-content/uploads/sites/30/2026/05/Meeting-Materials.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "David Leonard",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.bpl.org/news/mayor-wu-appoints-new-members-chair-of-bpl-board-of-trustees-2/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Marta Garcia",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.bpl.org/wp-content/uploads/sites/30/2026/05/Agenda-2nd-Meeting-5.19.26.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Evelyn Arana",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.bpl.org/wp-content/uploads/sites/30/2026/05/Agenda-2nd-Meeting-5.19.26.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Pamela Carver",
+      "title": "Clerk",
+      "group": "board",
+      "source": "https://www.bpl.org/wp-content/uploads/sites/30/2026/05/Agenda-2nd-Meeting-5.19.26.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The library was established in 1848 by an act of the Massachusetts legislature.",
+      "source": "https://bpl.org/bpl-history"
+    }
+  ]
+}

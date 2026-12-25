@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "simmons",
+  "name": "Simmons University",
+  "industries": [
+    "education"
+  ],
+  "logo": {
+    "file": "simmons.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:simmons",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://www.simmons.edu/why-simmons/simmons-university-glance",
+      "rank": 88
+    }
+  ],
+  "domain": "simmons.edu",
+  "founded": 1899,
+  "facts": [
+    {
+      "metric": "endowment",
+      "value": 252400000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 June 2025",
+      "source": "https://www.simmons.edu/sites/default/files/2025-12/2025-financial-statements.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "undergraduates",
+      "value": 1575,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fall 2025",
+      "source": "https://www.simmons.edu/why-simmons/simmons-university-glance",
+      "checked": "2026-12-24",
+      "status": "single-source"
+    },
+    {
+      "metric": "graduates",
+      "value": 3413,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025-26",
+      "source": "https://www.simmons.edu/why-simmons/simmons-university-glance",
+      "checked": "2026-12-24",
+      "status": "single-source"
+    }
+  ],
+  "people": [
+    {
+      "name": "Lynn Perry Wooten",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.simmons.edu/president",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Regina Pisa",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.simmons.edu/about-simmons/future-focus-vision-2030/fostering-institutional-strength",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Simmons exists because Boston clothing manufacturer John Simmons left instructions in his will to found a college for women.",
+      "source": "https://beatleyweb.simmons.edu/briefhistory/exhibits/show/briefhistory/the-beginning-years-1899-1909"
+    },
+    {
+      "kind": "news",
+      "text": "Moody's cut Simmons' credit rating to junk in October 2025 (Boston Globe)."
+    }
+  ]
+}

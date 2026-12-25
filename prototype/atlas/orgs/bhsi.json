@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bhsi",
+  "name": "Berkshire Hathaway Specialty",
+  "industries": [
+    "insurer"
+  ],
+  "logo": {
+    "file": "bhsi.png",
+    "aspect": 1.9
+  },
+  "presences": [
+    {
+      "site": "boston:fed100",
+      "role": "Boston office",
+      "status": "open",
+      "rank": 96,
+      "source": "https://www.bhspecialty.com/contact-us/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1900,
+      "approx": true,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://www.bhspecialty.com/career-jobs/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "openings",
+      "value": 88,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://www.bhspecialty.com/career-jobs/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Peter Eastwood",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.bhspecialty.com/wp-content/uploads/pr/Press-Release-David-Lee.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sanjay Godhwani",
+      "title": "Head of North America",
+      "group": "executive",
+      "source": "https://ffnews.com/newsarticle/sanjay-godhwani-and-david-bresnahan-appointed-to-new-executive-leadership-roles-at-berkshire-hathaway-specialty-insurance/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Hilary Browne",
+      "title": "Global Chief Underwriting Officer",
+      "group": "executive",
+      "source": "https://ffnews.com/newsarticle/sanjay-godhwani-and-david-bresnahan-appointed-to-new-executive-leadership-roles-at-berkshire-hathaway-specialty-insurance/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "David Lee",
+      "title": "Global Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://ffnews.com/newsarticle/sanjay-godhwani-and-david-bresnahan-appointed-to-new-executive-leadership-roles-at-berkshire-hathaway-specialty-insurance/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The company only dates to 2013 and now has more than 1,900 people and offices from Boston to Macau.",
+      "source": "https://www.bhspecialty.com/who-we-are/"
+    }
+  ],
+  "domain": "bhspecialty.com",
+  "founded": 2013
+}

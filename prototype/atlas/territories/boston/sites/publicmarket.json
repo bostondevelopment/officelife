@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "publicmarket",
+  "name": "Boston Public Market",
+  "type": "shop",
+  "address": "100 Hanover Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "55dbe9ab"
+    ]
+  }
+}

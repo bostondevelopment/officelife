@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "plymouth",
+  "name": "Plymouth Rock Assurance",
+  "industries": [
+    "insurer"
+  ],
+  "logo": {
+    "file": "plymouth.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:plymouth",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 92,
+      "source": "https://www.plymouthrock.com/pdf/financial-information/2025_Annual_Report.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2000,
+      "approx": true,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "February 2026",
+      "source": "https://www.plymouthrock.com/pdf/chairmans-letters/2025_Chairmans_Letter.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "premiums",
+      "value": 2400000000,
+      "approx": true,
+      "scope": "annual",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://www.plymouthrock.com/pdf/chairmans-letters/2025_Chairmans_Letter.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "James M. Stone",
+      "title": "Chairman and CEO, The Plymouth Rock Company",
+      "group": "leader",
+      "source": "https://www.plymouthrock.com/pdf/chairmans-letters/2025_Chairmans_Letter.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Andrew A. McElwee Jr.",
+      "title": "President and Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.plymouthrock.com/pdf/financial-information/2025_Annual_Report.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "William D. Hartranft",
+      "title": "Treasurer",
+      "group": "executive",
+      "source": "https://www.plymouthrock.com/pdf/financial-information/2025_Annual_Report.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Erin R. Macgowan",
+      "title": "Secretary and Vice President",
+      "group": "executive",
+      "source": "https://www.plymouthrock.com/pdf/financial-information/2025_Annual_Report.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "James M. Stone",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.plymouthrock.com/pdf/financial-information/2025_Annual_Report.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "James N. Bailey",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.plymouthrock.com/pdf/financial-information/2025_Annual_Report.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Hal Belodoff",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.plymouthrock.com/pdf/financial-information/2025_Annual_Report.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Wilmot H. Kidd III",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.plymouthrock.com/pdf/financial-information/2025_Annual_Report.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Andrew A. McElwee Jr.",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.plymouthrock.com/pdf/financial-information/2025_Annual_Report.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sandra A. Urie",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.plymouthrock.com/pdf/financial-information/2025_Annual_Report.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Plymouth Rock was founded with $3 million and ended 2025 writing about $2.4 billion in annual premiums.",
+      "source": "https://www.plymouthrock.com/pdf/chairmans-letters/2025_Chairmans_Letter.pdf"
+    },
+    {
+      "kind": "news",
+      "text": "Chris Taylor became president and CEO of the Independent Agency Group company, Plymouth Rock Assurance Corp., effective 12 October 2026.",
+      "source": "https://www.insurancejournal.com/news/east/2026/09/24/886624.htm"
+    }
+  ],
+  "domain": "plymouthrock.com",
+  "founded": 1982
+}

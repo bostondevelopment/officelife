@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "harpoon",
+  "name": "Harpoon Brewery",
+  "type": "factory",
+  "address": "306 Northern Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "dc4a709b"
+    ]
+  }
+}

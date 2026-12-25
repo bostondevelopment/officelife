@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "simmons",
+  "name": "Simmons University",
+  "type": "university",
+  "address": "300 The Fenway",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "94e4d04a"
+    ]
+  }
+}

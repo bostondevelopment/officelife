@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "suffolk",
+  "name": "Suffolk University",
+  "type": "university",
+  "address": "73 Tremont St",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "809b7edd"
+    ]
+  }
+}

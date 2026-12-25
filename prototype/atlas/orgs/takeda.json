@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "takeda",
+  "name": "Takeda",
+  "industries": [
+    "biotech"
+  ],
+  "logo": {
+    "file": "takeda.png",
+    "aspect": 2.59
+  },
+  "presences": [
+    {
+      "site": "boston:takeda",
+      "role": "US and global R&D hub (global headquarters is in Tokyo)",
+      "status": "open",
+      "source": "https://www.takeda.com/en-us/main-addresses/",
+      "rank": 29
+    }
+  ],
+  "domain": "takeda.com",
+  "founded": 1781,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 50000,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://assets-dam.takeda.com/image/upload/v1783951907/Global/Takeda_Corporate_Factsheet_EN_2026.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 5628,
+      "scope": "Massachusetts",
+      "scopeLevel": "region",
+      "asOf": "2026 (MassBio member survey)",
+      "source": "https://media.wbur.org/wp/2026/08/2026_MassBio_IndustrySnapshot_Final_.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "revenue",
+      "value": 4510000000000,
+      "currency": "JPY",
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "year to 31 March 2026",
+      "source": "https://www.takeda.com/newsroom/newsreleases/2026/takeda-reports-fourth-quarter-fy2025-results/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Julie Kim",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.takeda.com/newsroom/newsreleases/2026/julie-kim-appointed-president-ceo-takeda/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Milano Furuta",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://businesswire.com/news/home/20260624469369/en/takeda-announces-new-assignments-of-directors-and-appointment-of-julie-kim-as-representative-director-president-and-ceo",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Andrew Plump",
+      "title": "President, Research and Development",
+      "group": "executive",
+      "source": "https://businesswire.com/news/home/20260624469369/en/takeda-announces-new-assignments-of-directors-and-appointment-of-julie-kim-as-representative-director-president-and-ceo",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Masami Iijima",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://businesswire.com/news/home/20260624469369/en/takeda-announces-new-assignments-of-directors-and-appointment-of-julie-kim-as-representative-director-president-and-ceo",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Julie Kim",
+      "title": "Director",
+      "group": "board",
+      "source": "https://businesswire.com/news/home/20260624469369/en/takeda-announces-new-assignments-of-directors-and-appointment-of-julie-kim-as-representative-director-president-and-ceo",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Bruce Broussard",
+      "title": "Director",
+      "group": "board",
+      "source": "https://businesswire.com/news/home/20260624469369/en/takeda-announces-new-assignments-of-directors-and-appointment-of-julie-kim-as-representative-director-president-and-ceo",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Koichiro Kimura",
+      "title": "Director",
+      "group": "board",
+      "source": "https://businesswire.com/news/home/20260624469369/en/takeda-announces-new-assignments-of-directors-and-appointment-of-julie-kim-as-representative-director-president-and-ceo",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Paul Stoffels",
+      "title": "Director",
+      "group": "board",
+      "source": "https://businesswire.com/news/home/20260624469369/en/takeda-announces-new-assignments-of-directors-and-appointment-of-julie-kim-as-representative-director-president-and-ceo",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Steven Gillis",
+      "title": "Director",
+      "group": "board",
+      "source": "https://businesswire.com/news/home/20260624469369/en/takeda-announces-new-assignments-of-directors-and-appointment-of-julie-kim-as-representative-director-president-and-ceo",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Takeda was founded in Japan in 1781.",
+      "source": "https://www.takeda.com/about/our-company/"
+    },
+    {
+      "kind": "news",
+      "text": "Moving to a new building at 585 Kendall Street; the Boston Globe (November 2026) says staff move in during 2027. About 250 Massachusetts layoffs announced March 2026. Eric Hughes succeeds Andrew Plump as R&D president on 17 February 2027."
+    }
+  ]
+}

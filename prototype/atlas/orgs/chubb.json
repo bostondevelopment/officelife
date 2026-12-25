@@ -1,0 +1,151 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "chubb",
+  "name": "Chubb",
+  "industries": [
+    "insurer"
+  ],
+  "logo": {
+    "file": "chubb.png",
+    "aspect": 2.6
+  },
+  "presences": [
+    {
+      "site": "boston:ofc",
+      "role": "Boston office",
+      "status": "open",
+      "rank": 110,
+      "source": "https://www.chubb.com/us-en/agents-brokers/northeast-region.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 45000,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://s201.q4cdn.com/471466897/files/doc_downloads/2026/02/Final-Q4-Company-Profile-2-13-26.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "openings",
+      "value": 748,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "premiums",
+      "value": 54800000000,
+      "scope": "net",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://s201.q4cdn.com/471466897/files/doc_downloads/2026/02/Final-Q4-Company-Profile-2-13-26.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "assets",
+      "value": 272300000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://s201.q4cdn.com/471466897/files/doc_downloads/2026/02/Final-Q4-Company-Profile-2-13-26.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Evan G. Greenberg",
+      "title": "Chairman and CEO",
+      "group": "leader",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Keogh",
+      "title": "President and Chief Operating Officer",
+      "group": "executive",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Peter Enns",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Joseph Wayland",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Juan Luis Ortega",
+      "title": "President, North America Insurance",
+      "group": "executive",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Evan G. Greenberg",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michael P. Connors",
+      "title": "Lead Director",
+      "group": "board",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michael G. Atieh",
+      "title": "Director",
+      "group": "board",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Nancy K. Buese",
+      "title": "Director",
+      "group": "board",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Nelson J. Chai",
+      "title": "Director",
+      "group": "board",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michael L. Corbat",
+      "title": "Director",
+      "group": "board",
+      "source": "https://about.chubb.com/governance/board.html",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A predecessor company founded in 1792 became, two years later, the first U.S. insurer to cover household contents against fire.",
+      "source": "https://www.chubb.com/content/chubb-sites/chubb-com/global-about-us/who-we-are/history.html"
+    }
+  ],
+  "domain": "chubb.com",
+  "founded": 1792
+}

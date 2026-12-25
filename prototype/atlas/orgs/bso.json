@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bso",
+  "name": "Boston Symphony Orchestra",
+  "industries": [
+    "venue"
+  ],
+  "logo": {
+    "file": "bso.png",
+    "aspect": 1.14
+  },
+  "presences": [
+    {
+      "site": "boston:symphony",
+      "role": "Home concert hall (Symphony Hall)",
+      "status": "open",
+      "source": "https://cdn.bso.org/uploads/Press-Releases/Boston-Symphony-Orchestra-names-new-members-to-its-Boards-of-Trustees-Advisors-080326-1.pdf",
+      "rank": 78
+    }
+  ],
+  "domain": "bso.org",
+  "founded": 1881,
+  "facts": [
+    {
+      "metric": "endowment",
+      "value": 603000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "end of fiscal 2025 (August 2025)",
+      "source": "https://thomaswdinsmore.substack.com/p/nuggets-from-the-990",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 155000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2025",
+      "source": "https://thomaswdinsmore.substack.com/p/nuggets-from-the-990",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Chad Smith",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.bso.org/profiles/chad-smith",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Andris Nelsons",
+      "title": "Music Director",
+      "group": "executive",
+      "source": "https://cdn.bso.org/uploads/Press-Releases/Boston-Symphony-Orchestra-names-new-members-to-its-Boards-of-Trustees-Advisors-080326-1.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Barbara Hostetter",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://cdn.bso.org/uploads/Press-Releases/Boston-Symphony-Orchestra-names-new-members-to-its-Boards-of-Trustees-Advisors-080326-1.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The orchestra gave its first concert on 22 October 1881.",
+      "source": "https://bso.org/about/history"
+    },
+    {
+      "kind": "news",
+      "text": "March 2026: BSO said it would not renew music director Andris Nelsons; he leaves after Tanglewood 2027."
+    }
+  ]
+}

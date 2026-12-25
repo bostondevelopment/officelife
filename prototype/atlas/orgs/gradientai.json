@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "gradientai",
+  "name": "Gradient AI",
+  "industries": [
+    "ai",
+    "software",
+    "insurer"
+  ],
+  "domain": "gradientai.com",
+  "founded": 2012,
+  "logo": {
+    "file": "gradientai.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:gradientai",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.gradientai.com/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 56100000,
+      "approx": false,
+      "scope": "Series C round only",
+      "scopeLevel": "world",
+      "asOf": "2024",
+      "source": "https://www.gradientai.com/press-gradient-ai-secures-56-million-in-series-c-funding-to-expand-ai-powered-insurance-solutions/",
+      "label": "Series C raised",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "openings",
+      "value": 5,
+      "approx": false,
+      "scope": "all open jobs on the company job board; 2 list Boston",
+      "scopeLevel": "world",
+      "asOf": "December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/gradientai/jobs",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Stan Smith",
+      "title": "Founder & CEO",
+      "group": "leader",
+      "source": "https://www.gradientai.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jerry Cressman",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.gradientai.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Heeren Pathak",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.gradientai.com/leadership-team",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Craig Adams",
+      "title": "Chief Product Officer",
+      "group": "executive",
+      "source": "https://www.gradientai.com/leadership-team",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Gradient AI began by using data to flag costly workers' compensation claims early.",
+      "date": "2026-12",
+      "source": "https://www.gradientai.com/about"
+    },
+    {
+      "kind": "news",
+      "text": "CIBC Innovation Banking provided growth capital to Gradient AI; the amount was not disclosed.",
+      "date": "2026-03",
+      "source": "https://www.businesswire.com/news/home/20260303529911/en/"
+    }
+  ]
+}

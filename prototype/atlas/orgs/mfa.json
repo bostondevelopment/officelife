@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mfa",
+  "name": "Museum of Fine Arts",
+  "industries": [
+    "venue"
+  ],
+  "logo": {
+    "file": "mfa.png",
+    "aspect": 3.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Fine_Arts,_Boston_Logo_2022.png"
+  },
+  "presences": [
+    {
+      "site": "boston:mfa",
+      "role": "Main museum",
+      "status": "open",
+      "source": "https://mfa.org/about",
+      "rank": 18
+    }
+  ],
+  "domain": "mfa.org",
+  "founded": 1870,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 520,
+      "approx": true,
+      "scope": "this museum, before the January 2026 cut of about 33",
+      "scopeLevel": "world",
+      "asOf": "January 2026",
+      "source": "https://www.wbur.org/news/2026/01/28/museum-of-fine-arts-boston-layoffs",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "endowment",
+      "value": 825900000,
+      "scope": "preliminary",
+      "scopeLevel": "world",
+      "asOf": "30 June 2025",
+      "source": "https://www.mfa.org/node/157731",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "visitors",
+      "value": 1050000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2025",
+      "source": "https://www.mfa.org/node/157731",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "operating-revenue",
+      "value": 98900000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2025",
+      "source": "https://www.mfa.org/node/157731",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Pierre Terjanian",
+      "title": "Director",
+      "group": "leader",
+      "source": "https://www.mfa.org/about/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Katie Vandenabeele",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.mfa.org/about/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Marc S. Plonskier",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.mfa.org/about/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Emi M. Winterer",
+      "title": "President, Board of Trustees",
+      "group": "board",
+      "source": "https://www.mfa.org/about/leadership",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The museum first sat on the top floor of the Boston Athenaeum.",
+      "source": "https://newengland.com/yankee/history/boston-museum-of-fine-arts-new-england-by-the-numbers/"
+    },
+    {
+      "kind": "news",
+      "text": "January 2026: laid off about 33 people (6.3% of active staff) and cut 23 vacant positions."
+    }
+  ]
+}

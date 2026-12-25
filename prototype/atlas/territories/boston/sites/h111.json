@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "h111",
+  "name": "111 Huntington Avenue",
+  "type": "office",
+  "address": "111 Huntington Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e0a86240"
+    ]
+  }
+}

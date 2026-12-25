@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "northeastern",
+  "name": "Northeastern University",
+  "industries": [
+    "education"
+  ],
+  "logo": {
+    "file": "northeastern.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:northeastern",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://graduate.northeastern.edu/global-campus-network/boston-campus",
+      "rank": 11
+    }
+  ],
+  "domain": "northeastern.edu",
+  "founded": 1898,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 8497,
+      "scope": "global university system: faculty 3,610 + staff 4,427 + research scientists 460 (sum)",
+      "scopeLevel": "system",
+      "asOf": "fall 2025",
+      "source": "https://facts.northeastern.edu/",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "openings",
+      "value": 426,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://northeastern.wd1.myworkdayjobs.com/careers",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "endowment",
+      "value": 2100000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2025",
+      "source": "https://facts.northeastern.edu/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "students",
+      "value": 47367,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fall 2025",
+      "source": "https://facts.northeastern.edu/",
+      "checked": "2026-12-24",
+      "status": "single-source"
+    },
+    {
+      "metric": "faculty",
+      "value": 3610,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fall 2025",
+      "source": "https://facts.northeastern.edu/",
+      "checked": "2026-12-24",
+      "status": "single-source"
+    }
+  ],
+  "people": [
+    {
+      "name": "Joseph E. Aoun",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.northeastern.edu/about/senior-leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tom Sheahan",
+      "title": "Interim Provost and Senior Vice President for Academic Affairs",
+      "group": "executive",
+      "source": "https://www.northeastern.edu/about/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kenneth W. Henderson",
+      "title": "Chancellor and Senior Vice President for Learning",
+      "group": "executive",
+      "source": "https://www.northeastern.edu/about/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Brett Sweet",
+      "title": "Senior Vice President for Finance and Administration",
+      "group": "executive",
+      "source": "https://www.northeastern.edu/about/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Edward G. Galante",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.northeastern.edu/about/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alan S. McKim",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.northeastern.edu/about/board-of-trustees/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Northeastern traces its start to evening law classes run by the Boston YMCA in 1898.",
+      "source": "https://en.wikipedia.org/wiki/Northeastern_University_School_of_Law"
+    }
+  ]
+}

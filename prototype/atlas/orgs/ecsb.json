@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ecsb",
+  "name": "East Cambridge Savings Bank",
+  "industries": [
+    "bank"
+  ],
+  "logo": {
+    "file": "ecsb.png",
+    "aspect": 2.6
+  },
+  "presences": [
+    {
+      "site": "boston:ecsb",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 87,
+      "source": "https://www.ecsb.com/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 152,
+      "scope": "worldwide (full-time equivalent)",
+      "scopeLevel": "world",
+      "asOf": "30 September 2026",
+      "source": "https://www.bankregreports.com/banks/east-cambridge-savings-bank-738303/",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "assets",
+      "value": 1680000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 September 2026",
+      "source": "https://www.bankregreports.com/banks/east-cambridge-savings-bank-738303/",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    }
+  ],
+  "people": [
+    {
+      "name": "Timothy E. Bombard",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.ecsb.com/community/in-our-community/news-events/east-cambridge-savings-bank-holds-annual-meeti-(1)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Leonard A. Frisoli",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.ecsb.com/community/in-our-community/news-events/east-cambridge-savings-bank-holds-annual-meeti-(1)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Salwa B. Kaldas",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.ecsb.com/community/in-our-community/news-events/east-cambridge-savings-bank-holds-annual-meeti-(1)",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The bank runs an educational training facility inside Cambridge Rindge and Latin School.",
+      "source": "https://www.ecsb.com/community/in-our-community/news-events/east-cambridge-savings-bank-holds-annual-meeti-(1)"
+    }
+  ],
+  "domain": "ecsb.com",
+  "founded": 1854
+}

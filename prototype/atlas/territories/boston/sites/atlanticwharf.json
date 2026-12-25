@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "atlanticwharf",
+  "name": "Atlantic Wharf",
+  "type": "office",
+  "address": "280 Congress St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "70088f54"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bain",
+  "name": "Bain & Company",
+  "industries": [
+    "services",
+    "investing"
+  ],
+  "logo": {
+    "file": "bain.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:boylston350",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.bain.com/contact",
+      "rank": 84
+    }
+  ],
+  "domain": "bain.com",
+  "founded": 1973,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 19000,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.bain.com/about/media-center/press-releases/2026/bain--company-appoints-tom-de-waele-as-regional-managing-partner-for-europe-middle-east-and-africa/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Christophe De Vusser",
+      "title": "Worldwide Managing Partner and CEO",
+      "group": "leader",
+      "source": "https://www.bain.com/about/media-center/press-releases/2026/bain--company-appoints-tom-de-waele-as-regional-managing-partner-for-europe-middle-east-and-africa/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Orit Gadiesh",
+      "title": "Chair Emeritus",
+      "group": "executive",
+      "source": "https://www.bain.com/about/media-center/press-releases/20252/bain--company-appoints-manny-maceda-as-chair-as-orit-gadiesh-takes-role-of-chair-emeritus/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Manny Maceda",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.bain.com/about/media-center/press-releases/20252/bain--company-appoints-manny-maceda-as-chair-as-orit-gadiesh-takes-role-of-chair-emeritus/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Bill Bain started the firm in 1973 from his apartment on Beacon Hill.",
+      "source": "https://wikipedia.com/wiki/Bain_%26_Co."
+    }
+  ]
+}

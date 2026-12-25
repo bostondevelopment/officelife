@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "amazon",
+  "name": "111 Harbor Way",
+  "type": "office",
+  "address": "111 Harbor Way",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2a042fae"
+    ],
+    "heights": {
+      "2a042fae": 70
+    }
+  },
+  "notes": "17 floors; the source height of 29 m is wrong, so it is set to 70 m."
+}

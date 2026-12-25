@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sarepta",
+  "name": "Sarepta Therapeutics",
+  "legalName": "Sarepta Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "sarepta.com",
+  "founded": 1980,
+  "logo": {
+    "file": "sarepta.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:sarepta",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://stockanalysis.com/stocks/srpt/company/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 835,
+      "approx": false,
+      "scope": "Employees worldwide",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://investorrelations.sarepta.com/static-files/25752742-cab2-4307-91d8-01c77fbff0c7",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 2198200000,
+      "approx": false,
+      "scope": "Total revenues, FY2025",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://investor.wedbush.com/wedbush/article/bizwire-2026-2-25-sarepta-therapeutics-announces-fourth-quarter-and-full-year-2025-financial-results-and-recent-corporate-developments",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Michael Severino",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.barchart.com/story/news/3478339/sarepta-therapeutics-appoints-michael-severino-m-d-chief-executive-officer",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Ryan Wong",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/srpt/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Louise Rodino-Klapac",
+      "title": "President, R&D and Technical Operations",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/srpt/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Cristin Rothfuss",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/srpt/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Patrick Moss",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/srpt/company/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Michael Severino, formerly of AbbVie, took over as Sarepta's CEO, succeeding Doug Ingram.",
+      "date": "2026-07",
+      "source": "https://www.barchart.com/story/news/3478339/sarepta-therapeutics-appoints-michael-severino-m-d-chief-executive-officer"
+    }
+  ]
+}

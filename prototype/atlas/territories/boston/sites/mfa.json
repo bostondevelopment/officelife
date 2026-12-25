@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mfa",
+  "name": "Museum of Fine Arts",
+  "type": "museum",
+  "address": "465 Huntington Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5ebc9f54"
+    ]
+  }
+}

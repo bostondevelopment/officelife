@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ecsb",
+  "name": "East Cambridge Savings Bank",
+  "type": "office",
+  "address": "292 Cambridge St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ed110ccf"
+    ]
+  }
+}

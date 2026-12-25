@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "onememorial",
+  "name": "One Memorial Drive",
+  "type": "office",
+  "address": "1 Memorial Dr",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "194f2a1f"
+    ]
+  }
+}

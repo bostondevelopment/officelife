@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "biogen",
+  "name": "225 Binney Street",
+  "type": "lab",
+  "address": "225 Binney St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "72ac0408"
+    ],
+    "heights": {
+      "72ac0408": 26
+    }
+  },
+  "notes": "6 floors; the source height of 13 m is wrong, so it is set to 26 m."
+}

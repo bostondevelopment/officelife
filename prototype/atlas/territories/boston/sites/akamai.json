@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "akamai",
+  "name": null,
+  "type": "office",
+  "address": "145 Broadway",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d0bfbe38"
+    ]
+  }
+}

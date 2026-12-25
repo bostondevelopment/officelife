@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "emerson",
+  "name": "Emerson College",
+  "type": "university",
+  "address": "120 Boylston St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c916def3",
+      "4c6b6abb",
+      "4e3b8ad0",
+      "7866bdd1",
+      "c155f0a8"
+    ]
+  }
+}

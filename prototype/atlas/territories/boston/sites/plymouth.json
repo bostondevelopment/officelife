@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "plymouth",
+  "name": "Plymouth Rock Building",
+  "type": "office",
+  "address": "695 Atlantic Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9535231d"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "berklee",
+  "name": "Berklee College of Music",
+  "type": "university",
+  "address": "1140 Boylston St",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "101df903"
+    ]
+  }
+}

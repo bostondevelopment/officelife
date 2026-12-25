@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "biogen",
+  "name": "Biogen",
+  "industries": [
+    "biotech"
+  ],
+  "logo": {
+    "file": "biogen.png",
+    "aspect": 2.52,
+    "source": "https://en.wikipedia.org/wiki/File:Biogen.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:biogen",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://fortune.com/company-assets/913/quartr/annual-report-10-k-09eb3-2026-02-06-12-30-37.pdf",
+      "rank": 25
+    }
+  ],
+  "domain": "biogen.com",
+  "founded": 1978,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 7500,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://fortune.com/company-assets/913/quartr/annual-report-10-k-09eb3-2026-02-06-12-30-37.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 1702,
+      "scope": "Massachusetts",
+      "scopeLevel": "region",
+      "asOf": "2026 (MassBio member survey)",
+      "source": "https://media.wbur.org/wp/2026/08/2026_MassBio_IndustrySnapshot_Final_.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 228,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 9900000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.fool.com/earnings/call-transcripts/2026/02/06/biogen-biib-q4-2025-earnings-call-transcript",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Christopher A. Viehbacher",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.biogen.com/company/leadership/robin-kramer.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Robin Kramer",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://globenewswire.com/news-release/2026/02/11/3236726/0/en/Biogen-Announces-Board-Chair-Transition.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Priya Singhal",
+      "title": "Head of Development",
+      "group": "executive",
+      "source": "https://globenewswire.com/news-release/2026/02/11/3236726/0/en/Biogen-Announces-Board-Chair-Transition.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michael Parini",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://globenewswire.com/news-release/2026/02/11/3236726/0/en/Biogen-Announces-Board-Chair-Transition.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ginger Gregory",
+      "title": "Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://globenewswire.com/news-release/2026/02/11/3236726/0/en/Biogen-Announces-Board-Chair-Transition.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Maria C. Freire",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://globenewswire.com/news-release/2026/02/11/3236726/0/en/Biogen-Announces-Board-Chair-Transition.html",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Biogen's planned new headquarters at 75 Broadway is due to open in 2028, the company's 50th anniversary year.",
+      "source": "https://news.mit.edu/2025/biogen-to-consolidate-operations-first-mit-kendall-common-building-0324"
+    },
+    {
+      "kind": "news",
+      "text": "Moving headquarters to 75 Broadway, Cambridge, expected 2028. Not moved yet. HR chief Ginger Gregory retires; Kylie Bromley succeeds on 1 March 2027."
+    }
+  ]
+}

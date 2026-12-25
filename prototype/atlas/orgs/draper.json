@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "draper",
+  "name": "Draper",
+  "legalName": "The Charles Stark Draper Laboratory, Inc.",
+  "industries": [
+    "robotics",
+    "health"
+  ],
+  "domain": "draper.com",
+  "founded": 1933,
+  "logo": {
+    "file": "draper.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:draper",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.draper.com/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2600,
+      "approx": true,
+      "scope": "whole organization, 19 U.S. locations (2,600+)",
+      "scopeLevel": "country",
+      "asOf": "2025",
+      "source": "https://www.draper.com/about",
+      "status": "corrected",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 1000000000,
+      "approx": true,
+      "scope": "whole nonprofit, 2025 revenue ($1B+)",
+      "scopeLevel": "country",
+      "asOf": "2025",
+      "source": "https://www.draper.com/about",
+      "status": "corrected",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jerry M. Wohletz",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.draper.com/about/executive-team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Amr A. ElSawy",
+      "title": "Chairman of the Board",
+      "group": "board",
+      "source": "https://www.draper.com/about/board-of-directors",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Terry J. Benedict",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.draper.com/about/board-of-directors",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Cynthia Collins",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.draper.com/about/board-of-directors",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Jamie Goldstein",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.draper.com/about/board-of-directors",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Betty J. Sapp",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.draper.com/about/board-of-directors",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Wanda A. Sigur",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.draper.com/about/board-of-directors",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Draper's technology helped steer the Apollo missions to the Moon.",
+      "source": "https://www.draper.com/history"
+    },
+    {
+      "kind": "news",
+      "text": "Draper won an ARPA-H award of up to $26.7 million to build computer models of human physiology.",
+      "source": "https://www.drugdiscoveryonline.com/doc/draper-and-partners-awarded-arpa-funding-develop-new-silico-models-human-physiology-0001",
+      "date": "2026-02"
+    }
+  ]
+}

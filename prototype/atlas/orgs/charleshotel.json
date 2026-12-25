@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "charleshotel",
+  "name": "The Charles Hotel",
+  "legalName": "The Charles Hotel",
+  "industries": [
+    "travel"
+  ],
+  "domain": "charleshotel.com",
+  "logo": {
+    "file": "charleshotel.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:charleshotel",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.charleshotel.com/resources/the-charles-hotel-harvard-square-cultural-heart"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Adam Spurling",
+      "title": "General Manager",
+      "group": "leader",
+      "source": "https://www.cambridgeday.com/2026/12/02/regattabar-tour-during-renovations/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Regattabar, the hotel's jazz club, is closed for renovation; shows move to Arrow Street Arts from January 2027, with a return expected in spring 2027.",
+      "date": "2026-12",
+      "source": "https://www.cambridgeday.com/2026/12/02/regattabar-tour-during-renovations/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "aquarium",
+  "name": "New England Aquarium",
+  "type": "museum",
+  "address": "1 Central Wharf",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4a34b60e"
+    ]
+  }
+}

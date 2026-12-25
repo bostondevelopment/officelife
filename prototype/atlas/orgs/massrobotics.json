@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "massrobotics",
+  "name": "MassRobotics",
+  "industries": [
+    "robotics"
+  ],
+  "domain": "massrobotics.org",
+  "founded": 2015,
+  "logo": {
+    "file": "massrobotics.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:massrobotics",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.massrobotics.org/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Thomas Ryden",
+      "title": "Executive Director",
+      "group": "leader",
+      "source": "https://www.massrobotics.org/about/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Joyce Sidopoulos",
+      "title": "Co-Founder & Chief of Operations",
+      "group": "executive",
+      "source": "https://www.massrobotics.org/about/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tye Brady",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.massrobotics.org/about/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Daniela Rus",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.massrobotics.org/about/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tim Rowe",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.massrobotics.org/about/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Startups based at this nonprofit robotics hub have raised $2 billion in venture funding since 2017.",
+      "date": "2026-03",
+      "source": "https://www.massrobotics.org/massrobotics-resident-startups-collectively-raise-2-billion-in-venture-funding/"
+    },
+    {
+      "kind": "news",
+      "text": "Massachusetts awarded about $2 million for a manufacturing center at MassRobotics for robotics startups.",
+      "date": "2026-08",
+      "source": "https://www.mass.gov/news/healey-driscoll-administration-awards-66-million-to-grow-massachusetts-robotics-industry"
+    }
+  ]
+}

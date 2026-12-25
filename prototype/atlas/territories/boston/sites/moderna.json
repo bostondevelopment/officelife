@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "moderna",
+  "name": "325 Binney Street",
+  "type": "lab",
+  "address": "325 Binney St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d5ae813b"
+    ]
+  }
+}

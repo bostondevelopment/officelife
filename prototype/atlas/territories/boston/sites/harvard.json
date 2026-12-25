@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "harvard",
+  "name": "Harvard University",
+  "type": "university",
+  "address": "Harvard Yard, Cambridge",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "3d8467b3"
+    ],
+    "landmark": "b75061f5"
+  }
+}

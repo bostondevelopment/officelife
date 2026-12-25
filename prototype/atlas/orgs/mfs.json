@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mfs",
+  "name": "MFS Investment Management",
+  "industries": [
+    "investing"
+  ],
+  "logo": {
+    "file": "mfs.png",
+    "aspect": 2.12,
+    "source": "https://en.wikipedia.org/wiki/File:MFS_Investment_Management_(logo).png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:h111",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://bankerandtradesman.com/mfs-moves-corporate-headquarters/",
+      "rank": 80
+    }
+  ],
+  "domain": "mfs.com",
+  "founded": 1924,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2100,
+      "approx": true,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "30 November 2026",
+      "source": "https://www.mfs.com/CorpFact",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "managed-assets",
+      "value": 596500000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 November 2026",
+      "source": "https://www.mfs.com/CorpFact",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ted Maloney",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.mfs.com/en-it/individual-investor/about-mfs/our-people/individual-bios/ted-maloney.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michael Roberge",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.mfs.com/en-it/individual-investor/about-mfs/our-people/individual-bios/ted-maloney.html",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "MFS launched the first US open-end mutual fund in 1924.",
+      "source": "https://www.mfs.com/CorpFact"
+    },
+    {
+      "kind": "news",
+      "text": "Executive chair Mike Roberge is reported to be retiring at the end of April 2027."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ica",
+  "name": "Institute of Contemporary Art",
+  "type": "museum",
+  "address": "25 Harbor Shore Dr",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5157d3ce"
+    ]
+  }
+}

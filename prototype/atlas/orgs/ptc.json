@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ptc",
+  "name": "PTC",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "ptc.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:ptc",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 81,
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=857005"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 7000,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "September 2026 (release says over 7,000)",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/ptc-announces-fourth-fiscal-quarter-210100586.html",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 2730000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2026",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/ptc-announces-fourth-fiscal-quarter-210100586.html",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Neil Barua",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://stockanalysis.com/stocks/ptc/company/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jennifer DiRico",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.ptc.com/en/news/2025/ptc-appoints-james-lico-to-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Robert Dahdah",
+      "title": "Chief Revenue Officer",
+      "group": "executive",
+      "source": "https://www.ptc.com/en/news/2025/ptc-appoints-james-lico-to-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Aaron von Staats",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.ptc.com/en/news/2025/ptc-appoints-james-lico-to-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Beth Conway",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.ptc.com/en/news/2025/ptc-appoints-james-lico-to-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Janice Chaffin",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.ptc.com/en/news/2025/ptc-appoints-james-lico-to-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Neil Barua",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.ptc.com/en/news/2025/ptc-appoints-james-lico-to-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Mark Benjamin",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.ptc.com/en/news/2025/ptc-appoints-james-lico-to-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Robert Bernshteyn",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.ptc.com/en/news/2025/ptc-appoints-james-lico-to-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michal Katz",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.ptc.com/en/news/2025/ptc-appoints-james-lico-to-board-of-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Corinna Lathan",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.ptc.com/en/news/2025/ptc-appoints-james-lico-to-board-of-directors",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "PTC was founded in 1985 under a different name, SPG Consulting Corporation.",
+      "source": "https://wikiwand.com/en/articles/PTC,_Inc."
+    },
+    {
+      "kind": "news",
+      "text": "5 October 2026: Schneider Electric agreed to buy PTC for about $22.6 billion; closing expected by the third quarter of 2027, subject to approvals."
+    }
+  ],
+  "domain": "ptc.com",
+  "founded": 1985
+}

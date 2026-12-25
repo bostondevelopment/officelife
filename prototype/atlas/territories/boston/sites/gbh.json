@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "gbh",
+  "name": null,
+  "type": "studio",
+  "address": "One Guest Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "98fe7936",
+      "da338110"
+    ]
+  }
+}

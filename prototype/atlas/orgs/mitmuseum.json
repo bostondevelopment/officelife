@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mitmuseum",
+  "name": "MIT Museum",
+  "legalName": "MIT Museum",
+  "industries": [
+    "venue",
+    "education"
+  ],
+  "domain": "mitmuseum.mit.edu",
+  "presences": [
+    {
+      "site": "boston:ibm",
+      "role": "Museum",
+      "status": "open",
+      "rank": 60,
+      "source": "https://mitmuseum.mit.edu/visit/hours-admission-directions"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "visitors",
+      "value": 160000,
+      "approx": true,
+      "scope": "In-person visitors, fiscal 2025",
+      "scopeLevel": "site",
+      "asOf": "FY2025",
+      "source": "https://mit-museum-cms-files--production.s3.us-east-2.amazonaws.com/MITMus_Ann_Rprt_FY25-FINAL.pdf",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Michael John Gorman",
+      "title": "Director",
+      "group": "leader",
+      "source": "https://news.mit.edu/2024/michael-john-gorman-named-mit-museum-director-0111",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The museum's one-day record is 2,436 visitors, set during the 2024 Cambridge Science Carnival.",
+      "date": "2024-09",
+      "source": "https://mit-museum-cms-files--production.s3.us-east-2.amazonaws.com/MITMus_Ann_Rprt_FY25-FINAL.pdf"
+    },
+    {
+      "kind": "news",
+      "text": "The MIT Museum produced the first MIT Future Fest across campus, September 30 to October 4, 2026.",
+      "date": "2026-09",
+      "source": "https://news.mit.edu/2026/governor-healey-mit-president-kornbluth-kick-festivities-mit-future-fest"
+    }
+  ]
+}

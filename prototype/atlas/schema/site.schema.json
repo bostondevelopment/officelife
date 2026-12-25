@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Site",
+  "description": "One place that lifts out of the ground: a tower, a campus, a stadium. Organizations point at sites.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "type": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Id from taxonomy/site-types.json"
+    },
+    "address": {
+      "type": "string"
+    },
+    "geometry": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "enum": [
+            "buildings",
+            "campus"
+          ]
+        },
+        "buildings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Overture building ids (first 8 characters or more)"
+        },
+        "outlines": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Overture land_use ids whose outline makes the campus"
+        },
+        "exclude": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "landmark": {
+          "type": "string",
+          "description": "Building that carries the sign"
+        },
+        "heights": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number"
+          },
+          "description": "Height corrections in metres by building id"
+        },
+        "defaultHeight": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "lot": {
+      "type": "object",
+      "properties": {
+        "strategy": {
+          "enum": [
+            "auto",
+            "footprint",
+            "outline"
+          ]
+        },
+        "margin": {
+          "type": "number",
+          "description": "Metres of ground around a building, or for a campus, the widest gap to close between its pieces"
+        }
+      },
+      "required": [
+        "strategy"
+      ],
+      "additionalProperties": false
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "field",
+          "floodlights"
+        ]
+      },
+      "description": "Extras the scene draws"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "activity": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Id from taxonomy/activities.json; overrides the usual choice"
+    },
+    "play": {
+      "type": "object",
+      "description": "Home plate and the compass direction from it to second base",
+      "properties": {
+        "home": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "toward": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 360
+        }
+      },
+      "required": [
+        "home",
+        "toward"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "address",
+    "geometry"
+  ],
+  "additionalProperties": false
+}

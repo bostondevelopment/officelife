@@ -1,0 +1,271 @@
+import 'maplibre-gl/dist/maplibre-gl.css';
+import '@fontsource-variable/overpass';
+import './style.css';
+import maplibregl from 'maplibre-gl';
+import { CityScene, best } from './scene.js';
+import { Connections } from './connections/index.js';
+import { unpack } from './shapes.js';
+import { Trains } from './trains.js';
+import { card } from './panel.js';
+import { amount, esc } from './format.js';
+
+const $ = id => document.getElementById(id);
+const load = (url, as = 'json') => fetch(url).then(r => { if (!r.ok) throw new Error(`${url}: ${r.status}`); return r[as](); });
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const GROUND = '#0b1219';
+// Each light stands for `per` people or jobs; `spread` and `dot` are sizes in metres.
+const MEASURES = {
+  people: { id: 'employees', per: 25, spread: 9.5, dot: 8, legend: 'Each light is 25 employees. Most counts cover the whole organization, not just {place}.' },
+  jobs: { id: 'openings', per: 1, spread: 15, dot: 10, legend: 'Each light is one open job, as listed by the employer. Some lists cover all locations.' },
+};
+
+async function baseStyle() {
+  try {
+    const style = await load('https://tiles.openfreemap.org/styles/dark');
+    style.layers = style.layers.filter(l => !/^building|oneway|highway_name|boundary|aeroway|place|ne2|railway/.test(l.id));
+    const paint = (test, prop, value) => style.layers.filter(l => test.test(l.id)).forEach(l => { l.paint = { ...l.paint, [prop]: value }; delete l.paint['fill-pattern']; });
+    paint(/^background/, 'background-color', GROUND);
+    paint(/^water$/, 'fill-color', '#050a10');
+    paint(/^landuse_residential/, 'fill-color', GROUND);
+    paint(/wood|park/, 'fill-color', '#0f1f1c');
+    paint(/^highway_(path|minor)/, 'line-color', '#16212b');
+    paint(/^highway_(major|motorway)/, 'line-color', '#1f2e3a');
+    return style;
+  } catch {
+    return { version: 8, sources: {}, layers: [{ id: 'background', type: 'background', paint: { 'background-color': GROUND } }] };
+  }
+}
+
+async function start() {
+  const index = await load('atlas/index.json'), asked = new URLSearchParams(location.search).get('territory');
+  const here = index.territories.find(t => t.id === asked) ?? index.territories[0], dir = `atlas/${here.id}`;
+  const [style, T, sites, orgs, bin] = await Promise.all([baseStyle(), load(`${dir}/territory.json`), load(`${dir}/sites.json`), load(`${dir}/orgs.json`), load(`${dir}/city.bin`, 'arrayBuffer')]);
+  const industries = index.industries.filter(i => orgs.some(o => o.industries.includes(i.id))).sort((a, b) => a.order - b.order);
+  document.title = `Office Life: ${T.name}`; $('map').setAttribute('aria-label', `3D map of ${T.name}`);
+  if (index.territories.length > 1) {
+    const pick = $('city'); pick.hidden = false; pick.replaceChildren(...index.territories.map(t => new Option(t.name, t.id, false, t.id === here.id)));
+    pick.onchange = () => { location.href = `${location.pathname}?territory=${pick.value}`; };
+  }
+  const [w, s, e, n] = T.bbox, home = T.home, small = () => innerWidth <= 720;
+  const map = new maplibregl.Map({
+    container: 'map', style, ...home, ...(calm ? {} : { center: [home.center[0] + .028, home.center[1] - .004], zoom: home.zoom - 1.6, pitch: 35, bearing: home.bearing - 42 }),
+    minZoom: 12, maxZoom: 20.6, maxPitch: 78, maxBounds: [[w - .025, s - .012], [e + .025, n + .012]],
+    canvasContextAttributes: { antialias: true }, attributionControl: false,
+  });
+  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: `Buildings: ${['Overture Maps', 'OpenStreetMap', ...T.credits].join(', ')}. Logos belong to their owners; not affiliated.` }));
+  map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
+  const city = new CityScene({ background: unpack(bin, T.frame.mid, T.frame.step), sites, orgs, industries, activities: index.activities, casts: index.casts, frame: T.frame, mercator: maplibregl.MercatorCoordinate.fromLngLat(T.origin) });
+  let trains = null;
+  let links = null; // lines between organizations, a layer over the finished city
+  if (import.meta.env.DEV) window.app = { map, city, get trains() { return trains; } };
+
+  const pool = [];
+  let last = 0, spin = false, flight = 0, flying = null, arrived = true, opened = false;
+  const wake = () => map.triggerRepaint();
+  city.onChange = wake;
+  const layer = {
+    id: 'city', type: 'custom', renderingMode: '3d',
+    onAdd: (_, gl) => { city.attach(gl, map.getCanvas()); links ??= new Connections(city); },
+    render: (_, args) => {
+      const now = performance.now(), dt = Math.min(.1, (now - last) / 1000 || .016); last = now;
+      links.before(); let moving = city.step(dt, map, args.defaultProjectionData.mainMatrix); moving = links.after(dt, map) || moving;
+      if (trains?.step(calm ? 9 : dt, 512 * 2 ** map.getZoom() * city.unit, city.selected || city.measure ? .45 : 1)) moving = true;
+      city.render(); drawCounts();
+      if (spin && !map.isMoving()) map.setBearing(map.getBearing() + dt * 2.4);
+      if (moving || spin) map.triggerRepaint();
+    },
+  };
+  map.on('style.load', () => {
+    // The style loads again if the browser drops the graphics context; only the layer needs putting back then.
+    if (opened) { if (!map.getLayer('city')) map.addLayer(layer); return; } opened = true;
+    // On phones the open credits would cover the filters; the info button still shows them.
+    if (small()) { const a = document.querySelector('.maplibregl-ctrl-attrib'); a?.classList.remove('maplibregl-compact-show'); a?.removeAttribute('open'); }
+    map.setSky({ 'sky-color': '#070c12', 'horizon-color': '#16242f', 'fog-color': GROUND, 'sky-horizon-blend': .6, 'horizon-fog-blend': .6, 'fog-ground-blend': .85 });
+    map.addLayer(layer); $('status').hidden = true; document.body.classList.add('ready');
+    const first = city.spots.find(x => x.id === decodeURIComponent(location.hash.slice(1)));
+    if (first) select(first); else if (!calm) map.flyTo({ ...home, duration: 5200, essential: true });
+    if (T.transit) startTrains();
+  });
+
+  // ---- moving around
+  const fit = spot => {
+    const wide = !small(), tall = 62 + spot.top + 50, room = Math.min(wide ? innerWidth - 360 : innerWidth, innerHeight * 1.15) * .74;
+    return Math.min(17.3 - (wide ? 0 : .7), 16.95 - Math.log2(tall / 150) * .8 - (wide ? 0 : .7), Math.log2(room / (1.7 * spot.radius) / 512 / city.unit));
+  };
+  function select(spot, { orbit = true } = {}) {
+    if (city.selected === spot) { if (spot) { closeList(); if (!arrived) approach(spot, orbit); } return; }
+    city.selected = spot; spin = false; $('tip').hidden = true;
+    $('panel').hidden = !spot; document.body.classList.toggle('chosen', !!spot);
+    history.replaceState(null, '', spot ? `#${spot.id}` : location.pathname + location.search);
+    if (spot) {
+      if (city.measure) setMode('city');
+      drawPanel(spot); closeList();
+      approach(spot, orbit);
+    } else glide({ center: map.getCenter(), zoom: Math.min(map.getZoom(), 15.2), pitch: Math.min(map.getPitch(), 62), bearing: map.getBearing(), elevation: 0, padding: { right: 0, bottom: 0 } }, 1200, () => map.setCenterClampedToGround(true));
+    wake();
+  }
+  function approach(spot, orbit) {
+    // Aim at the middle of the lifted building, so scrolling in leads to its windows; look down into a ballpark.
+    const campus = spot.radius > 130, park = !!spot.home; arrived = false;
+    glide({ center: place(campus ? spot.center : spot.roof), zoom: fit(spot) + (park ? .35 : 0), pitch: park ? 50 : campus ? 58 : 66, bearing: park ? spot.toward - 4 : map.getBearing() + 35, elevation: 62 + (campus ? 0 : spot.top * .55), padding: small() ? { right: 0, bottom: innerHeight * .34 } : { right: 300, bottom: 0 } }, 2600, () => { arrived = true; if (city.selected === spot && !calm && orbit && !park) { spin = true; wake(); } });
+  }
+  /** Let go of the camera. If it was on its way down to street level, put it there without a jump. */
+  function stop() {
+    spin = false; flight++; const f = flying; flying = null;
+    const up = map.getCenterElevation(); if (!f || f.elevation || !up) { if (f && !f.elevation) map.setCenterClampedToGround(true); return; }
+    // Slide the target along the line of sight until it meets the street: same camera, same picture.
+    const p = map.getPitch() * Math.PI / 180, b = map.getBearing() * Math.PI / 180, [x, y] = city.toLocal(map.getCenter()), d = up * Math.tan(p), eye = map.transform.getCameraAltitude();
+    map.jumpTo({ center: place([x + Math.sin(b) * d, y + Math.cos(b) * d]), zoom: map.getZoom() - Math.log2(eye / (eye - up)), elevation: 0 }); map.setCenterClampedToGround(true);
+  }
+  for (const type of ['mousedown', 'touchstart', 'wheel']) map.on(type, stop);
+
+  /** Fly with the camera's target above street level, which MapLibre's own flights cannot do. */
+  function glide(to, ms, done) {
+    const goal = maplibregl.LngLat.convert(to.center), id = ++flight, from = { zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing(), elevation: map.getCenterElevation(), pad: map.getPadding() }, c = map.getCenter(), t0 = performance.now();
+    map.stop(); map.setCenterClampedToGround(false); flying = to;
+    const turn = ((to.bearing - from.bearing) % 360 + 540) % 360 - 180, a = city.toLocal(c), b = city.toLocal(goal);
+    // Long trips pull back first so you see where you are going.
+    const hop = Math.min(1.5, Math.max(0, Math.log2(Math.hypot(a[0] - b[0], a[1] - b[1]) / 700)) * .55);
+    const frame = now => {
+      if (id !== flight) return;
+      const t = calm ? 1 : Math.min(1, Math.max(0, (now - t0) / ms)), k = t < .5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2, m = (x, y) => x + (y - x) * k;
+      map.jumpTo({ center: [m(c.lng, goal.lng), m(c.lat, goal.lat)], zoom: m(from.zoom, to.zoom) - Math.sin(Math.PI * k) * hop, pitch: m(from.pitch, to.pitch), bearing: from.bearing + turn * k, elevation: m(from.elevation, to.elevation), padding: { top: 0, left: 0, right: m(from.pad.right, to.padding.right), bottom: m(from.pad.bottom, to.padding.bottom) } });
+      if (t < 1) requestAnimationFrame(frame); else { flying = null; done?.(); }
+    };
+    requestAnimationFrame(frame);
+  }
+  const place = ([x, y]) => { const m = city.local.elements; return new maplibregl.MercatorCoordinate(m[12] + x * m[0], m[13] + y * m[5], 0).toLngLat(); };
+
+  // ---- panel
+  function drawPanel(spot, open = 0) {
+    const el = $('panel'), many = spot.tenants.length > 1;
+    const lead = spot.tenants.some(o => o.name === spot.name) ? spot.address : spot.name || spot.address;
+    el.innerHTML = `<button id="close" aria-label="Close">×</button><h2>${esc(lead)}</h2>${lead !== spot.address ? `<p class="where">${esc(spot.address)}</p>` : ''}${many ? `<div class="tabs" role="group" aria-label="Organizations here">${spot.tenants.map((o, i) => `<button aria-pressed="${i === open}" style="--c:${o.color}">${esc(o.name)}</button>`).join('')}</div>` : ''}${card(spot.tenants[open], spot, index)}`;
+    el.scrollTop = 0; $('close').onclick = () => { endTour(); select(null); $('listBtn').focus(); };
+    el.querySelectorAll('.tabs button').forEach((b, i) => { b.onclick = () => { drawPanel(spot, i); el.querySelectorAll('.tabs button')[i].focus(); }; });
+  }
+
+  // ---- industries
+  function setIndustry(key) {
+    city.industry = key;
+    for (const b of $('chips').children) b.setAttribute('aria-pressed', String(b.dataset.id === key));
+    if (city.measure) city.placeSwarms();
+    if (city.selected) select(null);
+    else if (key && !city.measure && map.getZoom() > 15.4) map.easeTo({ zoom: 14.5, duration: calm ? 0 : 1600 });
+    wake();
+  }
+  for (const i of industries) {
+    const btn = document.createElement('button');
+    btn.dataset.id = i.id; btn.textContent = i.name; btn.style.setProperty('--c', i.color); btn.setAttribute('aria-pressed', 'false');
+    btn.onclick = () => { endTour(); setIndustry(city.industry === i.id ? null : i.id); btn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: calm ? 'auto' : 'smooth' }); };
+    $('chips').append(btn);
+  }
+
+  new ResizeObserver(([r]) => document.body.style.setProperty('--chips', `${Math.round(r.target.offsetHeight)}px`)).observe($('chips'));
+
+  // ---- compare by size
+  function setMode(mode) {
+    const m = MEASURES[mode] ?? null;
+    for (const b of $('modes').children) b.setAttribute('aria-pressed', String(b.dataset.mode === mode));
+    if (city.measure === m) return;
+    if (m && city.selected) select(null);
+    city.setMeasure(m); $('legend').hidden = !m; $('legend').textContent = m?.legend.replace('{place}', T.name) ?? '';
+    if (m) glide({ center: [home.center[0] + .006, home.center[1]], zoom: home.zoom - (small() ? 1 : .05), pitch: 64, bearing: home.bearing, elevation: 230, padding: { right: 0, bottom: 0 } }, 2200);
+    else if (!city.selected) glide({ center: map.getCenter(), zoom: map.getZoom(), pitch: 60, bearing: map.getBearing(), elevation: 0, padding: { right: 0, bottom: 0 } }, 900, () => map.setCenterClampedToGround(true));
+    wake();
+  }
+  for (const b of $('modes').children) b.onclick = () => { endTour(); setMode(b.dataset.mode); };
+  function drawCounts() {
+    const list = city.labels ?? [];
+    while (pool.length < list.length) { const p = document.createElement('span'); $('counts').append(p); pool.push(p); }
+    pool.forEach((p, i) => {
+      const l = list[i]; if (!l) { p.hidden = true; return; }
+      p.hidden = false;
+      const text = amount(l.fact, 'count'); if (p.textContent !== text) p.textContent = text;
+      p.style.transform = `translate(-50%,0) translate(${l.x.toFixed(1)}px,${(l.y + 3).toFixed(1)}px)`;
+    });
+  }
+
+  // ---- browse list
+  const closeList = () => { $('list').hidden = true; $('listBtn').setAttribute('aria-expanded', 'false'); };
+  $('listBtn').onclick = () => { const open = $('list').hidden; $('list').hidden = !open; $('listBtn').setAttribute('aria-expanded', String(open)); if (open && !small()) $('search').focus(); };
+  function drawList() {
+    const q = $('search').value.trim().toLowerCase(), box = $('results'); box.textContent = '';
+    for (const i of industries) {
+      const rows = orgs.filter(o => o.industries[0] === i.id && [o.name, i.name, ...o.people.filter(p => p.group === 'leader').map(p => p.name), ...o.presences.map(p => sites.find(x => x.id === p.site)?.address)].join(' ').toLowerCase().includes(q)).sort((a, b) => a.name.localeCompare(b.name));
+      if (!rows.length) continue;
+      const h = document.createElement('h2'); h.textContent = i.name; box.append(h);
+      for (const o of rows) {
+        const spot = city.spots.find(x => x.id === o.presences[0].site), btn = document.createElement('button'), size = best(o, 'employees');
+        btn.style.setProperty('--c', i.color); btn.innerHTML = `<i></i><span>${esc(o.name)}<small>${esc(spot.address)}</small></span>${size ? `<em>${size.value.toLocaleString('en-US')}</em>` : ''}`;
+        btn.onclick = () => { endTour(); select(spot); if (city.selected === spot) drawPanel(spot, spot.tenants.findIndex(t => t.id === o.id)); $('close').focus(); };
+        box.append(btn);
+      }
+    }
+    if (!box.children.length) { const p = document.createElement('p'); p.textContent = 'Nothing matches. Try a name, a street or an industry.'; box.append(p); }
+  }
+  $('search').oninput = drawList; drawList();
+
+  // ---- tour
+  let stopAt = -1, timer = 0;
+  const stops = (T.tour ?? []).map(id => city.spots.find(x => x.id === id)).filter(Boolean);
+  function tour(i) {
+    clearTimeout(timer); stopAt = i;
+    if (i >= stops.length) { select(null); setIndustry(null); setMode('people'); caption('Everyone at once', 'Every ball of lights is one employer, sized by how many people work there.', i); return; }
+    const spot = stops[i], o = spot.tenants[0]; if (city.measure) setMode('city'); if (city.industry) setIndustry(null);
+    select(spot); caption(o.name, o.stories.find(x => x.kind === 'fact')?.text ?? `${o.here.role} at ${spot.address}.`, i);
+    if (!calm) timer = setTimeout(() => tour(i + 1), 11000);
+  }
+  function caption(title, text, i) {
+    $('tour').hidden = false; document.body.classList.add('touring');
+    $('tourText').innerHTML = `<b>${esc(title)}</b> ${esc(text)}`; $('tourStep').textContent = `${i + 1} of ${stops.length + 1}`;
+    $('tourBack').disabled = i === 0; $('tourNext').textContent = i >= stops.length ? 'Finish' : 'Next';
+  }
+  function endTour() { if (stopAt < 0) return; clearTimeout(timer); stopAt = -1; $('tour').hidden = true; document.body.classList.remove('touring'); }
+  $('tourBtn').onclick = () => { closeList(); tour(0); $('tourNext').focus(); }; $('tourBtn').hidden = !stops.length;
+  $('tourNext').onclick = () => { if (stopAt >= stops.length) { endTour(); setMode('city'); $('tourBtn').focus(); } else tour(stopAt + 1); };
+  $('tourBack').onclick = () => { tour(Math.max(0, stopAt - 1)); if (!stopAt) $('tourNext').focus(); };
+  $('tourEnd').onclick = () => { endTour(); (city.selected ? $('close') : $('tourBtn')).focus(); };
+  // Taking the wheel pauses the tour; Next picks it up again.
+  for (const type of ['mousedown', 'touchstart', 'wheel']) map.on(type, () => clearTimeout(timer));
+
+  // ---- live trains
+  async function startTrains() {
+    let lines; try { lines = await load(`${dir}/transit.json`); } catch { return; }
+    if (map.getSource('rails')) return;
+    trains = new Trains(city, lines, T.transit);
+    map.addSource('rails', { type: 'geojson', data: { type: 'FeatureCollection', features: lines.flatMap(l => l.paths.map(p => ({ type: 'Feature', properties: { color: l.color }, geometry: { type: 'LineString', coordinates: p } }))) } });
+    const at = (id, width, blur, opacity) => map.addLayer({ id, type: 'line', source: 'rails', layout: { 'line-join': 'round', 'line-cap': 'round', visibility: 'none' }, paint: { 'line-color': ['get', 'color'], 'line-width': width, 'line-blur': blur, 'line-opacity': opacity } }, 'city');
+    at('rails-glow', 12, 11, .32); at('rails', 1.6, 0, .55);
+    let wait = 0;
+    const btn = $('trainBtn'), tick = async () => {
+      clearTimeout(wait); if (!trains.on) return;
+      if (!document.hidden) try { await trains.load(); btn.title = `${trains.count} trains running now`; btn.classList.remove('off'); wake(); } catch { btn.title = 'Live trains are not answering. Trying again.'; btn.classList.add('off'); }
+      clearTimeout(wait); wait = setTimeout(tick, 12000);
+    };
+    const show = on => { trains.on = on; btn.setAttribute('aria-pressed', String(on)); for (const id of ['rails-glow', 'rails']) map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'); tick(); wake(); };
+    btn.hidden = false; btn.onclick = () => show(!trains.on); show(true);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
+  }
+
+  // ---- pointer and keys
+  const box = () => { const c = map.getContainer(); return [c.clientWidth, c.clientHeight]; };
+  map.on('click', ev => { const hit = city.pick(ev.point.x, ev.point.y, ...box()); if (stopAt >= 0 && hit) endTour(); select(hit?.spot ?? null); if (hit?.company && hit.spot === city.selected) { const i = hit.spot.tenants.findIndex(o => o.id === hit.company.id); if (i >= 0) drawPanel(hit.spot, i); } });
+  let hover = 0;
+  map.on('mousemove', ev => {
+    if (map.isMoving() && !spin) { $('tip').hidden = true; map.getCanvas().style.cursor = ''; return; }
+    cancelAnimationFrame(hover); hover = requestAnimationFrame(() => {
+      const hit = city.pick(ev.point.x, ev.point.y, ...box()), tip = $('tip');
+      map.getCanvas().style.cursor = hit ? 'pointer' : ''; tip.hidden = !hit || hit.spot === city.selected;
+      if (hit) { tip.textContent = hit.company?.name ?? hit.spot.tenants.map(t => t.name).join(' and '); tip.style.transform = `translate(${Math.min(ev.point.x + 14, innerWidth - 260)}px,${ev.point.y + 16}px)`; }
+    });
+  });
+  map.on('mouseout', () => { cancelAnimationFrame(hover); $('tip').hidden = true; });
+  addEventListener('hashchange', () => { const spot = city.spots.find(x => x.id === decodeURIComponent(location.hash.slice(1))); if (spot) { endTour(); select(spot); } });
+  addEventListener('keydown', ev => {
+    if (ev.key !== 'Escape') return;
+    if (!$('list').hidden) { closeList(); $('listBtn').focus(); } else if (stopAt >= 0) endTour(); else if (city.selected) select(null); else if (city.measure) setMode('city'); else if (city.industry) setIndustry(null);
+  });
+}
+
+start().catch(err => { console.error(err); $('status').textContent = 'The city could not load. Refresh to try again.'; });

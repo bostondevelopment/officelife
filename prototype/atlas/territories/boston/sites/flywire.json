@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "flywire",
+  "name": null,
+  "type": "office",
+  "address": "141 Tremont Street, 10th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5eecc16c"
+    ]
+  }
+}

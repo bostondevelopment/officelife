@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Activities",
+  "description": "What goes on at a place, inside the windows and outdoors. A site uses its own activity, else its main organization's, else its site type's, else its industry's.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "name": {
+        "type": "string"
+      },
+      "windows": {
+        "enum": [
+          "office",
+          "hospital",
+          "classroom",
+          "lab",
+          "crowd",
+          "gallery",
+          "robots",
+          "studio",
+          "hotel"
+        ]
+      },
+      "homes": {
+        "enum": [
+          "dorm"
+        ],
+        "description": "Windows of the buildings where people live"
+      },
+      "busy": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 3,
+        "description": "Walkers, relative to a busy campus"
+      },
+      "groups": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Share who walk together"
+      },
+      "cast": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "minProperties": 1,
+        "description": "Cast id and its share"
+      },
+      "gather": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "chat",
+            "circle",
+            "frisbee",
+            "class",
+            "robots"
+          ]
+        }
+      },
+      "pitches": {
+        "enum": [
+          "soccer"
+        ]
+      },
+      "vehicles": {
+        "enum": [
+          "ambulance",
+          "taxi"
+        ]
+      },
+      "game": {
+        "enum": [
+          "baseball"
+        ],
+        "description": "Needs a playing direction in the site record"
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "windows",
+      "busy",
+      "groups",
+      "cast",
+      "gather"
+    ],
+    "additionalProperties": false
+  }
+}

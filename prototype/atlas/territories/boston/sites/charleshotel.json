@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "charleshotel",
+  "name": "The Charles Hotel",
+  "type": "hotel",
+  "address": "1 Bennett Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2ae62d61"
+    ]
+  }
+}

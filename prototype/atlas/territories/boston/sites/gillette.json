@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "gillette",
+  "name": "World Shaving Headquarters",
+  "type": "factory",
+  "address": "One Gillette Park",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "355fa9fc"
+    ],
+    "landmark": "fccc8231"
+  }
+}

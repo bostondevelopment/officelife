@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bcbsma",
+  "name": "Blue Cross Blue Shield of MA",
+  "industries": [
+    "insurer"
+  ],
+  "logo": {
+    "file": "bcbsma.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:bcbsma",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 90,
+      "source": "https://www.bluecrossma.org/myblue/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 4200,
+      "scope": "worldwide, before 2025 buyouts",
+      "scopeLevel": "system",
+      "asOf": "October 2025",
+      "source": "https://www.statnews.com/2025/10/09/blue-cross-buyouts-workers-financial-struggles/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "openings",
+      "value": 43,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 10300000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://newsroom.bluecrossma.com/2026-02-27-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-ANNOUNCES-LATEST-RESULTS",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "members",
+      "value": 3000000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "November 2026",
+      "source": "https://newsroom.bluecrossma.com/2026-11-13-Blue-Cross-Blue-Shield-of-Massachusetts-Announces-Third-Quarter-2026-Financial-Results",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sarah Iselin",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://newsroom.bluecrossma.com/2025-12-09-KATE-WALSH-ELECTED-TO-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-BOARD-OF-DIRECTORS",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ruby Kam",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://newsroom.bluecrossma.com/2025-12-09-KATE-WALSH-ELECTED-TO-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-BOARD-OF-DIRECTORS",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Corey Thomas",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://newsroom.bluecrossma.com/2025-12-09-KATE-WALSH-ELECTED-TO-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-BOARD-OF-DIRECTORS",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kate Walsh",
+      "title": "Director",
+      "group": "board",
+      "source": "https://newsroom.bluecrossma.com/2025-12-09-KATE-WALSH-ELECTED-TO-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-BOARD-OF-DIRECTORS",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Peter Long",
+      "title": "Director",
+      "group": "board",
+      "source": "https://newsroom.bluecrossma.com/2025-12-09-KATE-WALSH-ELECTED-TO-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-BOARD-OF-DIRECTORS",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The insurer lost $222.8 million in 2025 even though it took in $10.3 billion in revenue.",
+      "source": "https://newsroom.bluecrossma.com/2026-02-27-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-ANNOUNCES-LATEST-RESULTS"
+    },
+    {
+      "kind": "news",
+      "text": "Offered voluntary buyouts to about 750 employees in October 2025 after large losses; reported a profit in the first half of 2026."
+    }
+  ],
+  "domain": "bluecrossma.org",
+  "founded": 1937
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "fairmontcopley",
+  "name": "Fairmont Copley Plaza",
+  "industries": [
+    "travel"
+  ],
+  "domain": "fairmont.com",
+  "founded": 1912,
+  "logo": {
+    "file": "fairmontcopley.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:fairmontcopley",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Copley_Plaza_Hotel"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Tabish Siddiquie",
+      "title": "General Manager",
+      "group": "leader",
+      "source": "https://www.boston.gov/news/celebrating-copley-plaza-hotel-bostons-new-landmark",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A black Labrador named Cori Copley serves as the hotel's canine ambassador and greets guests in the lobby.",
+      "date": "2026-12",
+      "source": "https://www.fairmont.com/en/hotels/boston/fairmont-copley-plaza.html"
+    },
+    {
+      "kind": "news",
+      "text": "Boston designated the 1912 hotel a City Landmark in 2026; the hotel celebrated on August 13.",
+      "date": "2026-08",
+      "source": "https://www.boston.gov/news/celebrating-copley-plaza-hotel-bostons-new-landmark"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "datadog",
+  "name": "225 Franklin Street",
+  "type": "office",
+  "address": "225 Franklin St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a23a32e3"
+    ]
+  }
+}

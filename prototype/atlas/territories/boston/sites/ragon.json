@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ragon",
+  "name": null,
+  "type": "lab",
+  "address": "600 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "31419972"
+    ]
+  }
+}

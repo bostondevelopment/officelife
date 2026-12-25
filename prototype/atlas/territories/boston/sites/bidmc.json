@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bidmc",
+  "name": "Beth Israel Deaconess Medical Center",
+  "type": "hospital",
+  "address": "330 Brookline Ave",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "2f03d394",
+      "3a15358d"
+    ],
+    "defaultHeight": 24
+  }
+}

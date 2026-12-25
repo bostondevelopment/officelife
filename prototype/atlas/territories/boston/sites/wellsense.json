@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wellsense",
+  "name": null,
+  "type": "office",
+  "address": "100 City Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cb4802a3"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cambridgecity",
+  "name": "Cambridge City Hall",
+  "type": "civic",
+  "address": "795 Massachusetts Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "daa9ad8b"
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "gevernova",
+  "name": "GE Vernova",
+  "industries": [
+    "energy",
+    "brand"
+  ],
+  "logo": {
+    "file": "gevernova.png",
+    "aspect": 3.0,
+    "source": "https://commons.wikimedia.org/wiki/File:GE_Vernova_logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:charles58",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.gevernova.com/sites/default/files/gevernova_2025_form10-k.pdf",
+      "rank": 87
+    }
+  ],
+  "domain": "gevernova.com",
+  "founded": 2024,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 75000,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://www.gevernova.com/sites/default/files/gevernova_2025_form10-k.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "openings",
+      "value": 2187,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 38100000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.gevernova.com/news/press-releases/ge-vernova-reports-fourth-quarter-full-year-2025-financial-results",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Scott Strazik",
+      "title": "CEO and President",
+      "group": "leader",
+      "source": "https://www.gevernova.com/about/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kenneth Parks",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.gevernova.com/sites/default/files/gevernova_2026_proxy_statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Pablo Koziner",
+      "title": "Chief Commercial and Operations Officer",
+      "group": "executive",
+      "source": "https://www.gevernova.com/sites/default/files/gevernova_2026_proxy_statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Lola Lin",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.gevernova.com/sites/default/files/gevernova_2026_proxy_statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Steven Baert",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.gevernova.com/sites/default/files/gevernova_2026_proxy_statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Stephen Angel",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.gevernova.com/sites/default/files/gevernova_2026_proxy_statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Nicholas K. Akins",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.gevernova.com/sites/default/files/gevernova_2026_proxy_statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Matthew Harris",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.gevernova.com/sites/default/files/gevernova_2026_proxy_statement.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Cambridge headquarters was built for only about 200 of the company's employees.",
+      "source": "https://www.gevernova.com/news/reports/powering-ge-vernova-opens-new-headquarters-cambridge-massachusetts"
+    },
+    {
+      "kind": "news",
+      "text": "From 1 January 2027 Scott Strazik also becomes board chair and Stephen Angel lead independent director. Claire McDonough takes over as CFO from Kenneth Parks on 1 January 2027.",
+      "source": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board"
+    }
+  ]
+}

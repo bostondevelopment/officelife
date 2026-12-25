@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "vertex",
+  "name": "Fan Pier",
+  "type": "lab",
+  "address": "50 Northern Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "66219f51",
+      "97daddb5"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mit",
+  "name": "Massachusetts Institute of Technology",
+  "type": "university",
+  "address": "77 Massachusetts Ave",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "7315ff9f"
+    ],
+    "landmark": "61c3ac35"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "labcentral",
+  "name": "LabCentral",
+  "legalName": "LabCentral",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "labcentral.org",
+  "founded": 2013,
+  "logo": {
+    "file": "labcentral.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:labcentral",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://labcentral.org/about/team/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 3,
+      "approx": false,
+      "scope": "Jobs on LabCentral's Greenhouse board, all its sites",
+      "scopeLevel": "system",
+      "asOf": "December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/labcentral/jobs",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Maggie O'Toole",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://labcentral.org/about/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Abby Johnson",
+      "title": "VP, Operations",
+      "group": "executive",
+      "source": "https://labcentral.org/about/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Kamran Tavangar",
+      "title": "Head of Science and Partnerships",
+      "group": "executive",
+      "source": "https://labcentral.org/about/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Johannes Fruehauf",
+      "title": "Executive Chairman",
+      "group": "board",
+      "source": "https://labcentral.org/about/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Peter Parker",
+      "title": "Co-founder, Director",
+      "group": "board",
+      "source": "https://labcentral.org/about/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Jo Viney",
+      "title": "Director",
+      "group": "board",
+      "source": "https://labcentral.org/about/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Steve Tregay",
+      "title": "Director",
+      "group": "board",
+      "source": "https://labcentral.org/about/team/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Susan Windham-Bannister",
+      "title": "Director",
+      "group": "board",
+      "source": "https://labcentral.org/about/team/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Startups share benches here: LabCentral companies have raised $21.85 billion since it opened in 2013.",
+      "date": "2025",
+      "source": "https://www.labcentral.org/2025-impact-report"
+    },
+    {
+      "kind": "news",
+      "text": "LabCentral and C10 Labs began their second AI BioHub cohort of 16 teams in March 2026.",
+      "date": "2026-03",
+      "source": "https://www.labcentral.org/events-and-media/blog/kicking-off-the-second-cohort-of-the-ai-biohub-accelerator-program"
+    }
+  ]
+}

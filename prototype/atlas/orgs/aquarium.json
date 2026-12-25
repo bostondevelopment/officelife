@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "aquarium",
+  "name": "New England Aquarium",
+  "industries": [
+    "venue"
+  ],
+  "logo": {
+    "file": "aquarium.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:aquarium",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://www.neaq.org/about-us/board-leadership/",
+      "rank": 31
+    }
+  ],
+  "domain": "neaq.org",
+  "founded": 1969,
+  "facts": [
+    {
+      "metric": "expenses",
+      "value": 55300000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42297514",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "visitors",
+      "value": 1000000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "current",
+      "source": "https://www.neaq.org/person/vikki-n-spruill/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Vikki N. Spruill",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.neaq.org/about-us/board-leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kim Fontes",
+      "title": "Chief of Staff and Business Operations",
+      "group": "executive",
+      "source": "https://www.neaq.org/about-us/board-leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Letise LaFeir",
+      "title": "Chief of Conservation and Stewardship",
+      "group": "executive",
+      "source": "https://www.neaq.org/about-us/board-leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Katie McConnell",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.neaq.org/about-us/board-leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Thomas R. Burton III",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.neaq.org/about-us/board-leadership/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The aquarium opened in 1969; its 200,000-gallon Giant Ocean Tank followed in 1970.",
+      "source": "https://en.wikipedia.org/wiki/New_England_Aquarium"
+    }
+  ]
+}

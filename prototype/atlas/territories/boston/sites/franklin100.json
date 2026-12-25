@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "franklin100",
+  "name": null,
+  "type": "office",
+  "address": "100 Franklin Street, 2nd Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "aca3748c"
+    ]
+  }
+}

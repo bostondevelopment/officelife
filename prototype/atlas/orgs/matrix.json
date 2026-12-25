@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "matrix",
+  "name": "Matrix",
+  "legalName": "Matrix Partners",
+  "industries": [
+    "investing"
+  ],
+  "domain": "matrix.vc",
+  "logo": {
+    "file": "matrix.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:matrix",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.matrix.vc/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 800000000,
+      "approx": false,
+      "scope": "Matrix Partners XII fund",
+      "scopeLevel": "world",
+      "asOf": "2022",
+      "source": "https://www.gunder.com/news/matrix-partners-announces-its-800m-fund-matrix-partners-xii",
+      "label": "Latest announced US fund",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Antonio Rodriguez",
+      "title": "Investor",
+      "group": "executive",
+      "source": "https://matrix.vc/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Stan Reiss",
+      "title": "Investor",
+      "group": "executive",
+      "source": "https://matrix.vc/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Andrea Black",
+      "title": "COO",
+      "group": "executive",
+      "source": "https://matrix.vc/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Erin Mauro",
+      "title": "CFO",
+      "group": "executive",
+      "source": "https://matrix.vc/team",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Matrix is a backer of the Cambridge AI music company Suno.",
+      "source": "https://suno.com/blog/series-d-announcement"
+    },
+    {
+      "kind": "news",
+      "text": "Matrix joined Suno's $400 million-plus Series D as a returning investor.",
+      "source": "https://suno.com/blog/series-d-announcement",
+      "date": "2026-06"
+    }
+  ]
+}

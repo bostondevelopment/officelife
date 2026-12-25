@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "suffolk",
+  "name": "Suffolk University",
+  "industries": [
+    "education"
+  ],
+  "logo": {
+    "file": "suffolk.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:suffolk",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://www.suffolk.edu/about/suffolk-at-a-glance",
+      "rank": 76
+    }
+  ],
+  "domain": "suffolk.edu",
+  "founded": 1906,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1310,
+      "scope": "university, full- and part-time (IPEDS via third party)",
+      "scopeLevel": "world",
+      "asOf": "2024-25",
+      "source": "https://www.univstats.com/staffs/suffolk-university/",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "endowment",
+      "value": 250000000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal 2024",
+      "source": "https://suffolk.edu/about/directory/office-of-the-chief-financial-officer/letter-about-audited-financial-statements",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "students",
+      "value": 5899,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fall 2026",
+      "source": "https://www.suffolk.edu/about/suffolk-at-a-glance",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Marisa Kelly",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.suffolk.edu/news-features/news/2026/06/12/19/10/dorothy-savarese-to-lead-suffolk-board-of-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dorothy A. Savarese",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.suffolk.edu/news-features/news/2026/06/12/19/10/dorothy-savarese-to-lead-suffolk-board-of-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Joseph Delisi",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.suffolk.edu/news-features/news/2026/06/12/19/10/dorothy-savarese-to-lead-suffolk-board-of-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Marie-Louis Skafte",
+      "title": "Secretary",
+      "group": "board",
+      "source": "https://www.suffolk.edu/news-features/news/2026/06/12/19/10/dorothy-savarese-to-lead-suffolk-board-of-trustees",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Suffolk began in 1906 as an evening law class that Gleason Archer taught at his home in Roxbury.",
+      "source": "https://www.suffolk.edu/about/mission-history/suffolk-history"
+    }
+  ]
+}

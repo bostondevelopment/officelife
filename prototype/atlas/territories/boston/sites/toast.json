@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "toast",
+  "name": "333 Summer Street",
+  "type": "office",
+  "address": "333 Summer St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1196df24"
+    ]
+  }
+}

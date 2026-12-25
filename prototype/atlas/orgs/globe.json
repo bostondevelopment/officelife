@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "globe",
+  "name": "The Boston Globe",
+  "legalName": "Boston Globe Media Partners, LLC",
+  "industries": [
+    "media"
+  ],
+  "domain": "bostonglobe.com",
+  "logo": {
+    "file": "globe.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:exchangeplace",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonglobemedia.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Linda Henry",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.bostonglobemedia.com/senior-leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Henry",
+      "title": "Publisher",
+      "group": "executive",
+      "source": "https://www.bostonglobemedia.com/senior-leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dhiraj Nayar",
+      "title": "President",
+      "group": "executive",
+      "source": "https://www.bostonglobemedia.com/senior-leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Brian McGrory",
+      "title": "Editor",
+      "group": "executive",
+      "source": "https://www.bostonglobemedia.com/senior-leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dan Krockmalnic",
+      "title": "Chief Operating Officer and General Counsel",
+      "group": "executive",
+      "source": "https://www.bostonglobemedia.com/senior-leadership",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its parent also owns Boston.com, STAT and Boston Magazine.",
+      "source": "https://www.bostonglobemedia.com/senior-leadership"
+    },
+    {
+      "kind": "news",
+      "text": "Brian McGrory returned as the Globe's editor on 5 January 2026.",
+      "source": "https://www.boston.com/news/the-boston-globe/2025/12/15/brian-mcgrory-to-rejoin-boston-globe-as-editor/",
+      "date": "2025-12"
+    }
+  ]
+}

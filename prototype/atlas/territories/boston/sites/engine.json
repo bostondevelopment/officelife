@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "engine",
+  "name": null,
+  "type": "lab",
+  "address": "750 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a0b39155"
+    ]
+  }
+}

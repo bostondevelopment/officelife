@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "childrens",
+  "name": "Boston Children's Hospital",
+  "type": "hospital",
+  "address": "300 Longwood Ave",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "4ef5cfc2"
+    ],
+    "defaultHeight": 30
+  }
+}

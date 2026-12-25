@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mgh",
+  "name": "Massachusetts General Hospital",
+  "type": "hospital",
+  "address": "55 Fruit St",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "e9af7e00"
+    ],
+    "landmark": "58c7e1db",
+    "defaultHeight": 24
+  }
+}

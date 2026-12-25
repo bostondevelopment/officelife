@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ibm",
+  "name": "IBM Research",
+  "legalName": "International Business Machines Corporation",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "research.ibm.com",
+  "presences": [
+    {
+      "site": "boston:ibm",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://research.ibm.com/labs/cambridge"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 67500000000,
+      "approx": false,
+      "scope": "all of IBM worldwide",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://newsroom.ibm.com/2026-01-28-IBM-RELEASES-FOURTH-QUARTER-RESULTS",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "David Cox",
+      "title": "IBM co-director, MIT-IBM Computing Research Lab",
+      "group": "leader",
+      "source": "https://newsroom.ibm.com/2026-04-29-the-mit-ibm-computing-research-lab-launches-to-shape-the-future-of-ai-and-quantum-computing",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "IBM's Cambridge lab builds AI that underpins watsonx and shares its space with MIT researchers.",
+      "source": "https://research.ibm.com/labs/cambridge"
+    },
+    {
+      "kind": "news",
+      "text": "IBM and MIT launched the MIT-IBM Computing Research Lab, covering AI and quantum computing.",
+      "source": "https://newsroom.ibm.com/2026-04-29-the-mit-ibm-computing-research-lab-launches-to-shape-the-future-of-ai-and-quantum-computing",
+      "date": "2026-04"
+    }
+  ]
+}

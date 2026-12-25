@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ptc",
+  "name": "121 Seaport",
+  "type": "office",
+  "address": "121 Seaport Blvd",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1f6dc130"
+    ]
+  }
+}

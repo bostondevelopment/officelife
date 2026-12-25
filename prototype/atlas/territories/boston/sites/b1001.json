@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "b1001",
+  "name": "1001 Boylston",
+  "type": "office",
+  "address": "1001 Boylston St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e1853520"
+    ]
+  }
+}

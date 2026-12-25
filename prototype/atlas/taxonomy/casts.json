@@ -1,0 +1,18 @@
+[
+  {"id": "worker", "name": "Office worker", "tops": ["#3d5a80", "#e0e6ec", "#6d7f92", "#a8485a", "#2f6f6a"], "legs": ["#26303c", "#3a4654", "#4b4137"], "wears": ["bag"], "chance": 0.45},
+  {"id": "visitor", "name": "Visitor", "tops": ["#d98c5f", "#7aa5c9", "#d8c27a", "#9a7bb5", "#c9d1d8"], "legs": ["#2e4a6b", "#30343c", "#6b5a48"], "wears": ["bag"], "chance": 0.25},
+  {"id": "student", "name": "Student", "tops": ["#e2574c", "#4d9de0", "#f2c14e", "#7bc47f", "#e9ecef", "#b388eb", "#ff9f68"], "legs": ["#2e4a6b", "#30343c", "#7d8590"], "wears": ["backpack"], "chance": 0.88},
+  {"id": "teacher", "name": "Teacher", "tops": ["#8a6d4f", "#4f6272", "#7a4b57"], "legs": ["#3b352e", "#26303c"], "wears": ["bag", "jacket"], "chance": 0.9},
+  {"id": "doctor", "name": "Doctor", "tops": ["#f7fbff"], "legs": ["#3c6e91", "#2f3b47"], "wears": ["coat"], "chance": 1},
+  {"id": "nurse", "name": "Nurse", "tops": ["#2fb5c0", "#3f7fe0", "#7c6be0"], "legs": ["#2fa0ab", "#386fc4", "#6d5dcb"], "wears": [], "chance": 0},
+  {"id": "patient", "name": "Patient", "tops": ["#cfe3ea", "#d9cfe8"], "legs": ["#b7ccd4", "#c3bad2"], "wears": ["wheelchair"], "chance": 0.7},
+  {"id": "scientist", "name": "Scientist", "tops": ["#f3f6f8", "#eef2f4"], "legs": ["#30343c", "#2e4a6b"], "wears": ["coat"], "chance": 0.8},
+  {"id": "maker", "name": "Factory worker", "tops": ["#ff8f3a", "#ffc83a", "#4d6f93"], "legs": ["#2f3b47", "#26303c"], "wears": ["helmet"], "chance": 0.9},
+  {"id": "fan", "name": "Fan", "tops": ["#d8343f", "#f2f4f6", "#17375e", "#d8343f", "#c42b36", "#8fa3b5"], "legs": ["#2e4a6b", "#30343c"], "wears": ["cap"], "chance": 0.55},
+  {"id": "steward", "name": "Stadium staff", "tops": ["#ffd23f"], "legs": ["#26303c"], "wears": ["cap"], "chance": 1},
+  {"id": "traveler", "name": "Traveler", "tops": ["#d98c5f", "#7aa5c9", "#5d7f8c", "#c9d1d8", "#a8485a"], "legs": ["#2e4a6b", "#30343c", "#6b5a48"], "wears": ["suitcase"], "chance": 0.8},
+  {"id": "porter", "name": "Hotel staff", "tops": ["#7a1f2b"], "legs": ["#1d232b"], "wears": ["cap"], "chance": 0.8},
+  {"id": "officer", "name": "Public servant", "tops": ["#2c3e57", "#5c6b7d", "#e0e6ec"], "legs": ["#26303c", "#3a4654"], "wears": ["bag", "jacket"], "chance": 0.7},
+  {"id": "crew", "name": "Camera crew", "tops": ["#2a2f36", "#454c55", "#7c2f4a"], "legs": ["#26303c"], "wears": ["cap"], "chance": 0.5},
+  {"id": "shopper", "name": "Shopper", "tops": ["#e2574c", "#7aa5c9", "#d8c27a", "#9a7bb5", "#7bc47f"], "legs": ["#2e4a6b", "#30343c"], "wears": ["bag"], "chance": 0.8}
+]

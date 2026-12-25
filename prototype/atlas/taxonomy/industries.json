@@ -1,0 +1,18 @@
+[
+  {"id": "ai", "name": "AI", "color": "#8f9bff", "activity": "office", "order": 1},
+  {"id": "software", "name": "Tech", "color": "#ff6a83", "order": 2, "activity": "office"},
+  {"id": "robotics", "name": "Robotics & hardware", "color": "#ff9d6e", "activity": "workshop", "order": 3},
+  {"id": "biotech", "name": "Biotech", "color": "#c08bff", "order": 4, "activity": "lab"},
+  {"id": "health", "name": "Health care", "color": "#4fc3ff", "order": 5, "activity": "hospital"},
+  {"id": "education", "name": "Education", "color": "#ff8552", "order": 6, "activity": "campus"},
+  {"id": "energy", "name": "Energy & climate", "color": "#4fe0e0", "activity": "lab", "order": 7},
+  {"id": "investing", "name": "Investing", "color": "#d9e36a", "order": 8, "activity": "office"},
+  {"id": "bank", "name": "Banking", "color": "#45dcae", "order": 9, "activity": "office"},
+  {"id": "insurer", "name": "Insurance", "color": "#ffb545", "order": 10, "activity": "office"},
+  {"id": "services", "name": "Law & consulting", "color": "#c9b28a", "activity": "office", "order": 11},
+  {"id": "government", "name": "Government", "color": "#9fb4d8", "activity": "civic", "order": 12},
+  {"id": "media", "name": "Media", "color": "#f284b6", "activity": "studio", "order": 13},
+  {"id": "travel", "name": "Travel & hotels", "color": "#f7d36b", "activity": "hotel", "order": 14},
+  {"id": "brand", "name": "Consumer brands", "color": "#ff7ad9", "order": 15, "activity": "office"},
+  {"id": "venue", "name": "Sports & culture", "color": "#8df06a", "order": 16, "activity": "arena"}
+]

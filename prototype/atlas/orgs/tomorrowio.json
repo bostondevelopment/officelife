@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tomorrowio",
+  "name": "Tomorrow.io",
+  "legalName": "The Tomorrow Companies Inc.",
+  "industries": [
+    "ai",
+    "energy",
+    "software"
+  ],
+  "domain": "tomorrow.io",
+  "logo": {
+    "file": "tomorrowio.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:tomorrowio",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.tomorrow.io/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 210000000,
+      "approx": false,
+      "scope": "Series F round total",
+      "scopeLevel": "world",
+      "asOf": "May 2026",
+      "source": "https://www.tomorrow.io/?p=72144",
+      "label": "Series F raised",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "openings",
+      "value": 18,
+      "approx": false,
+      "scope": "all open jobs on the company job board; 6 list Boston",
+      "scopeLevel": "world",
+      "asOf": "December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/tomorrow/jobs",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Shimon Elkabetz",
+      "title": "CEO and Co-Founder",
+      "group": "leader",
+      "source": "https://www.tomorrow.io/?p=72144",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Tomorrow.io added $35 million to its Series F, bringing the round to $210 million.",
+      "date": "2026-05",
+      "source": "https://www.tomorrow.io/?p=72144"
+    },
+    {
+      "kind": "fact",
+      "text": "This Boston weather company launches its own satellites to feed its AI forecasts.",
+      "date": "2026-02",
+      "source": "https://siliconangle.com/2026/02/03/tomorrow-io-raises-175m-deploy-ai-native-weather-satellite-constellation/"
+    }
+  ]
+}

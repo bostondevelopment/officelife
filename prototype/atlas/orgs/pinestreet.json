@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "pinestreet",
+  "name": "Pine Street Inn",
+  "legalName": "Pine Street Inn, Inc.",
+  "industries": [
+    "services"
+  ],
+  "domain": "pinestreetinn.org",
+  "founded": 1969,
+  "logo": {
+    "file": "pinestreet.png",
+    "aspect": 1.22
+  },
+  "presences": [
+    {
+      "site": "boston:pinestreet",
+      "role": "Headquarters and shelter",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.pinestreetinn.org/about-us/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "expenses",
+      "value": 103363171,
+      "approx": false,
+      "scope": "total operating expenses, year ended June 30, 2025",
+      "scopeLevel": "territory",
+      "asOf": "2025",
+      "source": "https://www.pinestreetinn.org/wp-content/uploads/Pine-Street-Inn-Inc.-FY2025-Financial-Statements.pdf",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "employees",
+      "value": 700,
+      "approx": true,
+      "scope": "stated as 'nearly 700 employees' (careers page, undated)",
+      "scopeLevel": "territory",
+      "asOf": "2026",
+      "source": "https://www.pinestreetinn.org/about-us/careers/",
+      "status": "single-source",
+      "place": "boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Lyndia Downie",
+      "title": "President & Executive Director",
+      "group": "leader",
+      "source": "https://www.pinestreetinn.org/about-us/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "April Stevens",
+      "title": "Deputy Director",
+      "group": "executive",
+      "source": "https://www.pinestreetinn.org/about-us/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Daryl Jones",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.pinestreetinn.org/about-us/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "April Gately",
+      "title": "Chief of Programs",
+      "group": "executive",
+      "source": "https://www.pinestreetinn.org/about-us/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Rebecca Crawford",
+      "title": "Chief Advancement Officer",
+      "group": "executive",
+      "source": "https://www.pinestreetinn.org/about-us/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Megan Gates",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://www.pinestreetinn.org/about-us/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "James MacPhee",
+      "title": "Vice Chair & Treasurer",
+      "group": "board",
+      "source": "https://www.pinestreetinn.org/about-us/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Laura J. Sen",
+      "title": "Clerk",
+      "group": "board",
+      "source": "https://www.pinestreetinn.org/about-us/leadership/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Pine Street began in 1969 as an alternative to the streets for about 200 men struggling with alcoholism.",
+      "date": "1969",
+      "source": "https://www.pinestreetinn.org/about-us/history"
+    },
+    {
+      "kind": "news",
+      "text": "Pine Street and The Community Builders opened 99 apartments for formerly homeless older adults in Dorchester.",
+      "date": "2026-10",
+      "source": "https://www.boston25news.com/news/local/former-dorchester-hotel-transformed-into-affordable-housing-older-adults/YAE6MOZ6RZEQ5NLWYWGWGOA7ZU/"
+    }
+  ]
+}

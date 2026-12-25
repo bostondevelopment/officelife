@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bunkerhill",
+  "name": "Bunker Hill Community College",
+  "industries": [
+    "education"
+  ],
+  "logo": {
+    "file": "bunkerhill.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:bunkerhill",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://bhcc.edu/officeofthepresident/",
+      "rank": 106
+    }
+  ],
+  "domain": "bhcc.edu",
+  "founded": 1973,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 867,
+      "scope": "college, full- and part-time (IPEDS via third party)",
+      "scopeLevel": "world",
+      "asOf": "2024-25",
+      "source": "https://www.univstats.com/staffs/bunker-hill-community-college/",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "students",
+      "value": 16000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "undated",
+      "source": "https://bhcc.edu/officeofthepresident/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Pam Eddinger",
+      "title": "President",
+      "group": "leader",
+      "source": "https://bhcc.edu/news/2026/march/bhcc-president-pam-eddinger-discusses-redefining-education-on-national-podcast.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "William J. Walczak",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://bhcc.edu/boardoftrustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "R. Kelly Cameron",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://bhcc.edu/boardoftrustees/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The main campus stands on the site of the old Charlestown State Prison.",
+      "source": "https://en.wikipedia.org/wiki/Bunker_Hill_Community_College"
+    }
+  ]
+}

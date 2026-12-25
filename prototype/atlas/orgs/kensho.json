@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kensho",
+  "name": "Kensho",
+  "legalName": "Kensho Technologies",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "kensho.com",
+  "founded": 2013,
+  "logo": {
+    "file": "kensho.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:kensho",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://kensho.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Bhavesh Dayalji",
+      "title": "Head of Kensho Data & Intelligence, S&P Global",
+      "group": "leader",
+      "source": "https://press.spglobal.com/2026-07-06-S-P-Global-Evolves-Market-Intelligence-Operating-Model-to-Accelerate-Agentic-Solutions,-Platform-Capabilities-and-Innovation-Announces-Executive-Leadership-Changes",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Peter Licursi",
+      "title": "Head of AI and Growth, Kensho Data and Platforms",
+      "group": "executive",
+      "source": "https://kensho.com/about",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Kensho came out of Harvard and MIT in 2013 and was bought by S&P Global in 2018.",
+      "source": "https://kensho.com/about"
+    },
+    {
+      "kind": "news",
+      "text": "S&P Global split Market Intelligence into two units, one named Kensho Data & Platforms.",
+      "source": "https://press.spglobal.com/2026-07-06-S-P-Global-Evolves-Market-Intelligence-Operating-Model-to-Accelerate-Agentic-Solutions,-Platform-Capabilities-and-Innovation-Announces-Executive-Leadership-Changes",
+      "date": "2026-07"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "beaconpress",
+  "name": "Beacon Press",
+  "legalName": "Beacon Press",
+  "industries": [
+    "media"
+  ],
+  "domain": "beacon.org",
+  "founded": 1854,
+  "presences": [
+    {
+      "site": "boston:beaconpress",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://beacon.org/Assets/ClientPages/RightsPermissions.aspx"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Gayatri Patnaik",
+      "title": "Director",
+      "group": "leader",
+      "source": "https://agenceelianebenisti.com/wp-content/uploads/2026/03/BEACON-PRESS-London-Book-Fair-2026-Catalog.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Caitlin Meyer",
+      "title": "Director of Publicity",
+      "group": "executive",
+      "source": "https://www.shelf-awareness.com/theshelf/2026-08-31/caitlin_meyer_named_director_of_publicity_at_beacon_press.html",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 1971 Beacon was first to publish the Pentagon Papers in book form, the Senator Gravel Edition.",
+      "source": "https://beacon.org/Assets/ClientPages/History.aspx"
+    },
+    {
+      "kind": "news",
+      "text": "Caitlin Meyer was named Beacon's director of publicity in August 2026.",
+      "source": "https://www.shelf-awareness.com/theshelf/2026-08-31/caitlin_meyer_named_director_of_publicity_at_beacon_press.html",
+      "date": "2026-08"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "vicinity",
+  "name": "Vicinity Energy",
+  "industries": [
+    "energy"
+  ],
+  "domain": "vicinityenergy.us",
+  "logo": {
+    "file": "vicinity.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:franklin100",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.vicinityenergy.us/contact-us"
+    },
+    {
+      "site": "boston:kendallstation",
+      "role": "Energy plant",
+      "status": "open",
+      "rank": 61,
+      "source": "https://data.epa.gov/efservice/tri_facility/city_name/CAMBRIDGE/state_abbr/MA/JSON"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 520,
+      "approx": false,
+      "scope": "company-wide, 19 district energy systems in 12 US cities",
+      "scopeLevel": "country",
+      "asOf": "2026",
+      "source": "https://www.vicinityenergy.us/company/about/",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "employees",
+      "value": 550,
+      "scope": "company-wide, 'roughly 550'",
+      "scopeLevel": "country",
+      "asOf": "September 2026",
+      "source": "https://www.bostonglobe.com/2026/09/30/business/vicinity-energy-sold-steam/",
+      "status": "single-source",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "employees",
+      "value": 210,
+      "scope": "Boston, of roughly 550 company-wide",
+      "scopeLevel": "territory",
+      "asOf": "September 2026",
+      "source": "https://www.bostonglobe.com/2026/09/30/business/vicinity-energy-sold-steam/",
+      "status": "single-source",
+      "checked": "2026-12-24",
+      "place": "boston"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kevin Hagerty",
+      "title": "President and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.vicinityenergy.us/company/about/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Bill Fahey",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.vicinityenergy.us/company/about/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kevin Walsh",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.vicinityenergy.us/company/about/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tricia Keegan",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.vicinityenergy.us/company/about/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Matt O'Malley",
+      "title": "Chief Sustainability Officer",
+      "group": "executive",
+      "source": "https://www.vicinityenergy.us/company/about/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Vicinity also lists a Boston site at 165 Kneeland Street.",
+      "date": "2026-12",
+      "source": "https://www.vicinityenergy.us/contact-us"
+    },
+    {
+      "kind": "news",
+      "text": "Vicinity is adding a 35 MW heat pump at its Cambridge plant to make steam using Charles River water.",
+      "date": "2025-11",
+      "source": "https://www.everllence.com/company/press-releases/details/2025/11/04/everllence-to-deliver-mega-heat-pump-for-boston-s-district-energy-network"
+    }
+  ]
+}

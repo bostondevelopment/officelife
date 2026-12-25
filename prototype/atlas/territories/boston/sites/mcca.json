@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mcca",
+  "name": "Thomas M. Menino Convention & Exhibition Center",
+  "type": "hall",
+  "address": "415 Summer Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ab557934"
+    ]
+  }
+}

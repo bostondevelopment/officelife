@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wentworth",
+  "name": "Wentworth Institute of Technology",
+  "type": "university",
+  "address": "550 Huntington Ave",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "ed4adda5"
+    ]
+  }
+}

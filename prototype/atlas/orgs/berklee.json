@@ -1,0 +1,124 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "berklee",
+  "name": "Berklee College of Music",
+  "industries": [
+    "education"
+  ],
+  "logo": {
+    "file": "berklee.png",
+    "aspect": 1.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Berklee_College_of_Music_logo_and_wordmark.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:berklee",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://www.berklee.edu/sites/default/files/documents/2026-12/berklee-consolidated-financial-statements-may-31-2026-and-2025.pdf",
+      "rank": 84
+    }
+  ],
+  "domain": "berklee.edu",
+  "founded": 1945,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2076,
+      "scope": "all Berklee campuses: faculty 1,214 + staff 862 (sum); excludes contractors and Berklee Online/City Music teachers",
+      "scopeLevel": "world",
+      "asOf": "2025-26",
+      "source": "https://www.berklee.edu/sites/default/files/2026-02/2025-2026%20Berklee%20Factbook_2.pdf",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "openings",
+      "value": 55,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://berklee.wd1.myworkdayjobs.com/BerkleeCareers",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "endowment",
+      "value": 528500000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "31 May 2026",
+      "source": "https://www.berklee.edu/sites/default/files/documents/2026-12/berklee-consolidated-financial-statements-may-31-2026-and-2025.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "undergraduates",
+      "value": 7274,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025-26",
+      "source": "https://www.berklee.edu/about/facts-and-statistics",
+      "checked": "2026-12-24",
+      "status": "single-source"
+    },
+    {
+      "metric": "graduates",
+      "value": 772,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025-26",
+      "source": "https://www.berklee.edu/about/facts-and-statistics",
+      "checked": "2026-12-24",
+      "status": "single-source"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jim Lucchese",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.bostonglobe.com/2026/09/15/opinion/berklee-president-jim-lucchese-ai/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Martin J. Mannion",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.berklee.edu/board-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Marina Hatsopoulos",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.berklee.edu/board-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Bill Kaiser",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.berklee.edu/board-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Andy Youniss",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.berklee.edu/board-trustees",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Berklee is named after founder Lawrence Berk's son, Lee Eliot Berk.",
+      "source": "https://en.wikipedia.org/wiki/Lawrence_Berk"
+    },
+    {
+      "kind": "news",
+      "text": "Berklee laid off 70 staff (no faculty) in October 2025."
+    }
+  ]
+}

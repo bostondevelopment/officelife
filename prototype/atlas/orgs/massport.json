@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "massport",
+  "name": "Massport",
+  "legalName": "Massachusetts Port Authority",
+  "industries": [
+    "government",
+    "travel"
+  ],
+  "domain": "massport.com",
+  "founded": 1956,
+  "presences": [
+    {
+      "site": "boston:massport",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.massport.com/sites/default/files/2025-12/b251016.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "operating-revenue",
+      "value": 1230000000,
+      "approx": true,
+      "scope": "whole authority: airports, seaport and property",
+      "scopeLevel": "system",
+      "asOf": "fiscal year 2025",
+      "source": "https://www.massport.com/sites/default/files/2025-12/b251016.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rich Davey",
+      "title": "Chief Executive Officer and Executive Director",
+      "group": "leader",
+      "source": "https://beaconhilltimes.com/2026/05/29/massport-announces-new-aviation-leadership-appointments/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sharon Williams",
+      "title": "Executive Director of Aviation",
+      "group": "executive",
+      "source": "https://beaconhilltimes.com/2026/05/29/massport-announces-new-aviation-leadership-appointments/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "David Ishihara",
+      "title": "Deputy Executive Director of Aviation",
+      "group": "executive",
+      "source": "https://beaconhilltimes.com/2026/05/29/massport-announces-new-aviation-leadership-appointments/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Patricia Jacobs",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://www.massport.com/sites/default/files/2025-12/b251016.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Nucci",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://www.massport.com/sites/default/files/2025-12/b251016.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sean O'Brien",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://www.massport.com/sites/default/files/2025-12/b251016.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Lewis Evangelidis",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://www.massport.com/sites/default/files/2025-12/b251016.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Taidgh McClory",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://www.bostonglobe.com/2026/09/06/business/taidgh-mcclory-massport-board-real-estate/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Pamela Everhart",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://www.massport.com/sites/default/files/2025-12/b251016.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Besides Logan Airport, Massport runs Hanscom Field and Worcester Regional Airport.",
+      "source": "https://beaconhilltimes.com/2026/05/29/massport-announces-new-aviation-leadership-appointments/"
+    },
+    {
+      "kind": "news",
+      "text": "Sharon Williams was appointed to lead Massport aviation from 1 July 2026.",
+      "source": "https://beaconhilltimes.com/2026/05/29/massport-announces-new-aviation-leadership-appointments/",
+      "date": "2026-05"
+    }
+  ]
+}

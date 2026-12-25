@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wbur",
+  "name": "WBUR",
+  "legalName": "Public Telecommunications Entities Operated by Boston University",
+  "industries": [
+    "media"
+  ],
+  "domain": "wbur.org",
+  "logo": {
+    "file": "wbur.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:wbur",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.wbur.org/inside/2026/10/20/a-message-from-the-ceo-2026-october"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 47554419,
+      "approx": false,
+      "scope": "station total revenues",
+      "scopeLevel": "site",
+      "asOf": "year ended 30 June 2025",
+      "source": "https://media.wbur.org/wp/2026/10/WBUR-Special-Purpose-Financial-Statements-June-30-2025.pdf",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Margaret Low",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.wbur.org/news/2026/10/20/ceo-margaret-low-wbur-stepping-down-journalism",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Victor Hernandez",
+      "title": "Chief Content Officer",
+      "group": "executive",
+      "source": "https://www.wbur.org/inside/cpb-transparency",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Chris Rigopulos",
+      "title": "Chief Finance & Operating Officer",
+      "group": "executive",
+      "source": "https://www.wbur.org/inside/cpb-transparency",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dan Mauzy",
+      "title": "Executive Editor for News",
+      "group": "executive",
+      "source": "https://www.wbur.org/inside/cpb-transparency",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Mary Hull",
+      "title": "Chief Membership & Development Officer",
+      "group": "executive",
+      "source": "https://www.wbur.org/inside/cpb-transparency",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Paul Gannon",
+      "title": "Chair, Board of Directors",
+      "group": "board",
+      "source": "https://www.wbur.org/news/2026/10/20/ceo-margaret-low-wbur-stepping-down-journalism",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Boston University's trustees own the station, which has its own board of directors.",
+      "source": "https://www.wbur.org/inside/cpb-transparency"
+    },
+    {
+      "kind": "news",
+      "text": "CEO Margaret Low said in October 2026 she will step down at the end of June 2027.",
+      "source": "https://www.wbur.org/news/2026/10/20/ceo-margaret-low-wbur-stepping-down-journalism",
+      "date": "2026-10"
+    }
+  ]
+}

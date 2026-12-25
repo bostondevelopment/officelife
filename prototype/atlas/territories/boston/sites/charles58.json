@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "charles58",
+  "name": "58 Charles Street",
+  "type": "office",
+  "address": "58 Charles St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4558ed6d",
+      "90bb0fda"
+    ]
+  }
+}

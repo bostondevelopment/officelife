@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kpmg",
+  "name": "KPMG",
+  "legalName": "KPMG LLP",
+  "industries": [
+    "services"
+  ],
+  "domain": "kpmg.com",
+  "presences": [
+    {
+      "site": "boston:kpmg",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://kpmg.com/us/en/how-we-work/locations/boston.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1400,
+      "approx": true,
+      "scope": "professionals in the Boston office (page says more than)",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://kpmg.com/us/en/how-we-work/locations/boston.html",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "John Capone",
+      "title": "Office Managing Partner, New England & Upstate New York",
+      "group": "leader",
+      "source": "https://kpmg.com/us/en/how-we-work/locations/boston.html",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The wider New England and Upstate New York region led from this office has more than 2,000 people.",
+      "source": "https://kpmg.com/us/en/how-we-work/locations/boston.html"
+    }
+  ]
+}

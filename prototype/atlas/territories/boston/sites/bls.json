@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bls",
+  "name": "Boston Latin School",
+  "type": "school",
+  "address": "78 Ave Louis Pasteur",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "f9997de6"
+    ]
+  }
+}

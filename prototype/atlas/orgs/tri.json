@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tri",
+  "name": "Toyota Research Institute",
+  "legalName": "Toyota Research Institute, Inc.",
+  "industries": [
+    "robotics",
+    "ai"
+  ],
+  "domain": "tri.global",
+  "logo": {
+    "file": "tri.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:onekendall600",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.builtinboston.com/job/head-robot-software-large-behavior-models/6964566"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 55,
+      "approx": false,
+      "scope": "all TRI jobs on public board; 17 in Cambridge",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://api.lever.co/v0/postings/tri?mode=json",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Gill Pratt",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.tri.global/about-us",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Avinash Balachandran",
+      "title": "Deputy CEO",
+      "group": "executive",
+      "source": "https://www.tri.global/about-us",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Phillip Zackler",
+      "title": "Chief Operating Officer and General Counsel",
+      "group": "executive",
+      "source": "https://www.tri.global/about-us",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Max Bajracharya",
+      "title": "SVP, Robotics",
+      "group": "executive",
+      "source": "https://www.tri.global/about-us",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "TRI describes its Cambridge site as a state-of-the-art robotics lab near MIT.",
+      "source": "https://www.tri.global/about-us"
+    },
+    {
+      "kind": "news",
+      "text": "Walden Robotics, a humanoid robot company spun out of TRI in 2026, is moving its headquarters to University Park in Cambridge.",
+      "source": "https://www.bostonglobe.com/2026/10/01/business/walden-robotics-ai-cambridge/",
+      "date": "2026-10"
+    }
+  ]
+}

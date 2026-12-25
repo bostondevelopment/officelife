@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "astrazeneca",
+  "name": "290 Binney",
+  "type": "lab",
+  "address": "290 Binney Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9d7d86a9"
+    ],
+    "heights": {
+      "9d7d86a9": 75
+    }
+  },
+  "notes": "New building; height is an estimate."
+}

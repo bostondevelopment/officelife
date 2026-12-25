@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "emerson",
+  "name": "Emerson College",
+  "industries": [
+    "education"
+  ],
+  "logo": {
+    "file": "emerson.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:emerson",
+      "role": "Main campus",
+      "status": "open",
+      "source": "https://emerson.edu/about/quick-facts/",
+      "rank": 75
+    }
+  ],
+  "domain": "emerson.edu",
+  "founded": 1880,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1333,
+      "scope": "college, full- and part-time (IPEDS via third party)",
+      "scopeLevel": "world",
+      "asOf": "2024-25",
+      "source": "https://www.univstats.com/staffs/emerson-college/",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "endowment",
+      "value": 330000000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "March 2026",
+      "source": "https://berkeleybeacon.com/emerson-has-a-330-million-endowment-heres-what-to-know-and-why-it-matters/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "students",
+      "value": 5263,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2024",
+      "source": "https://datausa.io/profile/university/emerson-college",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jay M. Bernhardt",
+      "title": "President",
+      "group": "leader",
+      "source": "https://emerson.edu/about/college-leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alexandra Socarides",
+      "title": "Vice President, Academic Affairs and Provost",
+      "group": "executive",
+      "source": "https://emerson.edu/about/college-leadership/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Richard Madonna",
+      "title": "Vice President, Finance and Chief Financial Officer",
+      "group": "executive",
+      "source": "https://emerson.edu/about/college-leadership/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Carolina Avellaneda",
+      "title": "Vice President and General Counsel",
+      "group": "executive",
+      "source": "https://emerson.edu/about/college-leadership/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Elizabeth Holland",
+      "title": "Chief of Staff to the President",
+      "group": "executive",
+      "source": "https://emerson.edu/about/college-leadership/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Doug A. Herzog",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://emerson.edu/about/college-leadership/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Robert A. Miller",
+      "title": "Co-Vice Chair",
+      "group": "board",
+      "source": "https://emerson.edu/about/college-leadership/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sheila Robinson",
+      "title": "Co-Vice Chair",
+      "group": "board",
+      "source": "https://emerson.edu/about/college-leadership/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Scott Goldenberg",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://emerson.edu/about/college-leadership/board-of-trustees/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Cathy M. Weiss",
+      "title": "Secretary",
+      "group": "board",
+      "source": "https://emerson.edu/about/college-leadership/board-of-trustees/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Emerson opened in 1880 as the Boston Conservatory of Elocution, Oratory, and Dramatic Art.",
+      "source": "https://emerson.edu/about/emersons-history/"
+    }
+  ]
+}

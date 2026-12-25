@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "tdgarden",
+  "name": "TD Garden",
+  "type": "stadium",
+  "address": "100 Legends Way",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cf426a18"
+    ]
+  },
+  "features": [
+    "floodlights"
+  ]
+}

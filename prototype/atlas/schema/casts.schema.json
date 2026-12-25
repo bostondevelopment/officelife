@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Casts",
+  "description": "How each kind of person looks when drawn outdoors.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "name": {
+        "type": "string"
+      },
+      "tops": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^#[0-9a-f]{6}$"
+        },
+        "minItems": 1
+      },
+      "legs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^#[0-9a-f]{6}$"
+        },
+        "minItems": 1
+      },
+      "wears": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "backpack",
+            "bag",
+            "cap",
+            "helmet",
+            "coat",
+            "jacket",
+            "wheelchair",
+            "suitcase"
+          ]
+        }
+      },
+      "chance": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Share of this cast that wears the items"
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "tops",
+      "legs",
+      "wears",
+      "chance"
+    ],
+    "additionalProperties": false
+  }
+}

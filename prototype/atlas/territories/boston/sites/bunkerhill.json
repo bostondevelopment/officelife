@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bunkerhill",
+  "name": "Bunker Hill Community College",
+  "type": "university",
+  "address": "250 New Rutherford Ave",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "9c258261"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newbalance",
+  "name": "New Balance",
+  "industries": [
+    "brand"
+  ],
+  "logo": {
+    "file": "newbalance.png",
+    "aspect": 1.67,
+    "source": "https://commons.wikimedia.org/wiki/File:New_Balance_logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:newbalance",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://nerej.com/new-balance-holds-grand-opening-of-250000-sf-world-headquarters-at-100-guest-street",
+      "rank": 22
+    }
+  ],
+  "domain": "newbalance.com",
+  "founded": 1906,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 14000,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://newbalance.newsmarket.com/latest-news/2025-business-update---joe-preston--president---ceo--new-balance-athletics--inc./s/ecb51e70-4baa-4592-85a8-03452a7ae163",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 9200000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://newbalance.newsmarket.com/latest-news/2025-business-update---joe-preston--president---ceo--new-balance-athletics--inc./s/ecb51e70-4baa-4592-85a8-03452a7ae163",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Joe Preston",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.bostonfed.org/news-and-events/news/2026/10/joe-preston-new-balance-interview-growth-purpose-in-conversation.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jim Davis",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://www.theofficialboard.com/biography/james-davis-26d86",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "New Balance began as an arch support company.",
+      "source": "https://en.wikipedia.org/wiki/New_Balance"
+    }
+  ]
+}

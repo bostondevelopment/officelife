@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "csb",
+  "name": "Cambridge Savings Bank",
+  "type": "office",
+  "address": "1374 Massachusetts Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2c4c3814"
+    ]
+  }
+}

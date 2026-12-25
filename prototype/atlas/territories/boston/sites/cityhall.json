@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cityhall",
+  "name": "Boston City Hall",
+  "type": "civic",
+  "address": "1 City Hall Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2068e657"
+    ]
+  }
+}

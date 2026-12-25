@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "pathai",
+  "name": "PathAI",
+  "legalName": "PathAI, Inc.",
+  "industries": [
+    "ai",
+    "health",
+    "biotech"
+  ],
+  "domain": "pathai.com",
+  "logo": {
+    "file": "pathai.png",
+    "aspect": 2.55
+  },
+  "presences": [
+    {
+      "site": "boston:pathai",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.pathai.com/careers"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 16,
+      "approx": false,
+      "scope": "all open jobs on the company job board, mostly Boston or remote",
+      "scopeLevel": "world",
+      "asOf": "December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/pathai/jobs",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Andy Beck",
+      "title": "CEO and Co-Founder",
+      "group": "leader",
+      "source": "https://www.roche.com/media/releases/med-cor-2026-05-07",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Roche agreed to buy PathAI for $750 million up front plus up to $300 million in milestone payments.",
+      "date": "2026-05",
+      "source": "https://www.roche.com/media/releases/med-cor-2026-05-07"
+    }
+  ]
+}

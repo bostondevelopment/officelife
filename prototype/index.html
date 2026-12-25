@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1219">
+<meta name="description" content="A 3D night map of Boston and Cambridge: who works where, and how they are connected.">
+<title>Office Life: Boston</title>
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div id="map" aria-label="3D city map"></div>
+<div id="counts" aria-hidden="true"></div>
+<header>
+  <h1>Office Life</h1>
+  <select id="city" class="plate" aria-label="City" hidden></select>
+  <button id="listBtn" class="plate" aria-expanded="false" aria-controls="list">Browse</button>
+  <button id="tourBtn" class="plate">Tour</button>
+  <div id="modes" role="group" aria-label="View">
+    <button data-mode="city" aria-pressed="true">City</button><button data-mode="people" aria-pressed="false">People</button><button data-mode="jobs" aria-pressed="false">Open jobs</button>
+  </div>
+  <button id="trainBtn" class="plate" aria-pressed="false" hidden>Live trains</button>
+  <button id="linkBtn" class="plate" aria-pressed="false" aria-controls="linkTray">Connections</button>
+</header>
+<section id="linkTray" hidden aria-label="Connections">
+  <div id="linkTypes" role="group" aria-label="Kinds of connection"></div>
+  <form id="linkPath">
+    <h2>How are these two connected?</h2>
+    <label>From <select id="linkFrom"></select></label>
+    <label>To <select id="linkTo"></select></label>
+    <ol id="linkSteps" aria-live="polite" hidden></ol>
+  </form>
+  <div id="linkThreads"><h2>Threads to pull</h2></div>
+  <p id="linkNote"></p>
+</section>
+<aside id="hubPanel" hidden aria-live="polite"></aside>
+<p id="linkTip" hidden></p>
+<nav id="list" hidden aria-label="Browse organizations">
+  <input id="search" type="search" placeholder="Name, street or industry" aria-label="Search organizations" autocomplete="off">
+  <div id="results"></div>
+</nav>
+<p id="legend" hidden></p>
+<div id="chips" role="group" aria-label="Filter by industry"></div>
+<section id="tour" hidden aria-label="Tour">
+  <p id="tourText" aria-live="polite"></p>
+  <div><span id="tourStep"></span><button id="tourBack">Back</button><button id="tourNext">Next</button><button id="tourEnd">End tour</button></div>
+</section>
+<aside id="panel" hidden aria-live="polite"></aside>
+<p id="tip" hidden></p>
+<p id="status">Building the city</p>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

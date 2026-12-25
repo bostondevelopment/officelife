@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "liberty",
+  "name": "Liberty Mutual",
+  "industries": [
+    "insurer"
+  ],
+  "logo": {
+    "file": "liberty.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:liberty",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 5,
+      "source": "https://libertymutualgroup.com/about-lm/news/media-inquiries"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 40000,
+      "approx": true,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://www.libertymutualgroup.com/about-lm/news/documents/q4-2025-earnings-release.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "premiums",
+      "value": 43600000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.libertymutualgroup.com/about-lm/news/documents/q4-2025-earnings-release.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 50500000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.libertymutualgroup.com/about-lm/news/documents/q4-2025-earnings-release.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Tim Sweeney",
+      "title": "Chairman and CEO",
+      "group": "leader",
+      "source": "https://www.libertymutualgroup.com/about-lm/news/articles/liberty-mutual-insurance-announces-new-leadership-structure-align-global-risk-and-capital-capabilities",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Julie Haase",
+      "title": "Executive Vice President and CFO",
+      "group": "executive",
+      "source": "https://www.libertymutualgroup.com/about-lm/news/articles/liberty-mutual-insurance-elects-jacqui-canney-companys-board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Vlad Barbalat",
+      "title": "President, Global Risk & Capital Solutions; Chief Investment Officer",
+      "group": "executive",
+      "source": "https://www.libertymutualgroup.com/about-lm/news/articles/liberty-mutual-insurance-elects-jacqui-canney-companys-board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Matthew Moore",
+      "title": "President, Global Risk Solutions",
+      "group": "executive",
+      "source": "https://www.libertymutualgroup.com/about-lm/news/articles/liberty-mutual-insurance-elects-jacqui-canney-companys-board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tim Sweeney",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.libertymutualgroup.com/about-lm/news/articles/liberty-mutual-insurance-elects-jacqui-canney-companys-board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jacqui Canney",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.libertymutualgroup.com/about-lm/news/articles/liberty-mutual-insurance-elects-jacqui-canney-companys-board-directors",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Scott Sperling",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.libertymutualgroup.com/about-lm/news/articles/liberty-mutual-insurance-elects-jacqui-canney-companys-board-directors",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Liberty Mutual started in 1912 as the Massachusetts Employees Insurance Association, after a new state law required employers to carry workers' compensation insurance.",
+      "source": "https://en.wikipedia.org/wiki/Liberty_Mutual"
+    }
+  ],
+  "domain": "libertymutual.com",
+  "founded": 1912
+}

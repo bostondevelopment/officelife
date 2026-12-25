@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "gbfb",
+  "name": null,
+  "type": "workshop",
+  "address": "70 South Bay Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "31c80885"
+    ]
+  }
+}

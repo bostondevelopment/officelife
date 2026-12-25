@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "intellia",
+  "name": "Intellia Therapeutics",
+  "legalName": "Intellia Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "intelliatx.com",
+  "founded": 2014,
+  "logo": {
+    "file": "intellia.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:intellia",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/ntla-20260930.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 377,
+      "approx": false,
+      "scope": "Full-time employees, company total",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526076550/ntla-20251231.htm",
+      "status": "corrected",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 67671000,
+      "approx": false,
+      "scope": "Collaboration revenue, full year 2025",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/ntla-20260930.htm",
+      "label": "Collaboration revenue",
+      "status": "corrected",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "John Leonard",
+      "title": "President and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://stockanalysis.com/stocks/ntla/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Edward Dulac III",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/ntla/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Birgit Schultes",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/ntla/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "James Basta",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/ntla/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Muna Bhanji",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.boardroomalpha.com/meetings/ntla-2026-annual-meeting",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Brian Goff",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.boardroomalpha.com/meetings/ntla-2026-annual-meeting",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Jesse Goodman",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.boardroomalpha.com/meetings/ntla-2026-annual-meeting",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "FDA gave priority review to Intellia's one-time CRISPR therapy for hereditary angioedema; decision due March 10, 2027.",
+      "date": "2026-09",
+      "source": "https://www.healio.com/news/allergy-asthma/20260925/fda-grants-priority-review-to-lonvoguran-ziclumeran-for-hereditary-angioedema"
+    }
+  ]
+}

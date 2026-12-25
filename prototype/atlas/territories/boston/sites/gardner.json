@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "gardner",
+  "name": "Isabella Stewart Gardner Museum",
+  "type": "museum",
+  "address": "25 Evans Way",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a4060b74"
+    ]
+  }
+}

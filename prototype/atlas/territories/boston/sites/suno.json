@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "suno",
+  "name": null,
+  "type": "office",
+  "address": "17 Dunster Street, Floor 4",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3cc115eb"
+    ]
+  }
+}

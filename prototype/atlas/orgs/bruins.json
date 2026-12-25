@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bruins",
+  "name": "Boston Bruins",
+  "industries": [
+    "venue"
+  ],
+  "logo": {
+    "file": "bruins.png",
+    "aspect": 1.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_Bruins.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:tdgarden",
+      "role": "Home arena",
+      "status": "open",
+      "source": "https://www.tdgarden.com/about-td-garden",
+      "rank": 93
+    }
+  ],
+  "domain": "nhl.com/bruins",
+  "founded": 1924,
+  "facts": [
+    {
+      "metric": "team-value",
+      "value": 3500000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "November 2026 (CNBC)",
+      "source": "https://thehockeynews.com/nhl/vancouver-canucks/latest-news/canucks-ranked-15th-in-cnbc-s-2026-nhl-team-valuations",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "seats",
+      "value": 17850,
+      "scope": "hockey",
+      "scopeLevel": "world",
+      "asOf": "current",
+      "source": "https://www.tdgarden.com/about-td-garden",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Charlie Jacobs",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.nhl.com/bruins/news/bruins-front-office-reflects-on-season-we-have-work-to-be-done",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jeremy Jacobs",
+      "title": "Owner",
+      "group": "executive",
+      "source": "https://www.nhl.com/bruins/news/bruins-front-office-reflects-on-season-we-have-work-to-be-done",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Cam Neely",
+      "title": "President",
+      "group": "executive",
+      "source": "https://www.nhl.com/bruins/news/bruins-front-office-reflects-on-season-we-have-work-to-be-done",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Don Sweeney",
+      "title": "General Manager",
+      "group": "executive",
+      "source": "https://www.nhl.com/bruins/news/bruins-front-office-reflects-on-season-we-have-work-to-be-done",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Marco Sturm",
+      "title": "Head Coach",
+      "group": "executive",
+      "source": "https://www.nhl.com/bruins/news/bruins-front-office-reflects-on-season-we-have-work-to-be-done",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Bruins played their first NHL regular-season game on 1 December 1924.",
+      "source": "https://bostonguide.com/article-permalink-78474.html"
+    }
+  ],
+  "colors": [
+    "#ffb81c",
+    "#30343c"
+  ]
+}

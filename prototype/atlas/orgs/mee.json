@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mee",
+  "name": "Mass Eye and Ear",
+  "industries": [
+    "health"
+  ],
+  "logo": {
+    "file": "mee.png",
+    "aspect": 2.09,
+    "source": "https://en.wikipedia.org/wiki/File:Mass_Eye_and_Ear-MGB_Logo.jpeg"
+  },
+  "presences": [
+    {
+      "site": "boston:mee",
+      "role": "Hospital",
+      "status": "open",
+      "source": "https://www.massgeneralbrigham.org/en/about/mass-eye-and-ear/history",
+      "rank": 105
+    }
+  ],
+  "domain": "masseyeandear.org",
+  "founded": 1824,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 959,
+      "scope": "this hospital only, counted as full-time jobs",
+      "scopeLevel": "site",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/mass-eye.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 71,
+      "scope": "postings under this hospital's employer name on the Mass General Brigham job board",
+      "scopeLevel": "site",
+      "asOf": "24 December 2026",
+      "source": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "operating-revenue",
+      "value": 394000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/mass-eye.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "research",
+      "value": 100000000,
+      "approx": true,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.massgeneralbrigham.org/en/about/mass-eye-and-ear",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "outpatient-visits",
+      "value": 412871,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/mass-eye.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "CarolAnn Williams",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership/carolann-williams",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Scott M. Sperling",
+      "title": "Chair, Mass General Brigham board",
+      "group": "board",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership-and-governance",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Fish",
+      "title": "Vice Chair, Mass General Brigham board",
+      "group": "board",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership-and-governance",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jonathan Kraft",
+      "title": "Vice Chair, Mass General Brigham board",
+      "group": "board",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership-and-governance",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It began in 1824 in a rented room in Scollay Square and saw 859 patients in its first 15 months.",
+      "source": "https://www.massgeneralbrigham.org/en/about/mass-eye-and-ear/history"
+    },
+    {
+      "kind": "news",
+      "text": "Parent Mass General Brigham announced new layoffs on 22 October 2026, its second round in less than two years."
+    }
+  ]
+}

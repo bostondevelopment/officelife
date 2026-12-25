@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sarepta",
+  "name": null,
+  "type": "office",
+  "address": "215 First Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3386f2a9"
+    ]
+  }
+}

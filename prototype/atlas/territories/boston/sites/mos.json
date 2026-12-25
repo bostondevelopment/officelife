@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mos",
+  "name": "Museum of Science",
+  "type": "museum",
+  "address": "1 Science Park",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "8bedb02f"
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "beam",
+  "name": "Beam Therapeutics",
+  "legalName": "Beam Therapeutics Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "beamtx.com",
+  "founded": 2017,
+  "logo": {
+    "file": "beam.png",
+    "aspect": 1.06,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:beam",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526065194/beam-20251231.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 511,
+      "approx": false,
+      "scope": "Full-time employees, all sites",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526065194/beam-20251231.htm",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "openings",
+      "value": 34,
+      "approx": false,
+      "scope": "Jobs on the public Greenhouse board, all locations",
+      "scopeLevel": "world",
+      "asOf": "December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/beamtherapeutics/jobs",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "John Evans",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526065194/beam-20251231.htm",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Giuseppe Ciaramella",
+      "title": "President",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/beam/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Sravan Emany",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/beam/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Christine Bellon",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/beam/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Amy Simon",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/beam/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "John Maraganore",
+      "title": "Director",
+      "group": "board",
+      "source": "https://beamtherapeutics.gcs-web.com/static-files/9ccd0647-b90b-4f03-802a-50868c928d7a",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Mark Fishman",
+      "title": "Independent Lead Director",
+      "group": "board",
+      "source": "https://beamtherapeutics.gcs-web.com/static-files/9ccd0647-b90b-4f03-802a-50868c928d7a",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Kathleen Walsh",
+      "title": "Director",
+      "group": "board",
+      "source": "https://beamtherapeutics.gcs-web.com/static-files/9ccd0647-b90b-4f03-802a-50868c928d7a",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Beam said it could file for U.S. approval of its sickle cell base-editing therapy as early as year-end 2026.",
+      "date": "2026-11",
+      "source": "https://www.globenewswire.com/news-release/2026/11/03/3394035/0/en/index.html"
+    },
+    {
+      "kind": "fact",
+      "text": "Beam's work is base editing: changing single DNA letters, using technology licensed from Harvard.",
+      "date": "2018-05",
+      "source": "https://news.harvard.edu/gazette/story/2018/05/beam-therapeutics-receives-harvard-license-to-use-base-editing-technology-to-make-precision-genetic-medicines/"
+    }
+  ]
+}

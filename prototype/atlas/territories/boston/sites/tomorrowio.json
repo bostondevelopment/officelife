@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "tomorrowio",
+  "name": null,
+  "type": "office",
+  "address": "9 Channel Center Street, 7th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "51936d58"
+    ]
+  }
+}

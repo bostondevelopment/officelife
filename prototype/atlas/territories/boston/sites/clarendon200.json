@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "clarendon200",
+  "name": "200 Clarendon",
+  "type": "office",
+  "address": "200 Clarendon St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7d6a06b8"
+    ]
+  }
+}

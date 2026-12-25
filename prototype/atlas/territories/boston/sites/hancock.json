@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hancock",
+  "name": "The Berkeley Building",
+  "type": "office",
+  "address": "200 Berkeley St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "185f7d27"
+    ]
+  }
+}

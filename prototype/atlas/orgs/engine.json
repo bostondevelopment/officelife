@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "engine",
+  "name": "The Engine",
+  "legalName": "The Engine Accelerator",
+  "industries": [
+    "services",
+    "energy"
+  ],
+  "domain": "engine.xyz",
+  "logo": {
+    "file": "engine.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:engine",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://engine.xyz/locations/750-main"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Rhett Smith",
+      "title": "Interim CEO and COO",
+      "group": "leader",
+      "source": "https://engine.xyz/about/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Anantha Chandrakasan",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://engine.xyz/about/board",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Paula Hammond",
+      "title": "Director",
+      "group": "board",
+      "source": "https://engine.xyz/about/board",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Linda Pizzuti Henry",
+      "title": "Director",
+      "group": "board",
+      "source": "https://engine.xyz/about/board",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Jeremy Wertheimer",
+      "title": "Director",
+      "group": "board",
+      "source": "https://engine.xyz/about/board",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Angela Koehler",
+      "title": "Director",
+      "group": "board",
+      "source": "https://engine.xyz/about/board",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Mick Mountz",
+      "title": "Director",
+      "group": "board",
+      "source": "https://engine.xyz/about/board",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Startups here have wet labs and engineering space; one grows plant products straight from cells.",
+      "source": "https://engine.xyz/about"
+    },
+    {
+      "kind": "news",
+      "text": "Boston's mayor picked Emily Knight, who led The Engine Accelerator, as economic development chief.",
+      "source": "https://www.bostonglobe.com/2026/09/16/business/boston-new-economic-chief-emily-knight/",
+      "date": "2026-09"
+    }
+  ]
+}

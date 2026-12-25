@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "rai",
+  "name": "RAI Institute",
+  "legalName": "Robotics and AI Institute LLC",
+  "industries": [
+    "robotics",
+    "ai"
+  ],
+  "domain": "rai-inst.com",
+  "logo": {
+    "file": "rai.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:akamai",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://rai-inst.com/about/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Marc Raibert",
+      "title": "Founder and Executive Director",
+      "group": "leader",
+      "source": "https://rai-inst.com/the-team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Al Rizzi",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://rai-inst.com/the-team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Ben Lubetsky",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://rai-inst.com/the-team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Jessica Hodgins",
+      "title": "VP, Research",
+      "group": "executive",
+      "source": "https://rai-inst.com/the-team",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The institute is led by Marc Raibert, who founded robot maker Boston Dynamics.",
+      "source": "https://rai-inst.com/the-team"
+    },
+    {
+      "kind": "news",
+      "text": "SoftBank completed its purchase of the RAI Institute from Hyundai Motor Group, trade press reports.",
+      "source": "https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute",
+      "date": "2026-11"
+    }
+  ]
+}

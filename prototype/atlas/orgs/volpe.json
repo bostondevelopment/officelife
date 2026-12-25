@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "volpe",
+  "name": "Volpe Center",
+  "legalName": "John A. Volpe National Transportation Systems Center",
+  "industries": [
+    "government"
+  ],
+  "domain": "volpe.dot.gov",
+  "presences": [
+    {
+      "site": "boston:volpe",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.volpe.dot.gov/news/introducing-new-era-transportation-innovation"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "budget",
+      "value": 200000000,
+      "scope": "Approximate annual budget, funded by fees for work (no direct appropriation)",
+      "scopeLevel": "site",
+      "asOf": "undated",
+      "source": "https://en.wikipedia.org/wiki/John_A._Volpe_National_Transportation_Systems_Center",
+      "status": "single-source",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its new Kendall Square building, opened in 2023, replaced six aging Volpe buildings on a 14-acre site.",
+      "date": "2023-09",
+      "source": "https://news.mit.edu/2023/new-volpe-transportation-center-opens-0920"
+    }
+  ]
+}

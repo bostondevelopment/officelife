@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bmc",
+  "name": "Boston Medical Center",
+  "type": "hospital",
+  "address": "One Boston Medical Center Pl",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "69ab97e3",
+      "bf110469",
+      "fef739bf",
+      "012ca2cc"
+    ],
+    "defaultHeight": 28
+  }
+}

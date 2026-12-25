@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "flywire",
+  "name": "Flywire",
+  "legalName": "Flywire Corporation",
+  "industries": [
+    "software",
+    "bank"
+  ],
+  "domain": "flywire.com",
+  "logo": {
+    "file": "flywire.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:flywire",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1580560/000119312526067540/flyw-20251231.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1400,
+      "approx": true,
+      "scope": "worldwide full-time employees and contractors",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1580560/000119312526067540/flyw-20251231.htm",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "revenue",
+      "value": 623000000,
+      "approx": true,
+      "scope": "company-wide, fiscal 2025",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://finviz.com/news/320852/flywire-reports-fourth-quarter-and-fiscal-year-2025-financial-results",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "openings",
+      "value": 62,
+      "scope": "all open jobs on the company Workday board",
+      "scopeLevel": "world",
+      "asOf": "December 2026",
+      "source": "https://flywire.wd108.myworkdayjobs.com/flywirecareers",
+      "status": "single-source",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "openings",
+      "value": 16,
+      "scope": "Boston, MA open jobs on the company Workday board",
+      "scopeLevel": "territory",
+      "asOf": "December 2026",
+      "source": "https://flywire.wd108.myworkdayjobs.com/flywirecareers",
+      "status": "single-source",
+      "checked": "2026-12-24",
+      "place": "boston"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mike Massaro",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://finviz.com/news/320852/flywire-reports-fourth-quarter-and-fiscal-year-2025-financial-results",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Cosmin Pitigoi",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://finviz.com/news/320852/flywire-reports-fourth-quarter-and-fiscal-year-2025-financial-results",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Flywire calls its staff FlyMates.",
+      "date": "2025-12",
+      "source": "https://www.sec.gov/Archives/edgar/data/1580560/000119312526067540/flyw-20251231.htm"
+    },
+    {
+      "kind": "news",
+      "text": "Flywire reported third-quarter 2026 revenue of $250.3 million, up 25.1% from a year earlier.",
+      "date": "2026-11",
+      "source": "https://www.morningstar.com/news/globe-newswire/9869447/flywire-reports-third-quarter-2026-financial-results"
+    }
+  ]
+}

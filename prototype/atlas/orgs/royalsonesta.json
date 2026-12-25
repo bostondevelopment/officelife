@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "royalsonesta",
+  "name": "The Royal Sonesta Boston",
+  "legalName": "The Royal Sonesta Boston",
+  "industries": [
+    "travel"
+  ],
+  "domain": "sonesta.com",
+  "logo": {
+    "file": "royalsonesta.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:royalsonesta",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sonesta.com/us/massachusetts/cambridge/royal-sonesta-boston"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Mark Jeffery",
+      "title": "General Manager",
+      "group": "leader",
+      "source": "https://lodgingmagazine.com/the-royal-sonesta-boston-completes-renovation/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The hotel finished a renovation of its East Tower rooms, pool and fitness area and added the Scull & Keel restaurant.",
+      "date": "2026-07",
+      "source": "https://lodgingmagazine.com/the-royal-sonesta-boston-completes-renovation/"
+    },
+    {
+      "kind": "fact",
+      "text": "Despite its name, the Royal Sonesta Boston is in Cambridge, across the Charles River from Boston.",
+      "date": "2026",
+      "source": "https://www.sonesta.com/us/massachusetts/cambridge/royal-sonesta-boston"
+    }
+  ]
+}

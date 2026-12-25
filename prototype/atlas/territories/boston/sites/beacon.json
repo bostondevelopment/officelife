@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "beacon",
+  "name": null,
+  "type": "office",
+  "address": "131 Clarendon St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6829d2a7"
+    ]
+  }
+}

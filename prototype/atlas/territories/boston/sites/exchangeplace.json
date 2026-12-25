@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "exchangeplace",
+  "name": "Exchange Place",
+  "type": "office",
+  "address": "One Exchange Place",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "30c7a351"
+    ]
+  }
+}

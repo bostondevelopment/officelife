@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "pfizer",
+  "name": "Pfizer",
+  "legalName": "Pfizer Inc.",
+  "industries": [
+    "biotech",
+    "health"
+  ],
+  "domain": "pfizer.com",
+  "logo": {
+    "file": "pfizer.png",
+    "aspect": 1.55
+  },
+  "presences": [
+    {
+      "site": "boston:pfizer",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.pfizer.com/science/research-development/centers/ma_cambridge"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 62579000000,
+      "approx": false,
+      "scope": "Pfizer worldwide revenues, FY2025",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://s206.q4cdn.com/795948973/files/doc_financials/2025/q4/Q4-2025-PFE-Earnings-Release.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Albert Bourla",
+      "title": "Chairman and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://s206.q4cdn.com/795948973/files/doc_financials/2026/sr/interactive_proxy/HTML1/ceoletter.htm",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Pfizer's Kendall Square research site opened in 2014, bringing about 1,000 people from three area sites together.",
+      "date": "2014",
+      "source": "https://www.biopharmadive.com/news/pfizer-expands-research-capacity-with-cambridge-ma-location/276063/"
+    }
+  ]
+}

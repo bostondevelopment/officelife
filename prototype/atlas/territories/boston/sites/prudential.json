@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "prudential",
+  "name": "Prudential Tower",
+  "type": "office",
+  "address": "Prudential Tower, 800 Boylston Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6a74af46"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "omniseaport",
+  "name": "Omni Boston Hotel at the Seaport",
+  "type": "hotel",
+  "address": "450 Summer Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c7a5b4f7"
+    ],
+    "heights": {
+      "c7a5b4f7": 75
+    }
+  },
+  "notes": "Height estimated from 22 floors."
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "fairmontcopley",
+  "name": "Fairmont Copley Plaza",
+  "type": "hotel",
+  "address": "138 St. James Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2ab0e7bc"
+    ]
+  }
+}

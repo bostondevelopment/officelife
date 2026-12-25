@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tuftsmc",
+  "name": "Tufts Medical Center",
+  "industries": [
+    "health"
+  ],
+  "logo": {
+    "file": "tuftsmc.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:tuftsmc",
+      "role": "Hospital",
+      "status": "open",
+      "source": "https://freida.ama-assn.org/institution/240378",
+      "rank": 88
+    }
+  ],
+  "domain": "tuftsmedicine.org",
+  "founded": 1796,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 4634,
+      "scope": "this hospital only, counted as full-time jobs",
+      "scopeLevel": "site",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/tufts.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 173,
+      "scope": "postings under Tufts Medical Center, Inc. on the Tufts Medicine job board",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://tuftsmedicine.wd1.myworkdayjobs.com/Jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "operating-revenue",
+      "value": 1300000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/tufts.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "staffed-beds",
+      "value": 370,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/tufts.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "outpatient-visits",
+      "value": 435064,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/tufts.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "John Herman",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.tuftsmedicine.org/about-us/news/tufts-medicine-announces-john-herman-president-tufts-medical-center",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Phil Lembo",
+      "title": "Chair, Tufts Medicine board",
+      "group": "board",
+      "source": "https://www.beckershospitalreview.com/hospital-executive-moves/tufts-medicine-ceo-cfo-to-step-down-amid-next-phase-of-financial-turnaround/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It traces its roots to the Boston Dispensary, founded in 1796 by a group that included Paul Revere and Samuel Adams.",
+      "source": "https://www.tuftsmedicine.org/get-care/our-locations/about-tufts-medical-center/history-tufts-medical-center"
+    },
+    {
+      "kind": "news",
+      "text": "Parent Tufts Medicine's CEO stepped down on 30 September 2026; Phil Okala was named acting CEO."
+    }
+  ]
+}

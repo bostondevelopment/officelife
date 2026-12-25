@@ -1,0 +1,806 @@
+[
+ {
+  "i": 0,
+  "from": "liberty",
+  "to": "blitzy",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Liberty Mutual Strategic Ventures, the insurer's venture arm, invested in software company Blitzy's $200M funding round in 2026."
+  },
+  "source": "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "battery",
+  "to": "blitzy",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Battery Ventures was one of the new investors in software company Blitzy's $200M funding round in 2026."
+  },
+  "source": "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "battery",
+  "to": "wayfair",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Battery Ventures was one of four firms that put $165M into online furniture seller Wayfair in 2011, its first outside funding round."
+  },
+  "source": "https://battery.com/blog/wayfair-case-study",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "matrix",
+  "to": "suno",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investment firm Matrix backed AI music company Suno in 2024 and invested again in its 2026 funding round."
+  },
+  "source": "https://suno.com/blog/series-d-announcement",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "matrix",
+  "to": "hubspot",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Matrix Partners led a $12M investment in marketing software company HubSpot in 2008."
+  },
+  "source": "https://www.hubspot.com/blog/bid/4150/HubSpot-Raises-12-Million-for-SaaS-Internet-Marketing-Software",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "general-catalyst",
+  "to": "hubspot",
+  "verdict": "corrected",
+  "new": {
+   "detail": "General Catalyst led the first big funding round of marketing software company HubSpot in 2007 and invested again later."
+  },
+  "source": "https://www.hubspot.com/blog/bid/4150/HubSpot-Raises-12-Million-for-SaaS-Internet-Marketing-Software",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "google",
+  "to": "hubspot",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Google Ventures (now called GV), Google's venture arm, was one of the investors in HubSpot's $32M round in 2011."
+  },
+  "source": "https://www.hubspot.com/blog/bid/10491/Sequoia-Google-Ventures-and-Salesforce-com-Invest-32-Million-in-HubSpot",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "general-catalyst",
+  "to": "pathai",
+  "verdict": "corrected",
+  "new": {
+   "detail": "General Catalyst led an $11M investment in PathAI, which builds AI for diagnosing disease from tissue samples, in 2017.",
+   "source": "https://tissuepathology.com/2017/11/03/pathai-lands-11m-for-artificial-intelligence-in-pathology/",
+   "how": "opened page"
+  },
+  "source": "https://tissuepathology.com/2017/11/03/pathai-lands-11m-for-artificial-intelligence-in-pathology/",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "general-catalyst",
+  "to": "lila",
+  "verdict": "corrected",
+  "new": {
+   "detail": "General Catalyst was one of the investors in the $200M first funding round of AI science company Lila Sciences in 2025."
+  },
+  "source": "https://www.generalcatalyst.com/stories/our-investment-in-lila-sciences",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "flagship",
+  "to": "lila",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Flagship Pioneering, which creates science companies, founded Lila Sciences in 2023 and unveiled it in 2025."
+  },
+  "source": "https://www.prnewswire.com/news-releases/flagship-pioneering-unveils-lila-sciences-to-build-superintelligence-in-science-302397198.html",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "flagship",
+  "to": "moderna",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Flagship Pioneering, which creates science companies, founded drug maker Moderna in 2010."
+  },
+  "source": "https://www.flagshippioneering.com/companies/moderna",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "atlas",
+  "to": "intellia",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Investment firm Atlas Venture and Caribou Biosciences launched Intellia, a gene-editing drug company, in 2014."
+  },
+  "source": "https://globalventuring.com/blog/2014/11/21/gene-editing-company-intellia-launches-with-15m/",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "novartis",
+  "to": "intellia",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Drug maker Novartis's research arm invested in gene-editing company Intellia's $15M first funding round in 2014.",
+   "source": "https://www.bioworld.com/articles/347416-novartis-atlas-fund-crispr-cas9-venture-intellia-in-15m-series-a",
+   "how": "search text only"
+  },
+  "source": "https://www.bioworld.com/articles/347416-novartis-atlas-fund-crispr-cas9-venture-intellia-in-15m-series-a",
+  "how": "search text only"
+ },
+ {
+  "i": 13,
+  "from": "atlas",
+  "to": "draftkings",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Atlas Venture led a $7M investment in fantasy sports company DraftKings in 2013."
+  },
+  "source": "https://thenextweb.com/news/draftkings-raises-7-million-series-a-led-by-atlas-venture-for-its-daily-fantasy-sports-service",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "atlas",
+  "to": "datarobot",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Atlas Venture invested in AI software company DataRobot's first funding in 2013 and in its $21M round in 2014.",
+   "since": "2013-09"
+  },
+  "source": "https://globalventuring.com/blog/2014/08/20/datarobot-advances-to-21m-series-a/",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "accel",
+  "to": "klaviyo",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Venture firm Accel led a $200M investment in marketing software company Klaviyo in 2020."
+  },
+  "source": "https://www.summitpartners.com/news/klaviyo-raises-200-million-in-series-c-funding-to-accelerate-growth-for-superior-e-commerce-experiences-owned-marketing-results",
+  "how": "opened page"
+ },
+ {
+  "i": 16,
+  "from": "accel",
+  "to": "snyk",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Venture firm Accel first invested in security software company Snyk in 2018 and led its $300M funding round in 2021."
+  },
+  "source": "https://accel.com/news/cloud-native-application-security-our-continued-partnership-with-snyk",
+  "how": "opened page"
+ },
+ {
+  "i": 17,
+  "from": "accel",
+  "to": "tines",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Venture firm Accel, already a backer of workflow automation company Tines, invested again in its $125M round in 2025.",
+   "how": "opened page"
+  },
+  "source": "https://am.gs.com/en-us/advisors/news/press-release/2025/growth-equity-tines",
+  "how": "opened page"
+ },
+ {
+  "i": 18,
+  "from": "softbank",
+  "to": "tines",
+  "verdict": "corrected",
+  "new": {
+   "detail": "SoftBank was a new investor in workflow automation company Tines's $125M funding round in 2025."
+  },
+  "source": "https://am.gs.com/en-us/advisors/news/press-release/2025/growth-equity-tines",
+  "how": "opened page"
+ },
+ {
+  "i": 19,
+  "from": "softbank",
+  "to": "ezcater",
+  "verdict": "corrected",
+  "new": {
+   "detail": "A SoftBank investment fund led a $100M round in ezCater, an online marketplace for office catering, in 2021."
+  },
+  "source": "https://ezcater.com/company/press-release/ezcater-raises-100-million-to-scale-corporate-food-solutions-and-redefine-food-for-work",
+  "how": "opened page"
+ },
+ {
+  "i": 20,
+  "from": "lightspeed",
+  "to": "ezcater",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Venture firm Lightspeed co-led a $150M investment in office catering marketplace ezCater in 2019."
+  },
+  "source": "https://ezcater.com/company/press-release/ezcater-raises-100-million-to-scale-corporate-food-solutions-and-redefine-food-for-work",
+  "how": "opened page"
+ },
+ {
+  "i": 21,
+  "from": "lightspeed",
+  "to": "suno",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Venture firm Lightspeed led a funding round for AI music company Suno in 2024 and invested again in 2026.",
+   "source": "https://lsvp.com/stories/sunos-hit-factory/"
+  },
+  "source": "https://lsvp.com/stories/sunos-hit-factory/",
+  "how": "opened page"
+ },
+ {
+  "i": 22,
+  "from": "baincapital",
+  "to": "flywire",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Bain Capital Ventures, Bain Capital's venture arm, led a $22M investment in payments company Flywire in 2015."
+  },
+  "source": "https://www.flywire.com/careers/inside-flywire/investor-funding-rounds",
+  "how": "opened page"
+ },
+ {
+  "i": 23,
+  "from": "baincapital",
+  "to": "rapid7",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Bain Capital's venture arm first invested in security software company Rapid7 in 2008, and Bain Capital added more in 2014.",
+   "since": "2008"
+  },
+  "source": "https://www.rapid7.com/about/press-releases/rapid7-receives-30million-investment/",
+  "how": "opened page"
+ },
+ {
+  "i": 24,
+  "from": "fidelity",
+  "to": "flywire",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Devonshire Investors, an investment arm of Fidelity's parent FMR, had already backed Flywire and invested again in 2015."
+  },
+  "source": "https://www.flywire.com/careers/inside-flywire/investor-funding-rounds",
+  "how": "opened page"
+ },
+ {
+  "i": 25,
+  "from": "fidelity",
+  "to": "toast",
+  "verdict": "corrected",
+  "new": {
+   "detail": "F-Prime, a venture firm owned by Fidelity's parent company, backed restaurant software company Toast starting in 2016."
+  },
+  "source": "https://fprimecapital.com/?p=2880",
+  "how": "opened page"
+ },
+ {
+  "i": 26,
+  "from": "fidelity",
+  "to": "beam",
+  "verdict": "corrected",
+  "new": {
+   "detail": "F-Prime, a venture firm owned by Fidelity's parent company, hosted drug company Beam as a startup; an affiliate funded early research."
+  },
+  "source": "https://fprimecapital.com/?p=14618",
+  "how": "opened page"
+ },
+ {
+  "i": 27,
+  "from": "google",
+  "to": "toast",
+  "verdict": "corrected",
+  "new": {
+   "detail": "GV, the venture arm of Google's parent Alphabet, invested in restaurant software company Toast's $30M round in 2016.",
+   "since": "2016-01",
+   "source": "https://globalventuring.com/blog/2016/01/08/toast-pops-up-with-30m/",
+   "how": "opened page"
+  },
+  "source": "https://globalventuring.com/blog/2016/01/08/toast-pops-up-with-30m/",
+  "how": "opened page"
+ },
+ {
+  "i": 28,
+  "from": "ibm",
+  "to": "redhat",
+  "verdict": "corrected",
+  "new": {
+   "detail": "IBM, the parent of IBM Research, bought software company Red Hat in July 2019."
+  },
+  "source": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat",
+  "how": "opened page"
+ },
+ {
+  "i": 29,
+  "from": "hyundai",
+  "to": "motional",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Hyundai Motor Group owns most of Motional, a driverless taxi company."
+  },
+  "source": "https://www.hyundai.com/sg/newsroom/1156/motional_robotaxis_now_fully_driverless_on_uber_in_las_vegas",
+  "how": "opened page"
+ },
+ {
+  "i": 30,
+  "from": "hyundai",
+  "to": "rai",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Hyundai founded this Cambridge robotics lab, now the RAI Institute, in 2022 and sold it to SoftBank in 2026."
+  },
+  "source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000000106",
+  "how": "opened page"
+ },
+ {
+  "i": 31,
+  "from": "softbank",
+  "to": "rai",
+  "verdict": "corrected",
+  "new": {
+   "detail": "SoftBank bought the RAI Institute, a Cambridge robotics research lab, from Hyundai; the sale was reported complete in November 2026.",
+   "source": "https://chipdispatch.com/articles/softbank-completes-purchase-of-marc-raibert-s-rai-institute",
+   "how": "opened page"
+  },
+  "source": "https://chipdispatch.com/articles/softbank-completes-purchase-of-marc-raibert-s-rai-institute",
+  "how": "opened page"
+ },
+ {
+  "i": 32,
+  "from": "mgb",
+  "to": "mgh",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 33,
+  "from": "mgb",
+  "to": "brigham",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 34,
+  "from": "mgb",
+  "to": "mee",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Mass Eye and Ear is a specialty hospital in the Mass General Brigham health system."
+  },
+  "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 35,
+  "from": "mgb",
+  "to": "spaulding",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Spaulding Rehabilitation is a specialty hospital in the Mass General Brigham health system."
+  },
+  "source": "https://www.massgeneralbrigham.org/en/about/members-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 36,
+  "from": "bilh",
+  "to": "bidmc",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://bilh.org/system/hospitals",
+  "how": "opened page"
+ },
+ {
+  "i": 37,
+  "from": "bilh",
+  "to": "mountauburn",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://bilh.org/system/hospitals",
+  "how": "opened page"
+ },
+ {
+  "i": 38,
+  "from": "harvard",
+  "to": "hms",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://en.wikipedia.org/wiki/Harvard_Medical_School",
+  "how": "opened page"
+ },
+ {
+  "i": 39,
+  "from": "harvard",
+  "to": "hbs",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://en.wikipedia.org/wiki/Harvard_Business_School",
+  "how": "opened page"
+ },
+ {
+  "i": 40,
+  "from": "harvard",
+  "to": "harvardartmuseums",
+  "verdict": "corrected",
+  "new": {
+   "detail": "The Harvard Art Museums are Harvard University's own art museums."
+  },
+  "source": "https://www.harvard.edu/in-focus/museums/",
+  "how": "opened page"
+ },
+ {
+  "i": 41,
+  "from": "hms",
+  "to": "mgh",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Massachusetts General Hospital is a Harvard Medical School teaching affiliate; the school does not own it.",
+   "type": "partner",
+   "label": "teaching affiliate"
+  },
+  "source": "https://hms.harvard.edu/news/harvard-medical-school-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 42,
+  "from": "hms",
+  "to": "brigham",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Brigham and Women's Hospital is a Harvard Medical School teaching affiliate; the school does not own it.",
+   "type": "partner",
+   "label": "teaching affiliate"
+  },
+  "source": "https://hms.harvard.edu/news/harvard-medical-school-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 43,
+  "from": "hms",
+  "to": "bidmc",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Beth Israel Deaconess Medical Center is a Harvard Medical School teaching affiliate; the school does not own it.",
+   "type": "partner",
+   "label": "teaching affiliate"
+  },
+  "source": "https://hms.harvard.edu/news/harvard-medical-school-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 44,
+  "from": "hms",
+  "to": "childrens",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Boston Children's Hospital is a Harvard Medical School teaching affiliate; the school does not own it.",
+   "type": "partner",
+   "label": "teaching affiliate"
+  },
+  "source": "https://hms.harvard.edu/news/harvard-medical-school-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 45,
+  "from": "hms",
+  "to": "danafarber",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Dana-Farber Cancer Institute is a Harvard Medical School teaching affiliate; the school does not own it.",
+   "type": "partner",
+   "label": "teaching affiliate"
+  },
+  "source": "https://hms.harvard.edu/news/harvard-medical-school-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 46,
+  "from": "hms",
+  "to": "mee",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Mass Eye and Ear is a Harvard Medical School teaching affiliate; the school does not own it.",
+   "type": "partner",
+   "label": "teaching affiliate"
+  },
+  "source": "https://hms.harvard.edu/news/harvard-medical-school-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 47,
+  "from": "hms",
+  "to": "spaulding",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Spaulding Rehabilitation Hospital is a Harvard Medical School teaching affiliate; the school does not own it.",
+   "type": "partner",
+   "label": "teaching affiliate"
+  },
+  "source": "https://hms.harvard.edu/news/harvard-medical-school-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 48,
+  "from": "hms",
+  "to": "mountauburn",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Mount Auburn Hospital is a Harvard Medical School teaching affiliate; the school does not own it.",
+   "type": "partner",
+   "label": "teaching affiliate"
+  },
+  "source": "https://hms.harvard.edu/news/harvard-medical-school-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 49,
+  "from": "hms",
+  "to": "cha",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Cambridge Health Alliance is a Harvard Medical School teaching affiliate; the school does not own it.",
+   "type": "partner",
+   "label": "teaching affiliate"
+  },
+  "source": "https://hms.harvard.edu/news/harvard-medical-school-affiliates",
+  "how": "opened page"
+ },
+ {
+  "i": 50,
+  "from": "mit",
+  "to": "mitmuseum",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://en.wikipedia.org/wiki/MIT_Museum",
+  "how": "opened page"
+ },
+ {
+  "i": 51,
+  "from": "mit",
+  "to": "engine",
+  "verdict": "corrected",
+  "new": {
+   "detail": "MIT created The Engine in 2016 to help startups that turn hard science and engineering into products."
+  },
+  "source": "https://www.engine.xyz/about",
+  "how": "opened page"
+ },
+ {
+  "i": 52,
+  "from": "mit",
+  "to": "liquid",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Liquid AI, which builds AI models, was spun out of MIT's computer science and AI lab in 2023."
+  },
+  "source": "https://www.liquid.ai/company/about",
+  "how": "opened page"
+ },
+ {
+  "i": 53,
+  "from": "mit",
+  "to": "draper",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.draper.com/media-center/featured-stories/detail/25851/origins-of-charles-stark-draper-and-his-laboratory",
+  "how": "opened page"
+ },
+ {
+  "i": 54,
+  "from": "mit",
+  "to": "volpe",
+  "verdict": "corrected",
+  "new": {
+   "detail": "MIT built the Volpe federal transportation center a new building, opened in 2023, in exchange for most of its old Kendall Square site.",
+   "type": "partner",
+   "label": "built a new home for",
+   "source": "https://news.mit.edu/2023/new-volpe-transportation-center-opens-0920"
+  },
+  "source": "https://news.mit.edu/2023/new-volpe-transportation-center-opens-0920",
+  "how": "opened page"
+ },
+ {
+  "i": 55,
+  "from": "mit",
+  "to": "broad",
+  "verdict": "corrected",
+  "new": {
+   "detail": "MIT co-founded the Broad Institute, a biomedical research center, which opened in 2004."
+  },
+  "source": "https://news.harvard.edu/gazette/story/2003/07/broad-institute-created",
+  "how": "opened page"
+ },
+ {
+  "i": 56,
+  "from": "harvard",
+  "to": "broad",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Harvard co-founded the Broad Institute, a biomedical research center, which opened in 2004."
+  },
+  "source": "https://news.harvard.edu/gazette/story/2003/07/broad-institute-created",
+  "how": "opened page"
+ },
+ {
+  "i": 57,
+  "from": "mit",
+  "to": "ragon",
+  "verdict": "corrected",
+  "new": {
+   "detail": "MIT co-founded the Ragon Institute, which researches the immune system, in 2009."
+  },
+  "source": "https://news.mit.edu/2009/ragon-0204",
+  "how": "opened page"
+ },
+ {
+  "i": 58,
+  "from": "harvard",
+  "to": "ragon",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Harvard co-founded the Ragon Institute, which researches the immune system, in 2009."
+  },
+  "source": "https://news.mit.edu/2009/ragon-0204",
+  "how": "opened page"
+ },
+ {
+  "i": 59,
+  "from": "mgh",
+  "to": "ragon",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Massachusetts General Hospital co-founded the Ragon Institute, which researches the immune system, in 2009."
+  },
+  "source": "https://news.mit.edu/2009/ragon-0204",
+  "how": "opened page"
+ },
+ {
+  "i": 60,
+  "from": "bu",
+  "to": "wbur",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Boston University owns and runs WBUR, a public radio station."
+  },
+  "source": "https://www.wbur.org/inside/cpb-transparency",
+  "how": "opened page"
+ },
+ {
+  "i": 61,
+  "from": "bu",
+  "to": "bmc",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Boston Medical Center is the main teaching hospital for Boston University's medical school.",
+   "type": "partner",
+   "label": "main teaching hospital"
+  },
+  "source": "https://www.bu.edu/academics/camed/clinical-affiliates/",
+  "how": "opened page"
+ },
+ {
+  "i": 62,
+  "from": "bmc",
+  "to": "wellsense",
+  "verdict": "corrected",
+  "new": {
+   "detail": "WellSense, a health insurance plan, and Boston Medical Center both belong to the same parent group, BMC Health System.",
+   "type": "partner",
+   "label": "sister organization of"
+  },
+  "source": "https://www.bmc.org/news/boston-medical-center-marks-30-years-academic-medical-center-built-different-design",
+  "how": "opened page"
+ },
+ {
+  "i": 63,
+  "from": "bain",
+  "to": "baincapital",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Three partners from the consulting firm Bain & Company started Bain Capital, a separate investment firm, in 1984.",
+   "type": "people",
+   "label": "partners went on to found"
+  },
+  "source": "https://en.wikipedia.org/wiki/Bain_Capital",
+  "how": "opened page"
+ },
+ {
+  "i": 64,
+  "from": "cityhall",
+  "to": "bpd",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.boston.gov/departments/police",
+  "how": "opened page"
+ },
+ {
+  "i": 65,
+  "from": "cityhall",
+  "to": "bpl",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bpl.org/about-us/",
+  "how": "opened page"
+ },
+ {
+  "i": 66,
+  "from": "cambridgecity",
+  "to": "cambridgelibrary",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.cambridgema.gov/departments/cambridgepubliclibrary",
+  "how": "opened page"
+ },
+ {
+  "i": 67,
+  "from": "omni",
+  "to": "parkerhouse",
+  "verdict": "corrected",
+  "new": {
+   "detail": "The Omni Parker House, a historic downtown Boston hotel, is part of Omni Hotels & Resorts.",
+   "source": "https://www.hospitalitynet.org/announcement/41012344.html",
+   "how": "opened page"
+  },
+  "source": "https://www.hospitalitynet.org/announcement/41012344.html",
+  "how": "opened page"
+ },
+ {
+  "i": 68,
+  "from": "omni",
+  "to": "omniseaport",
+  "verdict": "corrected",
+  "new": {
+   "detail": "The Omni Boston Hotel at the Seaport, opened in 2021, is an Omni hotel; Omni co-owns it with partners.",
+   "source": "https://www.hospitalitynet.org/announcement/41006913.html",
+   "how": "opened page"
+  },
+  "source": "https://www.hospitalitynet.org/announcement/41006913.html",
+  "how": "opened page"
+ },
+ {
+  "i": 69,
+  "from": "masstech",
+  "to": "massrobotics",
+  "verdict": "corrected",
+  "new": {
+   "detail": "A state technology agency, MassTech, awarded MassRobotics about $2M in 2026 for a robotics manufacturing center."
+  },
+  "source": "https://innovation.masstech.org/robobench",
+  "how": "opened page"
+ },
+ {
+  "i": 70,
+  "from": "masstech",
+  "to": "labcentral",
+  "verdict": "corrected",
+  "new": {
+   "detail": "A state technology agency, MassTech, gave lab space provider LabCentral $1.9M in 2025 for an AI and biotech startup program.",
+   "how": "opened page"
+  },
+  "source": "https://www.cambridgeday.com/2025/10/02/massachusetts-backs-ai-powered-biotech-startups-with-biohub-program/",
+  "how": "opened page"
+ }
+]

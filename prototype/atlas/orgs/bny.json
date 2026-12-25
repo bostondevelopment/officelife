@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bny",
+  "name": "BNY",
+  "industries": [
+    "bank"
+  ],
+  "logo": {
+    "file": "bny.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:bny",
+      "role": "Boston office",
+      "status": "open",
+      "rank": 83,
+      "source": "https://www.bny.com/wealth/global/en/about-us/locations/boston.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 48100,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.macrotrends.net/stocks/charts/BNY/bny/number-of-employees",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "assets",
+      "value": 472300000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://stockanalysis.com/stocks/bny/financials/balance-sheet/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "custody-assets",
+      "value": 59300000000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://finviz.com/news/274722/bny-clocks-record-profits-in-2025-assets-under-custody-near-60-trillion",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Robin Vince",
+      "title": "Chairman and CEO",
+      "group": "leader",
+      "source": "https://www.bny.com/corporate/global/en/investor-relations/annual-report-2025.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dermot McDonogh",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.bny.com/assets/corporate/documents/pdf/investor-relations/bny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alejandro Perez",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.bny.com/assets/corporate/documents/pdf/investor-relations/bny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Robin Vince",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.bny.com/assets/corporate/documents/pdf/investor-relations/bny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Joseph J. Echevarria",
+      "title": "Lead Director",
+      "group": "board",
+      "source": "https://www.bny.com/assets/corporate/documents/pdf/investor-relations/bny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Linda Z. Cook",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.bny.com/assets/corporate/documents/pdf/investor-relations/bny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "M. Amy Gilliland",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.bny.com/assets/corporate/documents/pdf/investor-relations/bny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jeffrey A. Goldstein",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.bny.com/assets/corporate/documents/pdf/investor-relations/bny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Charles F. Lowrey",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.bny.com/assets/corporate/documents/pdf/investor-relations/bny-2026-proxy-statement.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "BNY was founded by Alexander Hamilton in 1784 and calls itself the country's oldest bank.",
+      "source": "https://www.bny.com/corporate/global/en/about-us/history.html"
+    }
+  ],
+  "domain": "bny.com",
+  "founded": 1784
+}

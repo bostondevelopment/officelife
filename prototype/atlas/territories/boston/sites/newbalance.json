@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newbalance",
+  "name": "New Balance",
+  "type": "office",
+  "address": "100 Guest St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "495ec4b6"
+    ]
+  }
+}

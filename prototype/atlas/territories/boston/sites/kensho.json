@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kensho",
+  "name": null,
+  "type": "office",
+  "address": "44 Brattle Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "775524a1"
+    ]
+  }
+}

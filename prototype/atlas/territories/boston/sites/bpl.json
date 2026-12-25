@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bpl",
+  "name": "Central Library",
+  "type": "library",
+  "address": "700 Boylston St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c4017fec"
+    ]
+  }
+}

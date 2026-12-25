@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "pfizer",
+  "name": null,
+  "type": "lab",
+  "address": "610 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f73b4e9c"
+    ]
+  }
+}

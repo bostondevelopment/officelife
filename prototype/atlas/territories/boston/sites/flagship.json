@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "flagship",
+  "name": null,
+  "type": "office",
+  "address": "55 Cambridge Parkway, Suite 800E",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "289c703e"
+    ]
+  }
+}

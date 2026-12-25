@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "harborhotel",
+  "name": "Boston Harbor Hotel",
+  "industries": [
+    "travel"
+  ],
+  "domain": "bostonharborhotel.com",
+  "founded": 1987,
+  "logo": {
+    "file": "harborhotel.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:rowes",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonharborhotel.com/press/the-boston-harbor-hotel-welcomes-bill-brodsky-as-new-managing-director/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Bill Brodsky",
+      "title": "Managing Director",
+      "group": "leader",
+      "source": "https://www.bostonharborhotel.com/press/the-boston-harbor-hotel-welcomes-bill-brodsky-as-new-managing-director/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The hotel is the main tenant of Rowes Wharf, completed in 1987 and designed by Adrian Smith of SOM.",
+      "date": "1987",
+      "source": "https://en.wikipedia.org/wiki/Boston_Harbor_Hotel"
+    },
+    {
+      "kind": "news",
+      "text": "Bill Brodsky was named the hotel's new Managing Director.",
+      "date": "2026-05",
+      "source": "https://www.bostonharborhotel.com/press/the-boston-harbor-hotel-welcomes-bill-brodsky-as-new-managing-director/"
+    }
+  ]
+}

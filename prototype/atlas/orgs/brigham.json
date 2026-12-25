@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "brigham",
+  "name": "Brigham and Women's Hospital",
+  "industries": [
+    "health"
+  ],
+  "logo": {
+    "file": "brigham.png",
+    "aspect": 2.54,
+    "source": "https://commons.wikimedia.org/wiki/File:Brigham_%26_Women%27s_Hospital_MGB_Logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:brigham",
+      "role": "Hospital",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Brigham_and_Women%27s_Hospital",
+      "rank": 10
+    }
+  ],
+  "domain": "brighamandwomens.org",
+  "founded": 1832,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 10182,
+      "scope": "this hospital only, counted as full-time jobs",
+      "scopeLevel": "site",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/brig-and-wom.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 585,
+      "scope": "postings under this hospital's employer name on the Mass General Brigham job board",
+      "scopeLevel": "site",
+      "asOf": "24 December 2026",
+      "source": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "operating-revenue",
+      "value": 4300000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/brig-and-wom.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "beds",
+      "value": 1047,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "current page, seen December 2026",
+      "source": "https://www.massgeneralbrigham.org/en/about/brigham-and-womens-hospital",
+      "checked": "2026-12-24",
+      "status": "corrected",
+      "label": "Inpatient beds"
+    },
+    {
+      "metric": "research",
+      "value": 844000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal year 2023",
+      "source": "https://give.brighamandwomens.org/?p=8993",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    }
+  ],
+  "people": [
+    {
+      "name": "Giles W. L. Boland",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership-and-governance",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Scott M. Sperling",
+      "title": "Chair, Mass General Brigham board",
+      "group": "board",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership-and-governance",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John Fish",
+      "title": "Vice Chair, Mass General Brigham board",
+      "group": "board",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership-and-governance",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jonathan Kraft",
+      "title": "Vice Chair, Mass General Brigham board",
+      "group": "board",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership-and-governance",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The first successful human kidney transplant was done at its predecessor, Peter Bent Brigham Hospital, in December 1954.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25625266/"
+    },
+    {
+      "kind": "news",
+      "text": "Parent Mass General Brigham announced new layoffs on 22 October 2026, its second round in less than two years."
+    }
+  ]
+}

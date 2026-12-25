@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nexamp",
+  "name": null,
+  "type": "office",
+  "address": "101 Summer Street, 2nd Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "90c303de"
+    ]
+  }
+}

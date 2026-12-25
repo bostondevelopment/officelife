@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "safety",
+  "name": null,
+  "type": "office",
+  "address": "20 Custom House St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "872a9d75"
+    ]
+  }
+}

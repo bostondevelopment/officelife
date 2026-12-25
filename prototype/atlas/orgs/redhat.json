@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "redhat",
+  "name": "Red Hat",
+  "legalName": "Red Hat, Inc.",
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "domain": "redhat.com",
+  "logo": {
+    "file": "redhat.png",
+    "aspect": 1.23,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:redhat",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.redhat.com/en/about/office-locations"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Matt Hicks",
+      "title": "President and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://newsroom.ibm.com/matt-hicks",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Red Hat's Boston office includes an Executive Briefing Center; the company is owned by IBM.",
+      "date": "2026-12",
+      "source": "https://www.redhat.com/en/about/office-locations"
+    }
+  ]
+}

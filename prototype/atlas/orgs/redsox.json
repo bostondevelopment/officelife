@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "redsox",
+  "name": "Boston Red Sox",
+  "industries": [
+    "venue"
+  ],
+  "logo": {
+    "file": "redsox.png",
+    "aspect": 1.02,
+    "source": "https://en.wikipedia.org/wiki/File:RedSoxPrimary_HangingSocks.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:fenway",
+      "role": "Home stadium",
+      "status": "open",
+      "source": "https://www.mlb.com/redsox/ballpark/facts-figures",
+      "rank": 3
+    }
+  ],
+  "domain": "mlb.com/redsox",
+  "founded": 1901,
+  "facts": [
+    {
+      "metric": "team-value",
+      "value": 5250000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2026 (Forbes)",
+      "source": "https://patch.com/massachusetts/fenwaykenmore/mlb-team-valuations-here-s-where-red-sox-rank-ahead-opening-day",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "seats",
+      "value": 37755,
+      "scope": "night games",
+      "scopeLevel": "world",
+      "asOf": "current",
+      "source": "https://www.mlb.com/redsox/ballpark/facts-figures",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "opened",
+      "value": 1912,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "April 20, 1912",
+      "source": "https://en.wikipedia.com/wiki/Fenway",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sam Kennedy",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.bostonglobe.com/2026/10/02/sports/red-sox-ownership-encouraged-stable-leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "John W. Henry",
+      "title": "Principal Owner",
+      "group": "executive",
+      "source": "https://mlb.com/redsox/team/front-office",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Craig Breslow",
+      "title": "Chief Baseball Officer",
+      "group": "executive",
+      "source": "https://mlb.com/redsox/team/front-office",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Chad Tracy",
+      "title": "Manager",
+      "group": "executive",
+      "source": "https://mlb.com/redsox/team/front-office",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Thomas C. Werner",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://mlb.com/redsox/team/front-office",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The street outside Fenway was called Yawkey Way from 1977 until it went back to Jersey Street in 2018.",
+      "source": "https://en.wikipedia.com/wiki/Fenway"
+    },
+    {
+      "kind": "news",
+      "text": "Manager Alex Cora was fired in April 2026; Chad Tracy was named manager in September 2026."
+    }
+  ],
+  "colors": [
+    "#d8343f",
+    "#f2f4f6",
+    "#17375e",
+    "#d8343f"
+  ]
+}

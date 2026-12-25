@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "omniseaport",
+  "name": "Omni Boston Hotel at the Seaport",
+  "industries": [
+    "travel"
+  ],
+  "domain": "omnihotels.com",
+  "founded": 2021,
+  "presences": [
+    {
+      "site": "boston:omniseaport",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://cvent.com/venues/-/hotel/omni-boston-hotel-at-the-seaport/venue-10cb072d-6d4f-4800-9544-c0677d8965f3"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The hotel opened in 2021 with 1,054 rooms in two 22-story towers and a fifth-floor rooftop pool.",
+      "date": "2021-09",
+      "source": "https://www.prnewswire.com/news-releases/omni-boston-hotel-at-the-seaport-opens-its-doors-301372406.html"
+    }
+  ]
+}

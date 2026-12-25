@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "suno",
+  "name": "Suno",
+  "legalName": "Suno, Inc.",
+  "industries": [
+    "ai",
+    "media"
+  ],
+  "domain": "suno.com",
+  "founded": 2022,
+  "logo": {
+    "file": "suno.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:suno",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://suno.com/terms"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 250,
+      "approx": true,
+      "scope": "team members across 4 offices (company says 250+)",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://suno.com/about",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "openings",
+      "value": 44,
+      "approx": false,
+      "scope": "all locations; 7 listed in Boston/Cambridge",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://api.ashbyhq.com/posting-api/job-board/suno",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "raised",
+      "value": 775000000,
+      "approx": true,
+      "scope": "total funding raised (company says over $775M)",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://suno.com/about",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mikey Shulman",
+      "title": "Co-Founder and CEO",
+      "group": "leader",
+      "source": "https://suno.com/blog/series-d-announcement",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Suno says more than two thirds of its team are musicians.",
+      "source": "https://suno.com/about"
+    },
+    {
+      "kind": "news",
+      "text": "Suno raised over $400 million at a $5.4 billion valuation.",
+      "source": "https://suno.com/blog/series-d-announcement",
+      "date": "2026-06"
+    }
+  ]
+}

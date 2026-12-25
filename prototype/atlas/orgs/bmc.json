@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bmc",
+  "name": "Boston Medical Center",
+  "industries": [
+    "health"
+  ],
+  "logo": {
+    "file": "bmc.png",
+    "aspect": 1.71
+  },
+  "presences": [
+    {
+      "site": "boston:bmc",
+      "role": "Hospital",
+      "status": "open",
+      "source": "https://www.bmchealthsystem.org/about/leadership",
+      "rank": 24
+    }
+  ],
+  "domain": "bmc.org",
+  "founded": 1996,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 9861,
+      "scope": "this hospital only, counted as full-time jobs",
+      "scopeLevel": "site",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/bmc.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 775,
+      "scope": "all locations on the Boston Medical Center job board, including Brighton and Brockton sites",
+      "scopeLevel": "territory",
+      "asOf": "24 December 2026",
+      "source": "https://bmc.wd1.myworkdayjobs.com/BMC",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "operating-revenue",
+      "value": 2600000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/bmc.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "staffed-beds",
+      "value": 539,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/bmc.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "outpatient-visits",
+      "value": 1900000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/bmc.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Anthony Hollenberg",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.bmc.org/node/173965/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alastair Bell",
+      "title": "President and CEO, BMC Health System",
+      "group": "executive",
+      "source": "https://www.bmchealthsystem.org/about/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "David Ament",
+      "title": "Chair, BMC Health System board",
+      "group": "board",
+      "source": "https://www.bmchealthsystem.org/about/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Richard Marks",
+      "title": "Chair, BMC Hospitals Group board",
+      "group": "board",
+      "source": "https://www.bmchealthsystem.org/about/leadership",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It grows produce on its own rooftop farm for patients and its food pantry.",
+      "source": "https://en.wikipedia.org/wiki/Boston_Medical_Center"
+    }
+  ]
+}

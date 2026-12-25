@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bpd",
+  "name": "Boston Police Department",
+  "legalName": "Boston Police Department",
+  "industries": [
+    "government"
+  ],
+  "domain": "police.boston.gov",
+  "founded": 1854,
+  "logo": {
+    "file": "bpd.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:bpd",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://police.boston.gov/542-2/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "budget",
+      "value": 484521843,
+      "approx": false,
+      "scope": "whole department operating budget",
+      "scopeLevel": "territory",
+      "asOf": "fiscal year 2027",
+      "source": "https://www.boston.gov/sites/default/files/file/2026/10/Public%20Safety_1.pdf",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "employees",
+      "value": 2786,
+      "scope": "Police Department city-funded, filled full-time equivalents, sworn and civilian",
+      "scopeLevel": "territory",
+      "asOf": "1 January 2026",
+      "source": "https://content.boston.gov/sites/default/files/file/2026/04/3-Volume%201%20-%20Operating%20Budget_0.pdf",
+      "status": "single-source",
+      "place": "boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Michael A. Cox",
+      "title": "Police Commissioner",
+      "group": "leader",
+      "source": "https://police.boston.gov/542-2/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Boston's police force traces to a Day Police organized in 1838; the department was formally founded in 1854.",
+      "source": "https://en.wikipedia.org/wiki/Boston_Police_Department"
+    }
+  ]
+}

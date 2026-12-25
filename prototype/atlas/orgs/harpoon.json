@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "harpoon",
+  "name": "Harpoon Brewery",
+  "industries": [
+    "brand"
+  ],
+  "domain": "harpoonbrewery.com",
+  "founded": 1986,
+  "logo": {
+    "file": "harpoon.png",
+    "aspect": 2.53
+  },
+  "presences": [
+    {
+      "site": "boston:harpoon",
+      "role": "Brewery and beer hall",
+      "status": "open",
+      "rank": 60,
+      "source": "https://harpoonbrewery.com/boston-brewery/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Dan Kenary",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://harpoonbrewery.com/harpoon-turns-40-and-throws-a-birthday-bash-big-enough-for-all-of-new-england/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Harpoon holds Massachusetts brewing license #001.",
+      "date": "2026-06",
+      "source": "https://harpoonbrewery.com/harpoon-turns-40-and-throws-a-birthday-bash-big-enough-for-all-of-new-england/"
+    },
+    {
+      "kind": "news",
+      "text": "Harpoon marked its 40th anniversary with a four-day party and a throwback ale from its 1986 recipe.",
+      "date": "2026-06",
+      "source": "https://harpoonbrewery.com/harpoon-turns-40-and-throws-a-birthday-bash-big-enough-for-all-of-new-england/"
+    }
+  ]
+}

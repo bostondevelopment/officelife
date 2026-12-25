@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "beaconpress",
+  "name": null,
+  "type": "office",
+  "address": "24 Farnsworth Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ebc71e82"
+    ]
+  }
+}

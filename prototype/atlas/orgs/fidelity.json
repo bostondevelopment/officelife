@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "fidelity",
+  "name": "Fidelity Investments",
+  "industries": [
+    "investing"
+  ],
+  "logo": {
+    "file": "fidelity.png",
+    "aspect": 3.0,
+    "source": "https://en.wikipedia.org/wiki/File:Fidelity_Investments_Logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:pier",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.connectcre.com/stories/fidelity-will-move-cryptocurrency-operations-to-commonwealth-pier/",
+      "rank": 6
+    }
+  ],
+  "domain": "fidelity.com",
+  "founded": 1946,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 80000,
+      "approx": true,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "July 2026",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/3-best-performing-fidelity-mutual-123200929.html",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "employees",
+      "value": 6000,
+      "approx": true,
+      "scope": "Boston",
+      "scopeLevel": "territory",
+      "asOf": "September 2026",
+      "source": "https://www.wbur.org/news/2026/09/08/boston-fidelity-investments-back-to-office-full-time",
+      "checked": "2026-12-24",
+      "status": "corrected",
+      "place": "boston"
+    },
+    {
+      "metric": "revenue",
+      "value": 37700000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://about.fidelity.com/data-and-insights/2025-annual-report",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "administered-assets",
+      "value": 18000000000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://about.fidelity.com/data-and-insights/2025-annual-report",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "managed-assets",
+      "value": 7100000000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.bloomberg.com/news/articles/2026-03-02/fidelity-managed-assets-hit-7-1-trillion-revenue-jumps-15",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Abigail P. Johnson",
+      "title": "Chairman and CEO",
+      "group": "leader",
+      "source": "https://about.fidelity.com/data-and-insights/2025-annual-report",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kevin Barry",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://about.fidelity.com/data-and-insights/2025-annual-report",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Abigail P. Johnson",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://about.fidelity.com/data-and-insights/2025-annual-report",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "When Fidelity opened its Commonwealth Pier headquarters in September 2026, about 3,200 employees were set to report to the old 245 Summer Street building, compared with 2,100 at the pier.",
+      "source": "https://www.boston.com/news/the-boston-globe/2026/09/11/take-a-look-inside-fidelitys-new-headquarters-workers-are-full-time-in-office-starting-this-week/"
+    },
+    {
+      "kind": "news",
+      "text": "September 2026: headquarters moved from 245 Summer Street to Commonwealth Pier; 245 Summer Street is still in use."
+    }
+  ]
+}

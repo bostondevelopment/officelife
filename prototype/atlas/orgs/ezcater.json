@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ezcater",
+  "name": "ezCater",
+  "legalName": "ezCater, Inc.",
+  "industries": [
+    "software",
+    "brand"
+  ],
+  "domain": "ezcater.com",
+  "logo": {
+    "file": "ezcater.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:water40",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.ezCater.com/about_us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 900,
+      "scope": "company-wide, 'roughly 900'",
+      "scopeLevel": "world",
+      "asOf": "October 2026",
+      "source": "https://www.bostonglobe.com/2026/10/06/business/ezcater-acquired-uber-eats/",
+      "status": "single-source",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "employees",
+      "value": 300,
+      "scope": "Boston, of roughly 900 company-wide",
+      "scopeLevel": "territory",
+      "asOf": "October 2026",
+      "source": "https://www.bostonglobe.com/2026/10/06/business/ezcater-acquired-uber-eats/",
+      "status": "single-source",
+      "checked": "2026-12-24",
+      "place": "boston"
+    }
+  ],
+  "people": [
+    {
+      "name": "Nihad Rahman",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.businesswire.com/news/home/20250520102847/en/ezCater-Appoints-Nihad-Rahman-as-CEO",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Shaila Parikh",
+      "title": "Chief Operations Officer",
+      "group": "executive",
+      "source": "https://www.businesswire.com/news/home/20260204311906/en/ezCater-Appoints-Shaila-Parikh-as-Chief-Operations-Officer",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Amine Bouayad",
+      "title": "Chief Product and Technology Officer",
+      "group": "executive",
+      "source": "https://www.businesswire.com/news/home/20250903835544/en/ezCater-Appoints-Amine-Bouayad-as-Chief-Product-and-Technology-Officer-to-Accelerate-Next-Phase-of-Growth",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": []
+}

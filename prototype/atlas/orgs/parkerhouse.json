@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "parkerhouse",
+  "name": "Omni Parker House",
+  "industries": [
+    "travel"
+  ],
+  "domain": "omnihotels.com",
+  "founded": 1855,
+  "presences": [
+    {
+      "site": "boston:parkerhouse",
+      "role": "Hotel",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Omni_Parker_House"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Boston Cream Pie and Parker House Rolls were born at this hotel.",
+      "date": "2025-03",
+      "source": "https://www.prnewswire.com/news-releases/a-legend-is-reborn-bostons-omni-parker-house-enters-a-new-era-elevated-for-a-new-generation-302411208.html"
+    },
+    {
+      "kind": "news",
+      "text": "A $65 million renovation of the 551-room hotel debuted in August 2025.",
+      "date": "2025-10",
+      "source": "https://www.boston.com/travel/welcome-to-boston/2025/10/31/look-inside-the-65-million-renovation-of-bostons-oldest-hotel/"
+    }
+  ]
+}

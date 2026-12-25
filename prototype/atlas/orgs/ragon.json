@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ragon",
+  "name": "Ragon Institute",
+  "legalName": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "industries": [
+    "biotech",
+    "health"
+  ],
+  "domain": "ragoninstitute.org",
+  "founded": 2009,
+  "logo": {
+    "file": "ragon.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:ragon",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://ragoninstitute.org"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 200000000,
+      "scope": "2019 gift from Phillip T. and Susan M. Ragon to endow the institute",
+      "scopeLevel": "site",
+      "asOf": "May 2019",
+      "source": "https://en.wikipedia.org/wiki/Ragon_Institute",
+      "status": "single-source",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Bruce Walker",
+      "title": "Director",
+      "group": "leader",
+      "source": "https://ragoninstitute.org/executive-leadership/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Facundo Batista",
+      "title": "Associate Director and Scientific Director",
+      "group": "executive",
+      "source": "https://ragoninstitute.org/executive-leadership/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Kristen Massimine",
+      "title": "Executive Director, Administration and Operations",
+      "group": "executive",
+      "source": "https://ragoninstitute.org/executive-leadership/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Mark Schmeissing",
+      "title": "Executive Director of Finance",
+      "group": "executive",
+      "source": "https://ragoninstitute.org/executive-leadership/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Phillip (Terry) Ragon",
+      "title": "Founding Benefactor",
+      "group": "board",
+      "source": "https://ragoninstitute.org/governance/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Anne Klibanski",
+      "title": "President and CEO, Mass General Brigham",
+      "group": "board",
+      "source": "https://ragoninstitute.org/governance/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Sally Kornbluth",
+      "title": "President, MIT",
+      "group": "board",
+      "source": "https://ragoninstitute.org/governance/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Alan Garber",
+      "title": "President, Harvard University",
+      "group": "board",
+      "source": "https://ragoninstitute.org/governance/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A third of the Ragon's Kendall Square building is open for public use.",
+      "date": "2024-06",
+      "source": "https://news.mit.edu/2024/new-ragon-institute-building-opens-in-kendall-square-0621"
+    },
+    {
+      "kind": "news",
+      "text": "The Ragon and Tecnológico de Monterrey held a joint symposium marking progress in their five-year partnership.",
+      "date": "2026-12",
+      "source": "https://ragoninstitute.org"
+    }
+  ]
+}

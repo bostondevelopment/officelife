@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "liquid",
+  "name": "Liquid AI",
+  "legalName": "Liquid AI, Inc.",
+  "industries": [
+    "ai"
+  ],
+  "domain": "liquid.ai",
+  "logo": {
+    "file": "liquid.png",
+    "aspect": 2.68
+  },
+  "presences": [
+    {
+      "site": "boston:ibm",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.liquid.ai/privacy-policy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 21,
+      "approx": false,
+      "scope": "all locations; 3 listed in Boston area",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://api.ashbyhq.com/posting-api/job-board/liquid-ai",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "raised",
+      "value": 250000000,
+      "approx": false,
+      "scope": "Series A round led by AMD, not total funding",
+      "scopeLevel": "world",
+      "asOf": "December 2024",
+      "source": "https://www.liquid.ai/blog/we-raised-250m-to-scale-capable-and-efficient-general-purpose-ai",
+      "label": "Series A",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ramin Hasani",
+      "title": "CEO and Co-Founder",
+      "group": "leader",
+      "source": "https://www.liquid.ai/company",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Mathias Lechner",
+      "title": "CTO and Co-Founder",
+      "group": "executive",
+      "source": "https://www.liquid.ai/company",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Alexander Amini",
+      "title": "Chief Scientific Officer and Co-Founder",
+      "group": "executive",
+      "source": "https://www.liquid.ai/company",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Liquid AI spun out of MIT's computer science and AI lab, CSAIL.",
+      "source": "https://www.liquid.ai/company"
+    },
+    {
+      "kind": "news",
+      "text": "Liquid AI and Mercedes-Benz partnered to put compact AI models inside cars.",
+      "source": "https://www.liquid.ai/press/liquid-ai-and-mercedes-benz-partner-to-scale-embedded-in-car-intelligence",
+      "date": "2026-04"
+    }
+  ]
+}

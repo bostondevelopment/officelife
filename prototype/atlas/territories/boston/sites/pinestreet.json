@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "pinestreet",
+  "name": null,
+  "type": "civic",
+  "address": "444 Harrison Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6c99d6bd",
+      "d460c44d"
+    ]
+  }
+}

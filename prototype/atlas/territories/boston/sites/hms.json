@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hms",
+  "name": "Harvard Medical School",
+  "type": "university",
+  "address": "25 Shattuck St",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "3989ecd6"
+    ],
+    "landmark": "2c00be48"
+  }
+}

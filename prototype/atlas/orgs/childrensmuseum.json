@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "childrensmuseum",
+  "name": "Boston Children's Museum",
+  "industries": [
+    "venue",
+    "education"
+  ],
+  "domain": "bostonchildrensmuseum.org",
+  "founded": 1913,
+  "logo": {
+    "file": "childrensmuseum.png",
+    "aspect": 2.55
+  },
+  "presences": [
+    {
+      "site": "boston:childrensmuseum",
+      "role": "Museum",
+      "status": "open",
+      "rank": 60,
+      "source": "https://bostonchildrensmuseum.org/about/leadership-board"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "visitors",
+      "value": 400000,
+      "approx": true,
+      "scope": "museum visitors a year (stated as 'over 400,000')",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://annualreports.bostonchildrensmuseum.org/annual-report-2026/financial-review/",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "employees",
+      "value": 95,
+      "approx": false,
+      "scope": "full-time and part-time employees (undated museum facts page, latest data FY2023)",
+      "scopeLevel": "site",
+      "asOf": "2023",
+      "source": "https://bostonchildrensmuseum.org/museum-facts",
+      "status": "single-source",
+      "place": "boston",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "openings",
+      "value": 3,
+      "approx": false,
+      "scope": "positions listed on the museum employment page",
+      "scopeLevel": "site",
+      "asOf": "December 2026",
+      "source": "https://bostonchildrensmuseum.org/employment",
+      "status": "single-source",
+      "place": "boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Melissa Higgins",
+      "title": "President and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://bostonchildrensmuseum.org/about/leadership-board",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jug Chokshi",
+      "title": "Chief Financial and Administrative Officer",
+      "group": "executive",
+      "source": "https://bostonchildrensmuseum.org/about/leadership-board",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Chris R. Antonowich",
+      "title": "Vice President, Marketing & Visitor Experience",
+      "group": "executive",
+      "source": "https://bostonchildrensmuseum.org/about/leadership-board",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Charlayne Murrell-Smith",
+      "title": "Vice President, External Relations & Corporate Development",
+      "group": "executive",
+      "source": "https://bostonchildrensmuseum.org/about/leadership-board",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "David Healy",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://bostonchildrensmuseum.org/about/leadership-board",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Helen Rosenfeld",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://bostonchildrensmuseum.org/about/leadership-board",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jason Janoff",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://bostonchildrensmuseum.org/about/leadership-board",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Carlos Vasquez",
+      "title": "Secretary",
+      "group": "board",
+      "source": "https://bostonchildrensmuseum.org/about/leadership-board",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The museum holds a collection of 30,000 objects, unusual for a children's museum.",
+      "date": "2025-12",
+      "source": "https://bostonchildrensmuseum.org/wp-content/uploads/2025/12/Boston-Childrens-Museum-President-and-CEO-PP-v1-002.pdf"
+    },
+    {
+      "kind": "news",
+      "text": "Melissa Higgins became president and CEO on August 17, 2026, succeeding Carole Charnow.",
+      "date": "2026-08",
+      "source": "https://bostonchildrensmuseum.org/newsroom/news-release-june-23-2026/"
+    }
+  ]
+}

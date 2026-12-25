@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "forrester",
+  "name": "Forrester",
+  "legalName": "Forrester Research, Inc.",
+  "industries": [
+    "services"
+  ],
+  "domain": "forrester.com",
+  "founded": 1983,
+  "logo": {
+    "file": "forrester.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:forrester",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://stockanalysis.com/stocks/forr/company/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1474,
+      "approx": false,
+      "scope": "Employees worldwide",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.boardroomalpha.com/sec/forr-10-k-2026-03-13-0001193125-26-105114",
+      "status": "corrected",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 396900000,
+      "approx": false,
+      "scope": "Total revenue, FY2025",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.stocktitan.net/sec-filings/FORR/10-k-forrester-research-inc-files-annual-report-6bf2e9fc55bf.html",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "George F. Colony",
+      "title": "Chairman and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.forrester.com/our-board/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Leo Christian Finn",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/forr/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Carrie Johnson Fanlo",
+      "title": "Chief Product Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/forr/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Sharyn Leaver",
+      "title": "Chief Research Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/forr/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Ryan Darrah",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://stockanalysis.com/stocks/forr/company/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Bob Bennett",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.forrester.com/our-board/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Tony Friscia",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.forrester.com/our-board/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Cory Munchbach",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.forrester.com/our-board/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Warren Romine",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.forrester.com/our-board/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Forrester cut about 8% of its workforce, with the reductions due to finish by July 31, 2026.",
+      "date": "2026-02",
+      "source": "https://www.boardroomalpha.com/sec/forr-8-k-2026-02-09-0001193125-26-042776"
+    }
+  ]
+}

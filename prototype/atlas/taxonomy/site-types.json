@@ -1,0 +1,18 @@
+[
+  {"id": "office", "name": "Office building", "defaultLot": "auto"},
+  {"id": "lab", "name": "Laboratory", "defaultLot": "auto", "activity": "lab"},
+  {"id": "hospital", "name": "Hospital campus", "defaultLot": "outline", "activity": "hospital"},
+  {"id": "university", "name": "University campus", "defaultLot": "outline", "activity": "campus"},
+  {"id": "school", "name": "School", "defaultLot": "outline", "activity": "school"},
+  {"id": "stadium", "name": "Stadium or arena", "defaultLot": "outline", "activity": "arena"},
+  {"id": "museum", "name": "Museum", "defaultLot": "auto", "activity": "gallery"},
+  {"id": "hall", "name": "Concert hall", "defaultLot": "auto", "activity": "concert"},
+  {"id": "library", "name": "Library", "defaultLot": "auto", "activity": "library"},
+  {"id": "factory", "name": "Factory", "defaultLot": "outline", "activity": "factory"},
+  {"id": "hotel", "name": "Hotel", "defaultLot": "auto", "activity": "hotel"},
+  {"id": "civic", "name": "Government building", "defaultLot": "auto", "activity": "civic"},
+  {"id": "station", "name": "Train station", "defaultLot": "outline", "activity": "station"},
+  {"id": "studio", "name": "Studio or newsroom", "defaultLot": "auto", "activity": "studio"},
+  {"id": "shop", "name": "Store or market", "defaultLot": "auto", "activity": "market"},
+  {"id": "workshop", "name": "Workshop or maker space", "defaultLot": "auto", "activity": "workshop"}
+]

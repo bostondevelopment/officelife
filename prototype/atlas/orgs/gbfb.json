@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "gbfb",
+  "name": "Greater Boston Food Bank",
+  "legalName": "The Greater Boston Food Bank",
+  "industries": [
+    "services"
+  ],
+  "domain": "gbfb.org",
+  "founded": 1981,
+  "logo": {
+    "file": "gbfb.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:gbfb",
+      "role": "Headquarters and warehouse",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.gbfb.org/who-we-are/leadership/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "expenses",
+      "value": 171651499,
+      "approx": false,
+      "scope": "total program and support services, fiscal 2025 (year to Sept. 30, 2025)",
+      "scopeLevel": "territory",
+      "asOf": "2025",
+      "source": "https://www.gbfb.org/wp-content/uploads/2026/03/GBFB-FY2025-Annual-Report.pdf",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Carl Howell",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.gbfb.org/who-we-are/executives-board/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Pranita Amarasinghe",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.gbfb.org/who-we-are/executives-board/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "O'Neil A.S. Outar",
+      "title": "Chief Advancement Officer",
+      "group": "executive",
+      "source": "https://www.gbfb.org/who-we-are/executives-board/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michelle Donohue",
+      "title": "Chief Human Resources and Administrative Officer",
+      "group": "executive",
+      "source": "https://www.gbfb.org/who-we-are/executives-board/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ted Truscott",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://www.gbfb.org/who-we-are/executives-board/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tom Sieniewicz",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.gbfb.org/who-we-are/executives-board/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The food bank gave away 116 million pounds of food in its last fiscal year.",
+      "date": "2026-12",
+      "source": "https://www.bostonglobe.com/2026/12/15/business/mackenzie-scott-billion-dollar-gift/"
+    },
+    {
+      "kind": "news",
+      "text": "MacKenzie Scott is giving the food bank about $6.25 million, its largest gift ever.",
+      "date": "2026-12",
+      "source": "https://www.bostonglobe.com/2026/12/15/business/mackenzie-scott-billion-dollar-gift/"
+    }
+  ]
+}

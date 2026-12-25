@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "libsq",
+  "name": "One Liberty Square",
+  "type": "office",
+  "address": "One Liberty Square",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "eaa33fd2"
+    ]
+  }
+}

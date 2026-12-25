@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "datadog",
+  "name": "Datadog",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "datadog.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:datadog",
+      "role": "Boston office",
+      "status": "open",
+      "rank": 78,
+      "source": "https://www.datadoghq.com/about/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 8100,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://stockanalysis.com/stocks/ddog/company/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "openings",
+      "value": 375,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 3430000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Olivier Pomel",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alexis Lê-Quôc",
+      "title": "CTO and Co-Founder",
+      "group": "executive",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "David Obstler",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Adam Blitzer",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Yanbing Li",
+      "title": "Chief Product Officer",
+      "group": "executive",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Shardul Shah",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Dev Ittycheria",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Julie Richardson",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Amit Agarwal",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Matt Jacobson",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ami Vora",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.datadoghq.com/about/leadership/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Datadog reportedly turned down an offer of more than $7 billion from Cisco before going public in 2019.",
+      "source": "https://en.wikipedia.org/wiki/Datadog"
+    }
+  ],
+  "domain": "datadoghq.com",
+  "founded": 2010
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bny",
+  "name": "One Boston Place",
+  "type": "office",
+  "address": "201 Washington St (One Boston Place)",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "56d79d42"
+    ]
+  }
+}

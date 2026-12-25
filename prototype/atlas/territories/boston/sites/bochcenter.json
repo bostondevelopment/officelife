@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bochcenter",
+  "name": "Wang Theatre",
+  "type": "hall",
+  "address": "270 Tremont Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ce8eaaae"
+    ]
+  }
+}

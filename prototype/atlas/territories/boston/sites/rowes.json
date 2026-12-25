@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "rowes",
+  "name": "Rowes Wharf",
+  "type": "office",
+  "address": "50 Rowes Wharf",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "714e35a4"
+    ]
+  }
+}

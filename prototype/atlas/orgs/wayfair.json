@@ -1,0 +1,146 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wayfair",
+  "name": "Wayfair",
+  "industries": [
+    "software"
+  ],
+  "logo": {
+    "file": "wayfair.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:copley",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://stockanalysis.com/stocks/w/company/",
+      "rank": 27
+    }
+  ],
+  "domain": "wayfair.com",
+  "founded": 2002,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 12800,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1616707/000161670726000027/w-20251231.htm",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 2500,
+      "scope": "Boston",
+      "scopeLevel": "territory",
+      "asOf": "December 2025",
+      "source": "https://www.bostonglobe.com/2025/12/11/business/draftkings-wayfair-office-headquarters-lease/",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "revenue",
+      "value": 12460000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://stockanalysis.com/stocks/w/revenue/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Niraj Shah",
+      "title": "CEO and Co-Chairman",
+      "group": "leader",
+      "source": "https://stockanalysis.com/stocks/w/company/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Steve Conine",
+      "title": "Co-Founder and Co-Chairman",
+      "group": "executive",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000122/w-20260521.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jon Blotner",
+      "title": "President",
+      "group": "executive",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000122/w-20260521.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kate Gulliver",
+      "title": "Chief Financial Officer and Chief Administrative Officer",
+      "group": "executive",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000122/w-20260521.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Fiona Tan",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000122/w-20260521.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Niraj Shah",
+      "title": "Co-Chair",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000122/w-20260521.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Steve Conine",
+      "title": "Co-Chair",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000122/w-20260521.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Andrea Jung",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000122/w-20260521.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jeremy King",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000122/w-20260521.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michael Kumin",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000122/w-20260521.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jeffrey Naylor",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001616707/000161670726000122/w-20260521.htm",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Wayfair began with a single website, racksandstands.com, selling media stands.",
+      "source": "https://en.wikipedia.org/wiki/Wayfair"
+    },
+    {
+      "kind": "news",
+      "text": "Headquarters is expected to move in 2027 to 500 Boylston Street and 222 Berkeley Street."
+    }
+  ]
+}

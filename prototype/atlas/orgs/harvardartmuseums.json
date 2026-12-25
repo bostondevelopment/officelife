@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "harvardartmuseums",
+  "name": "Harvard Art Museums",
+  "legalName": "Harvard Art Museums",
+  "industries": [
+    "venue",
+    "education"
+  ],
+  "domain": "harvardartmuseums.org",
+  "presences": [
+    {
+      "site": "boston:harvardartmuseums",
+      "role": "Museum",
+      "status": "open",
+      "rank": 60,
+      "source": "https://harvardartmuseums.org/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "visitors",
+      "value": 325012,
+      "scope": "Visitors, 2025-26 year",
+      "scopeLevel": "site",
+      "asOf": "FY2026",
+      "source": "https://harvardartmuseums.org/article/year-in-review-2025-26",
+      "status": "single-source",
+      "place": "boston",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sarah Ganz Blythe",
+      "title": "Elizabeth and John Moors Cabot Director",
+      "group": "leader",
+      "source": "https://news.harvard.edu/gazette/story/2024/06/sarah-ganz-blythe-appointed-director-of-harvard-art-museums",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Admission is free every day, and more than 50 galleries spread across three floors.",
+      "date": "2026",
+      "source": "https://harvardartmuseums.org/about"
+    },
+    {
+      "kind": "news",
+      "text": "Alfonso Ossorio: Line and Lineage opened, running through April 11, 2027.",
+      "date": "2026-10",
+      "source": "https://www.thebostoncalendar.com/events/alfonso-ossorio-line-and-lineage"
+    }
+  ]
+}

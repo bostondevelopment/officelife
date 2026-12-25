@@ -1,0 +1,324 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Organization",
+  "description": "One employer. What it is, where it sits, what is known about it and who runs it.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "legalName": {
+      "type": "string"
+    },
+    "industries": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Ids from taxonomy/industries.json. The first one sets the color."
+    },
+    "parent": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Id of the owning organization, when it is also in the atlas"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "founded": {
+      "type": "integer"
+    },
+    "identifiers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Outside ids such as wikidata, ticker, cik or ein"
+    },
+    "logo": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "aspect": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https?://"
+        },
+        "quality": {
+          "enum": [
+            "good",
+            "soft",
+            "placeholder"
+          ]
+        }
+      },
+      "required": [
+        "file",
+        "aspect"
+      ],
+      "additionalProperties": false
+    },
+    "presences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "site": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+:[a-z0-9-]+$",
+            "description": "territory:site"
+          },
+          "role": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "planned",
+              "closed"
+            ]
+          },
+          "from": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+            "description": "A year, month or day: 2026, 2026-12 or 2026-12-24"
+          },
+          "until": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+            "description": "A year, month or day: 2026, 2026-12 or 2026-12-24"
+          },
+          "rank": {
+            "type": "integer",
+            "description": "Lower numbers win when signs crowd"
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https?://"
+          }
+        },
+        "required": [
+          "site",
+          "role",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Every place this organization occupies, in any territory"
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "metric": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "value": {
+            "type": "number"
+          },
+          "approx": {
+            "type": "boolean",
+            "description": "True for \"about\" or \"more than\" figures"
+          },
+          "scope": {
+            "type": "string",
+            "description": "What the number covers, in words"
+          },
+          "scopeLevel": {
+            "enum": [
+              "world",
+              "country",
+              "region",
+              "territory",
+              "site",
+              "system"
+            ]
+          },
+          "asOf": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string",
+            "pattern": "^https?://"
+          },
+          "checked": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+            "description": "A year, month or day: 2026, 2026-12 or 2026-12-24"
+          },
+          "currency": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$",
+            "description": "Needed for money in anything but US dollars"
+          },
+          "label": {
+            "type": "string",
+            "description": "Overrides the metric label when a figure is unusual"
+          },
+          "status": {
+            "enum": [
+              "confirmed",
+              "corrected",
+              "single-source"
+            ],
+            "description": "Result of the independent check"
+          },
+          "place": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+(:[a-z0-9-]+)?$",
+            "description": "Territory, or territory:site, that a region, territory or site figure belongs to"
+          }
+        },
+        "required": [
+          "metric",
+          "value",
+          "scope",
+          "asOf",
+          "source",
+          "checked"
+        ],
+        "additionalProperties": false,
+        "if": {
+          "properties": {
+            "scopeLevel": {
+              "enum": [
+                "region",
+                "territory",
+                "site"
+              ]
+            }
+          },
+          "required": [
+            "scopeLevel"
+          ]
+        },
+        "then": {
+          "required": [
+            "place"
+          ]
+        }
+      },
+      "description": "Dated, sourced numbers. Keep old ones: the newest checked fact for a metric is shown."
+    },
+    "people": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "group": {
+            "enum": [
+              "leader",
+              "executive",
+              "board"
+            ]
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https?://"
+          },
+          "checked": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+            "description": "A year, month or day: 2026, 2026-12 or 2026-12-24"
+          }
+        },
+        "required": [
+          "name",
+          "title",
+          "group",
+          "checked"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "stories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "enum": [
+              "fact",
+              "news"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+            "description": "A year, month or day: 2026, 2026-12 or 2026-12-24"
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https?://"
+          }
+        },
+        "required": [
+          "kind",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "activity": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Id from taxonomy/activities.json; overrides the usual choice"
+    },
+    "colors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^#[0-9a-f]{6}$"
+      },
+      "description": "Team colors, worn by fans"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "industries",
+    "presences",
+    "facts",
+    "people"
+  ],
+  "additionalProperties": false
+}

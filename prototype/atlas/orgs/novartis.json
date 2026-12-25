@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "novartis",
+  "name": "Novartis Biomedical Research",
+  "industries": [
+    "biotech"
+  ],
+  "logo": {
+    "file": "novartis.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:novartis",
+      "role": "Global research hub (group headquarters is in Basel)",
+      "status": "open",
+      "source": "https://web.mit.edu/css/projects/181-massachusetts-avenue.html",
+      "rank": 80
+    }
+  ],
+  "domain": "novartis.com",
+  "founded": 1996,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 75267,
+      "scope": "worldwide (full-time equivalents, all Novartis)",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.novartis.com/sites/novartis_com/files/novartis-esg-data-summary-2025.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 2300,
+      "scope": "Massachusetts",
+      "scopeLevel": "region",
+      "asOf": "2026 (MassBio member survey)",
+      "source": "https://media.wbur.org/wp/2026/08/2026_MassBio_IndustrySnapshot_Final_.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 877,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 54500000000,
+      "scope": "all Novartis",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.novartis.com/sites/novartis_com/files/q4-2025-interim-financial-report-en.pdf",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    }
+  ],
+  "people": [
+    {
+      "name": "Fiona Marshall",
+      "title": "President, Biomedical Research",
+      "group": "leader",
+      "source": "https://www.novartis.com/about/executive-committee/fiona-marshall.md",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Vas Narasimhan",
+      "title": "CEO, Novartis",
+      "group": "executive",
+      "source": "https://www.novartis.com/sites/novartis_com/files/novartis-report-nonfinancial-matters-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Giovanni Caforio",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.novartis.com/sites/novartis_com/files/novartis-report-nonfinancial-matters-2025.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Swiss drugmaker Novartis moved its research headquarters to the United States, to Cambridge, in 2002.",
+      "source": "https://www.swissinfo.ch/eng/science/novartis-moves-research-headquarters-to-united-states/2697514"
+    }
+  ]
+}

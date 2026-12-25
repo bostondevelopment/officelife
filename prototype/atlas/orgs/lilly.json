@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lilly",
+  "name": "Eli Lilly Seaport Innovation Center",
+  "industries": [
+    "biotech"
+  ],
+  "logo": {
+    "file": "lilly.png",
+    "aspect": 1.25
+  },
+  "presences": [
+    {
+      "site": "boston:lilly",
+      "role": "Research centre (company headquarters is in Indianapolis)",
+      "status": "open",
+      "source": "https://www.bisnow.com/news/boston/deal-sheet/eli-lilly-signs-75k-sf-seaport-lease-131564",
+      "rank": 104
+    }
+  ],
+  "domain": "lilly.com",
+  "founded": 1876,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 50000,
+      "approx": true,
+      "scope": "worldwide (all Lilly)",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    },
+    {
+      "metric": "employees",
+      "value": 1423,
+      "scope": "Massachusetts",
+      "scopeLevel": "region",
+      "asOf": "2026 (MassBio member survey)",
+      "source": "https://media.wbur.org/wp/2026/08/2026_MassBio_IndustrySnapshot_Final_.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "revenue",
+      "value": 65200000000,
+      "scope": "all Lilly",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-fourth-quarter-2025-financial-results-and-provides",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "David A. Ricks",
+      "title": "Chair and CEO",
+      "group": "leader",
+      "source": "https://finance.yahoo.com/news/eli-lilly-company-q4-earnings-082658839.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Lucas Montarce",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://finance.yahoo.com/news/eli-lilly-company-q4-earnings-082658839.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "David A. Ricks",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://finance.yahoo.com/news/eli-lilly-company-q4-earnings-082658839.html",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Lilly's Massachusetts workforce went from 540 to 1,423 in a year.",
+      "source": "https://media.wbur.org/wp/2026/08/2026_MassBio_IndustrySnapshot_Final_.pdf"
+    },
+    {
+      "kind": "news",
+      "text": "Seaport center opened August 2024."
+    }
+  ]
+}

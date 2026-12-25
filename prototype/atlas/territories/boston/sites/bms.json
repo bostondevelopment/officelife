@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bms",
+  "name": "Cambridge Crossing",
+  "type": "lab",
+  "address": "250 Water Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c14e29c2"
+    ]
+  }
+}

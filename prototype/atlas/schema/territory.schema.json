@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Territory",
+  "description": "One map area. Everything local lives here, so a new city is a new folder.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "parent": {
+      "type": "string",
+      "description": "Wider region, for grouping territories"
+    },
+    "country": {
+      "type": "string"
+    },
+    "timezone": {
+      "type": "string"
+    },
+    "origin": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "bbox": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4,
+      "description": "west, south, east, north"
+    },
+    "home": {
+      "type": "object",
+      "properties": {
+        "center": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "zoom": {
+          "type": "number"
+        },
+        "pitch": {
+          "type": "number"
+        },
+        "bearing": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "center",
+        "zoom",
+        "pitch",
+        "bearing"
+      ],
+      "additionalProperties": false
+    },
+    "buildings": {
+      "type": "object",
+      "properties": {
+        "provider": {
+          "const": "overture"
+        },
+        "release": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "provider",
+        "release"
+      ],
+      "additionalProperties": false
+    },
+    "parcels": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "const": "arcgis"
+            },
+            "url": {
+              "type": "string"
+            },
+            "addressField": {
+              "type": "string"
+            },
+            "credit": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "provider",
+            "url",
+            "addressField",
+            "credit"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "transit": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "const": "mbta-v3"
+            },
+            "url": {
+              "type": "string"
+            },
+            "credit": {
+              "type": "string"
+            },
+            "lines": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "route": {
+                    "type": "string"
+                  },
+                  "color": {
+                    "type": "string"
+                  },
+                  "shapes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "route",
+                  "color",
+                  "shapes"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "provider",
+            "url",
+            "credit",
+            "lines"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "tour": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "description": "Site ids, in order"
+    },
+    "default": {
+      "type": "boolean",
+      "description": "The city that opens first"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "timezone",
+    "origin",
+    "bbox",
+    "home",
+    "buildings",
+    "parcels",
+    "transit"
+  ],
+  "additionalProperties": false
+}

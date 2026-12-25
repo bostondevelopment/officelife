@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "piaggioff",
+  "name": "Piaggio Fast Forward",
+  "legalName": "Piaggio Fast Forward Inc.",
+  "industries": [
+    "robotics"
+  ],
+  "domain": "piaggiofastforward.com",
+  "founded": 2015,
+  "logo": {
+    "file": "piaggioff.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:piaggioff",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://piaggiofastforward.com/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 1,
+      "approx": false,
+      "scope": "all open jobs on the company job board",
+      "scopeLevel": "world",
+      "asOf": "December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/piaggiofastforward/jobs",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Greg Lynn",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.automate.org/news/piaggio-fast-forwards-ai-model-for-next-generation-hybrid-navigation/boa",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The maker of Vespa owns this Charlestown company, which builds robots that follow people around.",
+      "date": "2026-12",
+      "source": "https://www.piaggiogroup.com/en/business"
+    },
+    {
+      "kind": "news",
+      "text": "Piaggio Fast Forward announced new 'hybrid navigation' for its kilo cargo robot.",
+      "date": "2026-04",
+      "source": "https://piaggiofastforward.com/blog/company-news/Piaggio-Fast-Forwards-AI-model-for-Next-Generation-Hybrid-Navigation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "liberty",
+  "name": "Liberty Mutual Insurance Company",
+  "type": "office",
+  "address": "175 Berkeley St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b2f92a6b"
+    ]
+  }
+}

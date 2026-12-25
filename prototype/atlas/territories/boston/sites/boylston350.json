@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "boylston350",
+  "name": "350 Boylston",
+  "type": "office",
+  "address": "350 Boylston St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d06439a3"
+    ],
+    "heights": {
+      "d06439a3": 36
+    }
+  },
+  "notes": "New building with no height in the source data; 36 m is an estimate for its 9 floors."
+}

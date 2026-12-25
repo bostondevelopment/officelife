@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "northern100",
+  "name": null,
+  "type": "office",
+  "address": "100 Northern Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5aca24d0"
+    ]
+  }
+}

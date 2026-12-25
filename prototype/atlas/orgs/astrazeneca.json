@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "astrazeneca",
+  "name": "AstraZeneca",
+  "legalName": "AstraZeneca PLC",
+  "industries": [
+    "biotech",
+    "health"
+  ],
+  "domain": "astrazeneca.com",
+  "logo": {
+    "file": "astrazeneca.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:astrazeneca",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-opens-new-global-strategic-r-d-centre-in-kendall-square-cambridge-massachusetts.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 96100,
+      "approx": true,
+      "scope": "AstraZeneca worldwide",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.astrazeneca.com/investor-relations/faqs.html",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 58739000000,
+      "approx": false,
+      "scope": "AstraZeneca worldwide total revenue, FY2025",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.americanpharmaceuticalreview.com/1315-News/624063-AstraZeneca-Posts-Higher-2025-Revenue-and-Earnings-Sets-Mid-to-High-Single-Digit-Growth-Target-for-2026/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Pascal Soriot",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-opens-new-global-strategic-r-d-centre-in-kendall-square-cambridge-massachusetts.html",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Aradhana Sarin",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.astrazeneca.com/our-company/leadership.html",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Marc Dunoyer",
+      "title": "Chief Executive Officer, Alexion; Chief Strategy Officer",
+      "group": "executive",
+      "source": "https://www.astrazeneca.com/our-company/leadership.html",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Michel Demaré",
+      "title": "Non-Executive Chair",
+      "group": "board",
+      "source": "https://www.astrazeneca.com/our-company/leadership.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "AstraZeneca opened an 18-story, 570,000 sq ft R&D centre at 290 Binney Street in Kendall Square.",
+      "date": "2026-10",
+      "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-opens-new-global-strategic-r-d-centre-in-kendall-square-cambridge-massachusetts.html"
+    },
+    {
+      "kind": "fact",
+      "text": "The new building's labs use robotics, continuous automation and agentic AI across ten connected lab floors.",
+      "date": "2026-10",
+      "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-opens-new-global-strategic-r-d-centre-in-kendall-square-cambridge-massachusetts.html"
+    }
+  ]
+}

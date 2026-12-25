@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "fenway",
+  "name": "Fenway Park",
+  "type": "stadium",
+  "address": "4 Jersey St",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "f919d01d"
+    ],
+    "heights": {
+      "f0286094": 18
+    }
+  },
+  "features": [
+    "field",
+    "floodlights"
+  ],
+  "notes": "No height in the source data; 18 m is an estimate for the stands.",
+  "activity": "ballgame",
+  "play": {
+    "home": [
+      -71.097763,
+      42.346251
+    ],
+    "toward": 45
+  }
+}

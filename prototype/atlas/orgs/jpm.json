@@ -1,0 +1,167 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "jpm",
+  "name": "JPMorganChase",
+  "industries": [
+    "bank"
+  ],
+  "logo": {
+    "file": "jpm.png",
+    "aspect": 2.6
+  },
+  "presences": [
+    {
+      "site": "boston:rowes",
+      "role": "Office",
+      "status": "open",
+      "rank": 81,
+      "source": "https://www.jpmorganchase.com/newsroom/press-releases/2026/boston-south-station-tower"
+    },
+    {
+      "site": "boston:fed160",
+      "role": "Office",
+      "status": "open",
+      "rank": 26,
+      "source": "https://www.jpmorganchase.com/newsroom/press-releases/2026/boston-south-station-tower"
+    },
+    {
+      "site": "boston:d451",
+      "role": "Office",
+      "status": "open",
+      "rank": 27,
+      "source": "https://www.jpmorganchase.com/newsroom/press-releases/2026/boston-south-station-tower"
+    },
+    {
+      "site": "boston:libsq",
+      "role": "Office",
+      "status": "open",
+      "rank": 28,
+      "source": "https://www.jpmorganchase.com/newsroom/press-releases/2026/boston-south-station-tower"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 318512,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 2200,
+      "scope": "Massachusetts",
+      "scopeLevel": "region",
+      "asOf": "December 2025",
+      "source": "https://www.thestar.com.my/business/business-news/2025/12/11/jpmorgan-set-to-stamp-name-on-boston-skyline",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "assets",
+      "value": 4400000000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jamie Dimon",
+      "title": "Chairman and CEO",
+      "group": "leader",
+      "source": "https://www.jpmorganchase.com/ir/news/2026/jpmc-names-doug-petno-and-troy-rohrbaugh-co-presidents-of-the-company",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Doug Petno",
+      "title": "Co-President; CEO, Commercial & Investment Bank",
+      "group": "executive",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Troy Rohrbaugh",
+      "title": "Co-President; CEO, Consumer & Community Banking",
+      "group": "executive",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jennifer Piepszak",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jeremy Barnum",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jamie Dimon",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Stephen B. Burke",
+      "title": "Lead Independent Director",
+      "group": "board",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Linda B. Bammann",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michele G. Buck",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alex Gorsky",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Mellody Hobson",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The company traces its founding to April 1799.",
+      "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf"
+    },
+    {
+      "kind": "news",
+      "text": "Plans to move its Boston offices, including 50 Rowes Wharf, to South Station Tower starting in early 2028."
+    }
+  ],
+  "domain": "jpmorganchase.com",
+  "founded": 1799
+}

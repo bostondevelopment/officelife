@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "novartis",
+  "name": "181 Massachusetts Avenue",
+  "type": "lab",
+  "address": "181 Massachusetts Ave",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0ac3685e"
+    ]
+  }
+}

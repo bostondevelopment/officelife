@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hbs",
+  "name": "Harvard Business School",
+  "type": "university",
+  "address": "Soldiers Field",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "f7010fde"
+    ],
+    "landmark": "7cb5a70f"
+  }
+}

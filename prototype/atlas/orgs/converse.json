@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "converse",
+  "name": "Converse",
+  "industries": [
+    "brand"
+  ],
+  "logo": {
+    "file": "converse.png",
+    "aspect": 1.39,
+    "source": "https://commons.wikimedia.org/wiki/File:Converse_logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:lovejoy",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.related.com/our-company/properties/converse-world-headquarters",
+      "rank": 103
+    }
+  ],
+  "domain": "converse.com",
+  "founded": 1908,
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 1200000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "fiscal year to 31 May 2026",
+      "source": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2026-fourth-quarter-and-full-year-results",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Aaron Cain",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.spokesman.com/stories/2026/feb/09/nike-owned-converse-to-cut-jobs-as-it-reorganizes-/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Converse started in 1908 in Malden as the Converse Rubber Shoe Company.",
+      "source": "https://en.wikipedia.org/wiki/Converse_(brand)"
+    },
+    {
+      "kind": "news",
+      "text": "Owned by Nike. Corporate job cuts and restructuring announced February 2026; sales down 31% in fiscal 2026."
+    }
+  ]
+}

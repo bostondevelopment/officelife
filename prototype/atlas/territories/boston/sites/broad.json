@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "broad",
+  "name": "Broad Institute",
+  "type": "lab",
+  "address": "415 Main St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "95299b05"
+    ]
+  }
+}

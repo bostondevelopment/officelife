@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hubspot",
+  "name": "2 Canal Park",
+  "type": "office",
+  "address": "2 Canal Park",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9ee81c55"
+    ]
+  }
+}

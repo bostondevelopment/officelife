@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hancock",
+  "name": "John Hancock",
+  "industries": [
+    "insurer"
+  ],
+  "logo": {
+    "file": "hancock.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:hancock",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 13,
+      "source": "https://www.johnhancock.com/about-us/newsroom/news/john-hancock/2026/06/john-hancock--governor-healey--and-mayor-wu-call-on-community-to-light-the-commonwealth-red--white--and-blue-for-america-s-250th.html"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Brooks Tingle",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.johnhancock.com/about-us/news/john-hancock/2026/05/john-hancock-adds-to-us-sales-and-distribution-leadership-with-key-appointments-expands-executive-benefits-business",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Alex Silva",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.johnhancock.com/about-us/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Robert Carney",
+      "title": "Head of Insurance Sales and Distribution",
+      "group": "executive",
+      "source": "https://www.johnhancock.com/about-us/leadership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Jennifer Ortale",
+      "title": "Head of Executive Benefits",
+      "group": "executive",
+      "source": "https://www.johnhancock.com/about-us/leadership",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "John Hancock was the principal sponsor of the Boston Marathon from 1986 through the 2023 race.",
+      "source": "https://whdh.com/news/hancock-declines-to-renew-boston-marathon-sponsorship/"
+    },
+    {
+      "kind": "news",
+      "text": "Owned by Manulife."
+    }
+  ],
+  "domain": "johnhancock.com",
+  "founded": 1862
+}

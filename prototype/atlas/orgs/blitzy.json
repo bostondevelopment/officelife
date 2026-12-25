@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "blitzy",
+  "name": "Blitzy",
+  "legalName": "Blitzy Inc.",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "blitzy.com",
+  "founded": 2023,
+  "logo": {
+    "file": "blitzy.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:onekendall200",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 5,
+      "source": "https://api.ashbyhq.com/posting-api/job-board/blitzy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 200,
+      "approx": true,
+      "scope": "people in Cambridge (company says more than 200)",
+      "scopeLevel": "site",
+      "asOf": "September 2026",
+      "source": "https://mgmtboston.com/news/blitzy-one-kendall-square-52000-sqft-expansion",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "openings",
+      "value": 29,
+      "approx": false,
+      "scope": "all locations on public job board; 18 listed in Cambridge",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://api.ashbyhq.com/posting-api/job-board/blitzy",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "valuation",
+      "value": 1400000000,
+      "approx": false,
+      "scope": "company valuation at its $200M round",
+      "scopeLevel": "world",
+      "asOf": "May 2026",
+      "source": "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Brian Elliott",
+      "title": "CEO and Co-Founder",
+      "group": "leader",
+      "source": "https://blitzy.com/blog/blitzy-boston-common-golf-keegan-bradley-announce-multi-year-partnership",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sid Pardeshi",
+      "title": "CTO and Co-Founder",
+      "group": "executive",
+      "source": "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Blitzy leased 52,000 sq ft in Building 200 at One Kendall Square, with move-in expected in spring 2027.",
+      "source": "https://mgmtboston.com/news/blitzy-one-kendall-square-52000-sqft-expansion",
+      "date": "2026-09"
+    },
+    {
+      "kind": "news",
+      "text": "Pro golfer Keegan Bradley will wear the Blitzy logo on his sleeve in TGL and PGA Tour play.",
+      "source": "https://blitzy.com/blog/blitzy-boston-common-golf-keegan-bradley-announce-multi-year-partnership",
+      "date": "2026-12"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[
+  {"id": "office", "name": "Office", "windows": "office", "busy": 0.55, "groups": 0.2, "cast": {"worker": 0.85, "visitor": 0.15}, "gather": ["chat"]},
+  {"id": "lab", "name": "Laboratory", "windows": "lab", "busy": 0.55, "groups": 0.25, "cast": {"scientist": 0.45, "worker": 0.45, "visitor": 0.1}, "gather": ["chat"]},
+  {"id": "factory", "name": "Factory", "windows": "office", "busy": 0.4, "groups": 0.3, "cast": {"maker": 0.8, "worker": 0.2}, "gather": ["chat"]},
+  {"id": "hospital", "name": "Hospital", "windows": "hospital", "busy": 0.9, "groups": 0.25, "cast": {"doctor": 0.2, "nurse": 0.27, "patient": 0.18, "visitor": 0.35}, "gather": ["chat"], "vehicles": "ambulance"},
+  {"id": "campus", "name": "University campus", "windows": "classroom", "homes": "dorm", "busy": 1, "groups": 0.5, "cast": {"student": 0.88, "teacher": 0.12}, "gather": ["circle", "chat", "frisbee", "class"], "pitches": "soccer"},
+  {"id": "school", "name": "School", "windows": "classroom", "busy": 1, "groups": 0.7, "cast": {"student": 0.9, "teacher": 0.1}, "gather": ["chat", "circle", "frisbee"], "pitches": "soccer"},
+  {"id": "ballgame", "name": "Baseball game", "windows": "crowd", "busy": 2.5, "groups": 0.6, "cast": {"fan": 0.92, "steward": 0.08}, "gather": ["chat"], "game": "baseball"},
+  {"id": "arena", "name": "Arena event", "windows": "crowd", "busy": 3, "groups": 0.65, "cast": {"fan": 0.92, "steward": 0.08}, "gather": ["chat"]},
+  {"id": "gallery", "name": "Museum", "windows": "gallery", "busy": 0.8, "groups": 0.45, "cast": {"visitor": 0.8, "student": 0.2}, "gather": ["chat"]},
+  {"id": "concert", "name": "Concert", "windows": "crowd", "busy": 1, "groups": 0.6, "cast": {"visitor": 1}, "gather": ["chat"]},
+  {"id": "library", "name": "Library", "windows": "gallery", "busy": 0.8, "groups": 0.2, "cast": {"visitor": 0.55, "student": 0.45}, "gather": ["chat"]},
+  {"id": "workshop", "name": "Robotics workshop", "windows": "robots", "busy": 0.55, "groups": 0.25, "cast": {"maker": 0.35, "worker": 0.5, "visitor": 0.15}, "gather": ["chat", "robots"]},
+  {"id": "civic", "name": "Government building", "windows": "office", "busy": 0.9, "groups": 0.35, "cast": {"officer": 0.5, "visitor": 0.5}, "gather": ["chat"]},
+  {"id": "studio", "name": "Studio or newsroom", "windows": "studio", "busy": 0.6, "groups": 0.3, "cast": {"crew": 0.4, "worker": 0.45, "visitor": 0.15}, "gather": ["chat"]},
+  {"id": "hotel", "name": "Hotel", "windows": "hotel", "busy": 0.9, "groups": 0.4, "cast": {"traveler": 0.75, "porter": 0.15, "visitor": 0.1}, "gather": ["chat"], "vehicles": "taxi"},
+  {"id": "station", "name": "Train station", "windows": "hotel", "busy": 2.5, "groups": 0.35, "cast": {"traveler": 0.6, "worker": 0.4}, "gather": ["chat"], "vehicles": "taxi"},
+  {"id": "market", "name": "Store or market", "windows": "gallery", "busy": 2, "groups": 0.5, "cast": {"shopper": 0.9, "worker": 0.1}, "gather": ["chat"]}
+]

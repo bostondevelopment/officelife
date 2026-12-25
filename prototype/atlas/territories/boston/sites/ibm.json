@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ibm",
+  "name": null,
+  "type": "lab",
+  "address": "314 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cbec72c1"
+    ]
+  }
+}

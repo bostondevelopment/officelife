@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bostonfed",
+  "name": "Federal Reserve Bank of Boston",
+  "industries": [
+    "government",
+    "investing"
+  ],
+  "logo": {
+    "file": "bostonfed.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:bostonfed",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+      "rank": 21
+    }
+  ],
+  "domain": "bostonfed.org",
+  "founded": 1914,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1200,
+      "approx": true,
+      "scope": "this bank (third-party listing)",
+      "scopeLevel": "site",
+      "asOf": "undated listing, seen December 2026",
+      "source": "https://builtin.com/company/federal-reserve-bank-boston",
+      "checked": "2026-12-24",
+      "status": "corrected",
+      "place": "boston"
+    },
+    {
+      "metric": "assets",
+      "value": 213300000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.federalreserve.gov/aboutthefed/files/bostonfinstmt2025.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Susan M. Collins",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20251211a.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Karen A. Pennell",
+      "title": "First Vice President",
+      "group": "executive",
+      "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Lizanne Kindler",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Tim Sweeney",
+      "title": "Deputy Chair",
+      "group": "board",
+      "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Ronald P. O'Hanley",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Corey Thomas",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Joe Preston",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Betty Francisco",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The bank's 2026 board includes the chief executives of State Street, Liberty Mutual and New Balance.",
+      "source": "https://www.bostonfed.org/news-and-events/press-releases/2026/boston-fed-announces-2026-board-of-directors.aspx"
+    }
+  ]
+}

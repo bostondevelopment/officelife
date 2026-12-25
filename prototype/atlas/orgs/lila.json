@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lila",
+  "name": "Lila Sciences",
+  "legalName": "Lila Sciences, Inc.",
+  "industries": [
+    "ai",
+    "biotech"
+  ],
+  "domain": "lila.ai",
+  "logo": {
+    "file": "lila.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:lila",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.lila.ai/privacy-policy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 90,
+      "approx": false,
+      "scope": "all locations; 80 include Cambridge",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://boards-api.greenhouse.io/v1/boards/lilasciences/jobs",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "raised",
+      "value": 550000000,
+      "approx": true,
+      "scope": "total through the 2025 Series A; later rounds reported but not announced",
+      "scopeLevel": "world",
+      "asOf": "October 2025",
+      "source": "https://www.lila.ai/news",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Geoffrey von Maltzahn",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.lila.ai/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Jawad Ahsan",
+      "title": "COO and CFO",
+      "group": "executive",
+      "source": "https://www.lila.ai/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Andrew Beam",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.lila.ai/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Julie Shah",
+      "title": "Chief Robotics Officer",
+      "group": "executive",
+      "source": "https://www.lila.ai/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Rafael Gómez-Bombarelli",
+      "title": "CSO, Physical Sciences",
+      "group": "executive",
+      "source": "https://www.lila.ai/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "John Kim",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.lila.ai/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Noubar Afeyan",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://www.lila.ai/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Daniel de Faro Adamson",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://www.lila.ai/team",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Alex Karnal",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://www.lila.ai/team",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Lila builds what it calls AI Science Factories, where AI runs lab experiments.",
+      "source": "https://www.lila.ai/news"
+    },
+    {
+      "kind": "news",
+      "text": "Lila leased about 244,000 sq ft at Alewife Park for its new headquarters.",
+      "source": "https://www.businesswire.com/news/home/20251016965836/en/IQHQ-Partners-with-Lila-Sciences-for-244000-SF-Lease-at-Alewife-Park",
+      "date": "2025-10"
+    }
+  ]
+}

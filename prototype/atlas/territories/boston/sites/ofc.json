@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ofc",
+  "name": "One Financial Center",
+  "type": "office",
+  "address": "One Financial Center",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1666f036"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "label": {
+        "type": "string"
+      },
+      "unit": {
+        "enum": [
+          "count",
+          "money",
+          "year"
+        ]
+      },
+      "group": {
+        "enum": [
+          "people",
+          "jobs",
+          "money",
+          "scale"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "label",
+      "unit",
+      "group"
+    ],
+    "additionalProperties": false
+  }
+}

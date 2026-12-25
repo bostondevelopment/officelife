@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "reebok",
+  "name": "Reebok",
+  "industries": [
+    "brand"
+  ],
+  "logo": {
+    "file": "reebok.png",
+    "aspect": 1.81,
+    "source": "https://commons.wikimedia.org/wiki/File:Reebok_International_logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:idb",
+      "role": "Headquarters (brand owned by Authentic Brands Group)",
+      "status": "open",
+      "source": "https://www.high-profile.com/flagship-reebok-store-completed/",
+      "rank": 106
+    }
+  ],
+  "domain": "reebok.com",
+  "founded": 1958,
+  "facts": [
+    {
+      "metric": "gross-sales",
+      "value": 5000000000,
+      "scope": "all Reebok goods, including licensees; not company revenue",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://en.wikipedia.org/wiki/Reebok",
+      "checked": "2026-12-24",
+      "status": "corrected"
+    }
+  ],
+  "people": [
+    {
+      "name": "Todd Krinsky",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://forbes.it/2026/07/24/todd-krinsky-ceo-reebok-lezioni-leadership/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The 1982 Reebok Freestyle was the first athletic shoe designed for women.",
+      "source": "https://en.wikipedia.org/wiki/Reebok"
+    }
+  ]
+}

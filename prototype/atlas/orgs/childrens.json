@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "childrens",
+  "name": "Boston Children's Hospital",
+  "industries": [
+    "health"
+  ],
+  "logo": {
+    "file": "childrens.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:childrens",
+      "role": "Hospital",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Boston_Children%27s_Hospital",
+      "rank": 12
+    }
+  ],
+  "domain": "childrenshospital.org",
+  "founded": 1869,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 10783,
+      "scope": "this hospital only, counted as full-time jobs",
+      "scopeLevel": "site",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/children.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "operating-revenue",
+      "value": 2800000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/children.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "staffed-beds",
+      "value": 478,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/children.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "outpatient-visits",
+      "value": 291925,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "hospital fiscal year 2024",
+      "source": "https://chiamass.gov/assets/docs/r/hospital-profiles/2024/children.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kevin B. Churchwell",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.childrenshospital.org/about-us/our-leadership/board-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Douglas Berthiaume",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.childrenshospital.org/about-us/our-leadership/board-trustees",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Steve Karp",
+      "title": "Immediate Past Chair",
+      "group": "board",
+      "source": "https://www.childrenshospital.org/about-us/our-leadership/board-trustees",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Researchers here grew poliovirus in culture in 1949, work that won a 1954 Nobel Prize and made polio vaccines possible.",
+      "source": "https://answers.childrenshospital.org/poliovirus/"
+    }
+  ]
+}

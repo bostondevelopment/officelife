@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "congress",
+  "name": "One Congress",
+  "type": "office",
+  "address": "One Congress St",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "bc2c1af1"
+    ]
+  }
+}

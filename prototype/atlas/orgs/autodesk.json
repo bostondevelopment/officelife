@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "autodesk",
+  "name": "Autodesk",
+  "legalName": "Autodesk, Inc.",
+  "industries": [
+    "software",
+    "robotics"
+  ],
+  "domain": "autodesk.com",
+  "presences": [
+    {
+      "site": "boston:idb",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.autodesk.com/company/contact-us/office-locations/americas"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 7206000000,
+      "approx": false,
+      "scope": "company-wide, fiscal year 2026",
+      "scopeLevel": "world",
+      "asOf": "January 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000010/q426pressrelease.htm",
+      "status": "confirmed",
+      "checked": "2026-12-24"
+    },
+    {
+      "metric": "employees",
+      "value": 14300,
+      "scope": "worldwide, approximate",
+      "scopeLevel": "world",
+      "asOf": "January 2026",
+      "source": "https://adsknews.autodesk.com/app/uploads/2026/04/FY27-Corporate-fact-sheet.pdf",
+      "status": "single-source",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Andrew Anagnost",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000010/q426pressrelease.htm",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Autodesk's Boston technology center has robots and large fabrication machines that invited startups and students use.",
+      "date": "2026-12",
+      "source": "https://technologycenterstours.autodesk.com/boston"
+    },
+    {
+      "kind": "news",
+      "text": "Autodesk renewed its lease of about 72,000 square feet at the Seaport's Innovation and Design Building.",
+      "date": "2026-08",
+      "source": "https://rebusinessonline.com/autodesk-signs-72000-sf-office-lease-renewal-in-bostons-seaport-district/"
+    }
+  ]
+}

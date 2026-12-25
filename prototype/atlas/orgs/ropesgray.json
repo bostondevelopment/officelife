@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ropesgray",
+  "name": "Ropes & Gray",
+  "legalName": "Ropes & Gray LLP",
+  "industries": [
+    "services"
+  ],
+  "domain": "ropesgray.com",
+  "founded": 1865,
+  "presences": [
+    {
+      "site": "boston:prudential",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://chambers.com/office/ropes-gray-llp-boston-usa-usa-5:3650"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 3737000000,
+      "scope": "gross revenue, whole firm",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://en.wikipedia.org/wiki/Ropes_%26_Gray",
+      "status": "single-source",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [
+    {
+      "name": "Julie Jones",
+      "title": "Chair",
+      "group": "leader",
+      "source": "https://chambers.com/office/ropes-gray-llp-boston-usa-usa-5:3650",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "David Djaha",
+      "title": "Managing Partner",
+      "group": "executive",
+      "source": "https://chambers.com/office/ropes-gray-llp-boston-usa-usa-5:3650",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Two Harvard Law School graduates, John Codman Ropes and John Chipman Gray, founded the firm in 1865.",
+      "source": "https://en.wikipedia.org/wiki/Ropes_%26_Gray"
+    },
+    {
+      "kind": "news",
+      "text": "The firm announced 26 new partners in October 2026.",
+      "source": "https://www.ropesgray.com/en/news-and-events/news/2026/10/ropes-gray-names-26-new-partners",
+      "date": "2026-10"
+    }
+  ]
+}

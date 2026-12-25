@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "beacon",
+  "name": "Beacon Financial",
+  "industries": [
+    "bank"
+  ],
+  "logo": {
+    "file": "beacon.png",
+    "aspect": 1
+  },
+  "presences": [
+    {
+      "site": "boston:beacon",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 90,
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1108134"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2050,
+      "scope": "worldwide",
+      "scopeLevel": "system",
+      "asOf": "31 December 2025",
+      "source": "https://stockanalysis.com/stocks/bbt/employees/",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "assets",
+      "value": 21900000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "30 September 2026",
+      "source": "https://s206.q4cdn.com/539240745/files/doc_financials/2026/q3/Q3-26-Press-Release-Final.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sean Gray",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.bankingdive.com/news/beacon-names-coo-sean-gray-ceo-perrault-retires-brookline-berkshire-merger/830979/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sumant Pustake",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.bankingdive.com/news/beacon-names-coo-sean-gray-ceo-perrault-retires-brookline-berkshire-merger/830979/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Carl M. Carlson",
+      "title": "Chief Financial and Strategy Officer",
+      "group": "executive",
+      "source": "https://www.bankingdive.com/news/beacon-names-coo-sean-gray-ceo-perrault-retires-brookline-berkshire-merger/830979/",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "David Brunelle",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.bankingdive.com/news/beacon-names-coo-sean-gray-ceo-perrault-retires-brookline-berkshire-merger/830979/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Beacon Bank brought four older banks together under one new name in February 2026.",
+      "source": "https://finviz.com/news/318495/beacon-financial-corporation-announces-debut-of-beacon-bank"
+    },
+    {
+      "kind": "news",
+      "text": "Formed by the merger of Berkshire Hills and Brookline on 1 September 2025. Sean Gray replaced Paul Perrault as CEO on 21 September 2026."
+    }
+  ],
+  "domain": "beaconbank.com"
+}

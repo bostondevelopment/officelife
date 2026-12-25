@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bcg",
+  "name": "Boston Consulting Group",
+  "industries": [
+    "services",
+    "investing"
+  ],
+  "logo": {
+    "file": "bcg.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:pier4",
+      "role": "Headquarters",
+      "status": "open",
+      "source": "https://www.bcg.com/offices/boston",
+      "rank": 94
+    }
+  ],
+  "domain": "bcg.com",
+  "founded": 1963,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 33500,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.bcg.com/press/23april2026-bcg-revenue-22nd-consecutive-year-growth",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 14400000000,
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.bcg.com/press/23april2026-bcg-revenue-22nd-consecutive-year-growth",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Christoph Schweizer",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.bcg.com/press/bcg-announces-re-election-of-chief-executive-officer-christoph-schweizer",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Rich Lesser",
+      "title": "Global Chair",
+      "group": "board",
+      "source": "https://www.bcg.com/about/people/experts/rich-lesser",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "BCG began in 1963 as a consulting unit of the Boston Safe Deposit and Trust Company, with one employee.",
+      "source": "https://bcg.com/about/our-history/1960s"
+    }
+  ]
+}

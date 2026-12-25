@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mcca",
+  "name": "Menino Convention & Exhibition Center",
+  "legalName": "Massachusetts Convention Center Authority",
+  "industries": [
+    "venue",
+    "travel",
+    "government"
+  ],
+  "domain": "massconvention.com",
+  "logo": {
+    "file": "mcca.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:mcca",
+      "role": "Convention center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.massconvention.com/about-us/contact-us/boston-convention-exhibition-center"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "John Barros",
+      "title": "Interim Executive Director",
+      "group": "leader",
+      "source": "https://s3.amazonaws.com/massconvention/pdf/Press_Releases/MCCA_Press_Release_-_Staff_Announcements_5.29.26.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Diane DiAntonio",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://s3.amazonaws.com/massconvention/pdf/Press_Releases/MCCA_Press_Release_-_Staff_Announcements_5.29.26.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Kristen Kinahan",
+      "title": "General Manager",
+      "group": "executive",
+      "source": "https://s3.amazonaws.com/massconvention/pdf/Press_Releases/MCCA_Press_Release_-_Staff_Announcements_5.29.26.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Emme Handy",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://s3.amazonaws.com/massconvention/pdf/meeting_resources/2026/ADOPTED_Board_Minutes_June_18_2026.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Cindy Brown",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://s3.amazonaws.com/massconvention/pdf/meeting_resources/2026/ADOPTED_Board_Minutes_June_18_2026.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sheena Collier",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://s3.amazonaws.com/massconvention/pdf/meeting_resources/2026/ADOPTED_Board_Minutes_June_18_2026.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Michael Flaherty",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://s3.amazonaws.com/massconvention/pdf/meeting_resources/2026/ADOPTED_Board_Minutes_June_18_2026.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Chris Pappas",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://s3.amazonaws.com/massconvention/pdf/meeting_resources/2026/ADOPTED_Board_Minutes_June_18_2026.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Gwill York",
+      "title": "Board Member",
+      "group": "board",
+      "source": "https://s3.amazonaws.com/massconvention/pdf/meeting_resources/2026/ADOPTED_Board_Minutes_June_18_2026.pdf",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Interim chief John Barros has reopened discussion of expanding the Menino center.",
+      "date": "2026-01",
+      "source": "https://bankerandtradesman.com/new-convention-chief-rekindles-expansion-conversation"
+    }
+  ]
+}

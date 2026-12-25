@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "faneuil",
+  "name": "Faneuil Hall Marketplace",
+  "industries": [
+    "brand"
+  ],
+  "domain": "faneuilhallmarketplace.com",
+  "founded": 1826,
+  "logo": {
+    "file": "faneuil.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:faneuil",
+      "role": "Marketplace (Quincy Market)",
+      "status": "open",
+      "rank": 60,
+      "source": "https://faneuilhallmarketplace.com/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "visitors",
+      "value": 18000000,
+      "approx": true,
+      "scope": "visits to the marketplace, the operator's own figure",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://faneuilhallmarketplace.com/news/faneuil-hall-marketplace-announces-new-openings-and-property-enhancements",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-24"
+    }
+  ],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Quincy Market turned 200 in 2026; it opened on August 26, 1826.",
+      "date": "2026-08",
+      "source": "https://takingthekids.com/?p=127923"
+    },
+    {
+      "kind": "news",
+      "text": "Quincy Market is adding restaurants, with Azul, Smashed by BRED and The Maharaja due in 2027.",
+      "date": "2026-12",
+      "source": "https://www.boston.com/food/restaurants/2026/12/22/faneuil-hall-marketplace-new-restaurants/"
+    }
+  ]
+}

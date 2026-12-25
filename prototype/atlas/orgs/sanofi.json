@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sanofi",
+  "name": "Sanofi",
+  "industries": [
+    "biotech"
+  ],
+  "logo": {
+    "file": "sanofi.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:sanofi",
+      "role": "US research hub, Cambridge Crossing (group headquarters is in Paris)",
+      "status": "open",
+      "source": "https://divcowest.com/sanofi-unveils-new-900000-square-foot-campus-at-cambridge-crossing",
+      "rank": 74
+    }
+  ],
+  "domain": "sanofi.com",
+  "founded": 1973,
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 74846,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.sanofi.com/assets/dotcom/content-app/publications/esg-reports/sanofi-sustainability-statement-2025.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 4872,
+      "scope": "Massachusetts",
+      "scopeLevel": "region",
+      "asOf": "2026 (MassBio member survey)",
+      "source": "https://media.wbur.org/wp/2026/08/2026_MassBio_IndustrySnapshot_Final_.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "boston"
+    },
+    {
+      "metric": "openings",
+      "value": 1103,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "24 December 2026",
+      "source": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 43600000000,
+      "currency": "EUR",
+      "scope": "whole organization",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.sanofi.com/assets/dotcom/pressreleases/2026/2026-01-29-06-30-00-3228191-en.pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    }
+  ],
+  "people": [
+    {
+      "name": "Belén Garijo",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://pharmexec.com/view/sanofi-officially-appoints-belen-garijo-chief-executive-officer-following-shareholder-vote",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "François Roger",
+      "title": "EVP, Finance",
+      "group": "executive",
+      "source": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-07-21-16-00-00-3330752",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Paulo Fontoura",
+      "title": "EVP, Research and Development",
+      "group": "executive",
+      "source": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-07-21-16-00-00-3330752",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Manuela Buxo",
+      "title": "EVP, Specialty Care",
+      "group": "executive",
+      "source": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-07-21-16-00-00-3330752",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Thomas Triomphe",
+      "title": "EVP, Vaccines",
+      "group": "executive",
+      "source": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-07-21-16-00-00-3330752",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Frédéric Oudéa",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-07-21-16-00-00-3330752",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Christel Heydemann",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-07-21-16-00-00-3330752",
+      "checked": "2026-12-24"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Sanofi's Massachusetts headcount grew from 4,487 to 4,872 in a period when the state's biopharma workforce shrank.",
+      "source": "https://media.wbur.org/wp/2026/08/2026_MassBio_IndustrySnapshot_Final_.pdf"
+    }
+  ]
+}

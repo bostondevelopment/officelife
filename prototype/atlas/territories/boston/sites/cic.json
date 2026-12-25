@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cic",
+  "name": "One Broadway",
+  "type": "office",
+  "address": "1 Broadway",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "783c4f6d"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "tuftsmc",
+  "name": "Tufts Medical Center",
+  "type": "hospital",
+  "address": "800 Washington St",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "de38a6bb"
+    ],
+    "defaultHeight": 24
+  }
+}
