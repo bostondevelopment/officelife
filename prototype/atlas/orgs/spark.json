@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "spark",
+  "name": "Spark Capital",
+  "industries": [
+    "venture"
+  ],
+  "domain": "sparkcapital.com",
+  "founded": 2005,
+  "logo": {
+    "file": "spark.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:clarendon200",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://api.adviserinfo.sec.gov/search/firm/161231"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Santo Politi",
+      "title": "Co-founder",
+      "group": "leader",
+      "source": "https://en.wikipedia.org/wiki/Spark_Capital",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Spark was one of four firms in Wayfair's first outside funding, a $165 million round in 2011.",
+      "date": "2011-06",
+      "source": "https://en.wikipedia.org/wiki/Wayfair"
+    }
+  ]
+}

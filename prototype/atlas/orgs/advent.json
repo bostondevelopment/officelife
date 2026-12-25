@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "advent",
+  "name": "Advent International",
+  "industries": [
+    "investing"
+  ],
+  "domain": "adventinternational.com",
+  "founded": 1984,
+  "logo": {
+    "file": "advent.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:prudential",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.adventinternational.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "assets",
+      "value": 109000000000,
+      "approx": true,
+      "scope": "firm assets under management",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://www.adventinternational.com/news/advent-raises-30-billion-for-global-fund-complex",
+      "status": "confirmed",
+      "label": "Money managed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "John Maldonado",
+      "title": "Managing Partner",
+      "group": "leader",
+      "source": "https://www.adventinternational.com/news/advent-raises-30-billion-for-global-fund-complex",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "James Brocklebank",
+      "title": "Managing Partner",
+      "group": "leader",
+      "source": "https://www.adventinternational.com/news/advent-raises-30-billion-for-global-fund-complex",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Advent announced $30 billion raised for its global fund complex in October 2026.",
+      "date": "2026-10",
+      "source": "https://www.adventinternational.com/news/advent-raises-30-billion-for-global-fund-complex"
+    }
+  ]
+}

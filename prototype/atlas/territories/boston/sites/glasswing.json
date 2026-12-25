@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "glasswing",
+  "name": null,
+  "type": "office",
+  "address": "275 Newbury Street, 3rd floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "321a5201"
+    ]
+  },
+  "activity": "pitch"
+}

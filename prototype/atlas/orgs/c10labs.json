@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "c10labs",
+  "name": "C10 Labs",
+  "legalName": "C10 Labs",
+  "industries": [
+    "hub",
+    "venture",
+    "ai"
+  ],
+  "domain": "c10labs.com",
+  "logo": {
+    "file": "c10labs.png",
+    "aspect": 1.66
+  },
+  "presences": [
+    {
+      "site": "boston:cic",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.c10labs.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Shahid Azim",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://cic.com/blog/cic-and-c10-labs-forge-strategic-partnership-to-establish-a-dimensional-ai-hub-in-kendall-square/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "C10 Labs and LabCentral opened applications for a second AI BioHub accelerator cohort.",
+      "date": "2026-01",
+      "source": "https://www.labcentral.org/events-and-media/press-releases/labcentral-and-c10-labs-launch-second-ai-biohub-accelerator-cohort"
+    }
+  ]
+}

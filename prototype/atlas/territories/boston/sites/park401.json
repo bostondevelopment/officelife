@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "park401",
+  "name": "401 Park",
+  "type": "office",
+  "address": "401 Park Drive, Suite 204",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9f68aea3"
+    ],
+    "heights": {
+      "9f68aea3": 40
+    }
+  },
+  "notes": "Height is an estimate from the number of floors; the open data is too low."
+}

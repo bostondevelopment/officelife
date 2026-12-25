@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "harvardilab",
+  "name": "Harvard Innovation Labs",
+  "legalName": "Harvard Innovation Labs",
+  "industries": [
+    "hub",
+    "education"
+  ],
+  "domain": "innovationlabs.harvard.edu",
+  "logo": {
+    "file": "harvardilab.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:harvardilab",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://innovationlabs.harvard.edu/about/visit"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jill Kravetz",
+      "title": "Bruce and Bridgitt Evans Executive Director",
+      "group": "leader",
+      "source": "https://innovationlabs.harvard.edu/people/jill-kravetz",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Will Ahmed built the first Whoop prototype here while a Harvard College student.",
+      "date": "2026-12",
+      "source": "https://innovationlabs.harvard.edu/venture/whoop"
+    }
+  ]
+}

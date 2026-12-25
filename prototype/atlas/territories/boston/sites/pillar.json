@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "pillar",
+  "name": null,
+  "type": "office",
+  "address": "10 St. James Avenue, 7th floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4aa25be5"
+    ]
+  },
+  "activity": "pitch"
+}

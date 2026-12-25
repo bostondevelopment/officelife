@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "linkventures",
+  "name": "Link Ventures",
+  "legalName": "Link Ventures",
+  "industries": [
+    "venture",
+    "ai"
+  ],
+  "domain": "linkventures.com",
+  "logo": {
+    "file": "linkventures.png",
+    "aspect": 1.27
+  },
+  "presences": [
+    {
+      "site": "boston:onekendall200",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 70,
+      "source": "https://www.linkventures.com/about"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Dave Blundin",
+      "title": "Founder and General Partner",
+      "group": "leader",
+      "source": "https://www.linkventures.com/about",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Mike Griffin",
+      "title": "Managing Partner",
+      "group": "executive",
+      "source": "https://www.linkventures.com/about",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "John Werner",
+      "title": "Managing Director",
+      "group": "executive",
+      "source": "https://www.linkventures.com/about",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Link's venture studio, Link Studio, says it has 40,000 square feet in Cambridge and founder housing in Central Square.",
+      "date": "2026-12",
+      "source": "https://linkstudio.ai/"
+    }
+  ]
+}

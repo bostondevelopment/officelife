@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "masschallenge",
+  "name": "MassChallenge",
+  "industries": [
+    "hub"
+  ],
+  "domain": "masschallenge.org",
+  "founded": 2009,
+  "presences": [
+    {
+      "site": "boston:fanpier10",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://bankerandtradesman.com/masschallenge-making-the-move-to-fenway/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Cait Brumme",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.bostonglobe.com/2026/10/26/business/masschallenge-headquarters-address-move-fenway/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "MassChallenge announced a December 2026 move from the Seaport to 401 Park in the Fenway.",
+      "date": "2026-10",
+      "source": "https://www.bostonglobe.com/2026/10/26/business/masschallenge-headquarters-address-move-fenway/"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "summit",
+  "name": "Summit Partners",
+  "industries": [
+    "investing"
+  ],
+  "domain": "summitpartners.com",
+  "founded": 1984,
+  "logo": {
+    "file": "summit.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:dk",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.summitpartners.com/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "assets",
+      "value": 44000000000,
+      "approx": true,
+      "scope": "firm assets under management",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.summitpartners.com/about-us",
+      "status": "corrected",
+      "label": "Money managed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Peter Chung",
+      "title": "Managing Director and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.summitpartners.com/news/summit-partners-announces-global-promotions-2026",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Summit first invested in Boston marketing software company Klaviyo in 2019.",
+      "date": "2019",
+      "source": "https://www.summitpartners.com/companies/klaviyo"
+    }
+  ]
+}

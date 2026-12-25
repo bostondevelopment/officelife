@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "underscore",
+  "name": "125 High Street",
+  "type": "office",
+  "address": "131 Oliver Street, 3rd floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "309c5012"
+    ]
+  },
+  "activity": "pitch"
+}

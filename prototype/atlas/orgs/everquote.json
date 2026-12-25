@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "everquote",
+  "name": "EverQuote",
+  "legalName": "EverQuote",
+  "industries": [
+    "software",
+    "insurer"
+  ],
+  "domain": "everquote.com",
+  "logo": {
+    "file": "everquote.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:everquote",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1640428/000119312526066957/ever-20251231.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 356,
+      "approx": false,
+      "scope": "company-wide, as of January 31, 2026",
+      "scopeLevel": "world",
+      "asOf": "January 2026",
+      "source": "https://financialfilings.com/filings/everquote-inc/annual-report/2026/32895691/",
+      "status": "corrected",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 692500000,
+      "approx": false,
+      "scope": "full-year 2025, company-wide",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.barchart.com/story/news/372187/everquote-announces-fourth-quarter-and-full-year-2025-financial-results",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jayme Mendal",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://careers.everquote.com/board-members/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "David Blundin",
+      "title": "Chairman and Co-Founder",
+      "group": "board",
+      "source": "https://careers.everquote.com/board-members/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Sanju Bansal",
+      "title": "Director",
+      "group": "board",
+      "source": "https://careers.everquote.com/board-members/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Mira Wilczek",
+      "title": "Director",
+      "group": "board",
+      "source": "https://careers.everquote.com/board-members/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "EverQuote's chairman and co-founder, David Blundin, is also the founder of Link Ventures.",
+      "date": "2026-12",
+      "source": "https://careers.everquote.com/board-members/"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "glasswing",
+  "name": "Glasswing Ventures",
+  "industries": [
+    "venture",
+    "ai"
+  ],
+  "domain": "glasswing.vc",
+  "presences": [
+    {
+      "site": "boston:glasswing",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.glasswing.vc/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Rudina Seseri",
+      "title": "Founder and Managing Partner",
+      "group": "leader",
+      "source": "https://glasswing.vc/team/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Glasswing backs early AI and security startups from Newbury Street.",
+      "date": "2026",
+      "source": "https://www.glasswing.vc/"
+    }
+  ]
+}

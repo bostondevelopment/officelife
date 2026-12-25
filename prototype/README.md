@@ -34,7 +34,7 @@ Then open http://localhost:5178.
 | `src/trains.js` | Live trains |
 
 ## Known limits
-- Many of the 167 organizations have no employee or open-jobs count (`atlas.py coverage` lists them), because no reliable figure was found.
+- Many of the 192 organizations have no employee or open-jobs count (`atlas.py coverage` lists them), because no reliable figure was found.
 - Employee counts mix worldwide, Massachusetts and single-site figures. The panel says which. People mode uses the whole organization where it can.
 - Some building heights are estimates. The site record says so in its notes.
 - People, games, ambulances and window lights are decoration. The Fenway game is invented, not a live score. Figures are drawn larger than life so you can see them.
@@ -51,7 +51,7 @@ The Connections button draws lines of light between organizations that are linke
 
 - `src/connections/` holds the layer: `index.js` the behavior, `arcs.js` the lines, `data.json` the links it draws.
 - `atlas/connections/` holds each research batch with its independent check. `build_links.py` keeps only checked links and writes `data.json`; `threads.json` lists the ready-made threads.
-- Rebuild: `cd atlas/connections && python3 build_links.py money.json money.check.json partner.json partner.check.json`
+- Rebuild: `cd atlas/connections && python3 build_links.py money.json money.check.json partner.json partner.check.json vc-boston.json vc-boston.check.json vc-cambridge.json vc-cambridge.check.json`
 - Links that ended stay in the data with `current: false` and are not drawn. The list is what could be sourced, never complete.
 
 ## Phone layout

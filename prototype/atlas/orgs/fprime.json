@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "fprime",
+  "name": "F-Prime Capital",
+  "legalName": "F-Prime Capital",
+  "industries": [
+    "venture",
+    "biotech",
+    "software"
+  ],
+  "domain": "fprimecapital.com",
+  "presences": [
+    {
+      "site": "boston:fprime",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.fprimecapital.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Stephen Knight",
+      "title": "President and Senior Managing Partner",
+      "group": "leader",
+      "source": "https://fprimecapital.com/?p=96",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "F-Prime grew out of Fidelity's venture arms and is owned by FMR, Fidelity's parent company.",
+      "date": "2015-10",
+      "source": "https://globalventuring.com/blog/2015/10/06/fidelity-primes-restructured-venture-capital-unit/"
+    }
+  ]
+}

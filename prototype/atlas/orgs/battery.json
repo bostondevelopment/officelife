@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "battery",
+  "name": "Battery Ventures",
+  "industries": [
+    "venture"
+  ],
+  "domain": "battery.com",
+  "founded": 1983,
+  "logo": {
+    "file": "battery.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:gradientai",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.battery.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 3250000000,
+      "approx": false,
+      "scope": "Battery Ventures XV flagship fund, closed February 2026",
+      "scopeLevel": "world",
+      "asOf": "February 2026",
+      "source": "https://www.businesswire.com/news/home/20260218854989/en/",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Neeraj Agrawal",
+      "title": "General Partner",
+      "group": "leader",
+      "source": "https://www.battery.com/company/blitzy/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Battery closed its $3.25 billion fifteenth flagship fund in February 2026.",
+      "date": "2026-02",
+      "source": "https://www.businesswire.com/news/home/20260218854989/en/"
+    }
+  ]
+}

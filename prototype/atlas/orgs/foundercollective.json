@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "foundercollective",
+  "name": "Founder Collective",
+  "legalName": "Founder Collective",
+  "industries": [
+    "venture"
+  ],
+  "domain": "foundercollective.com",
+  "logo": {
+    "file": "foundercollective.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:foundercollective",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.privateequityinternational.com/institution-profiles/founder-collective.html"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "David Frankel",
+      "title": "General Partner",
+      "group": "leader",
+      "source": "https://foundercollective.com/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Founder Collective's Harvard Square seed fund lists Whoop, Suno, PillPack and Uber among its companies.",
+      "date": "2026-12",
+      "source": "https://foundercollective.com/portfolio/"
+    }
+  ]
+}

@@ -3,7 +3,8 @@
   "id": "massrobotics",
   "name": "MassRobotics",
   "industries": [
-    "robotics"
+    "robotics",
+    "hub"
   ],
   "domain": "massrobotics.org",
   "founded": 2015,

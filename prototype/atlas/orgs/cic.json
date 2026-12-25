@@ -4,6 +4,7 @@
   "name": "CIC (Cambridge Innovation Center)",
   "legalName": "Cambridge Innovation Center",
   "industries": [
+    "hub",
     "services"
   ],
   "domain": "cic.com",
@@ -17,7 +18,7 @@
       "site": "boston:cic",
       "role": "Headquarters",
       "status": "open",
-      "rank": 60,
+      "rank": 50,
       "source": "https://cic.com/cambridge/"
     }
   ],

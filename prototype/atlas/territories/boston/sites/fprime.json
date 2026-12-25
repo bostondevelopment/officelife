@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "fprime",
+  "name": null,
+  "type": "office",
+  "address": "1 Main Street, 13th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5cb31188"
+    ]
+  },
+  "activity": "pitch"
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "general-catalyst",
+  "name": "General Catalyst",
+  "legalName": "General Catalyst",
+  "industries": [
+    "venture"
+  ],
+  "domain": "generalcatalyst.com",
+  "logo": {
+    "file": "general-catalyst.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:charleshotel",
+      "role": "Office",
+      "status": "open",
+      "rank": 70,
+      "source": "https://www.generalcatalyst.com/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 8000000000,
+      "approx": true,
+      "scope": "firm-wide new capital announced October 2024, including separately managed accounts",
+      "scopeLevel": "world",
+      "asOf": "October 2024",
+      "source": "https://techcrunch.com/2024/10/24/general-catalyst-raises-8b-in-fresh-funds-to-back-startups-globally",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Hemant Taneja",
+      "title": "CEO and Managing Director",
+      "group": "leader",
+      "source": "https://techcrunch.com/2024/10/24/general-catalyst-raises-8b-in-fresh-funds-to-back-startups-globally",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

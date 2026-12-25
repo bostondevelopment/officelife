@@ -4,7 +4,8 @@
   "name": "The Engine",
   "legalName": "The Engine Accelerator",
   "industries": [
-    "services",
+    "hub",
+    "venture",
     "energy"
   ],
   "domain": "engine.xyz",

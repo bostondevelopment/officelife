@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "pillar",
+  "name": "Pillar VC",
+  "industries": [
+    "venture"
+  ],
+  "domain": "pillar.vc",
+  "founded": 2016,
+  "logo": {
+    "file": "pillar.png",
+    "aspect": 1.0,
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:pillar",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.pillar.vc/companies/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 175000000,
+      "approx": false,
+      "scope": "fund announced in 2025",
+      "scopeLevel": "world",
+      "asOf": "March 2025",
+      "source": "https://fortune.com/2025/03/17/pillar-venture-capital-175-million-fund-boston-tech",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jamie Goldstein",
+      "title": "Founding Managing Partner",
+      "group": "leader",
+      "source": "https://www.pillar.vc/team/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Pillar opened a 23,000 square foot Back Bay headquarters in 2023 to host founders.",
+      "date": "2023-11",
+      "source": "https://www.pillar.vc/?p=5183"
+    }
+  ]
+}

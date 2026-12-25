@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "greentown",
+  "name": "Greentown Labs",
+  "legalName": "Greentown Labs",
+  "industries": [
+    "hub",
+    "energy"
+  ],
+  "domain": "greentownlabs.com",
+  "logo": {
+    "file": "greentown.png",
+    "aspect": 1.06
+  },
+  "presences": [
+    {
+      "site": "boston:greentown",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://forgeimpact.org/event-locations/greentown-labs/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Georgina Campbell Flatter",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://greentownlabs.com/greentown-go-build-2026-with-amazon-and-the-global-co2-initiative-announces-startup-cohort/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "In March 2026 Greentown named five startups for Go Build, its program with Amazon on putting CO2 into concrete ingredients.",
+      "date": "2026-03",
+      "source": "https://greentownlabs.com/greentown-go-build-2026-with-amazon-and-the-global-co2-initiative-announces-startup-cohort/"
+    }
+  ]
+}

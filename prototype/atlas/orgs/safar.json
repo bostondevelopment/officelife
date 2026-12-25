@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "safar",
+  "name": "Safar Partners",
+  "legalName": "Safar Partners",
+  "industries": [
+    "venture"
+  ],
+  "domain": "safar.partners",
+  "founded": 2018,
+  "presences": [
+    {
+      "site": "boston:cic",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://safar.partners/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "assets",
+      "value": 1000000000,
+      "approx": true,
+      "scope": "under management, firm-wide",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://safar.partners/",
+      "status": "confirmed",
+      "label": "Money managed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Nader Motamedy",
+      "title": "Managing Partner",
+      "group": "leader",
+      "source": "https://safar.partners/",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Arunas Chesonis",
+      "title": "Managing Partner",
+      "group": "executive",
+      "source": "https://safar.partners/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Safar, founded in 2018, lists more than 75 companies, many from MIT and Harvard labs.",
+      "date": "2026-12",
+      "source": "https://safar.partners/"
+    }
+  ]
+}

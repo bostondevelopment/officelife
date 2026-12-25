@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ventures406",
+  "name": ".406 Ventures",
+  "industries": [
+    "venture",
+    "software"
+  ],
+  "domain": "406ventures.com",
+  "founded": 2005,
+  "logo": {
+    "file": "ventures406.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:ventures406",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.406ventures.com/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "assets",
+      "value": 1300000000,
+      "approx": true,
+      "scope": "capital under management",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.406ventures.com/about",
+      "status": "confirmed",
+      "label": "Money managed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Maria Cirino",
+      "title": "Co-founder",
+      "group": "leader",
+      "source": "https://www.406ventures.com/about",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Liam Donohue",
+      "title": "Co-founder",
+      "group": "leader",
+      "source": "https://www.406ventures.com/about",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

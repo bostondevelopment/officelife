@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "greentown",
+  "name": null,
+  "type": "lab",
+  "address": "444 Somerville Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3f7a15b7"
+    ]
+  }
+}

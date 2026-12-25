@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "accomplice",
+  "name": null,
+  "type": "office",
+  "address": "56 Wareham Street, Floor 3",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d2e97948"
+    ]
+  },
+  "activity": "pitch"
+}

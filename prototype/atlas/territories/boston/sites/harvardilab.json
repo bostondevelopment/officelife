@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "harvardilab",
+  "name": "Batten Hall",
+  "type": "university",
+  "address": "Batten Hall, 125 Western Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a50ddb3f"
+    ]
+  },
+  "activity": "pitch"
+}

@@ -4,6 +4,7 @@
   "name": "LabCentral",
   "legalName": "LabCentral",
   "industries": [
+    "hub",
     "biotech"
   ],
   "domain": "labcentral.org",

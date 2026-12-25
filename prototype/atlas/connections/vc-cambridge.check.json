@@ -1,0 +1,237 @@
+[
+ {
+  "i": 0,
+  "from": "linkventures",
+  "to": "blitzy",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Link Ventures, a Cambridge venture firm, has invested in Blitzy, an AI software company, since 2024.",
+   "since": "2024"
+  },
+  "source": "https://www.linkventures.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "linkventures",
+  "to": "blitzy",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Blitzy's co-founder says the company began with two people sharing a desk at Link Studio, Link's startup studio."
+  },
+  "source": "https://linkventures.com/",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "linkventures",
+  "to": "liquid",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Link Ventures, a Cambridge venture firm, has invested in Liquid AI, which builds AI models, since 2024.",
+   "since": "2024"
+  },
+  "source": "https://www.linkventures.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "linkventures",
+  "to": "liquid",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.linkventures.com/about",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "linkventures",
+  "to": "everquote",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Link Ventures has backed EverQuote, an online insurance marketplace, since 2011.",
+   "since": "2011"
+  },
+  "source": "https://www.linkventures.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "linkventures",
+  "to": "everquote",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Dave Blundin, who founded the venture firm Link Ventures, co-founded and chairs the insurance marketplace EverQuote."
+  },
+  "source": "https://careers.everquote.com/board-members/",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "linkventures",
+  "to": "c10labs",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Link Ventures, a Cambridge venture firm, has invested in the AI startup studio C10 Labs since 2024.",
+   "since": "2024"
+  },
+  "source": "https://www.linkventures.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "c10labs",
+  "to": "cic",
+  "verdict": "corrected",
+  "new": {
+   "detail": "CIC, a shared-office company, and C10 Labs, an AI startup studio, announced a joint AI hub in Kendall Square in 2023."
+  },
+  "source": "https://cic.com/blog/cic-and-c10-labs-forge-strategic-partnership-to-establish-a-dimensional-ai-hub-in-kendall-square/",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "c10labs",
+  "to": "labcentral",
+  "verdict": "corrected",
+  "new": {
+   "detail": "LabCentral, a shared biotech lab, and C10 Labs have run a program for AI biotech startups since 2025.",
+   "since": "2025-03",
+   "source": "https://www.streetinsider.com/Press+Releases/LabCentral+and+C10+Labs+Unveil+New+AI+BioHub+in+Kendall+Square/24514170.html"
+  },
+  "source": "https://www.streetinsider.com/Press+Releases/LabCentral+and+C10+Labs+Unveil+New+AI+BioHub+in+Kendall+Square/24514170.html",
+  "how": "search text only"
+ },
+ {
+  "i": 9,
+  "from": "foundercollective",
+  "to": "whoop",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Founder Collective, a seed-stage venture firm, invested in Whoop, which makes fitness wearables."
+  },
+  "source": "https://foundercollective.com/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "foundercollective",
+  "to": "suno",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Founder Collective, a seed-stage venture firm, invested in Suno, which makes AI music software."
+  },
+  "source": "https://foundercollective.com/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "fprime",
+  "to": "beam",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2018 F-Prime co-led the first big funding round, up to $87 million, of gene-editing company Beam Therapeutics."
+  },
+  "source": "https://otd.harvard.edu/news/beam-therapeutics-launched-to-develop-harvard-base-editing-technology-towar",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "fprime",
+  "to": "toast",
+  "verdict": "corrected",
+  "new": {
+   "detail": "F-Prime, a venture firm, lists Toast, a now-public restaurant software company, among its investments."
+  },
+  "source": "https://fprimecapital.com/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "fprime",
+  "to": "flywire",
+  "verdict": "corrected",
+  "new": {
+   "detail": "F-Prime, a venture firm, lists Flywire, a now-public payments company, among its investments."
+  },
+  "source": "https://fprimecapital.com/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "fidelity",
+  "to": "fprime",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Venture firm F-Prime is owned by FMR, the parent company of Fidelity Investments, as reported in 2015."
+  },
+  "source": "https://globalventuring.com/blog/2015/10/06/fidelity-primes-restructured-venture-capital-unit/",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "safar",
+  "to": "liquid",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Safar Partners, a Cambridge venture firm, lists Liquid AI, which builds AI models, among its investments."
+  },
+  "source": "https://safar.partners/",
+  "how": "opened page"
+ },
+ {
+  "i": 16,
+  "from": "engine",
+  "to": "engineventures",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Venture firm Engine Ventures split off in 2023 from The Engine, an MIT-created backer of science startups."
+  },
+  "source": "https://engineventures.com/about",
+  "how": "opened page"
+ },
+ {
+  "i": 17,
+  "from": "mit",
+  "to": "engineventures",
+  "verdict": "unsupported",
+  "new": {},
+  "source": "https://engineventures.com/about",
+  "how": "opened page",
+  "note": "left out: already shown through The Engine"
+ },
+ {
+  "i": 18,
+  "from": "harvard",
+  "to": "harvardilab",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Harvard runs the Harvard Innovation Labs as its university-wide hub for student and alumni startups.",
+   "source": "https://innovationlabs.harvard.edu/about"
+  },
+  "source": "https://innovationlabs.harvard.edu/about",
+  "how": "opened page"
+ },
+ {
+  "i": 19,
+  "from": "harvardilab",
+  "to": "whoop",
+  "verdict": "corrected",
+  "new": {
+   "detail": "The founder of Whoop, a fitness wearable maker, built its first prototype at the Harvard Innovation Labs as a student."
+  },
+  "source": "https://innovationlabs.harvard.edu/venture/whoop",
+  "how": "opened page"
+ },
+ {
+  "i": 20,
+  "from": "amazon",
+  "to": "greentown",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Amazon works with climate startup hub Greentown on Go Build, a 2026 program to put CO2 into concrete ingredients."
+  },
+  "source": "https://greentownlabs.com/greentown-go-build-2026-with-amazon-and-the-global-co2-initiative-announces-startup-cohort/",
+  "how": "search text only"
+ }
+]

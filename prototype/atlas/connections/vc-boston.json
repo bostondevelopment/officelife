@@ -1,0 +1,192 @@
+{
+ "hubs": [
+  {
+   "id": "flybridge",
+   "name": "Flybridge",
+   "kind": "investor",
+   "source": "https://www.flybridge.com/portfolio"
+  }
+ ],
+ "links": [
+  {
+   "from": "psg",
+   "to": "blitzy",
+   "type": "money",
+   "label": "invested in",
+   "detail": "PSG was a new investor in Blitzy's $200M funding round in 2026.",
+   "since": "2026-05",
+   "until": null,
+   "current": true,
+   "source": "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/",
+   "how": "opened page"
+  },
+  {
+   "from": "flybridge",
+   "to": "blitzy",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Flybridge, an existing investor, took part in Blitzy's $200M funding round in 2026.",
+   "since": "2026-05",
+   "until": null,
+   "current": true,
+   "source": "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/",
+   "how": "opened page"
+  },
+  {
+   "from": "flybridge",
+   "to": "draftkings",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Flybridge lists DraftKings among its portfolio companies.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.flybridge.com/portfolio",
+   "how": "opened page"
+  },
+  {
+   "from": "battery",
+   "to": "akamai",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Battery Ventures lists Akamai as a past, exited investment.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.battery.com/list-of-all-companies/",
+   "how": "opened page"
+  },
+  {
+   "from": "summit",
+   "to": "klaviyo",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Summit Partners first invested in marketing software company Klaviyo in 2019.",
+   "since": "2019",
+   "until": null,
+   "current": true,
+   "source": "https://www.summitpartners.com/companies/klaviyo",
+   "how": "opened page"
+  },
+  {
+   "from": "greathill",
+   "to": "wayfair",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Great Hill was the largest investor in Wayfair's first outside capital raise, in June 2011.",
+   "since": "2011-06",
+   "until": null,
+   "current": true,
+   "source": "https://greathillpartners.com/companies/wayfair",
+   "how": "opened page"
+  },
+  {
+   "from": "spark",
+   "to": "wayfair",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Spark Capital was one of four firms in Wayfair's $165M round in 2011.",
+   "since": "2011-06",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/Wayfair",
+   "how": "opened page"
+  },
+  {
+   "from": "harbourvest",
+   "to": "wayfair",
+   "type": "money",
+   "label": "invested in",
+   "detail": "HarbourVest was one of four firms in Wayfair's $165M round in 2011.",
+   "since": "2011-06",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/Wayfair",
+   "how": "opened page"
+  },
+  {
+   "from": "accomplice",
+   "to": "draftkings",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Accomplice lists DraftKings among companies it backed from early on.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://accomplice.co/about",
+   "how": "opened page"
+  },
+  {
+   "from": "accomplice",
+   "to": "whoop",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Accomplice lists WHOOP among companies it backed from early on.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://accomplice.co/about",
+   "how": "opened page"
+  },
+  {
+   "from": "pillar",
+   "to": "pathai",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Pillar VC lists AI pathology company PathAI in its portfolio.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.pillar.vc/companies/",
+   "how": "opened page"
+  },
+  {
+   "from": "glasswing",
+   "to": "liquid",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Glasswing Ventures lists Liquid AI among its companies.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://glasswing.vc/our-companies/",
+   "how": "opened page"
+  },
+  {
+   "from": "racapital",
+   "to": "moderna",
+   "type": "money",
+   "label": "invested in",
+   "detail": "RA Capital lists Moderna among its private venture investments, including ones that later went public.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.racap.com/venture/our-portfolio",
+   "how": "opened page"
+  },
+  {
+   "from": "masschallenge",
+   "to": "ginkgo",
+   "type": "partner",
+   "label": "accelerated",
+   "detail": "Ginkgo Bioworks is listed among MassChallenge accelerator alumni.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/MassChallenge",
+   "how": "opened page"
+  },
+  {
+   "from": "masschallenge",
+   "to": "tomorrowio",
+   "type": "partner",
+   "label": "accelerated",
+   "detail": "Tomorrow.io is listed among MassChallenge accelerator alumni.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/MassChallenge",
+   "how": "opened page"
+  }
+ ]
+}

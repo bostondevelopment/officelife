@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ventures406",
+  "name": "Independence Wharf",
+  "type": "office",
+  "address": "470 Atlantic Avenue, 12th floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5fb0845c"
+    ]
+  },
+  "activity": "pitch"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "foundercollective",
+  "name": null,
+  "type": "office",
+  "address": "1 Mifflin Place, Suite 300",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f3204eee"
+    ]
+  },
+  "activity": "pitch"
+}

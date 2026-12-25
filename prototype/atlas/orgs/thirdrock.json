@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "thirdrock",
+  "name": "Third Rock Ventures",
+  "industries": [
+    "venture",
+    "biotech"
+  ],
+  "domain": "thirdrockventures.com",
+  "founded": 2007,
+  "logo": {
+    "file": "thirdrock.png",
+    "aspect": 2.38
+  },
+  "presences": [
+    {
+      "site": "boston:thirdrock",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.thirdrockventures.com/portfolio"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 1100000000,
+      "approx": false,
+      "scope": "Fund VI, closed June 2022",
+      "scopeLevel": "world",
+      "asOf": "June 2022",
+      "source": "https://biospace.com/article/releases/third-rock-ventures-raises-1-1-billion-fund-vi",
+      "status": "confirmed",
+      "label": "Latest fund",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Abbie Celniker",
+      "title": "Partner",
+      "group": "leader",
+      "source": "https://biospace.com/article/releases/third-rock-ventures-raises-1-1-billion-fund-vi",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

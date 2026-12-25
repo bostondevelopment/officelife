@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "psg",
+  "name": "PSG",
+  "legalName": "PSG Equity L.L.C.",
+  "industries": [
+    "investing",
+    "software"
+  ],
+  "domain": "psgequity.com",
+  "founded": 2014,
+  "presences": [
+    {
+      "site": "boston:park401",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://api.adviserinfo.sec.gov/search/firm/295103"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "assets",
+      "value": 30200000000,
+      "approx": true,
+      "scope": "firm regulatory assets under management (Form ADV)",
+      "scopeLevel": "world",
+      "asOf": "March 2026",
+      "source": "https://adv.news/firm/295103",
+      "status": "corrected",
+      "label": "Money managed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mark Hastings",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.sttinfo.fi/tiedote/72323654/psg-equity-holds-final-close-of-third-european-fund-at-over-euro44-billion?publisherId=58763726",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "PSG joined Blitzy's $200 million funding round as a new investor in May 2026.",
+      "date": "2026-05",
+      "source": "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/"
+    }
+  ]
+}

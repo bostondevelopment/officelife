@@ -3,7 +3,7 @@
   "id": "onekendall200",
   "name": "One Kendall Square",
   "type": "office",
-  "address": "1 Kendall Square, Suite 200",
+  "address": "1 Kendall Square",
   "geometry": {
     "source": "buildings",
     "buildings": [

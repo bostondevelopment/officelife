@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "racapital",
+  "name": "RA Capital Management",
+  "industries": [
+    "venture",
+    "biotech"
+  ],
+  "domain": "racap.com",
+  "logo": {
+    "file": "racapital.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:hancock",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.racap.com/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "assets",
+      "value": 14400000000,
+      "approx": true,
+      "scope": "firm assets under management",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.racap.com/about",
+      "status": "confirmed",
+      "label": "Money managed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Peter Kolchinsky",
+      "title": "Managing Partner",
+      "group": "leader",
+      "source": "https://racap.com/about-us/our-team",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

@@ -1,0 +1,173 @@
+[
+ {
+  "i": 0,
+  "from": "psg",
+  "to": "blitzy",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "PSG, a Boston investment firm, joined software company Blitzy's $200 million funding round in 2026."
+  },
+  "source": "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "flybridge",
+  "to": "blitzy",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Flybridge, an earlier backer of software company Blitzy, invested again in its $200 million round in 2026."
+  },
+  "source": "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "flybridge",
+  "to": "draftkings",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Venture firm Flybridge lists sports betting company DraftKings among the companies it has invested in."
+  },
+  "source": "https://www.flybridge.com/portfolio",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "battery",
+  "to": "akamai",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Battery Ventures was an early investor in internet company Akamai, which went public in 1999; Battery has since exited.",
+   "current": false
+  },
+  "source": "https://www.battery.com/list-of-all-companies/",
+  "how": "search text only"
+ },
+ {
+  "i": 4,
+  "from": "summit",
+  "to": "klaviyo",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Summit Partners first invested in Klaviyo, a Boston marketing software company, in 2019."
+  },
+  "source": "https://www.summitpartners.com/companies/klaviyo",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "greathill",
+  "to": "wayfair",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Great Hill was the largest investor in online retailer Wayfair's first outside funding in 2011; it gave up its shares by 2021.",
+   "current": false,
+   "until": "2021-01"
+  },
+  "source": "https://greathillpartners.com/companies/wayfair",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "spark",
+  "to": "wayfair",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Spark Capital was one of four firms that put $165 million into online furniture retailer Wayfair in 2011."
+  },
+  "source": "https://en.wikipedia.org/wiki/Wayfair",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "harbourvest",
+  "to": "wayfair",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "HarbourVest was one of four firms that put $165 million into online furniture retailer Wayfair in 2011."
+  },
+  "source": "https://en.wikipedia.org/wiki/Wayfair",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "accomplice",
+  "to": "draftkings",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Venture firm Accomplice led the first funding round of DraftKings, now a public sports betting company."
+  },
+  "source": "https://fortune.com/2018/04/04/jeff-fagnan-draftkings-public/",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "accomplice",
+  "to": "whoop",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Venture firm Accomplice says it was involved from the start with WHOOP, which makes fitness-tracking wristbands."
+  },
+  "source": "https://accomplice.co/about",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "pillar",
+  "to": "pathai",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Pillar VC first invested in 2017 in PathAI, which uses AI to read medical tissue slides.",
+   "since": "2017"
+  },
+  "source": "https://www.pillar.vc/companies/",
+  "how": "opened page"
+ },
+ {
+  "i": 11,
+  "from": "glasswing",
+  "to": "liquid",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Glasswing Ventures lists Liquid AI, a company building general-purpose AI models, among its investments."
+  },
+  "source": "https://glasswing.vc/our-companies/",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "racapital",
+  "to": "moderna",
+  "verdict": "corrected",
+  "new": {
+   "detail": "RA Capital invested in drug maker Moderna in 2015, before Moderna's shares traded publicly.",
+   "since": "2015-01",
+   "source": "https://investors.modernatx.com/news/news-details/2015/moderna-closes-450-million-financing-to-support-growth-of-messenger-rna-therapeutics-platform-across-diverse-therapeutic-areas"
+  },
+  "source": "https://investors.modernatx.com/news/news-details/2015/moderna-closes-450-million-financing-to-support-growth-of-messenger-rna-therapeutics-platform-across-diverse-therapeutic-areas",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "masschallenge",
+  "to": "ginkgo",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Biotech company Ginkgo Bioworks is an alumnus of MassChallenge, a program that helps startups grow."
+  },
+  "source": "https://en.wikipedia.org/wiki/MassChallenge",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "masschallenge",
+  "to": "tomorrowio",
+  "verdict": "confirmed",
+  "new": {
+   "detail": "Weather technology company Tomorrow.io is an alumnus of MassChallenge, a program that helps startups grow."
+  },
+  "source": "https://en.wikipedia.org/wiki/MassChallenge",
+  "how": "opened page"
+ }
+]

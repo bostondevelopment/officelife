@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "harbourvest",
+  "name": "HarbourVest Partners",
+  "industries": [
+    "investing"
+  ],
+  "domain": "harbourvest.com",
+  "founded": 1982,
+  "logo": {
+    "file": "harbourvest.png",
+    "aspect": 1.0
+  },
+  "presences": [
+    {
+      "site": "boston:onelincoln",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://api.adviserinfo.sec.gov/search/firm/109846"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "assets",
+      "value": 167900000000,
+      "approx": false,
+      "scope": "firm assets under management",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://www.harbourvest.com/us/en/general-public",
+      "status": "confirmed",
+      "label": "Money managed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "John Toomey",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://harbourvest.com/us/en/about-harbourvest/newsroom/press-releases/2024/harbourvest-partners-appoints-john-toomey-as-ceo-co-ceo-peter-wilson-to-retire-in-2025.html",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "HarbourVest took 11 floors and top-of-tower naming rights at One Lincoln, State Street's old namesake tower.",
+      "date": "2022-09",
+      "source": "https://www.bostonglobe.com/2022/09/15/business/private-equity-giant-harbourvest-take-11-floors-naming-rights-one-lincoln-tower/"
+    }
+  ]
+}

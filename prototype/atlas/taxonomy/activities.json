@@ -1,5 +1,6 @@
 [
   {"id": "office", "name": "Office", "windows": "office", "busy": 0.55, "groups": 0.2, "cast": {"worker": 0.85, "visitor": 0.15}, "gather": ["chat"]},
+  {"id": "pitch", "name": "Founders and investors", "windows": "office", "busy": 0.65, "groups": 0.5, "cast": {"worker": 0.6, "visitor": 0.4}, "gather": ["chat", "circle"]},
   {"id": "lab", "name": "Laboratory", "windows": "lab", "busy": 0.55, "groups": 0.25, "cast": {"scientist": 0.45, "worker": 0.45, "visitor": 0.1}, "gather": ["chat"]},
   {"id": "factory", "name": "Factory", "windows": "office", "busy": 0.4, "groups": 0.3, "cast": {"maker": 0.8, "worker": 0.2}, "gather": ["chat"]},
   {"id": "hospital", "name": "Hospital", "windows": "hospital", "busy": 0.9, "groups": 0.25, "cast": {"doctor": 0.2, "nurse": 0.27, "patient": 0.18, "visitor": 0.35}, "gather": ["chat"], "vehicles": "ambulance"},
