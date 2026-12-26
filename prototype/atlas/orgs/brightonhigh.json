@@ -30,9 +30,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Brighton High is a Boston public school at 25 Warren Street.",
-      "date": "2026",
-      "source": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=250279000208"
+      "text": "The school's earlier home, an 1895 schoolhouse on Warren Street, was designed by Boston architect Edmund March Wheelwright.",
+      "source": "https://whenandwhereinboston.org/entry/brighton-high-school-third-is-built"
     }
   ]
 }

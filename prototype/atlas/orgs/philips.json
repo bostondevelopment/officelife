@@ -35,9 +35,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Philips announced in 2018 that it would move its North American headquarters to Cambridge Crossing.",
-      "date": "2018-01",
-      "source": "https://www.cambridgema.gov/CDD/News/2018/1/philipstomoveheadquarterstocambridgecrossing"
+      "text": "Philips introduced the Compact Cassette in Berlin in 1963, and later developed the compact disc together with Sony.",
+      "source": "https://en.wikipedia.org/wiki/Philips"
     }
   ]
 }

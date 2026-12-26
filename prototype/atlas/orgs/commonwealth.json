@@ -28,10 +28,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Commonwealth, bought by LPL in 2025, filed notice of 297 Waltham layoffs expected in early 2027.",
-      "date": "2026-12",
-      "source": "https://www.bostonglobe.com/2026/12/18/business/commonwealth-financial-network-layoffs-waltham/"
+      "kind": "fact",
+      "text": "Founder Joseph Deitch moonlighted on Broadway and won a Tony Award as a co-producer of Porgy and Bess in 2012.",
+      "source": "https://en.wikipedia.org/wiki/Joseph_Deitch"
     }
   ]
 }

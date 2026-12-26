@@ -30,9 +30,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Its chief executive is a nurse who led the organization's Ebola response from 2014.",
-      "date": "2019",
-      "source": "https://www.pih.org/sheila-davis"
+      "text": "Its sister organization in Haiti is named Zanmi Lasante, Haitian Creole for \"Partners In Health\".",
+      "source": "https://en.wikipedia.org/wiki/Partners_In_Health"
     }
   ]
 }

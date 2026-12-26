@@ -46,10 +46,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "The law firm left 400 Atlantic Avenue for the rebuilt One Post Office Square.",
-      "date": "2024",
-      "source": "https://nerej.com/goulston-storrs-moves-to-one-post-office-sq"
+      "kind": "fact",
+      "text": "The firm was founded in 1900 at 17 Milk Street in Boston, an address that was also Benjamin Franklin's birthplace.",
+      "source": "https://www.goulstonstorrs.com/about-us/celebrating-125-years"
     }
   ]
 }

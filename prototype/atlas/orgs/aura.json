@@ -55,13 +55,5 @@
       "source": "https://www.aura.com/about",
       "checked": "2026-12-25"
     }
-  ],
-  "stories": [
-    {
-      "kind": "fact",
-      "text": "Its founder says he started it after his own identity was stolen.",
-      "date": "2026-12",
-      "source": "https://www.aura.com/about"
-    }
   ]
 }

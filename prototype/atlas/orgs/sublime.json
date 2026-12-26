@@ -20,20 +20,7 @@
       "source": "https://sublime-systems.com/contact/"
     }
   ],
-  "facts": [
-    {
-      "metric": "raised",
-      "value": 200000000,
-      "approx": true,
-      "scope": "total funding including a federal grant later withdrawn",
-      "scopeLevel": "world",
-      "asOf": "March 2026",
-      "source": "https://www.canarymedia.com/articles/clean-industry/clean-cement-startup-sublime-cuts-jobs",
-      "status": "confirmed",
-      "label": "Latest fund",
-      "checked": "2026-12-25"
-    }
-  ],
+  "facts": [],
   "people": [
     {
       "name": "Rob Davies",
@@ -45,10 +32,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Sublime laid off two-thirds of its staff after losing an $87 million federal grant for its Holyoke plant.",
-      "date": "2026-03",
-      "source": "https://www.canarymedia.com/articles/clean-industry/clean-cement-startup-sublime-cuts-jobs"
+      "kind": "fact",
+      "text": "Sublime's first commercial pour put 3 tons of its low-carbon cement into a Seaport office building.",
+      "source": "https://news.mit.edu/2024/sustainable-cement-startup-sublime-eliminates-co2-gigatons-0809"
     }
   ]
 }

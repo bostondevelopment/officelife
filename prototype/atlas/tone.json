@@ -1,0 +1,16 @@
+{
+  "about": "Words that never belong in a story, connection note, figure scope, role or building note. `check` stops on them, an import leaves the item out. Matching is by pattern, so it is a safety net and not a substitute for reading. If a line is truly cheerful and still caught, reword it; only then add its exact text to `fine`.",
+  "never": [
+    "la(?:y|id|ying)[- ]?offs?\\b", "\\b(?:job|staff|staffing|workforce) (?:cuts?|reductions?)\\b", "\\bcut(?:s|ting)? (?:about |at least |nearly |up to |more than |another )?[\\d.,]+ ?(?:%|percent|jobs|staff|employees|workers|positions|people)", "\\b(?:its|the) [\\w ]{0,20}\\bcut(?:s|backs)?\\b(?!-)",
+    "\\bbuyouts? (?:to|of) (?:about |some )?[\\d,]* ?(?:employees|staff|workers)", "\\b(?:was|were|been|got|is|are) fired\\b", "\\bfired (?:its|the|their)\\b", "\\boust(?:ed|er|s)\\b", "\\bresign(?:s|ed|ing|ation)?\\b", "\\bstep(?:s|ped|ping)? down\\b", "\\bpushed out\\b",
+    "\\b(?:chief|ceo|president|director|officer|chair)\\b[^.]{0,40}\\b(?:retir(?:es?|ed|ing)|leaves|left|departs?|departed)\\b", "\\bnot renew\\b",
+    "\\b(?:union|worker|labor|\\d+-day) strike\\b", "\\bpicket", "\\block-?out\\b",
+    "\\bdie[sd]?\\b", "\\bdying\\b", "\\bdeath", "\\bdead(?!line|lift| reckoning)\\b", "\\bkill(?:s|ed|er|ing)?\\b", "\\bmurder", "\\bsuicide", "\\bfatal", "\\bmartyr", "\\bmassacre", "\\bshooting\\b", "\\bassault",
+    "\\bthie(?:f|ves)\\b", "\\btheft\\b", "\\bstolen\\b", "\\bheist\\b", "\\brobb(?:ed|ery)\\b", "\\bcrim(?:e|es|inal|inals)\\b", "\\bfraud", "\\bscandal", "\\bindict", "\\bconvicted\\b", "\\bguilty\\b",
+    "\\blawsuits?\\b", "\\bsu(?:ed|es|ing)\\b", "\\bcivil rights investigation", "\\bunder investigation\\b", "\\bopened an? [\\w ]*investigation\\b", "\\bfined\\b", "\\brecall(?:s|ed|ing)? (?:about |nearly |more than )?[\\d.,]", "\\bdata breach", "\\ballegation", "\\baccused\\b",
+    "\\bbankrupt", "\\binsolven", "\\bforeclos", "\\bjunk\\b(?! food)", "\\bdowngrad", "\\blost (?:about |nearly |more than )?[$€£][\\d.]", "\\b(?:pretax|net|large|heavy|big) loss(?:es)?\\b", "\\b(?:sales|revenue|profits?|shares?) (?:fell|down|dropped|plunged|slumped|declined)\\b", "\\bshrank\\b",
+    "\\bshut(?:s|ting)? down\\b", "\\bclos(?:es|ed|ing) (?:down|for good|permanently)\\b", "\\bwind(?:s|ing)? (?:it )?down\\b", "\\bgave up\\b", "\\bgiving up\\b", "\\bcancell?ed\\b", "\\bfailed\\b", "\\bcollapsed?\\b", "\\bgrant later withdrawn\\b", "\\blosing\\b",
+    "\\b(?:end(?:s|ed|ing)?|terminat(?:es|ed|ing)) (?:its|the|their|a|an) [\\w -]{0,40}(?:partnership|collaboration|deal|trial|contract|agreement)\\b", "\\bpartnership ended\\b", "\\bpaid to be released\\b", "\\bsteep discount\\b", "\\bbig discount\\b", "\\bcontrovers"
+  ],
+  "fine": []
+}

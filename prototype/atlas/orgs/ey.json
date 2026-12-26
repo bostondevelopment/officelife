@@ -47,10 +47,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Brendan McCorry took over as EY's Boston managing partner in October 2026, succeeding Jane Steinmetz.",
-      "source": "https://www.bostonglobe.com/2026/11/30/business/brendan-mccorry-boston-leader-ernst-young/",
-      "date": "2026-10"
+      "kind": "fact",
+      "text": "EY's office tower is a parallelogram in plan, and won the American Institute of Architects' Twenty-five Year Award.",
+      "source": "https://en.wikipedia.org/wiki/John_Hancock_Tower"
     }
   ]
 }

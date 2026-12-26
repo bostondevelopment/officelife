@@ -77,14 +77,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Atlas hosts entrepreneurs-in-residence who build stealth biotech startups with the firm.",
-      "source": "https://atlasventure.com/team/"
-    },
-    {
-      "kind": "news",
-      "text": "Atlas closed a $400 million fund to keep backing its own biotech startups.",
-      "source": "https://www.businesswire.com/news/home/20250904269555/en",
-      "date": "2025-09"
+      "text": "Atlas Venture was born in Amsterdam in 1980, as the venture arm of a Dutch bank.",
+      "source": "https://en.wikipedia.org/wiki/Atlas_Venture"
     }
   ]
 }

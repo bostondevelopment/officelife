@@ -41,9 +41,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Revvity, the life sciences and diagnostics company that grew out of PerkinElmer, has its global headquarters in Waltham.",
-      "date": "2026",
-      "source": "https://jobs.revvity.com/revvity-waltham"
+      "text": "The name is a mash-up of \"revolution\" and \"vita\", the Latin word for life.",
+      "source": "https://en.wikipedia.org/wiki/Revvity"
     }
   ]
 }

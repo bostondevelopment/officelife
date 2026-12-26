@@ -84,16 +84,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "AstraZeneca opened an 18-story, 570,000 sq ft R&D centre at 290 Binney Street in Kendall Square.",
-      "date": "2026-10",
-      "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-opens-new-global-strategic-r-d-centre-in-kendall-square-cambridge-massachusetts.html"
-    },
-    {
       "kind": "fact",
-      "text": "The new building's labs use robotics, continuous automation and agentic AI across ten connected lab floors.",
-      "date": "2026-10",
-      "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-opens-new-global-strategic-r-d-centre-in-kendall-square-cambridge-massachusetts.html"
+      "text": "The \"Zeneca\" half is a made-up word, chosen to be memorable, no more than three syllables and inoffensive in any language.",
+      "source": "https://en.wikipedia.org/wiki/Zeneca"
     }
   ]
 }

@@ -45,6 +45,11 @@
   ],
   "stories": [
     {
+      "kind": "fact",
+      "text": "It is named for scholar rocks, weathered stones collected for centuries to spark insight, which the company says resemble proteins.",
+      "source": "https://scholarrock.com/our-company/"
+    },
+    {
       "kind": "news",
       "text": "The FDA approved Scholar Rock's Isembyld in September 2026, the first muscle-targeted drug for spinal muscular atrophy.",
       "date": "2026-09",

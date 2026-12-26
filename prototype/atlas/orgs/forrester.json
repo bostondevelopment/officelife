@@ -112,10 +112,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Forrester cut about 8% of its workforce, with the reductions due to finish by July 31, 2026.",
-      "date": "2026-02",
-      "source": "https://www.boardroomalpha.com/sec/forr-8-k-2026-02-09-0001193125-26-042776"
+      "kind": "fact",
+      "text": "George Colony started Forrester in his basement in Cambridge in 1983.",
+      "source": "http://www.forrester.com/executive-leadership/george-f-colony/"
     }
   ]
 }

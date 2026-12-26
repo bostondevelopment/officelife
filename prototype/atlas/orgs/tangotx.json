@@ -45,10 +45,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Malte Peters became CEO in January 2026, succeeding founding CEO Barbara Weber.",
-      "date": "2026-01",
-      "source": "https://www.barchart.com/story/news/36949082/tango-therapeutics-announces-ceo-transition-barbara-weber-to-retire-malte-peters-appointed-successor"
+      "kind": "fact",
+      "text": "The name nods to \"it takes two to tango\": its cancer drugs are designed around pairs of genes acting together.",
+      "source": "https://timmermanreport.com/?p=10594"
     }
   ]
 }

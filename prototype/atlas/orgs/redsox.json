@@ -93,12 +93,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The street outside Fenway was called Yawkey Way from 1977 until it went back to Jersey Street in 2018.",
-      "source": "https://en.wikipedia.com/wiki/Fenway"
-    },
-    {
-      "kind": "news",
-      "text": "Manager Alex Cora was fired in April 2026; Chad Tracy was named manager in September 2026."
+      "text": "A lone red seat in right field marks where a 1946 Ted Williams homer landed, puncturing a fan's straw hat.",
+      "source": "https://sabr.org/gamesproj/game/june-9-1946-ted-williams-hits-502-foot-red-seat-home-run-at-fenway-park-2/"
     }
   ],
   "colors": [

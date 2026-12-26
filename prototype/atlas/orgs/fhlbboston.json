@@ -34,10 +34,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Chief executive Timothy Barrett retires after 2026; board chair Eric Chatman takes over on January 1, 2027.",
-      "date": "2026-12",
-      "source": "https://www.fhlbboston.com/about-us/"
+      "kind": "fact",
+      "text": "Its Affordable Housing Program has supported more than 40,000 affordable homes, the bank says.",
+      "source": "https://www.fhlbboston.com/?p=8212"
     }
   ]
 }

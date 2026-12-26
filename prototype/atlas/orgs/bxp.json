@@ -35,9 +35,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Renamed from Boston Properties; its headquarters is in the Prudential Center it owns.",
-      "date": "2026",
-      "source": "https://investors.bxp.com"
+      "text": "When BXP bought the Prudential Center in 1998, Prudential kept its name on the tower, where it still shines.",
+      "source": "https://en.wikipedia.org/wiki/Prudential_Tower"
     }
   ]
 }

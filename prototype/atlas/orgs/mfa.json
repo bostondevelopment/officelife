@@ -26,7 +26,7 @@
       "metric": "employees",
       "value": 520,
       "approx": true,
-      "scope": "this museum, before the January 2026 cut of about 33",
+      "scope": "this museum",
       "scopeLevel": "world",
       "asOf": "January 2026",
       "source": "https://www.wbur.org/news/2026/01/28/museum-of-fine-arts-boston-layoffs",
@@ -97,12 +97,13 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The museum first sat on the top floor of the Boston Athenaeum.",
-      "source": "https://newengland.com/yankee/history/boston-museum-of-fine-arts-new-england-by-the-numbers/"
+      "text": "The museum opened its doors in Copley Square on July 4, 1876, the hundredth birthday of the United States.",
+      "source": "https://www.mfa.org/about/architectural-history"
     },
     {
-      "kind": "news",
-      "text": "January 2026: laid off about 33 people (6.3% of active staff) and cut 23 vacant positions."
+      "kind": "fact",
+      "text": "The museum first sat on the top floor of the Boston Athenaeum.",
+      "source": "https://newengland.com/yankee/history/boston-museum-of-fine-arts-new-england-by-the-numbers/"
     }
   ]
 }

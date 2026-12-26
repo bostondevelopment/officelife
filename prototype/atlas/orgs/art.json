@@ -34,10 +34,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Moves to the new Goel Center in Allston; first show there is planned for May 2027.",
-      "date": "2026-08",
-      "source": "https://thecrimson.com/article/2026/8/9/art-loeb-student-theater-support/"
+      "kind": "fact",
+      "text": "Waitress, the Sara Bareilles musical, had its pre-Broadway run at the A.R.T. in the 2015-16 season.",
+      "source": "https://en.wikipedia.org/wiki/American_Repertory_Theater"
     }
   ]
 }

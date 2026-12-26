@@ -48,10 +48,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Moved its headquarters from Waltham to Atlantic Wharf in 2025.",
-      "date": "2025-07",
-      "source": "https://www.businesswire.com/news/home/20250717138228/en/Dynatrace-Opens-New-Corporate-Headquarters-in-Boston"
+      "kind": "fact",
+      "text": "Its Atlantic Wharf home sits on old Russia Wharf, a hub of trade with Russia, near where the Boston Tea Party took place.",
+      "source": "https://en.wikipedia.org/wiki/Russia_Wharf_Buildings"
     }
   ]
 }

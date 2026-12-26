@@ -35,10 +35,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "C10 Labs and LabCentral opened applications for a second AI BioHub accelerator cohort.",
-      "date": "2026-01",
-      "source": "https://www.labcentral.org/events-and-media/press-releases/labcentral-and-c10-labs-launch-second-ai-biohub-accelerator-cohort"
+      "kind": "fact",
+      "text": "C10 Labs got its start as a spinoff from MIT's Media Lab.",
+      "source": "https://www.cambridgeday.com/2023/11/16/cic-partners-with-c10-a-mit-media-lab-spinoff-for-the-launch-of-a-hub-for-ai-in-kendall-square/"
     }
   ]
 }

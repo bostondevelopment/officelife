@@ -40,10 +40,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "The firm named 10 new partners in December 2026.",
-      "date": "2026-12",
-      "source": "https://foleyhoag.com/news-and-insights/news/2026/december/foley-hoag-announces-2027-partner-class/"
+      "kind": "fact",
+      "text": "Foley Hoag says it made Charles Beard the first Black lawyer named a partner by a major Boston law firm, in 1979.",
+      "source": "https://foleyhoag.com/about/history/"
     }
   ]
 }

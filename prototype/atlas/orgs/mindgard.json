@@ -47,9 +47,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "It tests AI systems for security weaknesses, and also has a UK office.",
-      "date": "2026-12",
-      "source": "https://mindgard.ai/contact-us"
+      "text": "Mindgard grew out of research at England's Lancaster University, co-founded by Peter Garraghan and Neeraj Suri.",
+      "source": "https://www.lancaster.ac.uk/security-lancaster/work-with-us/mindgard-spinout/"
     }
   ]
 }

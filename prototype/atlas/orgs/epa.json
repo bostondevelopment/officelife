@@ -22,7 +22,7 @@
       "metric": "employees",
       "value": 640,
       "approx": true,
-      "scope": "New England region staff in Feb 2025, before nearly a quarter left",
+      "scope": "New England region staff",
       "scopeLevel": "territory",
       "asOf": "February 2025",
       "source": "https://www.congress.gov/119/meeting/house/118610/documents/HHRG-119-GO33-20250916-SD009.pdf",

@@ -32,10 +32,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "ArtsEmerson announced its 2026/27 season in May 2026.",
-      "date": "2026-05",
-      "source": "https://artsemerson.org/artsemerson-announces-2026-27-season"
+      "kind": "fact",
+      "text": "ArtsEmerson's Paramount opened in 1932 and was one of the first Boston movie houses to play talkies.",
+      "source": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Boston)"
     }
   ]
 }

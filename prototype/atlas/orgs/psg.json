@@ -43,10 +43,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "PSG joined Blitzy's $200 million funding round as a new investor in May 2026.",
-      "date": "2026-05",
-      "source": "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/"
+      "kind": "fact",
+      "text": "Its home, 401 Park, opened in 1928 as a giant Sears warehouse and distribution center, complete with a 12-story tower.",
+      "source": "https://bdcnetwork.com/repositioning-historic-sears-roebuck-warehouse-enlivens-bostons-fenway-neighborhood"
     }
   ]
 }

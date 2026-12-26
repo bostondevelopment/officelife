@@ -57,10 +57,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Mastercard owns it, having completed its purchase of this threat intelligence company in December 2024.",
-      "date": "2024-12",
-      "source": "https://www.mastercard.com/news/press/2024/december/mastercard-finalizes-acquisition-of-recorded-future"
+      "kind": "fact",
+      "text": "Its research team is called Insikt, Swedish for \"insight\", a nod to the company's Swedish co-founders.",
+      "source": "https://en.wikipedia.org/wiki/Recorded_Future"
     }
   ]
 }

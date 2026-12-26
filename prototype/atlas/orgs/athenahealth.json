@@ -41,9 +41,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Bain Capital and Hellman & Friedman bought athenahealth for $17 billion in 2022.",
-      "date": "2022-02",
-      "source": "https://www.businesswire.com/news/home/20220215005801/en/athenahealth-Acquired-by-Hellman-Friedman-and-Bain-Capital"
+      "text": "athenahealth started out as Athena Women's Health, a birthing center in San Diego.",
+      "source": "https://en.wikipedia.org/wiki/Athenahealth"
     }
   ]
 }

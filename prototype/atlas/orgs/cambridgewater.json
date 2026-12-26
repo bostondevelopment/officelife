@@ -29,9 +29,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The Cambridge Water Department has offered public evening tours of its water treatment plant.",
-      "date": "2025-11",
-      "source": "https://www.cambridgema.gov/Water/newsandevents/Calendar/2025/11/03/cambridgewatertreatmentplanttour1"
+      "text": "Ice cut from Fresh Pond, now Cambridge's reservoir, was once shipped as far as India and China.",
+      "source": "https://en.wikipedia.org/wiki/Fresh_Pond_(Cambridge,_Massachusetts)"
     }
   ]
 }

@@ -41,6 +41,11 @@
   "stories": [
     {
       "kind": "fact",
+      "text": "The school began in Cambridge in 1964 as the Arthur D. Little management school, an offshoot of the famous consulting firm's training.",
+      "source": "https://en.wikipedia.org/wiki/Hult_International_Business_School"
+    },
+    {
+      "kind": "fact",
       "text": "Hult also runs a dormitory at 10 Education Circle and classrooms at 4 Museum Way.",
       "date": "2025-12",
       "source": "https://www.cambridgema.gov/-/media/Files/CDD/Planning/TownGown/tg2025/hulttowngownreport2025.pdf"

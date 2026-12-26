@@ -48,9 +48,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "It began by running surveys of students, parents and teachers for school districts.",
-      "date": "2015-08",
-      "source": "https://techcrunch.com/2015/08/04/panorama-raises-12-million-to-help-schools-understand-their-students"
+      "text": "Panorama's idea traces to its co-founder's days as a high school student council leader pushing for student surveys.",
+      "source": "https://ycombinator.com/blog/founder-stories-panoramas-yc-s13-advice-for-first-time-founders-and-yc-applicants"
     }
   ]
 }

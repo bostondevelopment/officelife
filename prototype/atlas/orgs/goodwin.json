@@ -65,14 +65,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The firm left 53 State Street in 2016 for 100 Northern Avenue in the Seaport, overlooking the Fan Pier marina.",
-      "source": "https://www.goodwinlaw.com/en/news-and-events/news/2016/06/06_28_16_goodwin-rebrands-moves-to-seaport"
-    },
-    {
-      "kind": "news",
-      "text": "Josh Klatzkin was elected to become managing partner on 1 October 2026.",
-      "source": "https://www.goodwinlaw.com/en/news-and-events/news/2025/10/announcements-firm-new-strategy-goodwin-announces-record-performance-and-next-managing-partner",
-      "date": "2025-10"
+      "text": "The firm began with a chance meeting on a State Street sidewalk between two former classmates, who opened shop together in 1912.",
+      "source": "https://www.goodwinlaw.com/en/news-and-events/news/2012/01/goodwin-procter-100-years-our-firm-is-established"
     }
   ]
 }

@@ -24,7 +24,7 @@
       "metric": "employees",
       "value": 539,
       "approx": false,
-      "scope": "full-time employees company-wide, before 2026 cuts",
+      "scope": "full-time employees company-wide",
       "scopeLevel": "world",
       "asOf": "December 2025",
       "source": "https://stockanalysis.com/stocks/agio/employees/",

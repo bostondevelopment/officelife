@@ -25,9 +25,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Its Everett distribution centre on the waterfront handles bulk cement.",
-      "date": "2026",
-      "source": "https://www.cimentquebec.com/en-us/cement/contact-us-cement/"
+      "text": "Its story began in 1947, when cement was scarce and Gustave Papillon decided to make it himself, with help from his father.",
+      "source": "https://en.wikipedia.org/wiki/Saint-Basile,_Quebec"
     }
   ]
 }

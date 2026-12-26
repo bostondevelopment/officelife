@@ -122,12 +122,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "PTC was founded in 1985 under a different name, SPG Consulting Corporation.",
-      "source": "https://wikiwand.com/en/articles/PTC,_Inc."
-    },
-    {
-      "kind": "news",
-      "text": "5 October 2026: Schneider Electric agreed to buy PTC for about $22.6 billion; closing expected by the third quarter of 2027, subject to approvals."
+      "text": "In 1988 PTC shipped Pro/ENGINEER, considered first to market with parametric modeling design software.",
+      "source": "https://en.wikipedia.org/wiki/PTC_(software_company)"
     }
   ],
   "domain": "ptc.com",

@@ -47,10 +47,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "GSK took over all of 200 CambridgePark Drive, moving vaccine research up from Maryland.",
-      "date": "2025-12",
-      "source": "https://www.bizjournals.com/boston/news/2025/12/05/gsk-takes-over-entire-cambridge-building.html"
+      "kind": "fact",
+      "text": "Part of GSK's family tree sold baby food under the slogan \"Glaxo builds bonnie babies.\"",
+      "source": "https://en.wikipedia.org/wiki/GSK_plc"
     }
   ]
 }

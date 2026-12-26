@@ -46,7 +46,7 @@ ROUND is a folder under atlas/drafts/. It holds:
 The log is written to ROUND/import.log (a dry run puts it in the temporary folder and prints where).
 """
 import collections, copy, datetime, hashlib, json, math, pathlib, re, shutil, subprocess, sys, tempfile, warnings
-from atlas import storefront
+from atlas import sour, storefront
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
@@ -193,6 +193,9 @@ def run(P, tid, round_name):
                 x = {**x, **{a: b for a, b in (k.get("new") or {}).items() if b is not None}}
                 if k["verdict"] == "corrected" and k.get("source") and "source" not in (k.get("new") or {}): x["source"] = k["source"]
                 if banned(x.get("source")): out("banned source", f"{i}: {name}[{n}] dropped, banned source"); continue
+                bad = sour(x.get("text") if name == "stories" else x.get("scope") if name == "facts" else None)
+                if bad: out("bad news", f"{i}: {name}[{n}] dropped, bad news ({bad!r}): {(x.get('text') or x.get('scope'))[:120]}"); continue
+                if name == "stories" and not x.get("source"): out("story without a source", f"{i}: stories[{n}] dropped, no source"); continue
                 if name == "facts": x["status"] = k["verdict"]
                 res[name].append(x)
         k = verdicts.get("founded"); f = o.get("founded"); f = f if isinstance(f, dict) else ({"value": f} if f else None)
@@ -302,6 +305,7 @@ def run(P, tid, round_name):
                 if not was: out("building still unknown", f"{i}: unknown, not added"); continue
                 if was["reason"] != "unknown": say(f"{i}: new answer is unknown, kept old '{was['reason']}': {was['why']}"); continue
             why = D["why"].get(i) or text(b["why"])
+            if sour(why): out("bad news", f"{i}: building note is bad news ({sour(why)!r}), reword it under \"why\" in decisions: {why}")
             if dropped_tenant.search(why): say(f"{i}: why names a dropped tenant: {why}")
             if len(why) > 165: say(f"{i}: why cut from {len(why)}: {why!r} -> {shorten(why)!r}"); why = shorten(why)
             y = b.get("built"); y = y if isinstance(y, int) and 1650 < y < int(TODAY[:4]) + 4 and y not in (1899, 1900) else None  # 1899/1900 are placeholders

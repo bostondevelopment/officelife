@@ -68,12 +68,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Its purchase of Webster in August 2026 took Santander's US business to about $327 billion in assets, on year-end 2025 figures.",
-      "source": "https://www.santander.com/en/press-room/press-releases/2026/08/santander-expands-us-presence-with-completion-of-webster-acquisition"
-    },
-    {
-      "kind": "news",
-      "text": "Completed the purchase of Webster Financial in August 2026 (announced 20 August)."
+      "text": "The bank's name points to its home city of Santander in Spain, where it began in 1857 as Banco de Santander.",
+      "source": "https://en.wikipedia.org/wiki/Banco_Santander"
     }
   ],
   "domain": "santanderbank.com"

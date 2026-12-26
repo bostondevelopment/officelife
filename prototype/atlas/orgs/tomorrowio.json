@@ -70,12 +70,6 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Tomorrow.io added $35 million to its Series F, bringing the round to $210 million.",
-      "date": "2026-05",
-      "source": "https://www.tomorrow.io/?p=72144"
-    },
-    {
       "kind": "fact",
       "text": "This Boston weather company launches its own satellites to feed its AI forecasts.",
       "date": "2026-02",

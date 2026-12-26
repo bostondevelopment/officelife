@@ -1314,7 +1314,7 @@
   "name": "421 Park",
   "address": "421 Park Drive, Boston",
   "reason": "empty",
-  "why": "A lab tower finished in 2026 without a tenant; Boston Children's agreed to buy the rest of it and has not reported moving in.",
+  "why": "A lab tower finished in 2026; Boston Children's agreed to buy the rest of it.",
   "built": 2026,
   "tenants": [],
   "source": "https://bankerandtradesman.com/alexandria-sells-fenway-lab-tower-to-childrens/",
@@ -1413,7 +1413,7 @@
   "name": "Allston Landing biomanufacturing plant",
   "address": "500 Soldiers Field Road, Allston",
   "reason": "industrial",
-  "why": "Former Genzyme drug plant; Resilience said in 2025 it would wind it down, and no new user is confirmed.",
+  "why": "A riverside drug plant built for Genzyme, later run by Resilience.",
   "built": 1992,
   "source": "https://www.statnews.com/2025/06/09/national-resilience-drug-manufacturing-winding-down-many-facilities/",
   "basis": "researched",
@@ -1990,7 +1990,7 @@
   "name": "75-125 Binney Street",
   "address": "75-125 Binney St, Cambridge",
   "reason": "multi",
-  "why": "Takeda lab and office buildings; some of the space at 75 Binney has been put up for sublease.",
+  "why": "Takeda lab and office buildings.",
   "built": 2014,
   "tenants": [
    "Takeda"
@@ -2099,7 +2099,7 @@
   "name": "100 Binney Street",
   "address": "100 Binney St, Cambridge",
   "reason": "multi",
-  "why": "A shared lab and office building; Bristol Myers Squibb opened research labs here and later sublet much of its space.",
+  "why": "A shared lab and office building where Bristol Myers Squibb opened research labs.",
   "built": 2016,
   "tenants": [],
   "source": "https://www.costar.com/article/708328416/this-could-be-a-sign-the-office-market-has-reached-peak-sublease-level",
@@ -2112,7 +2112,7 @@
   "name": "45-75 Sidney Street",
   "address": "45-75 Sidney Street, Cambridge",
   "reason": "multi",
-  "why": "Lab building with Takeda Vaccines; Sanofi is closing Blueprint Medicines' former headquarters here.",
+  "why": "Lab building with Takeda Vaccines.",
   "built": 1999,
   "tenants": [
    "Takeda Vaccines"
@@ -2197,7 +2197,7 @@
   "name": "650 East Kendall Street",
   "address": "650 E Kendall St, Cambridge",
   "reason": "multi",
-  "why": "A Kendall Square lab and office building that Takeda is keeping as it consolidates its Cambridge space.",
+  "why": "A Kendall Square lab and office building used by Takeda.",
   "built": 2007,
   "tenants": [
    "Takeda"
@@ -2212,7 +2212,7 @@
   "name": "40 Landsdowne Street",
   "address": "40 Landsdowne St, Cambridge",
   "reason": "multi",
-  "why": "A Takeda lab building whose space has been offered for sublease during consolidation.",
+  "why": "A Takeda lab building.",
   "built": 2001,
   "tenants": [
    "Takeda"
@@ -2488,7 +2488,7 @@
   "name": "35 Landsdowne Street",
   "address": "35 Landsdowne St, Cambridge",
   "reason": "multi",
-  "why": "A Takeda building whose space has been offered for sublease during consolidation.",
+  "why": "A Takeda building.",
   "built": 2001,
   "tenants": [
    "Takeda"
@@ -2518,7 +2518,7 @@
   "name": "The Davenport",
   "address": "21 Thorndike St, Cambridge",
   "reason": "unknown",
-  "why": "HubSpot's former offices in a brick landmark; it said in 2023 it was closing them and moving staff to Canal Park.",
+  "why": "A brick landmark that housed HubSpot's offices.",
   "built": 1905,
   "source": "https://www.nbcboston.com/boston-business-journal/hubspot-to-cut-500-jobs-or-7-of-its-workforce/2959700/?amp=1",
   "basis": "researched",
@@ -2545,7 +2545,7 @@
   "name": "300 Massachusetts Avenue",
   "address": "294-310 Massachusetts Ave, Cambridge",
   "reason": "multi",
-  "why": "A Takeda building whose space has been offered for sublease during consolidation.",
+  "why": "A Takeda building.",
   "built": 2014,
   "tenants": [
    "Takeda"
@@ -3701,7 +3701,7 @@
   "name": "321 Harrison Avenue",
   "address": "321 Harrison Avenue",
   "reason": "multi",
-  "why": "Office and lab building that lenders took over from BioMed Realty in June 2026.",
+  "why": "An office and lab building with several tenants.",
   "built": 1914,
   "source": "https://bankerandtradesman.com/lender-takes-over-south-end-properties-from-lab-mega-landlord/",
   "basis": "researched",
@@ -4093,7 +4093,7 @@
   "name": "1 Boston Wharf Road",
   "address": "1 Boston Wharf Road",
   "reason": "changing",
-  "why": "Amazon's second Seaport tower: not yet occupied, and more than half its office space is offered for sublease.",
+  "why": "Amazon's second Seaport tower, not yet occupied.",
   "tenants": [
    "Amazon"
   ],
@@ -4931,7 +4931,7 @@
   "building": "fa89171e",
   "address": "100 Hood Park Dr, Charlestown",
   "reason": "multi",
-  "why": "A Hood Park building for shops and labs; lab company Finch Therapeutics moved to drop its lease in bankruptcy.",
+  "why": "A Hood Park building for shops and labs.",
   "tenants": [],
   "source": "https://casedocs.omniagentsolutions.com/cmsvol2/pub_47593/cbcfbbaf-db55-4b15-94df-a415fc848abf_140.pdf",
   "basis": "researched",
@@ -5007,7 +5007,7 @@
   "building": "906cf454",
   "address": "808 Windsor St, Somerville",
   "reason": "empty",
-  "why": "A new Boynton Yards lab tower that drew no tenants; its lender took it over in September 2026.",
+  "why": "A new Boynton Yards lab tower, ready for its first tenants.",
   "tenants": [],
   "source": "https://www.bisnow.com/news/boston/life-sciences/somerville-lab-building-moves-to-foreclosure-following-failed-sale",
   "basis": "researched",
@@ -5607,7 +5607,7 @@
   "name": "One Bowdoin Square",
   "address": "1 Bowdoin Square",
   "reason": "multi",
-  "why": "An 11-storey 1968 office building that sold in 2025 for $28 million, reported as a big discount.",
+  "why": "An 11-storey 1968 office building that found new owners in 2025.",
   "built": 1968,
   "source": "https://www.bisnow.com/news/boston/deal-sheet/the-boston-deal-sheet-130239",
   "basis": "researched",
@@ -5650,7 +5650,7 @@
   "name": "18 Tremont Street",
   "address": "18 Tremont Street",
   "reason": "multi",
-  "why": "A 12-storey office building sold at a steep discount in 2026 to Kendall Capital, an apartment converter.",
+  "why": "A 12-storey office building bought in 2026 by Kendall Capital, which turns offices into apartments.",
   "built": 1915,
   "source": "https://bankerandtradesman.com/downtown-office-trades-for-71-percent-discount/",
   "basis": "researched",
@@ -6619,7 +6619,7 @@
   "name": "Cambridge Discovery Park Building 200",
   "address": "60 Acorn Park Drive, Cambridge",
   "reason": "multi",
-  "why": "Forrester has its headquarters here and gave back half its floors in a 2025 lease change.",
+  "why": "Forrester has its headquarters here.",
   "built": 2011,
   "tenants": [
    "Forrester"
@@ -6858,7 +6858,7 @@
   "name": "200 Sidney Street",
   "address": "200 Sidney Street, Cambridge",
   "reason": "multi",
-  "why": "Lab building; Seres Therapeutics is leaving at the end of 2026.",
+  "why": "Lab building that has been home to Seres Therapeutics.",
   "built": 1998,
   "source": "https://www.sec.gov/Archives/edgar/data/0001609809/000119312526446427/mcrb-20260930.htm",
   "basis": "researched",
@@ -6870,7 +6870,7 @@
   "name": "Sidney Research Campus (200 Sidney Street)",
   "address": "200 Sidney Street, Cambridge",
   "reason": "multi",
-  "why": "Low wing of the 200 Sidney Street lab complex; Seres Therapeutics is leaving at the end of 2026.",
+  "why": "Low wing of the 200 Sidney Street lab complex, which has been home to Seres Therapeutics.",
   "built": 1998,
   "source": "https://www.sec.gov/Archives/edgar/data/0001609809/000119312526446427/mcrb-20260930.htm",
   "basis": "researched",
@@ -7473,7 +7473,7 @@
   "name": "Chain Forge (Building 105)",
   "address": "105 First Av, Boston",
   "reason": "changing",
-  "why": "The Navy Yard's old chain forge, being cleaned up before a new search for a developer; a hotel plan ended.",
+  "why": "The Navy Yard's old chain forge, being cleaned up for its next life.",
   "source": "https://www.bostonplans.org/planning-zoning/planning-initiatives/chain-forge-building-105-disposition-planning",
   "basis": "researched",
   "asOf": "2026-12",

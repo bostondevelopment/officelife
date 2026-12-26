@@ -107,15 +107,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Vicinity also lists a Boston site at 165 Kneeland Street.",
-      "date": "2026-12",
-      "source": "https://www.vicinityenergy.us/contact-us"
-    },
-    {
-      "kind": "news",
-      "text": "Vicinity is adding a 35 MW heat pump at its Cambridge plant to make steam using Charles River water.",
-      "date": "2025-11",
-      "source": "https://www.everllence.com/company/press-releases/details/2025/11/04/everllence-to-deliver-mega-heat-pump-for-boston-s-district-energy-network"
+      "text": "An early steam customer in Kendall Square was Boston Woven Hose and Rubber, whose products included fire hoses and ink stamps.",
+      "source": "https://www.vicinityenergy.us/blog/our-history-vicinity-energy-in-kendall-square/"
     }
   ]
 }

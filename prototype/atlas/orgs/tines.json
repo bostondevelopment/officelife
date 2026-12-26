@@ -86,12 +86,6 @@
       "text": "Tines was started by two security operators and is co-headquartered in Dublin and Boston.",
       "date": "2026-11",
       "source": "https://boards-api.greenhouse.io/v1/boards/tines/jobs?content=true"
-    },
-    {
-      "kind": "news",
-      "text": "Tines reported revenue up more than two-thirds to $66.2 million and a pretax loss.",
-      "date": "2026-11",
-      "source": "https://www.irishtimes.com/business/2026/11/24/tech-company-tines-posts-pretax-loss-of-33m/"
     }
   ]
 }

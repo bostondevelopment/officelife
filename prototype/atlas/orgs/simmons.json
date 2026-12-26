@@ -71,12 +71,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Simmons exists because Boston clothing manufacturer John Simmons left instructions in his will to found a college for women.",
+      "text": "Boston clothing manufacturer John Simmons used his will to found a college for women.",
       "source": "https://beatleyweb.simmons.edu/briefhistory/exhibits/show/briefhistory/the-beginning-years-1899-1909"
-    },
-    {
-      "kind": "news",
-      "text": "Moody's cut Simmons' credit rating to junk in October 2025 (Boston Globe)."
     }
   ]
 }

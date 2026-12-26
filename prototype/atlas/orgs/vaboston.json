@@ -34,15 +34,14 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The Jamaica Plain campus opened in 1952 as a 1,000-bed hospital.",
-      "date": "2026",
+      "text": "The system's Brockton campus opened in 1953 with its buildings linked by tunnels, so patients never had to go outdoors between them.",
       "source": "https://www.va.gov/boston-health-care/about-us/history/"
     },
     {
-      "kind": "news",
-      "text": "VA announced funding to replace the fire alarm system at its Jamaica Plain campus.",
-      "date": "2026-05",
-      "source": "https://www.va.gov/boston-health-care/news-releases/va-boston-healthcare-system-receives-funding-for-continued-infrastructure-improvements/"
+      "kind": "fact",
+      "text": "The Jamaica Plain campus opened in 1952 as a 1,000-bed hospital.",
+      "date": "2026",
+      "source": "https://www.va.gov/boston-health-care/about-us/history/"
     }
   ]
 }

@@ -42,10 +42,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Microsoft agreed in January 2026 to buy 2.85 million soil carbon removal credits from Indigo over 12 years.",
-      "date": "2026-01",
-      "source": "https://www.indigoag.com/pages/news/tag/press-release"
+      "kind": "fact",
+      "text": "The company started out in 2013 as Symbiota, and its first product coated cotton seeds with helpful bacteria found in cotton plants.",
+      "source": "https://en.wikipedia.org/wiki/Indigo_Agriculture"
     }
   ]
 }

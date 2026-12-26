@@ -13,6 +13,7 @@
   locate TERRITORY "600 Technology Sq"   find the building at a street address
   draft TERRITORY FILE [--write]         turn a survey file into site and organization records
   coverage [TERRITORY]                   report gaps: industries, areas, facts, activities, stale records
+  stories [TERRITORY] [--since DATE]     print every line about a business, to read for tone
   new-territory ID NAME LNG LAT [--like CITY | --tz ZONE] [--km W H]   start a new city
 
 Building survey and scorecard: survey.py. Importing a research round: import_round.py. Logos: logos.py.
@@ -33,6 +34,12 @@ def die(msg): sys.exit(f"atlas: {msg}")
 # The map shows where organizations work, not where people shop or eat. A chain's corporate office belongs; its shops and restaurants do not.
 STOREFRONT = re.compile(r"(?:(?!and\b|repair\b|machine\b)[\w'-]+ ){0,2}(?:restaurant|caf[eé]|coffee shop|bar|pub|diner|store|shop|boutique|supermarket|grocery|pharmacy|shopping cent(?:er|re)|mall|food market|food hall)s?(?: and (?:restaurant|caf[eé]|bar|store|shop|market)s?)?(?: \(.*\))?", re.I)
 def storefront(role): return bool(STOREFRONT.fullmatch((role or "").strip()))
+
+# The map celebrates a place: history, firsts and local lore, never bad news. The words are in tone.json; the reasons are in README.md.
+TONE = read(ROOT / "tone.json"); SOUR = re.compile("|".join(TONE["never"]), re.I)
+def sour(text):
+    """The words that make a line bad news, or None."""
+    m = None if not text or text in TONE["fine"] else SOUR.search(text); return m and m.group(0)
 
 # ---------------------------------------------------------------- records
 
@@ -87,6 +94,7 @@ def check(quiet=False):
         valid("plain", f"{tid}/plain", t["plain"]); names = [p.get("building", "")[:8] for p in t["plain"]]
         for p in t["plain"]:
             if p.get("reason") not in ids["plain-reasons"]: bad.append(f"{tid}/plain: {p.get('building')}: unknown reason {p.get('reason')}")
+            if sour(p.get("why")): bad.append(f"{tid}/plain: {p.get('building')}: note is bad news ({sour(p['why'])!r}): {p['why']}")
         if len(set(names)) != len(names): bad.append(f"{tid}/plain: a building is listed twice")
         for sid, s in t["sites"].items():
             valid("site", f"{tid}:{sid}", s)
@@ -123,14 +131,37 @@ def check(quiet=False):
             tp, _, sp = f.get("place", "").partition(":")
             if tp and (tp not in terr or sp and sp not in terr[tp]["sites"]): bad.append(f"org {oid}: unknown place {f['place']}")
             if f.get("checked", "") > today: bad.append(f"org {oid}: {f.get('metric')} is dated in the future")
+        for kind, words, src in [*(("story", s.get("text"), s.get("source")) for s in o.get("stories", [])), *(("figure", f"{f.get('label', '')} {f.get('scope', '')}", 1) for f in o.get("facts", [])), *(("role", p.get("role"), 1) for p in o.get("presences", []))]:
+            if sour(words): bad.append(f"org {oid}: {kind} is bad news ({sour(words)!r}): {words}")
+            if not src: bad.append(f"org {oid}: story without a source: {words}")
+            if kind == "story" and len(words or "") > 200: bad.append(f"org {oid}: story is longer than 200 characters: {words}")
         if o.get("logo") and not (ROOT.parent / "public/logos" / o["logo"]["file"]).exists(): bad.append(f"org {oid}: missing logo {o['logo']['file']}")
         if sum(p.get("group") == "leader" for p in o.get("people", [])) > 2: bad.append(f"org {oid}: more than two leaders")
     for tid, t in terr.items():
         for sid in t["sites"]:
             if f"{tid}:{sid}" not in used: bad.append(f"{tid}:{sid}: no open organization is based here")
+    lines = ROOT.parent / "src/connections/data.json"
+    for l in read(lines)["links"] if lines.exists() else []:
+        if sour(f"{l.get('label') or ''} {l['detail']}"): bad.append(f"connection {l['from']} to {l['to']}: bad news ({sour(l['detail'])!r}): {l['detail']}")
     if bad: print("\n".join(bad)); die(f"{len(bad)} problems")
     if not quiet: print(f"ok: {len(terr)} territories, {sum(len(t['sites']) for t in terr.values())} sites, {len(orgs)} organizations, {sum(len(o['facts']) for o in orgs.values())} facts, {sum(len(o['people']) for o in orgs.values())} people")
     return tax, orgs, terr
+
+def stories(tid=None, since=""):
+    """Print every line a visitor reads about a business, for a person to judge its tone. `since` keeps organizations changed on or after a date."""
+    tax, orgs, terr = check(quiet=True); n = none = 0
+    for oid, o in sorted(orgs.items()):
+        if tid and not any(p["site"].startswith(f"{tid}:") for p in o["presences"]): continue
+        if since and max((x.get("checked", "") for x in [*o["facts"], *o["people"], *o.get("stories", [])]), default="") < since: continue
+        told = o.get("stories", []); none += not told
+        for s in told: n += 1; print(f"{oid}: {s['text']}")
+        for f in o["facts"]:
+            if len(f["scope"]) > 45: print(f"{oid} ({f['metric']}): {f['scope']}")
+        if not told: print(f"{oid}: (no story)")
+    for t in [tid] if tid else terr:
+        for p in terr[t]["plain"]:
+            if p.get("basis") == "researched" and p.get("checked", "") >= since: print(f"{t} building {p['building'][:8]}: {p['why']}")
+    print(f"{n} stories; {none} organizations without one")
 
 # ---------------------------------------------------------------- downloads
 
@@ -543,6 +574,10 @@ if __name__ == "__main__":
         elif cmd == "locate": [print(*x, sep=" | ") for x in locate(r[0], [r[1]])[r[1]]] or print("no address point there; try near or find")
         elif cmd == "draft": draft(r[0], r[1], "--write" in r)
         elif cmd == "coverage": coverage(*r)
+        elif cmd == "stories":
+            since = r[r.index("--since") + 1] if "--since" in r else ""; place = next((x for x in r if x not in ("--since", since)), None)
+            if place and not (ROOT / f"territories/{place}").is_dir(): die(f"no territory {place}")
+            stories(place, since)
         elif cmd == "new-territory": new_territory(*r)
         else: die(__doc__)
     except TypeError as e:

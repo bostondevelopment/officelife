@@ -63,9 +63,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Charlesbank was founded in 1998 by former principals of Harvard Private Capital Group.",
-      "date": "1998",
-      "source": "https://www.charlesbank.com/faqs/"
+      "text": "Charlesbank's founders began as the team managing private equity for Harvard University's endowment.",
+      "source": "https://en.wikipedia.org/wiki/Charlesbank_Capital_Partners"
     }
   ]
 }

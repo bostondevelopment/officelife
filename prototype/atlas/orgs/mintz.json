@@ -59,10 +59,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Mike Fantozzi will succeed Bob Bodian as Mintz's Managing Member on 1 July 2027.",
-      "source": "https://www.mintz.com/insights-center/news-press/mintz-names-mike-fantozzi-next-managing-member-bob-bodian-transitions",
-      "date": "2026-09"
+      "kind": "fact",
+      "text": "Mintz says it was the first law firm in Boston to put a personal computer on every attorney's desk, back in 1985.",
+      "source": "https://www.mintz.com/why-mintz/our-history"
     },
     {
       "kind": "fact",

@@ -21,9 +21,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Akouos makes gene therapies for inherited hearing loss and has been part of Eli Lilly since 2022.",
-      "date": "2022",
-      "source": "https://www.ibj.com/articles/lilly-to-acquire-gene-therapy-startup-for-487m"
+      "text": "In a trial of Akouos gene therapy, a boy born deaf went on to hear his father's voice.",
+      "source": "https://www.chop.edu/news/children-s-hospital-philadelphia-performs-first-us-gene-therapy-procedure-treat-genetic-hearing"
     }
   ]
 }

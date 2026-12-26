@@ -115,13 +115,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The Cambridge headquarters was built for only about 200 of the company's employees.",
-      "source": "https://www.gevernova.com/news/reports/powering-ge-vernova-opens-new-headquarters-cambridge-massachusetts"
-    },
-    {
-      "kind": "news",
-      "text": "From 1 January 2027 Scott Strazik also becomes board chair and Stephen Angel lead independent director. Claire McDonough takes over as CFO from Kenneth Parks on 1 January 2027.",
-      "source": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board"
+      "text": "The Ver in Vernova comes from verde and verdant, for the greens and blues of Earth, and nova means new.",
+      "source": "https://www.ge.com/news/reports/ge-unveils-new-brand-names-for-three-planned-future-public-companies"
     }
   ]
 }

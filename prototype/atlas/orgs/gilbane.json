@@ -34,9 +34,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The builder moved its Boston office to 10 Channel Center in 2014.",
-      "date": "2014",
-      "source": "https://nerej.com/integrated-interiors-completes-installation-for-gilbane-building-co-headquarters"
+      "text": "Gilbane began in 1870 as William Gilbane's carpentry and contracting firm and is now a sixth-generation family business.",
+      "source": "https://en.wikipedia.org/wiki/Gilbane,_Inc."
     }
   ]
 }

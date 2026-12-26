@@ -122,12 +122,13 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Snyk was founded out of Tel Aviv and London but is headquartered in Boston.",
-      "source": "https://en.wikipedia.org/wiki/Snyk"
+      "text": "Snyk's mascot and logo is a Doberman named Patch.",
+      "source": "https://snyk.io/blog/celebrate-international-dog-day/"
     },
     {
-      "kind": "news",
-      "text": "2026: CEO Peter McKay left; an interim CEO is in place. About 90 layoffs in June 2026, with more reported later."
+      "kind": "fact",
+      "text": "Snyk was founded out of Tel Aviv and London but is headquartered in Boston.",
+      "source": "https://en.wikipedia.org/wiki/Snyk"
     }
   ],
   "domain": "snyk.io",

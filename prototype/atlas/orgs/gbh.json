@@ -26,7 +26,7 @@
       "metric": "employees",
       "value": 750,
       "approx": true,
-      "scope": "GBH employees as reported at the June 2025 layoffs; further cuts followed in July and November 2025",
+      "scope": "all of GBH",
       "scopeLevel": "world",
       "asOf": "June 2025",
       "source": "https://www.wgbh.org/news/local/2025-06-02/gbh-cuts-more-than-40-staffers-in-new-layoffs",
@@ -66,12 +66,6 @@
       "kind": "fact",
       "text": "GBH makes Nova, Frontline, Masterpiece, Antiques Roadshow and American Experience for PBS.",
       "source": "https://www.wgbh.org/about"
-    },
-    {
-      "kind": "news",
-      "text": "GBH laid off 45 employees, about 6% of staff, in June 2025.",
-      "source": "https://www.boston.com/news/local-news/2025/06/02/gbh-lays-off-45-employees/",
-      "date": "2025-06"
     }
   ]
 }

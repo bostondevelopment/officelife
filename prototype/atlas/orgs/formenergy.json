@@ -41,10 +41,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Form Energy raised $750 million to expand its multi-day battery factory in West Virginia.",
-      "date": "2026-08",
-      "source": "https://www.esgtoday.com/form-energy-raises-750-million-for-multi-day-energy-storage-solution/"
+      "kind": "fact",
+      "text": "Form's iron battery runs on reversible rusting: it breathes in oxygen to make power, then breathes it out to recharge.",
+      "source": "https://en.wikipedia.org/wiki/Form_Energy"
     }
   ]
 }

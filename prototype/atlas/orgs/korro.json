@@ -41,10 +41,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Novo Nordisk is ending its research deal with Korro, effective February 2027.",
-      "date": "2026-11",
-      "source": "https://www.pharmexec.com/view/novo-terminates-research-collaboration-korro-bio"
+      "kind": "fact",
+      "text": "Korro's RNA editing science has roots in squid, which a co-founder found to be prolific editors of their own RNA.",
+      "source": "https://www.mbl.edu/news/korro-bio-inc-co-founded-mbls-joshua-rosenthal-announces-merger"
     }
   ]
 }

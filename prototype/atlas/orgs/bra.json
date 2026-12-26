@@ -34,9 +34,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "BR+A, an engineering firm, lists its Boston office on the fourth floor of 10 Guest Street.",
-      "date": "2026",
-      "source": "https://www.brplusa.com/contact"
+      "text": "BR+A is short for Bard, Rao + Athanas, who began in 1975 with 11 engineers and a few rooms packed with drafting tables.",
+      "source": "https://brplusa.com/about/history"
     }
   ]
 }

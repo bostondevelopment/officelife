@@ -56,10 +56,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Erica McLaughlin took over as president and CEO on October 1, 2026, succeeding Sean Keohane.",
-      "date": "2026-10",
-      "source": "https://www.sec.gov/Archives/edgar/data/0000016040/000119312526325036/d25963dex991.htm"
+      "kind": "fact",
+      "text": "Founder Godfrey Lowell Cabot was also a World War I Navy pilot who founded the Aero Club of New England.",
+      "source": "https://en.wikipedia.org/wiki/Godfrey_Lowell_Cabot"
     }
   ]
 }

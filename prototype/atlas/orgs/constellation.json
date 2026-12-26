@@ -25,10 +25,9 @@
   "people": [],
   "stories": [
     {
-      "kind": "news",
-      "text": "Constellation plans to keep the gas import terminal running through winter 2029-30 under supply contracts.",
-      "date": "2024-06",
-      "source": "https://www.eia.gov/todayinenergy/detail.php?id=62404"
+      "kind": "fact",
+      "text": "The Everett terminal has operated continuously since 1971, longer than any other U.S. gas import terminal.",
+      "source": "https://www.powermag.com/everett-lng-terminal-at-the-crossroads/"
     }
   ]
 }

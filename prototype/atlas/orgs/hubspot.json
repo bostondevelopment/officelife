@@ -143,12 +143,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Google's parent Alphabet reportedly weighed buying HubSpot in 2024, then dropped the idea.",
-      "source": "https://en.wikipedia.org/wiki/HubSpot"
-    },
-    {
-      "kind": "news",
-      "text": "October 2026: about 660 layoffs (about 7%) announced. 12 November 2026: co-founder Brian Halligan replaced Yamini Rangan as CEO."
+      "text": "By 2015 HubSpot's Cambridge headquarters had a candy wall, gadget vending machines and a nap room with a hammock.",
+      "source": "https://www.technologyreview.com/2015/08/18/166687/staying-in-the-neighborhood/amp/"
     }
   ],
   "domain": "hubspot.com",

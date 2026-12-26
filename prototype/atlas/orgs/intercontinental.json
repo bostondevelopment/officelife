@@ -29,15 +29,8 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Shane McWeeny, formerly of Hotel Commonwealth, was named general manager in 2026.",
-      "date": "2026-05",
-      "source": "https://www.hospitalitynet.org/appointment/79032145/shane-mcweeny"
-    },
-    {
       "kind": "fact",
-      "text": "The hotel has 424 rooms.",
-      "date": "2026",
+      "text": "Michelin's guide calls this hotel's spot pretty much the exact site of the Boston Tea Party, though the true spot is debated.",
       "source": "https://guide.michelin.com/en/hotels-stays/boston/intercontinental-boston-8327"
     }
   ]

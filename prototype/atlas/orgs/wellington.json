@@ -75,12 +75,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The firm traces its start to 1928, when Philadelphia accountant Walter L. Morgan set up the Wellington Fund; it merged with a Boston firm in 1967.",
-      "source": "https://en.wikipedia.org/wiki/Wellington_Management_Company"
-    },
-    {
-      "kind": "news",
-      "text": "Has agreed to acquire Hartford Funds from The Hartford."
+      "text": "The Wellington name honors the Duke of Wellington, after whom founder Walter L. Morgan renamed his 1928 fund.",
+      "source": "https://en.wikipedia.org/wiki/Walter_L._Morgan"
     }
   ]
 }

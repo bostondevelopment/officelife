@@ -106,14 +106,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Besides Logan Airport, Massport runs Hanscom Field and Worcester Regional Airport.",
-      "source": "https://beaconhilltimes.com/2026/05/29/massport-announces-new-aviation-leadership-appointments/"
-    },
-    {
-      "kind": "news",
-      "text": "Sharon Williams was appointed to lead Massport aviation from 1 July 2026.",
-      "source": "https://beaconhilltimes.com/2026/05/29/massport-announces-new-aviation-leadership-appointments/",
-      "date": "2026-05"
+      "text": "Logan Airport honors General Edward Logan of South Boston, who never was an aviator but lobbied hard for veterans, pilots included.",
+      "source": "https://en.wikipedia.org/wiki/Edward_L._Logan"
     }
   ]
 }

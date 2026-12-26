@@ -33,10 +33,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "The Chelsea meat maker recalled about 1.6 million pounds of products in October 2026 over storage temperatures.",
-      "date": "2026-10",
-      "source": "https://content.govdelivery.com/accounts/USFSIS/bulletins/42f8c9e"
+      "kind": "fact",
+      "text": "Kayem began in 1909 as a Chelsea butcher shop making family-recipe kielbasa, and now sells over a million Fenway Franks a season.",
+      "source": "https://www.wbur.org/news/2026/07/31/fenway-frank-kayem"
     }
   ]
 }

@@ -34,10 +34,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "DataRobot announced features that give companies control over where and how their AI runs.",
-      "date": "2026-07",
-      "source": "https://www.datarobot.com/newsroom/press/datarobot-gives-enterprises-full-control-over-where-and-how-their-ai-runs/"
+      "kind": "fact",
+      "text": "DataRobot was started in 2012 by two data scientists who had worked together at Travelers Insurance.",
+      "source": "https://www.cnbc.com/2022/05/17/datarobot-disruptor-50.html"
     }
   ]
 }

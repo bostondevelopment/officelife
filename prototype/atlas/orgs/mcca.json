@@ -97,10 +97,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Interim chief John Barros has reopened discussion of expanding the Menino center.",
-      "date": "2026-01",
-      "source": "https://bankerandtradesman.com/new-convention-chief-rekindles-expansion-conversation"
+      "kind": "fact",
+      "text": "The Seaport hall is about 2,000 feet long, under a curved metal roof that soars over Summer Street.",
+      "source": "https://vinoly.com/works/boston-convention-exhibition-center/"
     }
   ]
 }

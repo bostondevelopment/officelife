@@ -52,12 +52,13 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "John Hancock was the principal sponsor of the Boston Marathon from 1986 through the 2023 race.",
-      "source": "https://whdh.com/news/hancock-declines-to-renew-boston-marathon-sponsorship/"
+      "text": "The old Hancock building's beacon forecasts in rhyme: steady blue, clear view; flashing blue, clouds due.",
+      "source": "https://en.wikipedia.org/wiki/Berkeley_Building"
     },
     {
-      "kind": "news",
-      "text": "Owned by Manulife."
+      "kind": "fact",
+      "text": "John Hancock was the principal sponsor of the Boston Marathon from 1986 through the 2023 race.",
+      "source": "https://whdh.com/news/hancock-declines-to-renew-boston-marathon-sponsorship/"
     }
   ],
   "domain": "johnhancock.com",

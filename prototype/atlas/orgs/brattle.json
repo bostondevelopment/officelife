@@ -47,9 +47,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The economics consultancy moved its headquarters from Harvard Square to Boston in 2017.",
-      "date": "2017",
-      "source": "https://www.brattle.com/locations/boston/"
+      "text": "The firm took its name to heart: in 1995 it opened its first office on Brattle Street in Harvard Square.",
+      "source": "https://en.wikipedia.org/wiki/The_Brattle_Group"
     }
   ]
 }

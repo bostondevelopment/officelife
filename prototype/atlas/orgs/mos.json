@@ -90,8 +90,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The museum traces its roots to the Boston Society of Natural History.",
-      "source": "https://www.mos.org/about"
+      "text": "The museum's Theater of Electricity holds the world's largest air-insulated Van de Graaff generator, a maker of indoor lightning.",
+      "source": "https://en.wikipedia.org/wiki/Museum_of_Science_(Boston)"
     }
   ]
 }

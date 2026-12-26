@@ -36,9 +36,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Red Hat's Boston office includes an Executive Briefing Center; the company is owned by IBM.",
-      "date": "2026-12",
-      "source": "https://www.redhat.com/en/about/office-locations"
+      "text": "The name comes from co-founder Marc Ewing's red Cornell lacrosse cap: \"look for the guy in the red hat,\" people said in the computer lab.",
+      "source": "https://www.redhat.com/en/about/brand/standards/history"
     }
   ]
 }

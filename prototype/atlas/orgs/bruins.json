@@ -90,6 +90,11 @@
   "stories": [
     {
       "kind": "fact",
+      "text": "The team was named by contest: nothing suited owner Charles Adams until his secretary came up with \"Bruins\".",
+      "source": "https://www.nhl.com/bruins/team/history"
+    },
+    {
+      "kind": "fact",
       "text": "The Bruins played their first NHL regular-season game on 1 December 1924.",
       "source": "https://bostonguide.com/article-permalink-78474.html"
     }

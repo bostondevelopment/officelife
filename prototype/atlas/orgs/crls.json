@@ -47,10 +47,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Allan Gately Gehant, the interim head, was named permanent principal of CRLS.",
-      "date": "2026-05",
-      "source": "https://www.cambridgeday.com/2026/05/29/cps-names-new-school-leaders-and-administrators/"
+      "kind": "fact",
+      "text": "The school traces its roots to 1648, when Cambridge set up a public grammar school; poet E. E. Cummings is an alumnus.",
+      "source": "https://en.wikipedia.org/wiki/Cambridge_Rindge_and_Latin_School"
     }
   ]
 }

@@ -64,10 +64,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Advent announced $30 billion raised for its global fund complex in October 2026.",
-      "date": "2026-10",
-      "source": "https://www.adventinternational.com/news/advent-raises-30-billion-for-global-fund-complex"
+      "kind": "fact",
+      "text": "Advent's very first fund, in 1985, was a $14 million venture program for Nabisco, the cookie maker.",
+      "source": "https://en.wikipedia.org/wiki/Advent_International"
     }
   ]
 }

@@ -98,12 +98,13 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Its patient services volunteers gave 21,561 hours in one year.",
-      "source": "https://dfci.widen.net/s/kzmbb6pfrb/dana-farber-facts-2026.pdf"
+      "text": "The Jimmy Fund began with a 1948 radio broadcast that asked listeners to help get a young patient a TV to watch the Boston Braves.",
+      "source": "https://jimmyfund.org/about-us/about-the-jimmy-fund/history-of-the-jimmy-fund"
     },
     {
-      "kind": "news",
-      "text": "Building a new cancer hospital with Beth Israel Deaconess, ending its long partnership with Mass General Brigham."
+      "kind": "fact",
+      "text": "Its patient services volunteers gave 21,561 hours in one year.",
+      "source": "https://dfci.widen.net/s/kzmbb6pfrb/dana-farber-facts-2026.pdf"
     }
   ]
 }

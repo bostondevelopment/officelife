@@ -29,9 +29,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The riverside hotel by the Museum of Science has about 237 rooms and the restaurant Bambara.",
-      "date": "2026",
-      "source": "https://cvent.com/microsites/cvent-luxury-kimpton-marlowe-boston"
+      "text": "Guests can borrow free kayaks and bicycles to explore the Charles River neighborhood.",
+      "source": "https://www.oyster.com/boston/hotels/kimpton-marlowe-hotel/"
     }
   ]
 }

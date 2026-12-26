@@ -32,6 +32,11 @@ Walking routes are traced from real footpaths and around the buildings each time
 ## What stays off the map
 Restaurants, cafes, bars, shops, shopping centers and food halls, however famous. Faneuil Hall Marketplace is the one exception, kept as a historic landmark. The map shows where organizations work, so a chain's corporate office belongs and its branches do not: Stop & Shop's headquarters, never a Stop & Shop store. `check` stops on a place whose `role` is a restaurant or shop, and an import leaves it out and says so. Makers that also have a taproom or a counter are filed by what they make.
 
+## Good news only
+The map celebrates a place. Every story, connection note, figure note and building note is positive: local lore, how a business began, a first, a record, what its building used to be. A little cheek is fine. Layoffs, firings, deaths, crime, losses, lawsuits, closures and departures stay off, however true, and so does dull filler such as leases and room counts. Figures stay current; only the bad news about them is left out.
+
+`tone.json` lists the patterns that `check`, an import and the connection builder reject, in every city. A word list cannot judge tone, so read new lines too: `uv run atlas/atlas.py stories boston --since 2026-12-25` prints them (leave out the city or the date for all). Every story needs a source.
+
 ## Add an organization
 1. Put a sign image in `public/logos/`. Without one, the app draws the name.
 2. Add `orgs/<id>.json`; copy a similar one. Each presence names a site as `boston:hubspot`.

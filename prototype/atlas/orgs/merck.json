@@ -53,9 +53,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Merck's Boston research center opened in 2004 and focuses on immunology, oncology and neuroscience.",
-      "date": "2026",
-      "source": "https://jobs.merck.com/usa-mrl"
+      "text": "The Merck Manual, a famous medical handbook, debuted in 1899 as a 192-page book that cost one dollar.",
+      "source": "https://en.wikipedia.org/wiki/Merck_Manual_of_Diagnosis_and_Therapy"
     }
   ]
 }

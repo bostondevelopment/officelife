@@ -45,10 +45,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Amgen marked 25 years in Cambridge in 2026.",
-      "date": "2026-10",
-      "source": "https://www.amgen.com/stories/2026/10/innovation-lives-here-25-years-of-amgen-in-cambridge"
+      "kind": "fact",
+      "text": "Amgen is short for Applied Molecular Genetics, and its early experiments included trying to grow chickens faster.",
+      "source": "https://www.amgen.com/about/amgen-history"
     }
   ]
 }

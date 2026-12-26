@@ -32,15 +32,8 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Signed for 42,000 square feet at Allston Labworks to make its needle-free microarray patches.",
-      "date": "2026-05",
-      "source": "https://nerej.com/king-street-properties-signs-terrestrial-bio-to-42000-sf-lease"
-    },
-    {
       "kind": "fact",
-      "text": "Formerly Vaxess Technologies; announced the new name alongside a $50M Series C.",
-      "date": "2026-03",
+      "text": "The name \"Terrestrial\" points partly to the skin: the company makes medicine patches with tiny needle arrays.",
       "source": "https://www.drugdeliverybusiness.com/vaxess-rebrands-terrestrial-bio-50m-glp1/"
     }
   ]

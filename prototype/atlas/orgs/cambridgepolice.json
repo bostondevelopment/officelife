@@ -30,9 +30,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The department was organized in 1859.",
-      "date": "1859",
-      "source": "https://www.cambridgema.gov/Departments/cambridgepolice/aboutthedepartment"
+      "text": "Officer Edith Taylor, hired in 1919, liked to recall patrolling Harvard Square asking women to put out their cigarettes.",
+      "source": "https://cambridgema.gov/Departments/cambridgepolice/aboutthedepartment/departmenthistory"
     }
   ]
 }

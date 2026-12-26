@@ -35,9 +35,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Won a US Office of Naval Research contract worth up to $2 million for work in Cambridge.",
-      "date": "2025-09",
-      "source": "https://www.highergov.com/contract/N6426725C7055"
+      "text": "The company built Figaro, a probabilistic programming language that anyone can use free under an open-source license.",
+      "source": "https://github.com/charles-river-analytics/figaro"
     }
   ]
 }

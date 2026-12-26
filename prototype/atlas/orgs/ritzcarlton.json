@@ -29,9 +29,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The hotel has 193 rooms.",
-      "date": "2026",
-      "source": "https://guide.michelin.com/en/hotels-stays/boston/the-ritz-carlton-boston-14740"
+      "text": "The first Ritz-Carlton in America opened in Boston in 1927, and Cole Porter and Winston Churchill were among its guests.",
+      "source": "https://www.ritzcarlton.com/en/about-the-ritz-carlton/our-legacy/"
     }
   ]
 }

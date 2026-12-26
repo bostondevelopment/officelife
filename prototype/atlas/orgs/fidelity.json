@@ -109,12 +109,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "When Fidelity opened its Commonwealth Pier headquarters in September 2026, about 3,200 employees were set to report to the old 245 Summer Street building, compared with 2,100 at the pier.",
-      "source": "https://www.boston.com/news/the-boston-globe/2026/09/11/take-a-look-inside-fidelitys-new-headquarters-workers-are-full-time-in-office-starting-this-week/"
-    },
-    {
-      "kind": "news",
-      "text": "September 2026: headquarters moved from 245 Summer Street to Commonwealth Pier; 245 Summer Street is still in use."
+      "text": "When Commonwealth Pier was built, it was touted as the largest and best equipped pier in the country.",
+      "source": "https://bostonpreservation.org/advocacy-project/commonwealth-pier"
     }
   ]
 }

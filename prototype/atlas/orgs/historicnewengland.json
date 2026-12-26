@@ -21,9 +21,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Its headquarters is the Otis House, bought in 1916; house tours stopped after August 2026 for restoration.",
-      "date": "2026-08",
-      "source": "https://www.historicnewengland.org/property/otis-house/"
+      "text": "This preservation group even owns an airport: Plum Island Airport, a small airfield in Newburyport used for flying since 1910.",
+      "source": "https://en.wikipedia.org/wiki/Historic_New_England"
     }
   ]
 }

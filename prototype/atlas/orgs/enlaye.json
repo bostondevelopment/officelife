@@ -47,10 +47,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Glasswing and Link Ventures led a $5M seed round for its construction risk software.",
-      "date": "2026-06",
-      "source": "https://www.enr.com/articles/63134-ai-powered-construction-risk-analysis-platform-enlaye-raises-5-million"
+      "kind": "fact",
+      "text": "Enlaye is named for the French town where its founders went to high school, and it also means a forest path in old French.",
+      "source": "https://www.bumc.bu.edu/gms/2023/09/14/gms-phd-spotlight-stamatios-liapis-23"
     }
   ]
 }

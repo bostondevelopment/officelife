@@ -19,21 +19,21 @@
     },
     {
       "site": "boston:landsdowne40",
-      "role": "Labs and offices (space offered for sublease)",
+      "role": "Labs and offices",
       "status": "open",
       "rank": 71,
       "source": "https://www.fiercebiotech.com/biotech/takeda-consolidates-boston-footprint-630000-sf-offload"
     },
     {
       "site": "boston:landsdowne35",
-      "role": "Labs and offices (space offered for sublease)",
+      "role": "Labs and offices",
       "status": "open",
       "rank": 72,
       "source": "https://www.costar.com/article/1804614243/takeda-looks-to-offload-nearly-half-a-million-square-feet-of-office-space-near-boston"
     },
     {
       "site": "boston:mass300",
-      "role": "Labs and offices (space offered for sublease)",
+      "role": "Labs and offices",
       "status": "open",
       "rank": 73,
       "source": "https://www.costar.com/article/1804614243/takeda-looks-to-offload-nearly-half-a-million-square-feet-of-office-space-near-boston"
@@ -152,10 +152,6 @@
       "kind": "fact",
       "text": "Takeda was founded in Japan in 1781.",
       "source": "https://www.takeda.com/about/our-company/"
-    },
-    {
-      "kind": "news",
-      "text": "Moving to a new building at 585 Kendall Street; the Boston Globe (November 2026) says staff move in during 2027. About 250 Massachusetts layoffs announced March 2026. Eric Hughes succeeds Andrew Plump as R&D president on 17 February 2027."
     }
   ]
 }

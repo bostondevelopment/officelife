@@ -32,10 +32,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "The Swedish AI app builder picked One Lincoln as its U.S. go-to-market hub.",
-      "date": "2026-04",
-      "source": "https://nerej.com/lovable-chooses-divcowests-one-lincoln-as-new-go-to-market-hub"
+      "kind": "fact",
+      "text": "Lovable grew out of GPT Engineer, free open-source code-writing software built by co-founder Anton Osika in 2023.",
+      "source": "https://en.wikipedia.org/wiki/Lovable_(company)"
     }
   ]
 }

@@ -25,10 +25,9 @@
   "people": [],
   "stories": [
     {
-      "kind": "news",
-      "text": "Left One Joslin Place in 2026; the old building is making way for a new cancer hospital.",
-      "date": "2026",
-      "source": "https://joslin.org/about/joslin-move"
+      "kind": "fact",
+      "text": "Dr. Elliott Joslin started the world's first diabetes patient registry, writing patients into big accounting ledgers.",
+      "source": "https://joslin.org/about/history/our-founder"
     }
   ]
 }

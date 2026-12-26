@@ -33,10 +33,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "RCC held its 2026 commencement at its Reggie Lewis Track and Athletic Center.",
-      "date": "2026-05",
-      "source": "https://rcc.mass.edu/explore/news-updates/2026-commencement-speaker.html"
+      "kind": "fact",
+      "text": "The Reggie Lewis Center's track is a fast one: Tirunesh Dibaba ran 5,000 meters there in 14:27.42 in 2007.",
+      "source": "https://en.wikipedia.org/wiki/Reggie_Lewis_Track_and_Athletic_Center"
     }
   ]
 }

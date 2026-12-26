@@ -107,12 +107,6 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Michael Curry was named the next president and CEO and takes over on February 1, 2027.",
-      "date": "2026-12",
-      "source": "https://www.wbur.org/news/2026/12/03/boston-foundation-michael-curry-president-pelton-grogan"
-    },
-    {
       "kind": "fact",
       "text": "Since 1915, donors have made it one of the largest community foundations in the country.",
       "date": "1915",

@@ -44,12 +44,6 @@
       "kind": "fact",
       "text": "Kensho came out of Harvard and MIT in 2013 and was bought by S&P Global in 2018.",
       "source": "https://kensho.com/about"
-    },
-    {
-      "kind": "news",
-      "text": "S&P Global split Market Intelligence into two units, one named Kensho Data & Platforms.",
-      "source": "https://press.spglobal.com/2026-07-06-S-P-Global-Evolves-Market-Intelligence-Operating-Model-to-Accelerate-Agentic-Solutions,-Platform-Capabilities-and-Innovation-Announces-Executive-Leadership-Changes",
-      "date": "2026-07"
     }
   ]
 }

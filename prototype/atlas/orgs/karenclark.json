@@ -33,10 +33,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Models hurricanes, floods, earthquakes and wildfires for insurers; in 2026 it expanded at 116 Huntington through at least 2032.",
-      "date": "2026-06",
-      "source": "https://nerej.com/columbia-property-trust-secures-50000-sf-at-116-huntington-ave"
+      "kind": "fact",
+      "text": "Founder Karen Clark developed the first commercial hurricane catastrophe model, a computer forecast of what a big storm could cost.",
+      "source": "https://en.wikipedia.org/wiki/AIR_Worldwide"
     }
   ]
 }

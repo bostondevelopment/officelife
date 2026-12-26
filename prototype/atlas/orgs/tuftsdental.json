@@ -47,10 +47,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Pamela Yelick of Tufts dental school served as president of the International Association for Dental Research in 2025-2026.",
-      "date": "2026-05",
-      "source": "https://now.tufts.edu/2026/05/06/pamela-yelick-phd-honored-president-international-association-dental-research"
+      "kind": "fact",
+      "text": "Opened in 1868 as Boston Dental College, it had students and faculty giving about 24,000 treatments a year by the early 1900s.",
+      "source": "https://now.tufts.edu/2018/05/31/tufts-school-dental-medicine-marks-150-years-education-training-and-research"
     }
   ]
 }

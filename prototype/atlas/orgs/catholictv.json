@@ -27,9 +27,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "It traces to 1955, when the Archdiocese of Boston's Catholic Television Center produced its first program.",
-      "date": "1955",
-      "source": "https://www.catholictv.org/about"
+      "text": "Its first program, a Mass on New Year's Day 1955, was broadcast from a studio near Kenmore Square.",
+      "source": "https://thebostonpilot.com/article.php?ID=172855"
     }
   ]
 }

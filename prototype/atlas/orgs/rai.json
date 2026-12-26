@@ -56,14 +56,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The institute is led by Marc Raibert, who founded robot maker Boston Dynamics.",
-      "source": "https://rai-inst.com/the-team"
-    },
-    {
-      "kind": "news",
-      "text": "SoftBank completed its purchase of the RAI Institute from Hyundai Motor Group, trade press reports.",
-      "source": "https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute",
-      "date": "2026-11"
+      "text": "The institute's jumping bicycle robot can do front flips, landing in under half a second.",
+      "source": "https://interestingengineering.com/ai-robotics/new-bicycle-inspired-robot"
     }
   ]
 }

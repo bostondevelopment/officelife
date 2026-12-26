@@ -22,7 +22,7 @@
     {
       "metric": "employees",
       "value": 4200,
-      "scope": "worldwide, before 2025 buyouts",
+      "scope": "worldwide",
       "scopeLevel": "system",
       "asOf": "October 2025",
       "source": "https://www.statnews.com/2025/10/09/blue-cross-buyouts-workers-financial-struggles/",
@@ -101,12 +101,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The insurer lost $222.8 million in 2025 even though it took in $10.3 billion in revenue.",
-      "source": "https://newsroom.bluecrossma.com/2026-02-27-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-ANNOUNCES-LATEST-RESULTS"
-    },
-    {
-      "kind": "news",
-      "text": "Offered voluntary buyouts to about 750 employees in October 2025 after large losses; reported a profit in the first half of 2026."
+      "text": "Blue Cross is the sponsor behind the name of Bluebikes, the Boston area's bike share once known as Hubway.",
+      "source": "https://en.wikipedia.org/wiki/Blue_Cross_Blue_Shield_of_Massachusetts"
     }
   ],
   "domain": "bluecrossma.org",

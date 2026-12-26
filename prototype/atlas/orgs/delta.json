@@ -47,10 +47,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Delta lists more than 172 peak-day departures from Boston to 63 destinations.",
-      "date": "2025-09",
-      "source": "https://news.delta.com/mediakit/boston-logan-international-airport"
+      "kind": "fact",
+      "text": "Delta began as Huff Daland Dusters, which it calls the first commercial agricultural flying company: crop dusters.",
+      "source": "https://news.delta.com/deltas-history-dusting-crops-connecting-world"
     }
   ]
 }

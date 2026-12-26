@@ -84,10 +84,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Michael Severino, formerly of AbbVie, took over as Sarepta's CEO, succeeding Doug Ingram.",
-      "date": "2026-07",
-      "source": "https://www.barchart.com/story/news/3478339/sarepta-therapeutics-appoints-michael-severino-m-d-chief-executive-officer"
+      "kind": "fact",
+      "text": "Sarepta's eteplirsen, approved by the FDA in 2016, brought a new kind of medicine to people with Duchenne muscular dystrophy.",
+      "source": "https://en.wikipedia.org/wiki/Sarepta_Therapeutics"
     }
   ]
 }

@@ -57,9 +57,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Editas was set up to turn CRISPR gene editing, pioneered partly at the Broad Institute, into medicines.",
-      "date": "2013",
-      "source": "https://wyss.harvard.edu/news/broad-institute-harvard-and-mit-license-crispr-cas9-technology-to-editas-medicine-for-therapeutic-applications"
+      "text": "In 2020 an Editas trial gave the first CRISPR medicine administered inside a patient's body, the company said.",
+      "source": "https://www.healio.com/news/ophthalmology/20200304/first-patient-treated-with-crispr-medicine-in-phase-12-trial"
     }
   ]
 }

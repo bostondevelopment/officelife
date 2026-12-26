@@ -47,10 +47,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Roche agreed to buy PathAI for $750 million up front plus up to $300 million in milestone payments.",
-      "date": "2026-05",
-      "source": "https://www.roche.com/media/releases/med-cor-2026-05-07"
+      "kind": "fact",
+      "text": "The winner of a 2016 contest to spot cancer in images went on to found PathAI.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9197683"
     }
   ]
 }

@@ -34,9 +34,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Based in Dublin, Alkermes runs research and its U.S. corporate functions from Waltham.",
-      "date": "2026",
-      "source": "https://www.alkermes.com/about-us/locations-waltham-massachusetts"
+      "text": "When Richard Pops took over as CEO in 1991, Alkermes had just 20 employees working to get medicines into the brain.",
+      "source": "https://www.alkermes.com/about-us/leadership/Leaders/Richard-Pops"
     }
   ]
 }

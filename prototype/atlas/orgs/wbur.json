@@ -81,14 +81,13 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Boston University's trustees own the station, which has its own board of directors.",
-      "source": "https://www.wbur.org/inside/cpb-transparency"
+      "text": "Car Talk began here in 1977, when WBUR invited a panel of mechanics to talk cars and only Tom Magliozzi showed up.",
+      "source": "https://en.wikipedia.org/wiki/Car_Talk"
     },
     {
-      "kind": "news",
-      "text": "CEO Margaret Low said in October 2026 she will step down at the end of June 2027.",
-      "source": "https://www.wbur.org/news/2026/10/20/ceo-margaret-low-wbur-stepping-down-journalism",
-      "date": "2026-10"
+      "kind": "fact",
+      "text": "Boston University's trustees own the station, which has its own board of directors.",
+      "source": "https://www.wbur.org/inside/cpb-transparency"
     }
   ]
 }

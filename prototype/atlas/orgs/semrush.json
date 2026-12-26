@@ -34,10 +34,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Adobe completed its purchase of the company in April 2026.",
-      "date": "2026-04",
-      "source": "https://news.adobe.com/news/2026/04/adobe-completes-semrush-acquisition"
+      "kind": "fact",
+      "text": "Before it was Semrush it was Seodigger, then a Firefox browser add-on, then SeoQuake.",
+      "source": "https://en.wikipedia.org/wiki/Semrush"
     }
   ]
 }

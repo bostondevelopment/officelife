@@ -45,10 +45,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Seaport, which develops drugs for depression and anxiety, went public in 2026 in an upsized offering.",
-      "date": "2026-05",
-      "source": "https://www.lw.com/en/news/2026/05/latham-advises-on-seaport-therapeutics-upsized-initial-public-offering"
+      "kind": "fact",
+      "text": "Its Glyph technology lets medicines travel like dietary fats, taking the gut's lymphatic route into the bloodstream.",
+      "source": "https://puretechhealth.com/program/seaport-therapeutics/"
     }
   ]
 }

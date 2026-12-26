@@ -56,9 +56,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "AEW is the real estate investment manager within Natixis Investment Managers.",
-      "date": "2026",
-      "source": "https://en.wikipedia.org/wiki/AEW_Capital_Management"
+      "text": "AEW's three letters are its 1981 founders' initials: Peter Aldrich, Tom Eastman and Mark Waltch.",
+      "source": "https://aew.com/about/history"
     }
   ]
 }

@@ -47,10 +47,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Reed Smith opened its first Boston office in March 2026 with 12 lawyers.",
-      "date": "2026-03",
-      "source": "https://www.reedsmith.com/news/reed-smith-expands-footprint-with-new-boston-office/"
+      "kind": "fact",
+      "text": "Co-founder James H. Reed advised Andrew Carnegie in forming U.S. Steel, the world's first billion-dollar corporation.",
+      "source": "https://www.reedsmith.com/en/about-us/history"
     }
   ]
 }

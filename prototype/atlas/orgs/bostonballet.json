@@ -34,10 +34,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "A $10 million anonymous gift will endow the artistic director's post.",
-      "date": "2026-09",
-      "source": "https://www.wbur.org/news/2026/09/03/boston-ballet-10-million-anonymous-gift"
+      "kind": "fact",
+      "text": "In 1980 Boston Ballet became the first American company to perform in China, the company says.",
+      "source": "https://www.bostonballet.org/?p=2193"
     }
   ]
 }

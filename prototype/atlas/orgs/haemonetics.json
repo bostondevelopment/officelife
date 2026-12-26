@@ -46,10 +46,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "The blood-technology maker bought Ireland's Vivasure Medical in January 2026.",
-      "date": "2026-01",
-      "source": "https://finviz.com/news/271748/haemonetics-acquires-vivasure-medical-limited"
+      "kind": "fact",
+      "text": "Its story starts with the Latham Bowl, a 1968 invention that could automate the separating of blood by spinning it.",
+      "source": "https://www.haemonetics.com/about"
     }
   ]
 }

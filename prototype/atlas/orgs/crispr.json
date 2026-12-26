@@ -34,9 +34,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "The gene-editing company leased the whole lab building, which opened in 2022.",
-      "date": "2022-10",
-      "source": "https://nerej.com/breakthrough-and-crispr-celebrate-completion-of-the-105"
+      "text": "With Vertex, CRISPR Therapeutics developed the first CRISPR-based medicine approved anywhere, for sickle cell and thalassemia.",
+      "source": "https://www.biopharmadive.com/news/crispr-first-approval-uk-vertex-sickle-cell-casgevy/700020/"
     }
   ]
 }

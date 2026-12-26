@@ -28,10 +28,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "MassChallenge announced a December 2026 move from the Seaport to 401 Park in the Fenway.",
-      "date": "2026-10",
-      "source": "https://www.bostonglobe.com/2026/10/26/business/masschallenge-headquarters-address-move-fenway/"
+      "kind": "fact",
+      "text": "John Harthorne and Akhil Nigam dreamed up MassChallenge while working side by side as strategy consultants at Bain.",
+      "source": "https://en.wikipedia.org/wiki/MassChallenge"
     }
   ]
 }

@@ -25,7 +25,7 @@
       "metric": "employees",
       "value": 160,
       "approx": true,
-      "scope": "company, after early 2026 layoffs",
+      "scope": "whole company",
       "scopeLevel": "world",
       "asOf": "January 2026",
       "source": "https://www.boston.com/news/business/2026/01/12/somerville-biotech-company-laying-off-35-of-workforce/",
@@ -44,10 +44,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Joseph Romanelli became Tessera's CEO in July 2026.",
-      "date": "2026-07",
-      "source": "https://www.flagshippioneering.com/news/press-release/tessera-therapeutics-appoints-joseph-romanelli-as-president-and-chief-executive-officer"
+      "kind": "fact",
+      "text": "A tessera is a tile in a mosaic: the company pictures each of DNA's four letters as one tile in the mosaic of life.",
+      "source": "https://www.genengnews.com/topics/genome-editing/nucleotide-novellas-tessera-therapeutics-writes-genetic-medicines-to-cure-diseases/"
     }
   ]
 }

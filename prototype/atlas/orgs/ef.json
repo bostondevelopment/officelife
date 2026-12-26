@@ -42,9 +42,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "EF opened its North American headquarters in the North Point area as a purpose-built home.",
-      "date": "2014",
-      "source": "https://www.prnewswire.com/news-releases/ef-education-first-opens-iconic-new-north-american-headquarters-in-north-point-area-of-cambridge-279430202.html"
+      "text": "EF began in 1965 in the Swedish university town of Lund, taking Swedish students to the UK to learn English.",
+      "source": "https://en.wikipedia.org/wiki/EF_Education_First"
     }
   ]
 }

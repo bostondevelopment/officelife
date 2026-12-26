@@ -45,10 +45,9 @@
   ],
   "stories": [
     {
-      "kind": "news",
-      "text": "Berkshire Partners made a growth investment in the waste and environmental services firm in February 2025.",
-      "date": "2025-02",
-      "source": "https://www.businesswire.com/news/home/20250204933025/en/"
+      "kind": "fact",
+      "text": "Its BestPLUS arm turns recycled plastic into lumber for park benches and garden beds.",
+      "source": "https://www.triumvirate.com/company"
     }
   ]
 }

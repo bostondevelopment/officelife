@@ -47,9 +47,8 @@
   "stories": [
     {
       "kind": "fact",
-      "text": "Choate is headquartered at Two International Place in Boston and also has a New York office.",
-      "date": "2026",
-      "source": "https://www.choate.com/contact"
+      "text": "Poet Archibald MacLeish, later Librarian of Congress, practiced law at Choate in the early 1920s.",
+      "source": "https://en.wikipedia.org/wiki/Choate,_Hall_%26_Stewart"
     }
   ]
 }
