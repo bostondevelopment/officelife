@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mightysquirrel",
+  "name": "Mighty Squirrel Brewing Co.",
+  "legalName": "Mighty Squirrel Brewing Co.",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "mightysquirrel.com",
+  "logo": {
+    "file": "mightysquirrel.png",
+    "aspect": 1.0,
+    "source": "https://www.mightysquirrel.com/favicon.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:mightysquirrel",
+      "role": "Brewery",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mightysquirrel.com/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

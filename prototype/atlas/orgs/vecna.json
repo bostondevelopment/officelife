@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "vecna",
+  "name": "Vecna Robotics",
+  "legalName": "Vecna Robotics",
+  "industries": [
+    "robotics"
+  ],
+  "domain": "vecnarobotics.com",
+  "logo": {
+    "file": "vecna.png",
+    "aspect": 2.4,
+    "source": "https://www.vecnarobotics.com/wp-content/uploads/2023/02/Vecna-2023_Primary-Logo-White_2C-1.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:vecna",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://vecnarobotics.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Karl Iagnemma",
+      "title": "Chief Executive Officer",
+      "source": "https://techcrunch.com/2024/11/13/vecna-robotics-raises-14-5m-and-taps-former-motional-ceo-to-lead-startup",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

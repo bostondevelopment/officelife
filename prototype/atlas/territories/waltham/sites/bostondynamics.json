@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bostondynamics",
+  "name": "200 Smith Street",
+  "type": "workshop",
+  "address": "200 Smith Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "585e55a8"
+    ]
+  }
+}

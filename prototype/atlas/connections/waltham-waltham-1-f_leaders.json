@@ -1,0 +1,102 @@
+{
+ "checked": "2026-12-25",
+ "hubs": [],
+ "links": [
+  {
+   "from": "mit",
+   "to": "bostondynamics",
+   "type": "family",
+   "label": "spun off",
+   "detail": "Marc Raibert spun Boston Dynamics off from MIT's Leg Lab in 1992.",
+   "since": "1992",
+   "until": null,
+   "current": true,
+   "source": "https://bostondynamics.com/about/",
+   "how": "opened page"
+  },
+  {
+   "from": "bostondynamics",
+   "to": "rai",
+   "type": "partner",
+   "label": "partners on Atlas learning with",
+   "detail": "Announced a partnership to build reinforcement learning for the Atlas humanoid.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://bostondynamics.com/news/boston-dynamics-and-the-robotics-ai-institute-partner/",
+   "how": "opened page"
+  },
+  {
+   "from": "bostondynamics",
+   "to": "tri",
+   "type": "partner",
+   "label": "research partner of",
+   "detail": "Research partnership putting Toyota Research Institute's behavior models on Atlas.",
+   "since": "2024",
+   "until": null,
+   "current": true,
+   "source": "https://bostondynamics.com/news/boston-dynamics-toyota-research-institute-announce-partnership-to-advance-robotics-research/",
+   "how": "opened page"
+  },
+  {
+   "from": "bostondynamics",
+   "to": "google",
+   "type": "partner",
+   "label": "AI partner of Google DeepMind",
+   "detail": "Google DeepMind and Boston Dynamics are combining Gemini Robotics models with Atlas.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://bostondynamics.com/blog/boston-dynamics-google-deepmind-form-new-ai-partnership/",
+   "how": "opened page"
+  },
+  {
+   "from": "atlas",
+   "to": "dyne",
+   "type": "money",
+   "label": "founded and backed",
+   "detail": "Atlas Venture founded, seeded and incubated Dyne.",
+   "since": "2019",
+   "until": null,
+   "current": true,
+   "source": "https://www.businesswire.com/news/home/20190403005159/en/Dyne-Therapeutics-Launches-50-Million-Series-Develop",
+   "how": "search text only"
+  },
+  {
+   "from": "vecna",
+   "to": "massrobotics",
+   "type": "money",
+   "label": "founding sponsor of",
+   "detail": "Vecna is listed as a founding sponsor of MassRobotics.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.massrobotics.org/sponsors/",
+   "how": "opened page"
+  },
+  {
+   "from": "atlas",
+   "to": "discmedicine",
+   "type": "money",
+   "label": "helped found and seeded",
+   "detail": "Atlas Venture helped found Disc Medicine with seed funding in 2017 and joined its Series A.",
+   "since": "2017",
+   "until": null,
+   "current": false,
+   "source": "https://www.biospace.com/disc-medicine-launches-with-50-million-series-a",
+   "how": "opened page"
+  },
+  {
+   "from": "danafarber",
+   "to": "c4therapeutics",
+   "type": "family",
+   "label": "launched",
+   "detail": "C4 Therapeutics launched from Dana-Farber, licensing degrader technology from its Bradner Lab.",
+   "since": "2016",
+   "until": null,
+   "current": true,
+   "source": "https://www.biospace.com/new-year-new-startup-b-c4-therapeutics-b-launches-with-73-million-series-a-financing",
+   "how": "opened page"
+  }
+ ]
+}

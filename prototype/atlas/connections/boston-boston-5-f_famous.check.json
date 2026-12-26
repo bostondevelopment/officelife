@@ -1,0 +1,154 @@
+[
+ {
+  "i": 0,
+  "from": "geode",
+  "to": "fidelity",
+  "verdict": "confirmed",
+  "source": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000040/main.htm",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "intersystems",
+  "to": "ragon",
+  "verdict": "corrected",
+  "source": "https://news.mit.edu/2009/ragon-0204",
+  "how": "opened page",
+  "new": {
+   "type": "people",
+   "detail": "InterSystems founder Terry Ragon and Susan Ragon gave $100 million to found the Ragon Institute."
+  }
+ },
+ {
+  "i": 2,
+  "from": "pih",
+  "to": "brigham",
+  "verdict": "confirmed",
+  "source": "https://www.brighamandwomens.org/medicine/global-health-equity/overview",
+  "how": "search text only",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "pih",
+  "to": "hms",
+  "verdict": "corrected",
+  "source": "https://www.brighamandwomens.org/medicine/global-health-equity/overview",
+  "how": "search text only",
+  "new": {
+   "source": "https://www.brighamandwomens.org/medicine/global-health-equity/overview",
+   "detail": "Partners In Health, Brigham and Harvard Medical School's global health department form a delivery partnership."
+  }
+ },
+ {
+  "i": 4,
+  "from": "fenwayhealth",
+  "to": "bidmc",
+  "verdict": "confirmed",
+  "source": "https://fenwayhealth.org/about/faq/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 5,
+  "from": "fenwayhealth",
+  "to": "childrens",
+  "verdict": "confirmed",
+  "source": "https://fenwayhealth.org/about/faq/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 6,
+  "from": "joslin",
+  "to": "bidmc",
+  "verdict": "confirmed",
+  "source": "https://joslin.org/about/joslin-move",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 7,
+  "from": "harvard",
+  "to": "art",
+  "verdict": "corrected",
+  "source": "https://thecrimson.com/article/2026/8/9/art-loeb-student-theater-support/",
+  "how": "search text only",
+  "new": {
+   "detail": "The A.R.T. is Harvard's theater, under the Office of the Provost.",
+   "source": "https://thecrimson.com/article/2026/8/9/art-loeb-student-theater-support/"
+  }
+ },
+ {
+  "i": 8,
+  "from": "harvard",
+  "to": "cfa",
+  "verdict": "confirmed",
+  "source": "https://www.cfa.harvard.edu/about",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 9,
+  "from": "mit",
+  "to": "nber",
+  "verdict": "confirmed",
+  "source": "https://en.wikipedia.org/wiki/National_Bureau_of_Economic_Research",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 10,
+  "from": "mit",
+  "to": "ucs",
+  "verdict": "corrected",
+  "source": "https://www.ucs.org/about/history",
+  "how": "opened page",
+  "new": {
+   "type": "people",
+   "label": "MIT scientists founded",
+   "detail": "Scientists and students at MIT founded the group in 1969."
+  }
+ },
+ {
+  "i": 11,
+  "from": "bso",
+  "to": "handelhaydn",
+  "verdict": "confirmed",
+  "source": "https://www.bso.org/events/visiting-presenter/handel-and-haydn-society",
+  "how": "search text only",
+  "new": {}
+ },
+ {
+  "i": 12,
+  "from": "google",
+  "to": "amwell",
+  "verdict": "corrected",
+  "source": "https://www.googlecloudpresscorner.com/2020-08-24-Google-Cloud-and-Amwell-Partner-to-Transform-and-Expand-Access-to-Virtual-Care",
+  "how": "opened page",
+  "new": {
+   "current": false,
+   "until": "2020",
+   "detail": "Google Cloud agreed in 2020 to invest $100 million and became an Amwell cloud provider."
+  }
+ },
+ {
+  "i": 13,
+  "from": "bxp",
+  "to": "akamai",
+  "verdict": "confirmed",
+  "source": "https://www.akamai.com/newsroom/press-release/akamai-unveils-plans-for-new-cambridge-headquarters",
+  "how": "search text only",
+  "new": {}
+ },
+ {
+  "i": 14,
+  "from": "bxp",
+  "to": "google",
+  "verdict": "confirmed",
+  "source": "https://investors.bxp.com/news-releases/news-release-details/boston-properties-announces-long-term-lease-google-kendall",
+  "how": "search text only",
+  "new": {}
+ }
+]

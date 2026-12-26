@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "nber",
+  "name": "National Bureau of Economic Research",
+  "legalName": "National Bureau of Economic Research, Inc.",
+  "industries": [
+    "education"
+  ],
+  "domain": "nber.org",
+  "founded": 1920,
+  "logo": {
+    "file": "nber.png",
+    "aspect": 3.0,
+    "source": "https://www.nber.org/"
+  },
+  "presences": [
+    {
+      "site": "boston:nber",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.nber.org/conferences/firms-technology-and-economic-implications-fall-2026"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "James Poterba",
+      "title": "President and CEO",
+      "source": "https://www.nber.org/about-nber/leadership-governance",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

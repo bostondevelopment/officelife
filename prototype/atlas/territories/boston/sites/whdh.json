@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "whdh",
+  "name": "7 Bulfinch Place",
+  "type": "studio",
+  "address": "7 Bulfinch Place",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "30c79d93"
+    ]
+  }
+}

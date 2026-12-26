@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "pih",
+  "name": "Partners In Health",
+  "legalName": "Partners In Health",
+  "industries": [
+    "health"
+  ],
+  "domain": "pih.org",
+  "founded": 1987,
+  "presences": [
+    {
+      "site": "boston:prudential",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.pih.org/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Sheila Davis",
+      "title": "CEO",
+      "source": "https://www.pih.org/sheila-davis",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its chief executive is a nurse who led the organization's Ebola response from 2014.",
+      "date": "2019",
+      "source": "https://www.pih.org/sheila-davis"
+    }
+  ]
+}

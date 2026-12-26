@@ -11,8 +11,8 @@ const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), HUB_HEIGHT = 780
 
 /** A layer of lines between organizations. It reads the city and restores everything it borrows. */
 export class Connections {
-  constructor(city) {
-    this.city = city; this.on = false; this.types = new Set(Object.keys(TYPES)); this.focus = null; this.hover = -1; this.wasSelected = null; this.held = {}; this.time = 0; this.fade = 0; this.quiet = 0; this.peek = null;
+  constructor(city, away = new Map()) {
+    this.away = away; this.city = city; this.on = false; this.types = new Set(Object.keys(TYPES)); this.focus = null; this.hover = -1; this.wasSelected = null; this.held = {}; this.time = 0; this.fade = 0; this.quiet = 0; this.peek = null;
     this.nodes = new Map();
     for (const s of city.spots) s.tenants.forEach((o, i) => { const n = this.nodes.get(o.id) ?? { id: o.id, name: o.name, org: o, color: o.color, homes: [] }; n.homes.push({ spot: s, logo: s.logos[i], rank: o.here.rank ?? 99 }); this.nodes.set(o.id, n); });
     for (const n of this.nodes.values()) n.homes.sort((a, b) => a.rank - b.rank);
@@ -58,6 +58,8 @@ export class Connections {
 
   // ---- what is lit
   of(id) { return this.links.filter(l => this.types.has(l.type) && (l.from === id || l.to === id)); }
+  /** Connections to organizations in another area we cover. No line can be drawn, so the panel lists them and links across. */
+  beyond(id) { return data.links.filter(l => l.current !== false && this.types.has(l.type) && (l.from === id ? this.away.has(l.to) : l.to === id && this.away.has(l.from))).map(l => ({ ...l, far: this.away.get(l.from === id ? l.to : l.from) })); }
   other(l, id) { return this.nodes.get(l.from === id ? l.to : l.from); }
   route(a, b) {
     const seen = new Map([[a, null]]), queue = [a];
@@ -196,10 +198,11 @@ export class Connections {
 
   // ---- panel
   rows(id) {
-    const ls = this.of(id).sort((a, b) => Object.keys(TYPES).indexOf(a.type) - Object.keys(TYPES).indexOf(b.type)); if (!ls.length) return '<p class="none">No published connections found yet.</p>';
-    return `<ul class="links">${ls.map(l => `<li><button data-id="${esc(this.other(l, id).id)}">${swatch(l.type)}<span><b>${esc(this.other(l, id).name)}</b>${esc(l.detail)}${l.roofless ? ' Same building.' : ''}${l.how === 'opened page' ? '' : '<i>Seen in search results only, not double-checked</i>'}</span></button>${safe(l.source) ? `<a href="${safe(l.source)}" target="_blank" rel="noopener" aria-label="Source: ${esc(this.nodes.get(l.from).name)} and ${esc(this.nodes.get(l.to).name)}">Source</a>` : ''}</li>`).join('')}</ul>`;
+    const ls = this.of(id).sort((a, b) => Object.keys(TYPES).indexOf(a.type) - Object.keys(TYPES).indexOf(b.type)); const far = this.beyond(id); if (!ls.length && !far.length) return '<p class="none">No published connections found yet.</p>';
+    const across = far.length ? `<h4>In other areas</h4><ul class="links">${far.map(l => `<li><button data-href="${esc(l.far.href)}">${swatch(l.type)}<span><b>${esc(l.far.name)}</b>${esc(l.detail)}${l.how === 'opened page' ? '' : '<i>Seen in search results only, not double-checked</i>'}<i>Opens the ${esc(l.far.area)} map</i></span></button>${safe(l.source) ? `<a href="${safe(l.source)}" target="_blank" rel="noopener" aria-label="Source: ${esc(l.far.name)}">Source</a>` : ''}</li>`).join('')}</ul>` : '';
+    return (ls.length ? `<ul class="links">${ls.map(l => `<li><button data-id="${esc(this.other(l, id).id)}">${swatch(l.type)}<span><b>${esc(this.other(l, id).name)}</b>${esc(l.detail)}${l.roofless ? ' Same building.' : ''}${l.how === 'opened page' ? '' : '<i>Seen in search results only, not double-checked</i>'}</span></button>${safe(l.source) ? `<a href="${safe(l.source)}" target="_blank" rel="noopener" aria-label="Source: ${esc(this.nodes.get(l.from).name)} and ${esc(this.nodes.get(l.to).name)}">Source</a>` : ''}</li>`).join('')}</ul>` : '') + across;
   }
-  wire(el) { el.querySelectorAll('.links button').forEach(b => { b.onclick = () => this.open(b.dataset.id); }); }
+  wire(el) { el.querySelectorAll('.links button').forEach(b => { b.onclick = () => { if (b.dataset.href) location.href = b.dataset.href; else this.open(b.dataset.id); }; }); }
   watchPanel() { new MutationObserver(() => { if (this.on && !$('panel').querySelector('.linkCard')) this.panelChanged(); }).observe($('panel'), { childList: true }); }
   panelChanged(first) {
     const el = $('panel'), sel = this.city.selected; el.querySelector('.linkCard')?.remove(); if (!this.on || !sel) return;

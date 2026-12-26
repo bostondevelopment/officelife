@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bostondynamics",
+  "name": "Boston Dynamics",
+  "legalName": "Boston Dynamics, Inc.",
+  "industries": [
+    "robotics",
+    "ai"
+  ],
+  "domain": "bostondynamics.com",
+  "founded": 1992,
+  "logo": {
+    "file": "bostondynamics.png",
+    "aspect": 3.0,
+    "source": "https://bostondynamics.com/wp-content/uploads/2023/03/Logo-v2.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:bostondynamics",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://bankerandtradesman.com/boston-dynamics-leases-323k-sf-in-waltham/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Rohit Prasad",
+      "title": "Chief Executive Officer",
+      "source": "https://bostondynamics.com/news/boston-dynamics-appoints-rohit-prasad-as-chief-executive-officer/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Spun off from MIT's Leg Lab in 1992 by Marc Raibert.",
+      "date": "1992",
+      "source": "https://bostondynamics.com/about/"
+    },
+    {
+      "kind": "news",
+      "text": "Hyundai Motor Group took full ownership in 2026, buying SoftBank's remaining stake.",
+      "date": "2026-07",
+      "source": "https://www.mobileworldlive.com/industry/hyundai-motor-assumes-full-ownership-of-boston-dynamics/"
+    }
+  ]
+}

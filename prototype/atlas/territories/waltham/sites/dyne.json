@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "dyne",
+  "name": "1560 Trapelo Road",
+  "type": "lab",
+  "address": "1560 Trapelo Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1033163c"
+    ]
+  }
+}

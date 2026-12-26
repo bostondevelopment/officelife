@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "from": "mit",
+  "to": "bostondynamics",
+  "verdict": "confirmed",
+  "source": "https://bostondynamics.com/about/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "bostondynamics",
+  "to": "rai",
+  "verdict": "confirmed",
+  "source": "https://bostondynamics.com/news/boston-dynamics-and-the-robotics-ai-institute-partner/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "bostondynamics",
+  "to": "tri",
+  "verdict": "confirmed",
+  "source": "https://bostondynamics.com/news/boston-dynamics-toyota-research-institute-announce-partnership-to-advance-robotics-research/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "bostondynamics",
+  "to": "google",
+  "verdict": "confirmed",
+  "source": "https://bostondynamics.com/blog/boston-dynamics-google-deepmind-form-new-ai-partnership/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "atlas",
+  "to": "dyne",
+  "verdict": "confirmed",
+  "source": "https://forbion.com/news-insights/news/dyne-therapeutics-launches-with-50-million-series-a-to-develop-targeted-therapies-for-muscle-diseases/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 5,
+  "from": "vecna",
+  "to": "massrobotics",
+  "verdict": "confirmed",
+  "source": "https://www.massrobotics.org/sponsors/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 6,
+  "from": "atlas",
+  "to": "discmedicine",
+  "verdict": "confirmed",
+  "source": "https://www.biospace.com/disc-medicine-launches-with-50-million-series-a",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 7,
+  "from": "danafarber",
+  "to": "c4therapeutics",
+  "verdict": "confirmed",
+  "source": "https://www.biospace.com/new-year-new-startup-b-c4-therapeutics-b-launches-with-73-million-series-a-financing",
+  "how": "opened page",
+  "new": {}
+ }
+]

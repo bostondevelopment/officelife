@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hmh",
+  "name": "HMH",
+  "legalName": "Houghton Mifflin Harcourt Publishing Company",
+  "industries": [
+    "media",
+    "education"
+  ],
+  "domain": "hmhco.com",
+  "logo": {
+    "file": "hmh.png",
+    "aspect": 2.95,
+    "source": "https://www.hmhco.com/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:eastern",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://efast2-filings-public.s3.amazonaws.com/prd/2025/10/14/20251014110704NAL0002705777002.pdf"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jack Lynch",
+      "title": "CEO",
+      "source": "https://www.hmhco.com/about-us",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The publisher says it was founded in Boston.",
+      "date": "2026-06",
+      "source": "https://www.hmhco.com/about-us/press-releases/hmh-donates-historic-artwork-to-northeast-museums"
+    }
+  ]
+}

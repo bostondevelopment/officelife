@@ -1,0 +1,80 @@
+[
+ {
+  "i": 0,
+  "from": "brandeis",
+  "to": "rosemuseum",
+  "verdict": "confirmed",
+  "source": "https://en.wikipedia.org/wiki/Rose_Art_Museum",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "brandeis",
+  "to": "relaytx",
+  "verdict": "corrected",
+  "source": "https://en.wikipedia.org/wiki/Dorothee_Kern",
+  "how": "opened page",
+  "new": {
+   "detail": "Dorothee Kern co-founded Relay Therapeutics in 2016 while a Brandeis biochemist; Kern moved to Scripps in 2024.",
+   "since": "2016",
+   "until": "2024",
+   "current": false,
+   "source": "https://en.wikipedia.org/wiki/Dorothee_Kern"
+  }
+ },
+ {
+  "i": 2,
+  "from": "redsox",
+  "to": "nesn",
+  "verdict": "confirmed",
+  "source": "https://nesn.com/about",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "bruins",
+  "to": "nesn",
+  "verdict": "confirmed",
+  "source": "https://nesn.com/about",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "bentley",
+  "to": "celtics",
+  "verdict": "confirmed",
+  "source": "https://www.bentley.edu/news/bentley-university-launches-partnership-boston-celtics",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 5,
+  "from": "walthamcity",
+  "to": "stonehurst",
+  "verdict": "confirmed",
+  "source": "https://www.stonehurstwaltham.org/friends",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 6,
+  "from": "brandeis",
+  "to": "mgh",
+  "verdict": "confirmed",
+  "source": "https://www.spire-study.org/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 7,
+  "from": "watertownsavings",
+  "to": "mosesian",
+  "verdict": "confirmed",
+  "source": "https://mosesianarts.org/",
+  "how": "opened page",
+  "new": {}
+ }
+]

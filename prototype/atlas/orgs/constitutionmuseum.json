@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "constitutionmuseum",
+  "name": "USS Constitution Museum",
+  "legalName": "USS Constitution Museum",
+  "industries": [
+    "venue"
+  ],
+  "domain": "ussconstitutionmuseum.org",
+  "logo": {
+    "file": "constitutionmuseum.png",
+    "aspect": 1.0,
+    "source": "https://ussconstitutionmuseum.org/wp-content/uploads/2018/09/cropped-usscm-blue-favicon-192x192.png"
+  },
+  "presences": [
+    {
+      "site": "boston:constitutionmuseum",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://ussconstitutionmuseum.org/visit/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jeff Draeger",
+      "title": "President and CEO",
+      "source": "https://charlestownbridge.com/2025/10/10/uss-constitution-museum-names-draeger-as-president-ceo/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

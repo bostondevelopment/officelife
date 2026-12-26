@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lymanestate",
+  "name": "185 Lyman Street",
+  "type": "museum",
+  "address": "185 Lyman Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a97fc57d"
+    ]
+  }
+}

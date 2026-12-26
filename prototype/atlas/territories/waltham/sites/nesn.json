@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nesn",
+  "name": "480 Arsenal Way",
+  "type": "studio",
+  "address": "480 Arsenal Way",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a85b43df"
+    ]
+  }
+}

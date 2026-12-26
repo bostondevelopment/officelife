@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "art",
+  "name": "American Repertory Theater",
+  "legalName": "American Repertory Theater",
+  "industries": [
+    "venue"
+  ],
+  "domain": "americanrepertorytheater.org",
+  "founded": 1980,
+  "logo": {
+    "file": "art.png",
+    "aspect": 1.36,
+    "source": "https://americanrepertorytheater.org/themes/childtheme//assets/images/favicon/apple-icon.png"
+  },
+  "presences": [
+    {
+      "site": "boston:art",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://thecrimson.com/article/2026/8/9/art-loeb-student-theater-support/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Diane Paulus",
+      "title": "Artistic Director",
+      "source": "https://news.harvard.edu/gazette/story/2026/10/state-of-the-art-performance-space-in-a-r-t-s-new-home-to-be-named-blavatnik-theater/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Moves to the new Goel Center in Allston; first show there is planned for May 2027.",
+      "date": "2026-08",
+      "source": "https://thecrimson.com/article/2026/8/9/art-loeb-student-theater-support/"
+    }
+  ]
+}

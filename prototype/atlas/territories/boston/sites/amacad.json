@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "amacad",
+  "name": "136 Irving Street, Cambridge",
+  "type": "office",
+  "address": "136 Irving Street, Cambridge",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "8dc8300a"
+    ]
+  }
+}

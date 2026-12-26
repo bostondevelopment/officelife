@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "brandeis",
+  "name": "Brandeis University",
+  "type": "university",
+  "address": "415 South Street",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "9cb9d865"
+    ],
+    "landmark": "297d5376"
+  }
+}

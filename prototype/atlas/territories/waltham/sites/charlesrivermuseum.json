@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "charlesrivermuseum",
+  "name": "154 Moody Street",
+  "type": "museum",
+  "address": "154 Moody Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "64720c4a"
+    ]
+  }
+}

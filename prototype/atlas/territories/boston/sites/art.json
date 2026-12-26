@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "art",
+  "name": "64 Brattle Street, Cambridge",
+  "type": "hall",
+  "address": "64 Brattle Street, Cambridge",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1b34468f"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "semrush",
+  "name": "Semrush",
+  "legalName": "Semrush Holdings, Inc.",
+  "industries": [
+    "software"
+  ],
+  "domain": "semrush.com",
+  "founded": 2008,
+  "logo": {
+    "file": "semrush.png",
+    "aspect": 1.0,
+    "source": "https://www.semrush.com/__static__/apple-touch-icon.fe16ae843d17.png"
+  },
+  "presences": [
+    {
+      "site": "boston:prudential",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://careers.semrush.com/offices/boston/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Bill Wagner",
+      "title": "CEO",
+      "source": "https://news.adobe.com/news/2026/04/adobe-completes-semrush-acquisition",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Adobe completed its purchase of the company in April 2026.",
+      "date": "2026-04",
+      "source": "https://news.adobe.com/news/2026/04/adobe-completes-semrush-acquisition"
+    }
+  ]
+}

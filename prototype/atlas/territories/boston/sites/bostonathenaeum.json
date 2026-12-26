@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bostonathenaeum",
+  "name": "10 1/2 Beacon Street",
+  "type": "museum",
+  "address": "10 1/2 Beacon Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5080c222"
+    ]
+  }
+}

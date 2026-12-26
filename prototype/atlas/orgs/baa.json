@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "baa",
+  "name": "Boston Athletic Association",
+  "legalName": "Boston Athletic Association",
+  "industries": [
+    "venue"
+  ],
+  "domain": "baa.org",
+  "founded": 1887,
+  "logo": {
+    "file": "baa.png",
+    "aspect": 1.0,
+    "source": "https://www.baa.org/wp-content/uploads/2025/10/BAALogo-1.png"
+  },
+  "presences": [
+    {
+      "site": "boston:baa",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.baa.org/about"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jack Fleming",
+      "title": "President and CEO",
+      "source": "https://whdh.com/news/boston-athletic-association-names-new-president-ceo/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Organizer of the Boston Marathon, established in 1887.",
+      "date": "1887",
+      "source": "https://www.baa.org/about"
+    }
+  ]
+}

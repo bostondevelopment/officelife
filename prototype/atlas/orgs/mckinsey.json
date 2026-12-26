@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mckinsey",
+  "name": "McKinsey & Company",
+  "legalName": "McKinsey & Company",
+  "industries": [
+    "services"
+  ],
+  "domain": "mckinsey.com",
+  "founded": 1926,
+  "presences": [
+    {
+      "site": "boston:irm",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mckinsey.com/us/boston"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

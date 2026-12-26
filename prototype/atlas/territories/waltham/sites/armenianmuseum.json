@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "armenianmuseum",
+  "name": "65 Main Street",
+  "type": "museum",
+  "address": "65 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "18176c7e"
+    ]
+  }
+}

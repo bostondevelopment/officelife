@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "handelhaydn",
+  "name": "9 Harcourt Street",
+  "type": "office",
+  "address": "9 Harcourt Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b9391db1"
+    ]
+  }
+}

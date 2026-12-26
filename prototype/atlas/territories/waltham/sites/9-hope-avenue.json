@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "9-hope-avenue",
+  "name": "9 Hope Avenue",
+  "type": "office",
+  "address": "9 Hope Avenue, Waltham, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "59a32319"
+    ]
+  }
+}

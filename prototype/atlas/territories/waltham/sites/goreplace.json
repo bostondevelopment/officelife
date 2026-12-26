@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "goreplace",
+  "name": "52 Gore Street",
+  "type": "museum",
+  "address": "52 Gore Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cc138495"
+    ]
+  }
+}

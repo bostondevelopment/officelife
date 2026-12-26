@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "c4therapeutics",
+  "name": "490 Arsenal Way",
+  "type": "lab",
+  "address": "490 Arsenal Way",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f8351c17"
+    ]
+  }
+}

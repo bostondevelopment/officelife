@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "handelhaydn",
+  "name": "Handel and Haydn Society",
+  "legalName": "Handel and Haydn Society",
+  "industries": [
+    "venue"
+  ],
+  "domain": "handelandhaydn.org",
+  "founded": 1815,
+  "logo": {
+    "file": "handelhaydn.png",
+    "aspect": 1.99,
+    "source": "https://handelandhaydn.org/app/uploads/2019/02/logo.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:handelhaydn",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://handelandhaydn.org/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Lecolion Washington Jr.",
+      "title": "President and CEO",
+      "source": "https://www.bostonglobe.com/2026/09/11/arts/lecolion-washington-jr-handel-and-haydn-society-president/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Gave the first U.S. performance of Handel's Messiah in 1818, the society says.",
+      "date": "1818",
+      "source": "https://handelandhaydn.org/about/history/"
+    }
+  ]
+}

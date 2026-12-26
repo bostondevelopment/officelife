@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "thermofisher",
+  "name": "168 Third Avenue",
+  "type": "office",
+  "address": "168 Third Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4e858583"
+    ]
+  }
+}

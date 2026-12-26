@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bentley",
+  "name": "Bentley University",
+  "type": "university",
+  "address": "175 Forest Street",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "ac5d4632"
+    ],
+    "landmark": "0bf8829c"
+  }
+}

@@ -1,0 +1,110 @@
+[
+{
+"building": "547e86f0",
+"address": "305 Winter Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 2022,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+},
+{
+"building": "a860e4ef",
+"address": "296-334 Washington Street",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+},
+{
+"building": "707bcc81",
+"address": "102 Arsenal Yards Blvd 122",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 1929,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+},
+{
+"building": "59b84204",
+"address": "330 Pleasant Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 2018,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+},
+{
+"building": "82a51195",
+"address": "1000 Winter Street",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 1987,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+},
+{
+"building": "641a78b2",
+"address": "95 Hayden Avenue",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 1986,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+},
+{
+"building": "c45447c3",
+"address": "55 Hill Rd, Unit 710",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+},
+{
+"building": "1365d2ba",
+"address": "20 Cooper Street",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 2019,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+},
+{
+"building": "214d593a",
+"address": "404 Wyman Street",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 1990,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+},
+{
+"building": "ef5a3447",
+"address": "53-55 Watertown Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 2021,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+},
+{
+"building": "e13107fc",
+"address": "500 Totten Pond Road",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 2015,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-25"
+}
+]

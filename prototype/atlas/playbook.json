@@ -67,9 +67,25 @@
   {
    "id": "story-exactness",
    "kind": "rule",
-   "what": "Copy dates, amounts and 'first' or 'largest' claims in stories exactly from the source, and say who claims them.",
-   "why": "About a fifth of stories needed correcting",
+   "what": "Write a story only from a source page you opened, never from search text; copy its dates, amounts and 'first' or 'largest' claims exactly, say who claims them, and check that it is still true today.",
+   "why": "About a fifth of stories needed correcting Reworded 2026-12-25: the first wording left error rates at 25 to 31 percent for three rounds.",
    "from": "boston-3",
+   "learned": "2026-12-25"
+  },
+  {
+   "id": "famous-names",
+   "kind": "source",
+   "what": "Compare the map with every organization based here that has articles in four or more languages (rollout.py known STATE), and with the leaders of each industry",
+   "why": "Boston Dynamics was missed because it sits just outside the mapped area and nothing said so; well-known Boston companies such as Dynatrace, GoTo, American Tower and InterSystems were missing too",
+   "from": "the user, 2026-12-25",
+   "learned": "2026-12-25"
+  },
+  {
+   "id": "link-types",
+   "kind": "rule",
+   "what": "For a link, choose the type from what the source says today: a founder or shared leader is people, a gift or funding round is money, and anything finished is marked as ended.",
+   "why": "A third of the links in the last Boston round had the wrong type or were out of date",
+   "from": "boston-5",
    "learned": "2026-12-25"
   }
  ],
@@ -166,6 +182,10 @@
    "makers-refile": {
     "on": "2026-12-25",
     "note": "16 makers added, 10 refiled; 13 leads left"
+   },
+   "famous-names": {
+    "on": "2026-12-25",
+    "note": "164 names sorted, 33 added; 114 left out with reasons, the rest are leads"
    }
   }
  },
@@ -234,6 +254,258 @@
    {
     "name": "Schneider Electric Boston",
     "from": "boston-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "PwC",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "GoTo",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Bank of America",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Citizens",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Eaton Vance",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Victory Capital (Pioneer Investments)",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "MassMutual Boston",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Boston Business Journal",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "The Harvard Crimson",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "American Meteorological Society",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Ceres",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Accion",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Root Capital",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "American Public Television",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "John Joseph Moakley Courthouse (First Circuit)",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "iZotope",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Mark of the Unicorn",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Earthwatch",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "UMass system office",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Publicis Sapient",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "BeOne Medicines",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "Fenway Sports Group",
+    "from": "boston-5",
+    "why": "left over from research"
+   },
+   {
+    "name": "WBZ-TV",
+    "from": "boston-5",
+    "why": "left over from research"
+   }
+  ],
+  "waltham": [
+   {
+    "name": "Tutor Intelligence",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Devoted Health",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Markforged",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "LifeMine Therapeutics",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Soufflé Therapeutics",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Stoke Therapeutics",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Cogent Biosciences",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Viridian Therapeutics",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Xilio Therapeutics",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Invivyd",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Apellis",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Tectonic Therapeutic",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Triveni Bio",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Kestrel Therapeutics",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "ALS Therapy Development Institute",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Entact Bio",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "American Robotics",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Rocket Software",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Constant Contact",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "ZoomInfo",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "MassVentures",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Westin Waltham Boston",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Embassy Theatre",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Waltham Museum (41ee5647)",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Armenian Weekly",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Jackson Homestead (check area)",
+    "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Waltham Symphony",
+    "from": "waltham-1",
     "why": "left over from research"
    }
   ]
@@ -314,6 +586,74 @@
      4
     ],
     "links": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "round": "waltham-1",
+   "territory": "waltham",
+   "on": "2026-12-25",
+   "organizations": 40,
+   "wrong": {
+    "parent": [
+     100,
+     1
+    ],
+    "stories": [
+     31,
+     16
+    ],
+    "people": [
+     8,
+     26
+    ],
+    "addresses": [
+     8,
+     40
+    ],
+    "links": [
+     7,
+     14
+    ],
+    "founded": [
+     0,
+     6
+    ],
+    "facts": [
+     0,
+     9
+    ],
+    "extra": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "round": "boston-5",
+   "territory": "boston",
+   "on": "2026-12-25",
+   "organizations": 33,
+   "wrong": {
+    "links": [
+     33,
+     15
+    ],
+    "stories": [
+     29,
+     24
+    ],
+    "people": [
+     4,
+     25
+    ],
+    "addresses": [
+     3,
+     33
+    ],
+    "facts": [
      0,
      2
     ]

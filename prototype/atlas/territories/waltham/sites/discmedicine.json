@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "discmedicine",
+  "name": "321 Arsenal Street",
+  "type": "lab",
+  "address": "321 Arsenal Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ede9fa44"
+    ]
+  }
+}

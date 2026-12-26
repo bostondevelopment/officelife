@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "pega",
+  "name": "Pegasystems",
+  "legalName": "Pegasystems Inc.",
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "domain": "pega.com",
+  "founded": 1983,
+  "logo": {
+    "file": "pega.png",
+    "aspect": 3.0,
+    "source": "https://www.pega.com/themes/custom/pegawww_theme/images/pega-logo.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:pega",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.pega.com/system/files/resources/pdf/Pega-Corporate-Factshseet-06-04-26.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 5000,
+      "approx": true,
+      "scope": "5,000+ worldwide",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://www.pega.com/system/files/resources/pdf/Pega-Corporate-Factshseet-06-04-26.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Alan Trefler",
+      "title": "Founder and Chief Executive Officer",
+      "source": "https://www.pega.com/system/files/resources/pdf/Pega-Corporate-Factshseet-06-04-26.pdf",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

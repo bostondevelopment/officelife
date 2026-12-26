@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "arsenalyards",
+  "name": "485 Arsenal Street",
+  "type": "shop",
+  "address": "485 Arsenal Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "acb2da7f"
+    ]
+  }
+}

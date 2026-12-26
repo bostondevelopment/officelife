@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "catholictv",
+  "name": "34 Chestnut Street",
+  "type": "studio",
+  "address": "34 Chestnut Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5025f22e"
+    ]
+  }
+}

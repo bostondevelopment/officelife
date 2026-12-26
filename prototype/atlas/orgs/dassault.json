@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "dassault",
+  "name": "Dassault Systèmes",
+  "legalName": "Dassault Systèmes",
+  "industries": [
+    "software"
+  ],
+  "domain": "3ds.com",
+  "logo": {
+    "file": "dassault.png",
+    "aspect": 2.85,
+    "source": "https://www.3ds.com/assets/invest/styles/card/public/2025-02/corporate-logo-2025.png.webp?itok=b8dbsM9t"
+  },
+  "presences": [
+    {
+      "site": "waltham:dassault",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.3ds.com/about/company/office-locations/united-states/boston-campus"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1050,
+      "approx": true,
+      "scope": "this campus, employees and contractors",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.3ds.com/about/company/office-locations/united-states/boston-campus",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [],
+  "stories": []
+}

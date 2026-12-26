@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ucs",
+  "name": "2 Brattle Square, Cambridge",
+  "type": "office",
+  "address": "2 Brattle Square, Cambridge",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ef7e51d9"
+    ]
+  }
+}

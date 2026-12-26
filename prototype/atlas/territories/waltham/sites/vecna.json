@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "vecna",
+  "name": "425 Waverley Oaks Road",
+  "type": "workshop",
+  "address": "425 Waverley Oaks Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a9fdb1c1"
+    ]
+  }
+}

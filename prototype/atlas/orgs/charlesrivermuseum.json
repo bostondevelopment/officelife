@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "charlesrivermuseum",
+  "name": "Charles River Museum of Industry & Innovation",
+  "legalName": "Charles River Museum of Industry & Innovation",
+  "industries": [
+    "venue"
+  ],
+  "domain": "charlesrivermuseum.org",
+  "logo": {
+    "file": "charlesrivermuseum.png",
+    "aspect": 1.32,
+    "source": "https://images.squarespace-cdn.com/content/v1/559f7e16e4b009271a8fa1b5/75697365-0060-46f1-8532-b568c1f3a9c4/Swoosh+logo+SQ+blue.png?format=1500w"
+  },
+  "presences": [
+    {
+      "site": "waltham:charlesrivermuseum",
+      "role": "Museum",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.charlesrivermuseum.org/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Bob Perry",
+      "title": "Executive Director",
+      "source": "https://en.wikipedia.org/wiki/Charles_River_Museum_of_Industry_%26_Innovation",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "A 2026-27 exhibit shows patent documents and letters between Nikola Tesla and the Waltham Watch Company.",
+      "date": "2026-06",
+      "source": "https://www.charlesrivermuseum.org/"
+    }
+  ]
+}

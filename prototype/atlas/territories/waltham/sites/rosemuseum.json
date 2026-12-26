@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "rosemuseum",
+  "name": "415 South Street",
+  "type": "museum",
+  "address": "415 South Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1007341a"
+    ]
+  }
+}

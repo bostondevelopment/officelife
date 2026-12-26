@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "52-second-avenue",
+  "name": "52 Second Avenue",
+  "type": "office",
+  "address": "52 Second Avenue, Waltham, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "8632dcb3"
+    ]
+  }
+}

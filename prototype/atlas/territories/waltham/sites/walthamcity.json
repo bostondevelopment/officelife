@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "walthamcity",
+  "name": "610 Main Street",
+  "type": "civic",
+  "address": "610 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c6d45729"
+    ]
+  }
+}

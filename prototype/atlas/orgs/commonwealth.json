@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "commonwealth",
+  "name": "Commonwealth Financial Network",
+  "legalName": "Commonwealth Equity Services, LLC",
+  "industries": [
+    "investing"
+  ],
+  "domain": "commonwealth.com",
+  "presences": [
+    {
+      "site": "waltham:commonwealth",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.nbcboston.com/boston-business-journal/waltham-investment-firm-layoffs/4066381/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Wayne Bloom",
+      "title": "Chief Executive Officer",
+      "source": "https://www.investmentnews.com/companies/commonwealth-financial-network/265251",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Commonwealth, bought by LPL in 2025, filed notice of 297 Waltham layoffs expected in early 2027.",
+      "date": "2026-12",
+      "source": "https://www.bostonglobe.com/2026/12/18/business/commonwealth-financial-network-layoffs-waltham/"
+    }
+  ]
+}

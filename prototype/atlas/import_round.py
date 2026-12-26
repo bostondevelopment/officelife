@@ -115,7 +115,7 @@ def run(P, tid, round_name):
     ban = [d.lower() for d in D["banned_domains"]]; banned = lambda s: any(d in str(s).lower() for d in ban)
     dropped_tenant = re.compile("|".join(map(re.escape, D["drop_tenants"])) or r"(?!)", re.I)
     towns = [record["name"], *D["local_towns"]]
-    tax_source = D["tax_source"] or D["page"] or (MASSGIS if (record.get("parcels") or {}).get("credit") == "MassGIS" else None)
+    tax_source = D["tax_source"] or D["page"] or (record.get("parcels") or {}).get("page") or (MASSGIS if (record.get("parcels") or {}).get("credit") == "MassGIS" else None)
 
     # ---------- buildings in the downloaded area, in metres
     import duckdb
@@ -256,6 +256,7 @@ def run(P, tid, round_name):
             rec = {"id": i, **{x: o[x] for x in ("name", "legalName", "industries", "activity", "parent", "domain") if o.get(x)}}
             for x in k.get("checks", []):  # a corrected name or website counts too
                 if x["path"] in ("name", "legalName", "domain") and x["verdict"] == "corrected" and (x.get("new") or {}).get(x["path"]): rec[x["path"]] = x["new"][x["path"]]
+            if not isinstance(rec.get("parent"), str) or not orgfile(rec["parent"]).exists(): rec.pop("parent", None)      # an owner that is not on the map belongs in a story
             if i in D["domain"]: rec["domain"] = D["domain"][i]
             if banned(rec.get("domain", "")): del rec["domain"]
             if founded: rec["founded"] = int(str(founded)[:4])

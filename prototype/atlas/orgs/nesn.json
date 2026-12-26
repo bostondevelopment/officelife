@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "nesn",
+  "name": "NESN",
+  "legalName": "New England Sports Network",
+  "industries": [
+    "media"
+  ],
+  "domain": "nesn.com",
+  "logo": {
+    "file": "nesn.png",
+    "aspect": 3.0,
+    "source": "https://static-nw-production.sportingnews.com/media/filer_public/a6/8d/a68d4e5e-5300-4405-beb5-9fdaed6e38fa/long.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:nesn",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://nesn.com/privacy-policy/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "David Wisnia",
+      "title": "President and CEO",
+      "source": "https://careers.nesn.com/leadership",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

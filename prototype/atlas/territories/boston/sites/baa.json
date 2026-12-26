@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "baa",
+  "name": "699 Boylston Street",
+  "type": "office",
+  "address": "699 Boylston Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b0bf745b"
+    ]
+  }
+}

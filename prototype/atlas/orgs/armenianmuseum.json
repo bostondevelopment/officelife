@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "armenianmuseum",
+  "name": "Armenian Museum of America",
+  "legalName": "Armenian Museum of America",
+  "industries": [
+    "venue"
+  ],
+  "domain": "armenianmuseum.org",
+  "logo": {
+    "file": "armenianmuseum.png",
+    "aspect": 2.08,
+    "source": "https://images.squarespace-cdn.com/content/v1/5963d44e03596ece54830d99/79451d93-2de1-41eb-9bc4-76f366d9017f/AMA-logo.png?format=1500w"
+  },
+  "presences": [
+    {
+      "site": "waltham:armenianmuseum",
+      "role": "Museum",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.armenianmuseum.org/news"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jason Sohigian",
+      "title": "Executive Director",
+      "source": "https://www.armenianmuseum.org/news",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

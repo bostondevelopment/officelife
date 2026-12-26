@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "amacad",
+  "name": "American Academy of Arts and Sciences",
+  "legalName": "American Academy of Arts and Sciences",
+  "industries": [
+    "education"
+  ],
+  "domain": "amacad.org",
+  "founded": 1780,
+  "presences": [
+    {
+      "site": "boston:amacad",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.amacad.org/staff"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Laurie L. Patton",
+      "title": "President",
+      "source": "https://www.amacad.org/bulletin/fall-2026/governance-committees-2026-2027",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Founded in 1780 by John Adams, John Hancock and others.",
+      "date": "1780",
+      "source": "https://www.amacad.org/about"
+    }
+  ]
+}

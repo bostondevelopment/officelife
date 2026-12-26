@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cheers",
+  "name": "Cheers Beacon Hill",
+  "industries": [
+    "travel"
+  ],
+  "domain": "cheersboston.com",
+  "logo": {
+    "file": "cheers.png",
+    "aspect": 2.29,
+    "source": "https://images.getbento.com/accounts/fee95e8769d2f20ddc320ee68dced4b3/media/images/16817Boston.png"
+  },
+  "presences": [
+    {
+      "site": "boston:cheers",
+      "role": "Restaurant",
+      "status": "open",
+      "rank": 60,
+      "source": "https://cheersboston.com/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The bar says it inspired the setting of the television series Cheers.",
+      "source": "https://cheersboston.com/"
+    }
+  ]
+}

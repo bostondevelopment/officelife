@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "accenture",
+  "name": "Accenture",
+  "legalName": "Accenture",
+  "industries": [
+    "services"
+  ],
+  "domain": "accenture.com",
+  "founded": 1989,
+  "presences": [
+    {
+      "site": "boston:natixisim",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.accenture.com/content/dam/accenture/final/careers/careers-materials/LCA/Document/6ac333894a2f58001c45f8b9-15-1299-09-Boston-Massachusetts-15-Nov-2029.pdf"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "pega",
+  "name": "225 Wyman Street",
+  "type": "office",
+  "address": "225 Wyman Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0780dd0e"
+    ]
+  }
+}

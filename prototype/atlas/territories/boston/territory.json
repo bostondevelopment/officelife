@@ -3,6 +3,7 @@
   "id": "boston",
   "name": "Boston",
   "parent": "Massachusetts",
+  "state": "ma",
   "country": "US",
   "timezone": "America/New_York",
   "origin": [

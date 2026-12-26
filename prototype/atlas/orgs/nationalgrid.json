@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "nationalgrid",
+  "name": "National Grid",
+  "legalName": "National Grid",
+  "industries": [
+    "energy"
+  ],
+  "domain": "nationalgrid.com",
+  "presences": [
+    {
+      "site": "waltham:nationalgrid",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://htv-prod-media.s3.amazonaws.com/files/national-grid-filing-6978fecb0cb89.pdf"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

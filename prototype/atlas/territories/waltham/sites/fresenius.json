@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "fresenius",
+  "name": "920 Winter Street",
+  "type": "office",
+  "address": "920 Winter Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "da9acc55"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "fenwayhealth",
+  "name": "1330 Boylston",
+  "type": "hospital",
+  "address": "1340 Boylston Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7c1e55dc"
+    ]
+  }
+}

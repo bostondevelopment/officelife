@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bostonballet",
+  "name": "Boston Ballet",
+  "legalName": "Boston Ballet",
+  "industries": [
+    "venue"
+  ],
+  "domain": "bostonballet.org",
+  "founded": 1963,
+  "logo": {
+    "file": "bostonballet.png",
+    "aspect": 2.03,
+    "source": "https://www.bostonballet.org/wp-content/uploads/2022/02/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:bostonballet",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonballet.org/?p=750"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Mikko Nissinen",
+      "title": "Artistic Director",
+      "source": "https://www.bostonglobe.com/2026/07/30/arts/boston-ballet-announces-2026-27-roster/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "A $10 million anonymous gift will endow the artistic director's post.",
+      "date": "2026-09",
+      "source": "https://www.wbur.org/news/2026/09/03/boston-ballet-10-million-anonymous-gift"
+    }
+  ]
+}

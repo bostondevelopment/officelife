@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "constitutionmuseum",
+  "name": "88 Constitution Road",
+  "type": "museum",
+  "address": "88 Constitution Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1fc4690f"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nber",
+  "name": "1050 Massachusetts Avenue, Cambridge",
+  "type": "office",
+  "address": "1050 Massachusetts Avenue, Cambridge",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d44a866e"
+    ]
+  }
+}

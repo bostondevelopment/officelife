@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "rosemuseum",
+  "name": "Rose Art Museum",
+  "legalName": "The Rose Art Museum at Brandeis University",
+  "industries": [
+    "venue"
+  ],
+  "domain": "brandeis.edu",
+  "presences": [
+    {
+      "site": "waltham:rosemuseum",
+      "role": "Museum",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Rose_Art_Museum"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Gannit Ankori",
+      "title": "Director and Chief Curator",
+      "source": "https://en.wikipedia.org/wiki/Rose_Art_Museum",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

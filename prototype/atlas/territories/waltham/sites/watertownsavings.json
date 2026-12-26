@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "watertownsavings",
+  "name": "60 Main Street",
+  "type": "office",
+  "address": "60 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a90f1abc"
+    ]
+  }
+}

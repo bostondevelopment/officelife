@@ -30,6 +30,13 @@
       "status": "open",
       "rank": 72,
       "source": "https://www.childrenshospital.org/locations/boston-childrens-brookline-place"
+    },
+    {
+      "site": "waltham:9-hope-avenue",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.childrenshospital.org/locations/waltham"
     }
   ],
   "domain": "childrenshospital.org",

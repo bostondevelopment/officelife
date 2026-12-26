@@ -45,7 +45,10 @@ async function start() {
   const [style, T, sites, orgs, bin, plainList] = await Promise.all([baseStyle(), load(`${dir}/territory.json`), load(`${dir}/sites.json`), load(`${dir}/orgs.json`), load(`${dir}/city.bin`, 'arrayBuffer'), load(`${dir}/plain.json`).catch(() => [])]);
   const industries = index.industries.filter(i => orgs.some(o => o.industries.includes(i.id))).sort((a, b) => a.order - b.order);
   document.title = `Office Life: ${T.name}`; $('map').setAttribute('aria-label', `3D map of ${T.name}`);
+  // Organizations in the other areas we cover, for search and for connections that leave this one.
+  const mine = new Set(orgs.map(o => o.id)), away = new Map();
   if (index.territories.length > 1) {
+    for (const x of await load('atlas/everywhere.json').catch(() => [])) if (x.territory !== here.id && !mine.has(x.id) && !away.has(x.id)) away.set(x.id, { ...x, area: index.territories.find(t => t.id === x.territory)?.name ?? x.territory, href: `${location.pathname}?territory=${x.territory}#${x.site}` });
     const pick = $('city'); pick.hidden = false; pick.replaceChildren(...index.territories.map(t => new Option(t.name, t.id, false, t.id === here.id)));
     pick.onchange = () => { location.href = `${location.pathname}?territory=${pick.value}`; };
   }
@@ -69,7 +72,7 @@ async function start() {
   city.onChange = wake;
   const layer = {
     id: 'city', type: 'custom', renderingMode: '3d',
-    onAdd: (_, gl) => { city.attach(gl, map.getCanvas()); links ??= new Connections(city); },
+    onAdd: (_, gl) => { city.attach(gl, map.getCanvas()); links ??= new Connections(city, away); },
     render: (_, args) => {
       const now = performance.now(), dt = Math.min(.1, (now - last) / 1000 || .016); last = now;
       links.before(); let moving = city.step(dt, map, args.defaultProjectionData.mainMatrix); moving = links.after(dt, map) || moving; moving = plain.step(dt, calm) || moving;
@@ -227,6 +230,11 @@ async function start() {
         btn.onclick = () => { endTour(); select(spot); if (city.selected === spot) drawPanel(spot, spot.tenants.findIndex(t => t.id === o.id)); $('close').focus(); };
         box.append(btn);
       }
+    }
+    const far = q ? [...away.values()].filter(x => `${x.name} ${index.industries.find(i => i.id === x.industry)?.name ?? ''}`.toLowerCase().includes(q)).slice(0, 12) : [];
+    if (far.length) {
+      const h = document.createElement('h2'); h.textContent = 'In other areas'; box.append(h);
+      for (const x of far) { const btn = document.createElement('button'); btn.style.setProperty('--c', index.industries.find(i => i.id === x.industry)?.color ?? '#888'); btn.innerHTML = `<i></i><span>${esc(x.name)}<small>Opens the ${esc(x.area)} map</small></span>`; btn.onclick = () => { location.href = x.href; }; box.append(btn); }
     }
     if (!box.children.length) { const p = document.createElement('p'); p.textContent = 'Nothing matches. Try a name, a street or an industry.'; box.append(p); }
   }

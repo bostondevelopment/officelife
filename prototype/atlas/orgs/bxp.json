@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bxp",
+  "name": "BXP",
+  "legalName": "BXP, Inc.",
+  "industries": [
+    "investing"
+  ],
+  "domain": "bxp.com",
+  "founded": 1970,
+  "logo": {
+    "file": "bxp.png",
+    "aspect": 1.42,
+    "source": "https://www.bxp.com/"
+  },
+  "presences": [
+    {
+      "site": "boston:prudential",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1037540/000103754026000010/bxp-20260410.htm"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Owen Thomas",
+      "title": "Chairman and CEO",
+      "source": "https://www.businesswire.com/news/home/20251222143795/en",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Renamed from Boston Properties; its headquarters is in the Prudential Center it owns.",
+      "date": "2026",
+      "source": "https://investors.bxp.com"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "dassault",
+  "name": "175 Wyman Street",
+  "type": "office",
+  "address": "175 Wyman Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "21bc371a"
+    ]
+  }
+}

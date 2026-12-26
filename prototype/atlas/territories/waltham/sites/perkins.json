@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "perkins",
+  "name": "Perkins School for the Blind",
+  "type": "school",
+  "address": "175 North Beacon Street",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "9e13f681"
+    ],
+    "landmark": "470e8250"
+  }
+}

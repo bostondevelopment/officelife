@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "fenwayhealth",
+  "name": "Fenway Health",
+  "legalName": "Fenway Community Health Center, Inc.",
+  "industries": [
+    "health"
+  ],
+  "domain": "fenwayhealth.org",
+  "founded": 1971,
+  "logo": {
+    "file": "fenwayhealth.png",
+    "aspect": 3.0,
+    "source": "https://fenwayhealth.org/wp-content/uploads/2014/10/fh-logo-ko-rgb.png"
+  },
+  "presences": [
+    {
+      "site": "boston:fenwayhealth",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://fenwayhealth.org/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jordina Shanks",
+      "title": "CEO",
+      "source": "https://fenwayhealth.org/leadership-committee/jordina-shanks/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Began in 1971 as a one-day-a-week drop-in center in the basement of a building owned by the Christian Science Church.",
+      "date": "1971",
+      "source": "https://fenwayhealth.org/about/history/"
+    }
+  ]
+}

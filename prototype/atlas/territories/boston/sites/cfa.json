@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cfa",
+  "name": "60 Garden Street, Cambridge",
+  "type": "lab",
+  "address": "60 Garden Street, Cambridge",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "03610583"
+    ]
+  }
+}

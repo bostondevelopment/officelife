@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bostonballet",
+  "name": "19 Clarendon Street",
+  "type": "hall",
+  "address": "19 Clarendon Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f1f9536a"
+    ]
+  }
+}

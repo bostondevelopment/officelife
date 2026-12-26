@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "revvity",
+  "name": "Revvity",
+  "legalName": "Revvity, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "revvity.com",
+  "presences": [
+    {
+      "site": "waltham:revvity",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://s202.q4cdn.com/908952201/files/doc_downloads/2026/2713500-2026-Corporate-Fact-Sheet.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 11000,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://s202.q4cdn.com/908952201/files/doc_downloads/2026/2713500-2026-Corporate-Fact-Sheet.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Prahlad Singh",
+      "title": "President and Chief Executive Officer",
+      "source": "https://s202.q4cdn.com/908952201/files/doc_downloads/2026/2713500-2026-Corporate-Fact-Sheet.pdf",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Revvity, the life sciences and diagnostics company that grew out of PerkinElmer, has its global headquarters in Waltham.",
+      "date": "2026",
+      "source": "https://jobs.revvity.com/revvity-waltham"
+    }
+  ]
+}

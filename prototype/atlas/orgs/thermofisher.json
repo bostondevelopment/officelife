@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "thermofisher",
+  "name": "Thermo Fisher Scientific",
+  "legalName": "Thermo Fisher Scientific Inc.",
+  "industries": [
+    "biotech",
+    "manufacturing"
+  ],
+  "domain": "thermofisher.com",
+  "presences": [
+    {
+      "site": "waltham:thermofisher",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://fortune.com/company-assets/1727/quartr/annual-report-10-k-b0681-2026-02-26-05-55-12.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 125000,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://fortune.com/company-assets/1727/quartr/annual-report-10-k-b0681-2026-02-26-05-55-12.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 44556000000,
+      "approx": false,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://fortune.com/company-assets/1727/quartr/annual-report-10-k-b0681-2026-02-26-05-55-12.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Marc Casper",
+      "title": "Chairman and Chief Executive Officer",
+      "source": "https://corporate.thermofisher.com/us/en/index/about.html",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lionbridge",
+  "name": "Lionbridge",
+  "legalName": "Lionbridge",
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "domain": "lionbridge.com",
+  "logo": {
+    "file": "lionbridge.png",
+    "aspect": 3.0,
+    "source": "https://www.lionbridge.com/content/dam/lionbridge/logo.dark.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:lionbridge",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.lionbridge.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Sebastian Bretschneider",
+      "title": "Chief Executive Officer",
+      "source": "https://www.lionbridge.com/press-release/lionbridge-names-sebastian-bretschneider-chief-executive-officer/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

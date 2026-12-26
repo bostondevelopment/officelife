@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mightysquirrel",
+  "name": "411 Waverley Oaks Road",
+  "type": "factory",
+  "address": "411 Waverley Oaks Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c6e5a2c5"
+    ]
+  }
+}

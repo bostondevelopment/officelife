@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "walthamlibrary",
+  "name": "735 Main Street",
+  "type": "library",
+  "address": "735 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2ce1965a"
+    ]
+  }
+}

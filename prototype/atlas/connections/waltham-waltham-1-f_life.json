@@ -1,0 +1,102 @@
+{
+ "checked": "2026-12-25",
+ "hubs": [],
+ "links": [
+  {
+   "from": "brandeis",
+   "to": "rosemuseum",
+   "type": "family",
+   "label": "runs",
+   "detail": "The Rose Art Museum is Brandeis University's art museum.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.brandeis.edu/now/2020/december/rose-director-ankori.html",
+   "how": "search text only"
+  },
+  {
+   "from": "brandeis",
+   "to": "relaytx",
+   "type": "people",
+   "label": "professor co-founded",
+   "detail": "Brandeis biochemist Dorothee Kern is a co-founder of Relay Therapeutics.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://gv.com/news/relay-therapeutics-ipo",
+   "how": "search text only"
+  },
+  {
+   "from": "redsox",
+   "to": "nesn",
+   "type": "family",
+   "label": "co-owns",
+   "detail": "The Red Sox are one of NESN's owners.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://nesn.com/about",
+   "how": "opened page"
+  },
+  {
+   "from": "bruins",
+   "to": "nesn",
+   "type": "family",
+   "label": "co-owns",
+   "detail": "The Bruins are one of NESN's owners.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://nesn.com/about",
+   "how": "opened page"
+  },
+  {
+   "from": "bentley",
+   "to": "celtics",
+   "type": "partner",
+   "label": "official university partner of",
+   "detail": "A multiyear agreement makes Bentley an official university partner of the Celtics.",
+   "since": "2023",
+   "until": null,
+   "current": true,
+   "source": "https://www.bentley.edu/news/bentley-university-launches-partnership-boston-celtics",
+   "how": "opened page"
+  },
+  {
+   "from": "walthamcity",
+   "to": "stonehurst",
+   "type": "family",
+   "label": "owns and runs",
+   "detail": "Stonehurst is owned and operated by the City of Waltham.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://stonehurstwaltham.org/friends",
+   "how": "search text only"
+  },
+  {
+   "from": "brandeis",
+   "to": "mgh",
+   "type": "partner",
+   "label": "co-leads elder-care study with",
+   "detail": "Brandeis and Mass General researchers lead SPIRE, a PCORI-funded study of primary care for older adults.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.spire-study.org/",
+   "how": "opened page"
+  },
+  {
+   "from": "watertownsavings",
+   "to": "mosesian",
+   "type": "partner",
+   "label": "sponsors the season of",
+   "detail": "Watertown Savings Bank (WSB logo) is among the Mosesian Center's 2026-27 season sponsors.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://mosesianarts.org/",
+   "how": "opened page"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "alkermes",
+  "name": "Alkermes",
+  "legalName": "Alkermes plc",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "alkermes.com",
+  "logo": {
+    "file": "alkermes.png",
+    "aspect": 3.0,
+    "source": "https://www.alkermes.com/images/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:alkermes",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.alkermes.com/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Blair Jackson",
+      "title": "Chief Executive Officer",
+      "source": "https://businesswire.com/news/home/20260224564610/en/Alkermes-plc-Announces-CEO-Succession-Plan",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Based in Dublin, Alkermes runs research and its U.S. corporate functions from Waltham.",
+      "date": "2026",
+      "source": "https://www.alkermes.com/about-us/locations-waltham-massachusetts"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nationalgrid",
+  "name": "170 Data Drive",
+  "type": "office",
+  "address": "170 Data Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "987d3594"
+    ]
+  }
+}

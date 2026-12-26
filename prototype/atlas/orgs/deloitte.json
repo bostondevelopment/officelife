@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "deloitte",
+  "name": "Deloitte",
+  "legalName": "Deloitte LLP",
+  "industries": [
+    "services"
+  ],
+  "domain": "deloitte.com",
+  "logo": {
+    "file": "deloitte.png",
+    "aspect": 3.0,
+    "source": "https://www.deloitte.com/content/dam/assets-shared/logos/svg/a-d/deloitte.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:irm",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.deloitte.com/us/en/offices/office-locator/boston.html"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Took 138,000 square feet at Winthrop Center in a 2023 lease, planning to leave 200 Berkeley Street in 2024.",
+      "date": "2024",
+      "source": "https://nerej.com/mp-boston-signs-138-000-s-f-office-lease-with-deloitte-at-winthrop-center"
+    }
+  ]
+}

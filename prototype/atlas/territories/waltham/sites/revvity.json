@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "revvity",
+  "name": "77 4th Avenue",
+  "type": "lab",
+  "address": "77 4th Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "34caf2e4"
+    ]
+  }
+}

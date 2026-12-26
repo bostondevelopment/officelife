@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "fhlbboston",
+  "name": "Federal Home Loan Bank of Boston",
+  "legalName": "Federal Home Loan Bank of Boston",
+  "industries": [
+    "bank"
+  ],
+  "domain": "fhlbboston.com",
+  "founded": 1932,
+  "logo": {
+    "file": "fhlbboston.png",
+    "aspect": 3.0,
+    "source": "https://www.fhlbboston.com/wp-content/uploads/2025/03/fhlbank-boston-logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:prudential",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.fhlbboston.com/contact-us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Timothy J. Barrett",
+      "title": "President and CEO",
+      "source": "https://www.fhlb-of.com/news/federal-home-loan-bank-of-boston-announces-retirement-of-president-and-chief-executive-officer/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Chief executive Timothy Barrett retires after 2026; board chair Eric Chatman takes over on January 1, 2027.",
+      "date": "2026-12",
+      "source": "https://www.fhlbboston.com/about-us/"
+    }
+  ]
+}

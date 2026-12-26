@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "stonehurst",
+  "name": "100 Robert Treat Paine Drive",
+  "type": "museum",
+  "address": "100 Robert Treat Paine Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9e8ecc4e"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mosesian",
+  "name": "Mosesian Center for the Arts",
+  "legalName": "Mosesian Center for the Arts",
+  "industries": [
+    "venue"
+  ],
+  "domain": "mosesianarts.org",
+  "logo": {
+    "file": "mosesian.png",
+    "aspect": 2.78,
+    "source": "https://www.mosesianarts.org/wp-content/uploads/2026/03/mosesian-center-for-the-arts-config-logos-desktop-top-logo-image.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "waltham:discmedicine",
+      "role": "Theater",
+      "status": "open",
+      "rank": 60,
+      "source": "https://mosesianarts.org/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Aliana de la Guardia",
+      "title": "Executive Director",
+      "source": "https://mosesianarts.org/index.php/get-involved/board-of-directors",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

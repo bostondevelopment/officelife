@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lionbridge",
+  "name": "890 Winter Street",
+  "type": "office",
+  "address": "890 Winter Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "61d658e8"
+    ]
+  }
+}

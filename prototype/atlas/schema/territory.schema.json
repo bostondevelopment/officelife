@@ -186,6 +186,11 @@
     "default": {
       "type": "boolean",
       "description": "The city that opens first"
+    },
+    "state": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "description": "The state plan this area belongs to: states/<state>/"
     }
   },
   "required": [

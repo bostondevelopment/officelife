@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "watertowncity",
+  "name": "City of Watertown",
+  "legalName": "City of Watertown",
+  "industries": [
+    "government"
+  ],
+  "domain": "watertown-ma.gov",
+  "presences": [
+    {
+      "site": "waltham:watertowncity",
+      "role": "City hall",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mma.org/community/watertown/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "George Proakis",
+      "title": "City Manager",
+      "source": "https://www.mma.org/community/watertown/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

@@ -1,0 +1,161 @@
+{
+ "id": "ma",
+ "name": "Massachusetts",
+ "country": "US",
+ "timezone": "America/New_York",
+ "timezones": {},
+ "units": {
+  "kind": "town",
+  "why": "Towns cover all the land here."
+ },
+ "sources": {
+  "jobs": {
+   "provider": "lodes",
+   "year": 2024,
+   "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ma/",
+   "credit": "US Census Bureau, LEHD"
+  },
+  "places": {
+   "provider": "tigerweb",
+   "year": 2020,
+   "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+   "credit": "US Census Bureau"
+  }
+ },
+ "parcels": [
+  {
+   "provider": "arcgis",
+   "url": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Property_Tax_Parcels/FeatureServer/0/query",
+   "covers": "all",
+   "credit": "MassGIS",
+   "page": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+   "fields": {
+    "address": "SITE_ADDR",
+    "use": "USE_CODE",
+    "useText": "USE_DESC",
+    "year": "YEAR_BUILT",
+    "city": "CITY",
+    "floors": "STORIES",
+    "owner": "OWNER1"
+   },
+   "codes": [
+    [
+     "^0?(10[1-9]|11\\d|12[0-5]|970)",
+     "homes"
+    ],
+    [
+     "^0?30[0-2]",
+     "hotel"
+    ],
+    [
+     "^0?30[3-9]",
+     "health"
+    ],
+    [
+     "^0?32\\d",
+     "shops"
+    ],
+    [
+     "^0?33[678]",
+     "garage"
+    ],
+    [
+     "^0?(34\\d|404)",
+     "office/lab"
+    ],
+    [
+     "^0?(31\\d|4[0-6]\\d)",
+     "industrial"
+    ],
+    [
+     "^0?9\\d\\d",
+     "exempt"
+    ],
+    [
+     "^0(?!1\\d\\d\\d|[2-9]\\d\\d\\d)\\d\\d",
+     "mixed"
+    ],
+    [
+     "^\\d{3}",
+     "other"
+    ]
+   ],
+   "test": {
+    "on": "2026-12-25",
+    "asked": 24,
+    "answered": 24,
+    "errors": 0,
+    "addressFilled": 100,
+    "useFilled": 100,
+    "useTextFilled": 100,
+    "yearFilled": 77,
+    "codesNotUnderstood": []
+   },
+   "works": true,
+   "sortsHomes": true
+  }
+ ],
+ "proof": {
+  "business register": [
+   {
+    "name": "Secretary of the Commonwealth, corporations search",
+    "url": "https://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx"
+   }
+  ],
+  "largest employers": [
+   {
+    "name": "State list of the largest employers by area",
+    "url": "https://lmi.dua.eol.mass.gov/lmi/LargestEmployersArea"
+   }
+  ],
+  "business news": [
+   {
+    "name": "Worcester Business Journal (central)",
+    "url": "https://www.wbjournal.com/"
+   },
+   {
+    "name": "BusinessWest (western)",
+    "url": "https://businesswest.com/"
+   },
+   {
+    "name": "Boston Business Journal (east)",
+    "url": "https://www.bizjournals.com/boston"
+   }
+  ],
+  "planning and permits": [
+   {
+    "name": "State environmental reviews of large projects",
+    "url": "https://www.mass.gov/orgs/massachusetts-environmental-policy-act-office"
+   }
+  ],
+  "schools and colleges": [
+   {
+    "name": "State school profiles",
+    "url": "https://profiles.doe.mass.edu/"
+   },
+   {
+    "name": "College Navigator",
+    "url": "https://nces.ed.gov/collegenavigator/"
+   }
+  ],
+  "hospitals": [
+   {
+    "name": "MassGIS acute care hospitals",
+    "url": "https://www.mass.gov/info-details/massgis-data-acute-care-hospitals"
+   }
+  ],
+  "transit": [
+   {
+    "name": "MBTA developer feeds (greater Boston only)",
+    "url": "https://www.mbta.com/developers"
+   }
+  ]
+ },
+ "rules": [
+  "Every town keeps its own assessor records, so parcel years and spellings differ from town to town.",
+  "Counties have little government here. Look for facts at the town or the state, not the county."
+ ],
+ "quirks": [
+  "Methuen, Amesbury and Easthampton carry different numbers in the job and population files; the planner matches them by name."
+ ]
+}

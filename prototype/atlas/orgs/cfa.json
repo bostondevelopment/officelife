@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cfa",
+  "name": "Center for Astrophysics | Harvard & Smithsonian",
+  "legalName": "Center for Astrophysics | Harvard & Smithsonian",
+  "industries": [
+    "education"
+  ],
+  "domain": "cfa.harvard.edu",
+  "logo": {
+    "file": "cfa.png",
+    "aspect": 2.02,
+    "source": "https://www.cfa.harvard.edu/"
+  },
+  "presences": [
+    {
+      "site": "boston:cfa",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.cfa.harvard.edu/about/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Lisa Kewley",
+      "title": "Director",
+      "source": "https://astronomy.fas.harvard.edu/people/lisa-kewley",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "novabiomedical",
+  "name": "200 Prospect Street",
+  "type": "factory",
+  "address": "200 Prospect Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "252591f7"
+    ]
+  }
+}

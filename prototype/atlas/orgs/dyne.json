@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "dyne",
+  "name": "Dyne Therapeutics",
+  "legalName": "Dyne Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "dyne-tx.com",
+  "presences": [
+    {
+      "site": "waltham:dyne",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1818794&type=10-Q"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "John Cox",
+      "title": "President and Chief Executive Officer",
+      "source": "https://investors.dyne-tx.com/news-releases/news-release-details/dyne-therapeutics-reports-first-quarter-2026-financial-results",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Its Duchenne drug application has an FDA target decision date of January 21, 2027.",
+      "date": "2026-11",
+      "source": "https://investingnews.com/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights/"
+    }
+  ]
+}

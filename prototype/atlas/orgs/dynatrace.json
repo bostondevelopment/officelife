@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "dynatrace",
+  "name": "Dynatrace",
+  "legalName": "Dynatrace, Inc.",
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "domain": "dynatrace.com",
+  "founded": 2005,
+  "logo": {
+    "file": "dynatrace.png",
+    "aspect": 1.0,
+    "source": "https://dt-cdn.net/images/apple-touch-icon-72x72-72-904fd0a540.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "boston:atlanticwharf",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://ir.dynatrace.com/news-events/press-releases/detail/386/dynatrace-opens-new-corporate-headquarters-in-boston"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 2018000000,
+      "approx": false,
+      "scope": "whole company, fiscal year to March 2026",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001773383/000177338326000019/dt-20260331.htm",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rick McConnell",
+      "title": "CEO",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001773383/000177338326000011/fy26q4-earningsreleaseex99.htm",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Moved its headquarters from Waltham to Atlantic Wharf in 2025.",
+      "date": "2025-07",
+      "source": "https://www.businesswire.com/news/home/20250717138228/en/Dynatrace-Opens-New-Corporate-Headquarters-in-Boston"
+    }
+  ]
+}

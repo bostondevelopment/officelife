@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "uua",
+  "name": "Unitarian Universalist Association",
+  "legalName": "Unitarian Universalist Association",
+  "industries": [
+    "venue"
+  ],
+  "domain": "uua.org",
+  "founded": 1961,
+  "logo": {
+    "file": "uua.png",
+    "aspect": 2.11,
+    "source": "https://www.uua.org/themes/custom/b5_uua/images/logos/uua_logo_gradient.png"
+  },
+  "presences": [
+    {
+      "site": "boston:beaconpress",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://uua.org/offices"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Sofía Betancourt",
+      "title": "President",
+      "source": "https://uua.org/offices/staff/administration",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 2024, part of its headquarters served for some months as an overnight shelter for homeless families.",
+      "date": "2024",
+      "source": "https://fortpointboston.com/2024/06/temporary-emergency-family-shelter.html"
+    }
+  ]
+}

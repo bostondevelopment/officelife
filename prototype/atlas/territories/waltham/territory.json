@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/territory.schema.json",
+  "id": "waltham",
+  "name": "Waltham",
+  "parent": "Massachusetts",
+  "state": "ma",
+  "country": "US",
+  "timezone": "America/New_York",
+  "origin": [
+    -71.2171,
+    42.3875
+  ],
+  "bbox": [
+    -71.281,
+    42.349,
+    -71.153,
+    42.426
+  ],
+  "home": {
+    "center": [
+      -71.252,
+      42.392
+    ],
+    "zoom": 13.6,
+    "pitch": 60,
+    "bearing": -18
+  },
+  "buildings": {
+    "provider": "overture",
+    "release": "2026-12-16.0"
+  },
+  "parcels": {
+    "provider": "arcgis",
+    "url": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Property_Tax_Parcels/FeatureServer/0/query",
+    "addressField": "SITE_ADDR",
+    "credit": "MassGIS",
+    "page": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels"
+  },
+  "transit": null
+}

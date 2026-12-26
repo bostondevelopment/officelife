@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "watertownlibrary",
+  "name": "123 Main Street",
+  "type": "library",
+  "address": "123 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "eee2f513"
+    ]
+  }
+}

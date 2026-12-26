@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "watertownsavings",
+  "name": "Watertown Savings Bank",
+  "legalName": "Watertown Savings Bank",
+  "industries": [
+    "bank"
+  ],
+  "domain": "watertownsavings.com",
+  "logo": {
+    "file": "watertownsavings.png",
+    "aspect": 3.0,
+    "source": "https://www.watertownsavings.com/themes/custom/watertown/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:watertownsavings",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.watertownsavings.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Brett Dean",
+      "title": "President and CEO",
+      "source": "https://www.bostonfed.org/people/bank/brett-dean.aspx",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

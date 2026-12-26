@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "repligen",
+  "name": "41 Seyon Street",
+  "type": "factory",
+  "address": "41 Seyon Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "38a2d506"
+    ]
+  }
+}

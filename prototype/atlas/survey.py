@@ -48,6 +48,9 @@ def kind(b):
     r = (b.get("parcel") or [{}])[0]; label = b["use"] or ""; m = re.match(r"0?(\d{3})", str(r.get("USE_CODE") or "")) if b.get("massgis") else None; n = int(m[1]) if m else 0
     if label in ("dormitory", "apartments", "residential"): return "homes"
     if label in ("parking", "garage"): return "garage"
+    if b.get("codes"):      # what this state's use codes mean, from its profile
+        hit = next((k for rx, k in b["codes"][1] if re.search(rx, str(r.get(b["codes"][0]) or ""))), None)
+        if hit: return hit
     if not n:
         text = " ".join(str(v) for k, v in r.items() if re.search(r"use|class|desc|type|style", k, re.I)) + " " + label
         return next((k for k, rx in WORDS if re.search(rx, text, re.I)), "look")
@@ -77,11 +80,12 @@ def split(bs, most):
 def rank(tid, rnd, *more):
     opt = lambda k, d: int(more[more.index(k) + 1]) if k in more else d
     T, all_ = big(tid); D = ROOT / f"drafts/{rnd}"; P = T["parcels"]; today = datetime.date.today().isoformat(); massgis = bool(P) and P["credit"] == "MassGIS"; page = P and (P.get("page") or massgis and MASS)
+    prof = ROOT / f"states/{T.get('state')}/profile.json"; src = next((x for x in read(prof)["parcels"] if P and x["url"] == P["url"] and x.get("codes")), None) if prof.exists() else None
     todo = [b for b in all_ if b["why"] in (None, "unknown")][:opt("--top", 400)]
     def look(b):
         try: f = curl(P["url"], [f"geometry={b['lng']},{b['lat']}", "geometryType=esriGeometryPoint", "inSR=4326", "returnGeometry=false", "outFields=*", "f=json"]).get("features", [])
         except Exception as e: b["parcel_error"] = type(e).__name__; return
-        rows = [x["attributes"] for x in f]; b["parcels"] = len(rows); b["massgis"] = massgis
+        rows = [x["attributes"] for x in f]; b["parcels"] = len(rows); b["massgis"] = massgis; b["codes"] = src and (src["fields"]["use"], src["codes"])
         # An owner is a lead for businesses and institutions only; people who own homes are never written down.
         if massgis:
             keep = ("SITE_ADDR", "CITY", "USE_CODE", "YEAR_BUILT", "BLD_AREA", "STORIES", "STYLE", "OWNER1")
@@ -97,7 +101,7 @@ def rank(tid, rnd, *more):
     for b in todo:
         r = (b.get("parcel") or [{}])[0]
         # Tax records do mislabel towers as homes, so anything with a name or real size is still looked at by a person.
-        b.pop("massgis", None)
+        b.pop("massgis", None); b.pop("codes", None)
         if page and r and not b["name"] and b["gross"] < 15000 and b["kind"] in ("homes", "garage") and "second_look" not in b:
             y = next((v for k, v in r.items() if re.search(r"ye?a?r.*b|built", k, re.I)), None); y = int(y) if str(y).isdigit() else None; y = y if y and 1650 < y < 2030 and y not in (1899, 1900) else None
             why = {"garage": "A parking garage, according to the public tax record.", "homes": "Student housing, not a workplace." if b["use"] == "dormitory" else "Homes, according to the public tax record."}[b["kind"]]

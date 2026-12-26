@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "joslin",
+  "name": "330 Brookline Avenue",
+  "type": "hospital",
+  "address": "330 Brookline Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4c59c8cf"
+    ]
+  }
+}

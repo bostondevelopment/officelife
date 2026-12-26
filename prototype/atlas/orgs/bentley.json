@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bentley",
+  "name": "Bentley University",
+  "legalName": "Bentley University",
+  "industries": [
+    "education"
+  ],
+  "domain": "bentley.edu",
+  "logo": {
+    "file": "bentley.png",
+    "aspect": 2.97,
+    "source": "https://www.bentley.edu/themes/custom/bentley/images/logo_2020_white.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:bentley",
+      "role": "Main campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bentley.edu/about/president/news-and-updates"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "E. LaBrent Chrite",
+      "title": "President",
+      "source": "https://www.bentley.edu/about/president/news-and-updates",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Bentley was selected as the French national team's base camp training site for the 2026 FIFA World Cup.",
+      "date": "2026-03",
+      "source": "https://www.bentley.edu/news/bienvenue-bentley-university-selected-team-base-camp-training-site-french-national-team-during"
+    }
+  ]
+}

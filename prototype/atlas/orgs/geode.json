@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "geode",
+  "name": "Geode Capital Management",
+  "legalName": "Geode Capital Management, LLC",
+  "industries": [
+    "investing"
+  ],
+  "domain": "geodecapital.com",
+  "founded": 2001,
+  "logo": {
+    "file": "geode.png",
+    "aspect": 3.0,
+    "source": "https://www.geodecapital.com/hubfs/logo/logo_geode_only.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:snyk",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000040/main.htm"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Ron DePoalo",
+      "title": "President and CEO",
+      "source": "https://geodecapital.com/firm/team/business-management",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Fidelity set it up in 2001; it became independent in 2003 and still manages Fidelity index funds.",
+      "date": "2003",
+      "source": "https://en.wikipedia.org/wiki/Geode_Capital_Management"
+    }
+  ]
+}

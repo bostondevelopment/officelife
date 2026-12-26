@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "commonwealth",
+  "name": "275 Wyman Street",
+  "type": "office",
+  "address": "275 Wyman Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e393376e"
+    ]
+  }
+}

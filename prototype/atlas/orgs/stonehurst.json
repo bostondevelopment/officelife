@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "stonehurst",
+  "name": "Stonehurst",
+  "legalName": "Stonehurst, the Robert Treat Paine Estate",
+  "industries": [
+    "venue"
+  ],
+  "domain": "stonehurstwaltham.org",
+  "logo": {
+    "file": "stonehurst.png",
+    "aspect": 3.0,
+    "source": "https://images.squarespace-cdn.com/content/v1/56cdc5ba2fe13126751fa252/1458696778295-G8CHDSQYATCMHNGTJE2Y/stonehurst-logo-rvs.png?format=1500w",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "waltham:stonehurst",
+      "role": "Historic house",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.stonehurstwaltham.org/friends"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

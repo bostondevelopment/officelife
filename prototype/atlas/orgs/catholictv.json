@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "catholictv",
+  "name": "CatholicTV",
+  "legalName": "The CatholicTV Network",
+  "industries": [
+    "media"
+  ],
+  "domain": "catholictv.org",
+  "founded": 1955,
+  "logo": {
+    "file": "catholictv.png",
+    "aspect": 1.0,
+    "source": "https://cdn.prod.website-files.com/6900daec751e6b453fca0ed4/69332cb444f118f939011125_ctv-webclip.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:catholictv",
+      "role": "Studio",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/CatholicTV"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It traces to 1955, when the Archdiocese of Boston's Catholic Television Center produced its first program.",
+      "date": "1955",
+      "source": "https://www.catholictv.org/about"
+    }
+  ]
+}

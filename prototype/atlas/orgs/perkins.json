@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "perkins",
+  "name": "Perkins School for the Blind",
+  "legalName": "Perkins School for the Blind",
+  "industries": [
+    "education"
+  ],
+  "domain": "perkins.org",
+  "founded": 1829,
+  "logo": {
+    "file": "perkins.png",
+    "aspect": 1.97,
+    "source": "https://www.perkins.org/"
+  },
+  "presences": [
+    {
+      "site": "waltham:perkins",
+      "role": "Main campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Perkins_School_for_the_Blind"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 200,
+      "approx": true,
+      "scope": "on campus, ages 3 to 22",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.bu.edu/articles/2026/perkins-school-blind-david-barth/",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "David Barth",
+      "title": "President and CEO",
+      "source": "https://www.bu.edu/articles/2026/perkins-school-blind-david-barth/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Chartered in 1829 as the nation's first school for the blind, it moved to its 40-acre Watertown campus in 1912.",
+      "date": "1912",
+      "source": "https://www.bu.edu/articles/2026/perkins-school-blind-david-barth/"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hairenik",
+  "name": "Hairenik Association",
+  "legalName": "Hairenik Association",
+  "industries": [
+    "media"
+  ],
+  "domain": "hairenik.com",
+  "logo": {
+    "file": "hairenik.png",
+    "aspect": 2.97,
+    "source": "http://hairenik.com/wp-content/uploads/2014/10/haireniklogo2.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "waltham:hairenik",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://armenianweekly.com/newsletter/archive/armenian-weekly-briefing-5-19-2026/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Publisher of the Armenian Weekly and Hairenik newspapers, in Watertown since moving from Boston in 1986.",
+      "date": "1986",
+      "source": "https://en.wikipedia.org/wiki/Hairenik_Association"
+    }
+  ]
+}

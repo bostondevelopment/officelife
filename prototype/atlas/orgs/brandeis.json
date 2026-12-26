@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "brandeis",
+  "name": "Brandeis University",
+  "legalName": "Brandeis University",
+  "industries": [
+    "education"
+  ],
+  "domain": "brandeis.edu",
+  "founded": 1948,
+  "logo": {
+    "file": "brandeis.png",
+    "aspect": 1.0,
+    "source": "https://www.brandeis.edu/_files/favicons/apple-touch-icon-180x180.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:brandeis",
+      "role": "Main campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Brandeis_University"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 4696,
+      "approx": false,
+      "scope": "total enrollment, fall 2025",
+      "scopeLevel": "site",
+      "asOf": "2025",
+      "source": "https://en.wikipedia.org/wiki/Brandeis_University",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-25"
+    },
+    {
+      "metric": "endowment",
+      "value": 1580000000,
+      "approx": true,
+      "scope": "university",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://en.wikipedia.org/wiki/Brandeis_University",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Arthur Levine",
+      "title": "President",
+      "source": "https://www.brandeis.edu/stories/2025/september/arthur-levine-installation-president.html",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

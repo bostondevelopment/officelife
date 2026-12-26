@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "watertowncity",
+  "name": "149 Main Street",
+  "type": "civic",
+  "address": "149 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4a590a47"
+    ]
+  }
+}

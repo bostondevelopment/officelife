@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "masshist",
+  "name": "1154 Boylston Street",
+  "type": "museum",
+  "address": "1154 Boylston Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e59c0638"
+    ]
+  }
+}

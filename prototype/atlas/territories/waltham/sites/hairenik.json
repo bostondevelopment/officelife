@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hairenik",
+  "name": "80 Bigelow Avenue",
+  "type": "studio",
+  "address": "80 Bigelow Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "621bd176"
+    ]
+  }
+}

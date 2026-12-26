@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "amwell",
+  "name": "Amwell",
+  "legalName": "American Well Corporation",
+  "industries": [
+    "health",
+    "software"
+  ],
+  "domain": "amwell.com",
+  "founded": 2006,
+  "logo": {
+    "file": "amwell.png",
+    "aspect": 3.0,
+    "source": "https://business.amwell.com/globalassets/images/logos/amwell-logo_blue_2023_v02_rbg.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:santander",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://business.amwell.com/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 249300000,
+      "approx": false,
+      "scope": "whole company, 2025",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://finance.yahoo.com/news/amwell-expects-lower-revenue-2026-101200172.html",
+      "status": "confirmed",
+      "checked": "2026-12-25"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ido Schoenberg",
+      "title": "Chairman and CEO",
+      "source": "https://www.fiercehealthcare.com/finance/amwell-boasts-higher-expected-renewals-retention-despite-q1-revenue-decline",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Google Cloud committed $100 million to the company alongside its 2020 stock market debut.",
+      "date": "2020-08",
+      "source": "https://www.googlecloudpresscorner.com/2020-08-24-Google-Cloud-and-Amwell-Partner-to-Transform-and-Expand-Access-to-Virtual-Care"
+    }
+  ]
+}

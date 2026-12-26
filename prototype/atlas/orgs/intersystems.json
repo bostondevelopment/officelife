@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "intersystems",
+  "name": "InterSystems",
+  "legalName": "InterSystems Corporation",
+  "industries": [
+    "software",
+    "health"
+  ],
+  "domain": "intersystems.com",
+  "founded": 1978,
+  "presences": [
+    {
+      "site": "boston:congress",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.intersystems.com/contact-us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Phillip (Terry) Ragon",
+      "title": "Founder, owner and CEO",
+      "source": "https://www.intersystems.com/au/news/media-kit/",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its founder Terry Ragon and Susan Ragon funded the Ragon Institute with a $100 million pledge in 2009.",
+      "date": "2009",
+      "source": "https://news.mit.edu/2009/ragon-0204"
+    }
+  ]
+}

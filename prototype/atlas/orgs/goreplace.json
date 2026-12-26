@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "goreplace",
+  "name": "Gore Place",
+  "legalName": "Gore Place",
+  "industries": [
+    "venue"
+  ],
+  "domain": "goreplace.org",
+  "presences": [
+    {
+      "site": "waltham:goreplace",
+      "role": "Historic house",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Gore_Place"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Governor Christopher Gore's mansion here was built in 1805-1806, after the earlier wooden house burned in 1799.",
+      "date": "1806",
+      "source": "https://en.wikipedia.org/wiki/Gore_Place"
+    }
+  ]
+}

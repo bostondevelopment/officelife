@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "eversource",
+  "name": "Eversource",
+  "legalName": "Eversource Energy",
+  "industries": [
+    "energy"
+  ],
+  "domain": "eversource.com",
+  "logo": {
+    "file": "eversource.png",
+    "aspect": 3.0,
+    "source": "https://www.eversource.com/residential"
+  },
+  "presences": [
+    {
+      "site": "boston:prudential",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://fortune.com/company-assets/864/quartr/annual-report-10-k-b1806-2026-02-17-07-55-11.pdf"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Joe Nolan",
+      "title": "Chairman, President and CEO",
+      "source": "https://www.aol.com/articles/eversource-es-q4-2025-earnings-153257233.html",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

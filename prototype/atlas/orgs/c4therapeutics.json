@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "c4therapeutics",
+  "name": "C4 Therapeutics",
+  "legalName": "C4 Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "c4therapeutics.com",
+  "logo": {
+    "file": "c4therapeutics.png",
+    "aspect": 3.0,
+    "source": "https://c4therapeutics.com/wp-content/themes/c4therapeutics/assets/images/logo_c4therapeutics.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:c4therapeutics",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://c4therapeutics.com/contact-us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Andrew Hirsch",
+      "title": "President and Chief Executive Officer",
+      "source": "https://c4therapeutics.com/about-us/leadership",
+      "group": "leader",
+      "checked": "2026-12-25"
+    }
+  ],
+  "stories": []
+}

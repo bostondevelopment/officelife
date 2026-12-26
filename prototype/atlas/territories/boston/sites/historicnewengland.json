@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "historicnewengland",
+  "name": "141 Cambridge Street",
+  "type": "museum",
+  "address": "141 Cambridge Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0e2be749"
+    ]
+  }
+}

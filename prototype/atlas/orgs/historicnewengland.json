@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "historicnewengland",
+  "name": "Historic New England",
+  "legalName": "Historic New England",
+  "industries": [
+    "venue"
+  ],
+  "domain": "historicnewengland.org",
+  "presences": [
+    {
+      "site": "boston:historicnewengland",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/First_Harrison_Gray_Otis_House"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its headquarters is the Otis House, bought in 1916; house tours stopped after August 2026 for restoration.",
+      "date": "2026-08",
+      "source": "https://www.historicnewengland.org/property/otis-house/"
+    }
+  ]
+}

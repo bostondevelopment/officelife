@@ -1,0 +1,7796 @@
+{
+ "state": "ma",
+ "name": "Massachusetts",
+ "made": "2026-12-25",
+ "jobsYear": 2024,
+ "jobs": 3648389,
+ "people": 7029917,
+ "towns": 351,
+ "sections": [
+  {
+   "id": "boston",
+   "name": "Boston area",
+   "at": [
+    -71.0751,
+    42.3354
+   ],
+   "people": 1661503,
+   "jobs": 1229662,
+   "mapped": 0.69,
+   "variety": 0.857,
+   "knownFor": [
+    "finance and insurance",
+    "professional and technical services",
+    "information and media"
+   ],
+   "noIndustry": [],
+   "distance": 3,
+   "busiest": 11814,
+   "after": 0.934,
+   "areas": [
+    {
+     "name": "Boston",
+     "towns": [
+      "Boston",
+      "Quincy",
+      "Milton"
+     ],
+     "center": [
+      -71.0622,
+      42.294
+     ],
+     "jobs": 76655,
+     "hot": [
+      [
+       -71.0348,
+       42.2758,
+       5474
+      ],
+      [
+       -71.0393,
+       42.3152,
+       5189
+      ],
+      [
+       -71.0375,
+       42.2794,
+       3181
+      ],
+      [
+       -71.0525,
+       42.2951,
+       2552
+      ],
+      [
+       -71.0327,
+       42.2776,
+       1670
+      ]
+     ]
+    },
+    {
+     "name": "Quincy",
+     "towns": [
+      "Quincy",
+      "Braintree",
+      "Weymouth",
+      "Hingham"
+     ],
+     "center": [
+      -70.9807,
+      42.2275
+     ],
+     "jobs": 70485,
+     "hot": [
+      [
+       -71.0278,
+       42.2269,
+       3234
+      ],
+      [
+       -71.0277,
+       42.2212,
+       3097
+      ],
+      [
+       -71.0029,
+       42.2523,
+       2291
+      ],
+      [
+       -71.0329,
+       42.2042,
+       2172
+      ],
+      [
+       -71.0023,
+       42.2484,
+       2073
+      ]
+     ]
+    },
+    {
+     "name": "Malden",
+     "towns": [
+      "Malden",
+      "Medford",
+      "Revere",
+      "Everett",
+      "Boston",
+      "Saugus"
+     ],
+     "center": [
+      -71.046,
+      42.4205
+     ],
+     "jobs": 55317,
+     "hot": [
+      [
+       -71.0856,
+       42.4077,
+       1713
+      ],
+      [
+       -71.0696,
+       42.4086,
+       1317
+      ],
+      [
+       -71.0812,
+       42.404,
+       1163
+      ],
+      [
+       -71.0161,
+       42.3873,
+       1144
+      ],
+      [
+       -71.0081,
+       42.4133,
+       1117
+      ]
+     ]
+    },
+    {
+     "name": "Needham",
+     "towns": [
+      "Needham",
+      "Boston",
+      "Dedham",
+      "Brookline"
+     ],
+     "center": [
+      -71.1798,
+      42.281
+     ],
+     "jobs": 47765,
+     "hot": [
+      [
+       -71.2224,
+       42.301,
+       4134
+      ],
+      [
+       -71.128,
+       42.3015,
+       1839
+      ],
+      [
+       -71.1309,
+       42.2969,
+       1801
+      ],
+      [
+       -71.217,
+       42.2998,
+       1559
+      ],
+      [
+       -71.2127,
+       42.2984,
+       1220
+      ]
+     ]
+    },
+    {
+     "name": "Norwood",
+     "towns": [
+      "Norwood",
+      "Westwood",
+      "Dedham",
+      "Boston"
+     ],
+     "center": [
+      -71.1675,
+      42.2043
+     ],
+     "jobs": 45296,
+     "hot": [
+      [
+       -71.1895,
+       42.2198,
+       2675
+      ],
+      [
+       -71.1582,
+       42.207,
+       2367
+      ],
+      [
+       -71.1699,
+       42.2026,
+       1842
+      ],
+      [
+       -71.1777,
+       42.2317,
+       1657
+      ],
+      [
+       -71.155,
+       42.2054,
+       1439
+      ]
+     ]
+    }
+   ],
+   "territories": [
+    "boston",
+    "waltham"
+   ],
+   "started": [],
+   "towns": [
+    {
+     "id": "2502507000",
+     "name": "Boston",
+     "people": 675647,
+     "jobs": 707997,
+     "mapped": 0.87
+    },
+    {
+     "id": "2501711000",
+     "name": "Cambridge",
+     "people": 118403,
+     "jobs": 161936,
+     "mapped": 0.98
+    },
+    {
+     "id": "2502155745",
+     "name": "Quincy",
+     "people": 101636,
+     "jobs": 49672,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501762535",
+     "name": "Somerville",
+     "people": 81045,
+     "jobs": 33887,
+     "mapped": 0.98
+    },
+    {
+     "id": "2502107740",
+     "name": "Braintree",
+     "people": 39143,
+     "jobs": 28924,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502144105",
+     "name": "Needham",
+     "people": 32091,
+     "jobs": 25049,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501739835",
+     "name": "Medford",
+     "people": 59659,
+     "jobs": 24046,
+     "mapped": 0.02
+    },
+    {
+     "id": "2502150250",
+     "name": "Norwood",
+     "people": 31611,
+     "jobs": 21853,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502109175",
+     "name": "Brookline",
+     "people": 63191,
+     "jobs": 20834,
+     "mapped": 0.85
+    },
+    {
+     "id": "2502178972",
+     "name": "Weymouth",
+     "people": 57437,
+     "jobs": 20666,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502330210",
+     "name": "Hingham",
+     "people": 24284,
+     "jobs": 17486,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502116495",
+     "name": "Dedham",
+     "people": 25364,
+     "jobs": 16427,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502513205",
+     "name": "Chelsea",
+     "people": 40787,
+     "jobs": 15836,
+     "mapped": 0.89
+    },
+    {
+     "id": "2502178690",
+     "name": "Westwood",
+     "people": 16266,
+     "jobs": 15244,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501737875",
+     "name": "Malden",
+     "people": 66263,
+     "jobs": 14926,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501721990",
+     "name": "Everett",
+     "people": 49075,
+     "jobs": 14052,
+     "mapped": 0.5
+    },
+    {
+     "id": "2502556585",
+     "name": "Revere",
+     "people": 62186,
+     "jobs": 10632,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500960015",
+     "name": "Saugus",
+     "people": 28619,
+     "jobs": 10533,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502141690",
+     "name": "Milton",
+     "people": 28630,
+     "jobs": 7164,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502360330",
+     "name": "Scituate",
+     "people": 19063,
+     "jobs": 3908,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502114640",
+     "name": "Cohasset",
+     "people": 8381,
+     "jobs": 3435,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502581005",
+     "name": "Winthrop",
+     "people": 19316,
+     "jobs": 3400,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502331645",
+     "name": "Hull",
+     "people": 10072,
+     "jobs": 1322,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500943580",
+     "name": "Nahant",
+     "people": 3334,
+     "jobs": 433,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Tripadvisor",
+    "PC World",
+    "University of Massachusetts",
+    "Fenway Sports Group",
+    "National Fire Protection Association",
+    "Object Management Group",
+    "Archdiocese of Boston",
+    "American Meteorological Society",
+    "Xiph.Org Foundation",
+    "Harmonix Music Systems",
+    "The Fletcher School of Law and Diplomacy",
+    "United States Court of Appeals for the First Circuit",
+    "WB Games Boston",
+    "GoTo",
+    "Ghost Story Games",
+    "Ceres",
+    "Federal Home Loan Banks",
+    "Mark of the Unicorn",
+    "SharkNinja",
+    "ACCION International",
+    "American Public Television",
+    "Earthwatch Institute",
+    "Harvard Business Publishing",
+    "Publicis Sapient",
+    "Stop & Shop",
+    "Talbots",
+    "WBZ-TV",
+    "iZotope",
+    "ActBlue",
+    "Eaton Vance",
+    "Law Enforcement Action Partnership",
+    "Showcase Cinemas",
+    "Altra Industrial Motion",
+    "BeiGene",
+    "Boston City FC",
+    "Chlotrudis Society for Independent Film",
+    "Highland Capital Partners",
+    "Holy Orthodox Church in North America",
+    "Instron",
+    "Pioneer Investments",
+    "Root Capital"
+   ],
+   "parts": {
+    "jobs not on the map yet": 35.0,
+    "jobs in its best map area": 18.6,
+    "a busy center": 8.3,
+    "people": 15.0,
+    "famous names not on the map": 10.0,
+    "close to what we have": 9.8
+   },
+   "adjusted": null,
+   "score": 96.7,
+   "target": 525,
+   "status": "partly mapped",
+   "depth": "full",
+   "order": 1,
+   "wave": 1,
+   "reach": 0.315
+  },
+  {
+   "id": "burlington",
+   "name": "Burlington and Woburn area",
+   "at": [
+    -71.1557,
+    42.5063
+   ],
+   "people": 249178,
+   "jobs": 187675,
+   "mapped": 0.0,
+   "variety": 0.889,
+   "knownFor": [
+    "wholesale",
+    "information and media",
+    "professional and technical services",
+    "construction"
+   ],
+   "noIndustry": [
+    "wholesale",
+    "construction"
+   ],
+   "distance": 14,
+   "busiest": 12041,
+   "after": 0.958,
+   "areas": [
+    {
+     "name": "Woburn",
+     "towns": [
+      "Woburn",
+      "Burlington",
+      "Wilmington",
+      "Reading",
+      "Stoneham",
+      "Winchester"
+     ],
+     "center": [
+      -71.1617,
+      42.5016
+     ],
+     "jobs": 104886,
+     "hot": [
+      [
+       -71.1943,
+       42.4899,
+       7910
+      ],
+      [
+       -71.2135,
+       42.4825,
+       3930
+      ],
+      [
+       -71.1294,
+       42.4965,
+       3566
+      ],
+      [
+       -71.2078,
+       42.4785,
+       3437
+      ],
+      [
+       -71.1405,
+       42.5344,
+       3145
+      ]
+     ]
+    },
+    {
+     "name": "Wilmington",
+     "towns": [
+      "Wilmington",
+      "North Reading",
+      "Reading"
+     ],
+     "center": [
+      -71.1379,
+      42.5779
+     ],
+     "jobs": 26726,
+     "hot": [
+      [
+       -71.1541,
+       42.6021,
+       5176
+      ],
+      [
+       -71.1294,
+       42.5571,
+       3235
+      ],
+      [
+       -71.1628,
+       42.5976,
+       2580
+      ],
+      [
+       -71.1155,
+       42.5866,
+       2419
+      ],
+      [
+       -71.1364,
+       42.5615,
+       1785
+      ]
+     ]
+    },
+    {
+     "name": "Bedford",
+     "towns": [
+      "Bedford",
+      "Burlington"
+     ],
+     "center": [
+      -71.2713,
+      42.4926
+     ],
+     "jobs": 24632,
+     "hot": [
+      [
+       -71.2265,
+       42.4907,
+       3154
+      ],
+      [
+       -71.2362,
+       42.5053,
+       2723
+      ],
+      [
+       -71.229,
+       42.4974,
+       2670
+      ],
+      [
+       -71.2437,
+       42.5055,
+       2042
+      ],
+      [
+       -71.2741,
+       42.5113,
+       1754
+      ]
+     ]
+    },
+    {
+     "name": "Wakefield",
+     "towns": [
+      "Wakefield",
+      "Melrose",
+      "Stoneham",
+      "Reading"
+     ],
+     "center": [
+      -71.052,
+      42.4926
+     ],
+     "jobs": 23605,
+     "hot": [
+      [
+       -71.0411,
+       42.5194,
+       4356
+      ],
+      [
+       -71.0612,
+       42.4598,
+       1693
+      ],
+      [
+       -71.0863,
+       42.5168,
+       762
+      ],
+      [
+       -71.0653,
+       42.4572,
+       749
+      ],
+      [
+       -71.0887,
+       42.5173,
+       665
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2501709840",
+     "name": "Burlington",
+     "people": 26377,
+     "jobs": 45393,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501781035",
+     "name": "Woburn",
+     "people": 40876,
+     "jobs": 44553,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501780230",
+     "name": "Wilmington",
+     "people": 23349,
+     "jobs": 23206,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501704615",
+     "name": "Bedford",
+     "people": 14383,
+     "jobs": 17883,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501772215",
+     "name": "Wakefield",
+     "people": 27090,
+     "jobs": 15163,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501748955",
+     "name": "North Reading",
+     "people": 15554,
+     "jobs": 9942,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501780510",
+     "name": "Winchester",
+     "people": 22970,
+     "jobs": 9325,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501756130",
+     "name": "Reading",
+     "people": 25518,
+     "jobs": 7915,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501767665",
+     "name": "Stoneham",
+     "people": 23244,
+     "jobs": 7307,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501740115",
+     "name": "Melrose",
+     "people": 29817,
+     "jobs": 6988,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "iRobot",
+    "Avid Technology",
+    "Analog Devices",
+    "OASIS",
+    "Nuance Communications",
+    "Monotype",
+    "RSA",
+    "Alliance for Open Media",
+    "Keurig Dr Pepper",
+    "Shirley Jackson Award",
+    "EnterpriseDB",
+    "MITRE Corporation",
+    "Skyworks Solutions",
+    "Teradyne",
+    "Progress Software",
+    "Charles River Laboratories",
+    "New England Association of Schools and Colleges",
+    "PICMG",
+    "Terrafugia",
+    "AspenTech Corp.",
+    "Computervision",
+    "Interactive Data Corporation",
+    "Morgan Kaufmann Publishers",
+    "Osram Sylvania",
+    "Paul K. Guillow, Inc.",
+    "Syneos Health"
+   ],
+   "parts": {
+    "jobs not on the map yet": 30.8,
+    "jobs in its best map area": 19.9,
+    "a busy center": 8.4,
+    "people": 11.2,
+    "famous names not on the map": 8.2,
+    "close to what we have": 9.2
+   },
+   "adjusted": null,
+   "score": 87.7,
+   "target": 205,
+   "status": "to do",
+   "depth": "full",
+   "order": 2,
+   "wave": 1,
+   "reach": 0.364
+  },
+  {
+   "id": "worcester",
+   "name": "Worcester area",
+   "at": [
+    -71.7932,
+    42.2417
+   ],
+   "people": 558566,
+   "jobs": 251610,
+   "mapped": 0.0,
+   "variety": 0.849,
+   "knownFor": [],
+   "noIndustry": [],
+   "distance": 50,
+   "busiest": 16539,
+   "after": 0.672,
+   "areas": [
+    {
+     "name": "Worcester",
+     "towns": [
+      "Worcester",
+      "Shrewsbury"
+     ],
+     "center": [
+      -71.788,
+      42.2688
+     ],
+     "jobs": 107897,
+     "hot": [
+      [
+       -71.7923,
+       42.2728,
+       12339
+      ],
+      [
+       -71.7618,
+       42.2777,
+       6509
+      ],
+      [
+       -71.807,
+       42.2617,
+       4713
+      ],
+      [
+       -71.7985,
+       42.263,
+       3136
+      ],
+      [
+       -71.7965,
+       42.2671,
+       2297
+      ]
+     ]
+    },
+    {
+     "name": "Westborough",
+     "towns": [
+      "Westborough",
+      "Northborough"
+     ],
+     "center": [
+      -71.6049,
+      42.3034
+     ],
+     "jobs": 28729,
+     "hot": [
+      [
+       -71.5751,
+       42.2763,
+       2624
+      ],
+      [
+       -71.6442,
+       42.2803,
+       1549
+      ],
+      [
+       -71.5807,
+       42.2746,
+       1528
+      ],
+      [
+       -71.5736,
+       42.289,
+       1504
+      ],
+      [
+       -71.6268,
+       42.3416,
+       1414
+      ]
+     ]
+    },
+    {
+     "name": "Auburn",
+     "towns": [
+      "Auburn",
+      "Millbury",
+      "Worcester",
+      "Sutton"
+     ],
+     "center": [
+      -71.8056,
+      42.2044
+     ],
+     "jobs": 19537,
+     "hot": [
+      [
+       -71.7776,
+       42.1922,
+       1500
+      ],
+      [
+       -71.7921,
+       42.2189,
+       1138
+      ],
+      [
+       -71.8559,
+       42.1871,
+       948
+      ],
+      [
+       -71.8357,
+       42.2037,
+       681
+      ],
+      [
+       -71.8399,
+       42.204,
+       672
+      ]
+     ]
+    },
+    {
+     "name": "West Boylston",
+     "towns": [
+      "Worcester",
+      "West Boylston",
+      "Holden",
+      "Boylston"
+     ],
+     "center": [
+      -71.7869,
+      42.3394
+     ],
+     "jobs": 12971,
+     "hot": [
+      [
+       -71.793,
+       42.3159,
+       1019
+      ],
+      [
+       -71.7718,
+       42.322,
+       752
+      ],
+      [
+       -71.7977,
+       42.3197,
+       538
+      ],
+      [
+       -71.7316,
+       42.3259,
+       457
+      ],
+      [
+       -71.7666,
+       42.3077,
+       407
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2502782000",
+     "name": "Worcester",
+     "people": 206518,
+     "jobs": 111521,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502775015",
+     "name": "Westborough",
+     "people": 21567,
+     "jobs": 23269,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502761800",
+     "name": "Shrewsbury",
+     "people": 38325,
+     "jobs": 14941,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502746820",
+     "name": "Northborough",
+     "people": 15741,
+     "jobs": 10593,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502702760",
+     "name": "Auburn",
+     "people": 16889,
+     "jobs": 10574,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502773895",
+     "name": "Webster",
+     "people": 17776,
+     "jobs": 6784,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502751825",
+     "name": "Oxford",
+     "people": 13347,
+     "jobs": 6328,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502763345",
+     "name": "Southbridge",
+     "people": 17740,
+     "jobs": 6067,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502746925",
+     "name": "Northbridge",
+     "people": 16335,
+     "jobs": 5749,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502768155",
+     "name": "Sturbridge",
+     "people": 9867,
+     "jobs": 5654,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502741340",
+     "name": "Millbury",
+     "people": 13831,
+     "jobs": 5576,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502726430",
+     "name": "Grafton",
+     "people": 19664,
+     "jobs": 5102,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502712715",
+     "name": "Charlton",
+     "people": 13315,
+     "jobs": 4494,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502775155",
+     "name": "West Boylston",
+     "people": 7877,
+     "jobs": 4393,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502730560",
+     "name": "Holden",
+     "people": 19905,
+     "jobs": 4281,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502768610",
+     "name": "Sutton",
+     "people": 9357,
+     "jobs": 3997,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502717685",
+     "name": "Dudley",
+     "people": 11921,
+     "jobs": 3064,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502734795",
+     "name": "Leicester",
+     "people": 11087,
+     "jobs": 3006,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502766105",
+     "name": "Spencer",
+     "people": 11992,
+     "jobs": 2949,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502707525",
+     "name": "Boylston",
+     "people": 4849,
+     "jobs": 1859,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502758825",
+     "name": "Rutland",
+     "people": 9049,
+     "jobs": 1432,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502703740",
+     "name": "Barre",
+     "people": 5530,
+     "jobs": 1337,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502717300",
+     "name": "Douglas",
+     "people": 8983,
+     "jobs": 1306,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502771480",
+     "name": "Upton",
+     "people": 8000,
+     "jobs": 1211,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502752420",
+     "name": "Paxton",
+     "people": 5004,
+     "jobs": 999,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502775400",
+     "name": "West Brookfield",
+     "people": 3833,
+     "jobs": 992,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502747135",
+     "name": "North Brookfield",
+     "people": 4735,
+     "jobs": 880,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502705490",
+     "name": "Berlin",
+     "people": 3158,
+     "jobs": 838,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502718560",
+     "name": "East Brookfield",
+     "people": 2224,
+     "jobs": 585,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502728740",
+     "name": "Hardwick",
+     "people": 2667,
+     "jobs": 582,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502709105",
+     "name": "Brookfield",
+     "people": 3439,
+     "jobs": 468,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502745105",
+     "name": "New Braintree",
+     "people": 996,
+     "jobs": 443,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502753120",
+     "name": "Petersham",
+     "people": 1194,
+     "jobs": 171,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502750670",
+     "name": "Oakham",
+     "people": 1851,
+     "jobs": 165,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Clark University",
+    "College of the Holy Cross",
+    "Diocese of Worcester",
+    "American Antiquarian Society",
+    "BJ's Wholesale Club",
+    "Saba University School of Medicine",
+    "Virtusa",
+    "David Clark Company",
+    "Worcester State University",
+    "Assumption University",
+    "IPG Photonics",
+    "One World Youth Project",
+    "Telegram & Gazette",
+    "American Optical",
+    "Norton Abrasives",
+    "The Country Club"
+   ],
+   "parts": {
+    "jobs not on the map yet": 32.6,
+    "jobs in its best map area": 20.0,
+    "a busy center": 9.3,
+    "people": 12.8,
+    "famous names not on the map": 5.8,
+    "close to what we have": 7.0
+   },
+   "adjusted": null,
+   "score": 87.5,
+   "target": 240,
+   "status": "to do",
+   "depth": "full",
+   "order": 3,
+   "wave": 1,
+   "reach": 0.411
+  },
+  {
+   "id": "waltham",
+   "name": "Waltham and Newton area",
+   "at": [
+    -71.2467,
+    42.3826
+   ],
+   "people": 388454,
+   "jobs": 235212,
+   "mapped": 0.004,
+   "variety": 0.844,
+   "knownFor": [
+    "company head offices",
+    "professional and technical services",
+    "information and media"
+   ],
+   "noIndustry": [
+    "company head offices"
+   ],
+   "distance": 3,
+   "busiest": 7388,
+   "after": 0.902,
+   "areas": [
+    {
+     "name": "Newton",
+     "towns": [
+      "Newton",
+      "Wellesley"
+     ],
+     "center": [
+      -71.2199,
+      42.3216
+     ],
+     "jobs": 51091,
+     "hot": [
+      [
+       -71.1712,
+       42.3364,
+       4238
+      ],
+      [
+       -71.2434,
+       42.332,
+       3899
+      ],
+      [
+       -71.1972,
+       42.2936,
+       2315
+      ],
+      [
+       -71.1988,
+       42.2935,
+       2067
+      ],
+      [
+       -71.2654,
+       42.299,
+       1751
+      ]
+     ]
+    },
+    {
+     "name": "Lexington",
+     "towns": [
+      "Lexington",
+      "Lincoln",
+      "Concord"
+     ],
+     "center": [
+      -71.2441,
+      42.4491
+     ],
+     "jobs": 20164,
+     "hot": [
+      [
+       -71.2659,
+       42.4528,
+       3356
+      ],
+      [
+       -71.2649,
+       42.4661,
+       1551
+      ],
+      [
+       -71.1967,
+       42.4266,
+       1289
+      ],
+      [
+       -71.2523,
+       42.4269,
+       1134
+      ],
+      [
+       -71.265,
+       42.4417,
+       705
+      ]
+     ]
+    },
+    {
+     "name": "Concord",
+     "towns": [
+      "Concord",
+      "Acton"
+     ],
+     "center": [
+      -71.3928,
+      42.4645
+     ],
+     "jobs": 17442,
+     "hot": [
+      [
+       -71.3756,
+       42.4509,
+       1719
+      ],
+      [
+       -71.3826,
+       42.4575,
+       1409
+      ],
+      [
+       -71.4086,
+       42.4856,
+       498
+      ],
+      [
+       -71.4252,
+       42.4938,
+       472
+      ],
+      [
+       -71.3945,
+       42.4662,
+       460
+      ]
+     ]
+    }
+   ],
+   "territories": [
+    "boston",
+    "waltham"
+   ],
+   "started": [
+    {
+     "id": "waltham",
+     "organizations": 38,
+     "target": 170
+    }
+   ],
+   "towns": [
+    {
+     "id": "2501772600",
+     "name": "Waltham",
+     "people": 65218,
+     "jobs": 67121,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501745560",
+     "name": "Newton",
+     "people": 88923,
+     "jobs": 52760,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501735215",
+     "name": "Lexington",
+     "people": 34454,
+     "jobs": 25761,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502174175",
+     "name": "Wellesley",
+     "people": 29550,
+     "jobs": 19676,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501773405",
+     "name": "Watertown",
+     "people": 35329,
+     "jobs": 19071,
+     "mapped": 0.04
+    },
+    {
+     "id": "2501715060",
+     "name": "Concord",
+     "people": 18491,
+     "jobs": 12502,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501700380",
+     "name": "Acton",
+     "people": 24021,
+     "jobs": 11384,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501701605",
+     "name": "Arlington",
+     "people": 46308,
+     "jobs": 10809,
+     "mapped": 0.01
+    },
+    {
+     "id": "2501705070",
+     "name": "Belmont",
+     "people": 27295,
+     "jobs": 8156,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501777255",
+     "name": "Weston",
+     "people": 11851,
+     "jobs": 5268,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501735425",
+     "name": "Lincoln",
+     "people": 7014,
+     "jobs": 2704,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Polaroid Corporation",
+    "Boston College",
+    "Saucony",
+    "WiTricity",
+    "PerkinElmer",
+    "The Conversation",
+    "Steinway Musical Instruments",
+    "Hairenik",
+    "InnoCentive",
+    "PAREXEL",
+    "Welch's",
+    "AquaBounty Technologies",
+    "CyberArk",
+    "Massachusetts Medical Society",
+    "Adapteva",
+    "Foster-Miller",
+    "Global Partners",
+    "Mercer Family Foundation",
+    "Number Nine Visual Technology",
+    "Agenus",
+    "Anti-Phishing Working Group",
+    "Ardence",
+    "Focal Press",
+    "General Radio",
+    "Ginger Software",
+    "Infinidat",
+    "IntervalZero",
+    "Pimsleur Language Programs",
+    "Sperry Top-Sider",
+    "VMware Carbon Black"
+   ],
+   "parts": {
+    "jobs not on the map yet": 32.1,
+    "jobs in its best map area": 16.9,
+    "a busy center": 6.9,
+    "people": 12.1,
+    "famous names not on the map": 8.2,
+    "close to what we have": 9.8
+   },
+   "adjusted": null,
+   "score": 86.0,
+   "target": 230,
+   "status": "in progress",
+   "depth": "full",
+   "order": 4,
+   "wave": 1,
+   "reach": 0.469
+  },
+  {
+   "id": "springfield",
+   "name": "Springfield area",
+   "at": [
+    -72.5769,
+    42.1324
+   ],
+   "people": 495158,
+   "jobs": 212661,
+   "mapped": 0.0,
+   "variety": 0.845,
+   "knownFor": [
+    "transport and warehousing",
+    "health care"
+   ],
+   "noIndustry": [
+    "transport and warehousing"
+   ],
+   "distance": 116,
+   "busiest": 20581,
+   "after": 0.844,
+   "areas": [
+    {
+     "name": "Springfield",
+     "towns": [
+      "Springfield",
+      "West Springfield",
+      "Agawam",
+      "Chicopee"
+     ],
+     "center": [
+      -72.5741,
+      42.1131
+     ],
+     "jobs": 94650,
+     "hot": [
+      [
+       -72.5941,
+       42.1087,
+       9444
+      ],
+      [
+       -72.593,
+       42.103,
+       5385
+      ],
+      [
+       -72.543,
+       42.1184,
+       4399
+      ],
+      [
+       -72.5913,
+       42.1179,
+       2264
+      ],
+      [
+       -72.539,
+       42.1399,
+       2120
+      ]
+     ]
+    },
+    {
+     "name": "Holyoke",
+     "towns": [
+      "Holyoke",
+      "Chicopee",
+      "West Springfield",
+      "Springfield"
+     ],
+     "center": [
+      -72.5992,
+      42.1845
+     ],
+     "jobs": 39543,
+     "hot": [
+      [
+       -72.6085,
+       42.2068,
+       2053
+      ],
+      [
+       -72.6303,
+       42.1997,
+       1728
+      ],
+      [
+       -72.6379,
+       42.1727,
+       1539
+      ],
+      [
+       -72.5752,
+       42.1761,
+       1431
+      ],
+      [
+       -72.5846,
+       42.1592,
+       1252
+      ]
+     ]
+    },
+    {
+     "name": "Ludlow",
+     "towns": [
+      "Ludlow",
+      "Wilbraham",
+      "Springfield",
+      "Chicopee"
+     ],
+     "center": [
+      -72.4799,
+      42.1645
+     ],
+     "jobs": 16541,
+     "hot": [
+      [
+       -72.4435,
+       42.1505,
+       1774
+      ],
+      [
+       -72.5296,
+       42.1813,
+       854
+      ],
+      [
+       -72.4655,
+       42.1504,
+       650
+      ],
+      [
+       -72.5218,
+       42.1728,
+       584
+      ],
+      [
+       -72.5072,
+       42.1364,
+       567
+      ]
+     ]
+    },
+    {
+     "name": "Westfield",
+     "towns": [
+      "Westfield"
+     ],
+     "center": [
+      -72.7276,
+      42.1412
+     ],
+     "jobs": 16204,
+     "hot": [
+      [
+       -72.7284,
+       42.1731,
+       1159
+      ],
+      [
+       -72.7427,
+       42.1177,
+       1006
+      ],
+      [
+       -72.7259,
+       42.1471,
+       833
+      ],
+      [
+       -72.7309,
+       42.1049,
+       775
+      ],
+      [
+       -72.7436,
+       42.1333,
+       606
+      ]
+     ]
+    },
+    {
+     "name": "East Longmeadow",
+     "towns": [
+      "East Longmeadow",
+      "Longmeadow",
+      "Agawam"
+     ],
+     "center": [
+      -72.558,
+      42.0421
+     ],
+     "jobs": 12506,
+     "hot": [
+      [
+       -72.5227,
+       42.0577,
+       1179
+      ],
+      [
+       -72.6139,
+       42.0368,
+       783
+      ],
+      [
+       -72.5217,
+       42.0744,
+       744
+      ],
+      [
+       -72.5134,
+       42.0609,
+       680
+      ],
+      [
+       -72.5454,
+       42.0628,
+       591
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2501367000",
+     "name": "Springfield",
+     "people": 155929,
+     "jobs": 80183,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501330840",
+     "name": "Holyoke",
+     "people": 38238,
+     "jobs": 22289,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501313660",
+     "name": "Chicopee",
+     "people": 55560,
+     "jobs": 19564,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501376030",
+     "name": "Westfield",
+     "people": 40834,
+     "jobs": 18004,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501377890",
+     "name": "West Springfield",
+     "people": 28835,
+     "jobs": 17311,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501300840",
+     "name": "Agawam",
+     "people": 28692,
+     "jobs": 11519,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501319645",
+     "name": "East Longmeadow",
+     "people": 16430,
+     "jobs": 8164,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501337175",
+     "name": "Ludlow",
+     "people": 21002,
+     "jobs": 6942,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501379740",
+     "name": "Wilbraham",
+     "people": 14613,
+     "jobs": 6086,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501352144",
+     "name": "Palmer",
+     "people": 12448,
+     "jobs": 4468,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501336300",
+     "name": "Longmeadow",
+     "people": 15853,
+     "jobs": 4398,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501504825",
+     "name": "Belchertown",
+     "people": 15350,
+     "jobs": 3372,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501572880",
+     "name": "Ware",
+     "people": 10066,
+     "jobs": 2648,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501365825",
+     "name": "Southwick",
+     "people": 9232,
+     "jobs": 2458,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501342145",
+     "name": "Monson",
+     "people": 8150,
+     "jobs": 1473,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501328075",
+     "name": "Hampden",
+     "people": 4966,
+     "jobs": 1019,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502773090",
+     "name": "Warren",
+     "people": 4975,
+     "jobs": 919,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501308470",
+     "name": "Brimfield",
+     "people": 3694,
+     "jobs": 637,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501358650",
+     "name": "Russell",
+     "people": 1643,
+     "jobs": 218,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500359665",
+     "name": "Sandisfield",
+     "people": 989,
+     "jobs": 208,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501372390",
+     "name": "Wales",
+     "people": 1832,
+     "jobs": 203,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501326675",
+     "name": "Granville",
+     "people": 1538,
+     "jobs": 187,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501306085",
+     "name": "Blandford",
+     "people": 1215,
+     "jobs": 170,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501330665",
+     "name": "Holland",
+     "people": 2603,
+     "jobs": 164,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501370045",
+     "name": "Tolland",
+     "people": 471,
+     "jobs": 57,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Naismith Memorial Basketball Hall of Fame",
+    "Merriam-Webster",
+    "Smith & Wesson",
+    "Webster's Dictionary",
+    "Diocese of Springfield in Massachusetts",
+    "Savage Arms",
+    "Volleyball Hall of Fame",
+    "Springfield Thunderbirds",
+    "Massachusetts Mutual Life Insurance Company",
+    "Western Mass Pioneers",
+    "Springfield College",
+    "Peter Pan Bus Lines",
+    "Thompson Center Arms",
+    "Titanic Historical Society",
+    "Big Y World Class Market",
+    "Friendly's",
+    "Stevens Arms",
+    "104th Fighter Wing",
+    "Elms College",
+    "American International College",
+    "American Outdoor Brands Corporation"
+   ],
+   "parts": {
+    "jobs not on the map yet": 31.6,
+    "jobs in its best map area": 19.4,
+    "a busy center": 10.0,
+    "people": 12.6,
+    "famous names not on the map": 8.2,
+    "close to what we have": 3.0
+   },
+   "adjusted": null,
+   "score": 84.8,
+   "target": 220,
+   "status": "to do",
+   "depth": "full",
+   "order": 5,
+   "wave": 1,
+   "reach": 0.518
+  },
+  {
+   "id": "brockton",
+   "name": "Brockton and Canton area",
+   "at": [
+    -71.0188,
+    42.1081
+   ],
+   "people": 417792,
+   "jobs": 179894,
+   "mapped": 0.0,
+   "variety": 0.878,
+   "knownFor": [
+    "construction",
+    "wholesale",
+    "other services"
+   ],
+   "noIndustry": [
+    "construction",
+    "wholesale",
+    "other services"
+   ],
+   "distance": 29,
+   "busiest": 7293,
+   "after": 0.783,
+   "areas": [
+    {
+     "name": "Brockton",
+     "towns": [
+      "Brockton",
+      "Easton",
+      "Stoughton"
+     ],
+     "center": [
+      -71.0389,
+      42.0815
+     ],
+     "jobs": 47995,
+     "hot": [
+      [
+       -71.0184,
+       42.0826,
+       3344
+      ],
+      [
+       -71.0541,
+       42.0652,
+       1590
+      ],
+      [
+       -71.0646,
+       42.0989,
+       1543
+      ],
+      [
+       -71.067,
+       42.1139,
+       1296
+      ],
+      [
+       -71.0518,
+       42.0912,
+       1176
+      ]
+     ]
+    },
+    {
+     "name": "Stoughton",
+     "towns": [
+      "Stoughton",
+      "Canton",
+      "Randolph",
+      "Avon"
+     ],
+     "center": [
+      -71.0831,
+      42.1527
+     ],
+     "jobs": 39834,
+     "hot": [
+      [
+       -71.1146,
+       42.1536,
+       3711
+      ],
+      [
+       -71.0657,
+       42.1516,
+       3490
+      ],
+      [
+       -71.0624,
+       42.1345,
+       1586
+      ],
+      [
+       -71.0635,
+       42.158,
+       1463
+      ],
+      [
+       -71.11,
+       42.1769,
+       1123
+      ]
+     ]
+    },
+    {
+     "name": "Norwell",
+     "towns": [
+      "Norwell",
+      "Rockland",
+      "Hanover",
+      "Abington"
+     ],
+     "center": [
+      -70.876,
+      42.1412
+     ],
+     "jobs": 25934,
+     "hot": [
+      [
+       -70.8851,
+       42.1595,
+       1826
+      ],
+      [
+       -70.9058,
+       42.1621,
+       1594
+      ],
+      [
+       -70.881,
+       42.1671,
+       1299
+      ],
+      [
+       -70.8588,
+       42.1615,
+       995
+      ],
+      [
+       -70.8382,
+       42.1369,
+       980
+      ]
+     ]
+    },
+    {
+     "name": "West Bridgewater",
+     "towns": [
+      "West Bridgewater",
+      "Bridgewater",
+      "East Bridgewater",
+      "Easton"
+     ],
+     "center": [
+      -71.0049,
+      42.006
+     ],
+     "jobs": 14797,
+     "hot": [
+      [
+       -71.0579,
+       42.0292,
+       1005
+      ],
+      [
+       -70.9774,
+       41.9867,
+       946
+      ],
+      [
+       -71.057,
+       42.02,
+       741
+      ],
+      [
+       -71.0239,
+       41.9765,
+       706
+      ],
+      [
+       -70.956,
+       42.0241,
+       662
+      ]
+     ]
+    },
+    {
+     "name": "Canton",
+     "towns": [
+      "Canton",
+      "Randolph"
+     ],
+     "center": [
+      -71.0939,
+      42.2133
+     ],
+     "jobs": 12303,
+     "hot": [
+      [
+       -71.1331,
+       42.2157,
+       3822
+      ],
+      [
+       -71.056,
+       42.2043,
+       2028
+      ],
+      [
+       -71.1521,
+       42.1817,
+       1473
+      ],
+      [
+       -71.1219,
+       42.2073,
+       1336
+      ],
+      [
+       -71.1166,
+       42.211,
+       728
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2502309000",
+     "name": "Brockton",
+     "people": 105643,
+     "jobs": 38769,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502111315",
+     "name": "Canton",
+     "people": 24370,
+     "jobs": 25857,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502167945",
+     "name": "Stoughton",
+     "people": 29281,
+     "jobs": 17504,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500520100",
+     "name": "Easton",
+     "people": 25058,
+     "jobs": 11006,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502350145",
+     "name": "Norwell",
+     "people": 11351,
+     "jobs": 9855,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502156000",
+     "name": "Randolph",
+     "people": 34984,
+     "jobs": 9368,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502308130",
+     "name": "Bridgewater",
+     "people": 28633,
+     "jobs": 8992,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502357775",
+     "name": "Rockland",
+     "people": 17803,
+     "jobs": 8772,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502328285",
+     "name": "Hanover",
+     "people": 14833,
+     "jobs": 8158,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502375260",
+     "name": "West Bridgewater",
+     "people": 7707,
+     "jobs": 7094,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502352630",
+     "name": "Pembroke",
+     "people": 18361,
+     "jobs": 6912,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502160785",
+     "name": "Sharon",
+     "people": 18575,
+     "jobs": 5909,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502102935",
+     "name": "Avon",
+     "people": 4777,
+     "jobs": 5393,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502300170",
+     "name": "Abington",
+     "people": 17062,
+     "jobs": 4218,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502379530",
+     "name": "Whitman",
+     "people": 15121,
+     "jobs": 3173,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502130455",
+     "name": "Holbrook",
+     "people": 11405,
+     "jobs": 2943,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502318455",
+     "name": "East Bridgewater",
+     "people": 14440,
+     "jobs": 2908,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502328495",
+     "name": "Hanson",
+     "people": 10639,
+     "jobs": 1783,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502327795",
+     "name": "Halifax",
+     "people": 7749,
+     "jobs": 1280,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Baskin-Robbins",
+    "Dunkin'",
+    "Avedis Zildjian Company",
+    "Stone & Webster",
+    "Rockport Company",
+    "Judge Rotenberg Center",
+    "Clean Harbors",
+    "Fuller Craft Museum",
+    "LoJack",
+    "Stonehill College",
+    "W.B. Mason"
+   ],
+   "parts": {
+    "jobs not on the map yet": 30.6,
+    "jobs in its best map area": 16.6,
+    "a busy center": 6.9,
+    "people": 12.2,
+    "famous names not on the map": 7.7,
+    "close to what we have": 8.3
+   },
+   "adjusted": null,
+   "score": 82.3,
+   "target": 200,
+   "status": "to do",
+   "depth": "full",
+   "order": 6,
+   "wave": 1,
+   "reach": 0.556
+  },
+  {
+   "id": "framingham",
+   "name": "Framingham and Marlborough area",
+   "at": [
+    -71.4643,
+    42.3086
+   ],
+   "people": 308209,
+   "jobs": 163188,
+   "mapped": 0.0,
+   "variety": 0.9,
+   "knownFor": [
+    "company head offices",
+    "information and media",
+    "manufacturing"
+   ],
+   "noIndustry": [
+    "company head offices"
+   ],
+   "distance": 22,
+   "busiest": 7606,
+   "after": 0.841,
+   "areas": [
+    {
+     "name": "Framingham",
+     "towns": [
+      "Framingham",
+      "Natick"
+     ],
+     "center": [
+      -71.3861,
+      42.2991
+     ],
+     "jobs": 60059,
+     "hot": [
+      [
+       -71.3855,
+       42.3118,
+       7583
+      ],
+      [
+       -71.3508,
+       42.2999,
+       4199
+      ],
+      [
+       -71.3839,
+       42.2992,
+       3252
+      ],
+      [
+       -71.4229,
+       42.3259,
+       1866
+      ],
+      [
+       -71.4014,
+       42.3067,
+       1431
+      ]
+     ]
+    },
+    {
+     "name": "Marlborough",
+     "towns": [
+      "Marlborough",
+      "Framingham",
+      "Southborough"
+     ],
+     "center": [
+      -71.543,
+      42.3268
+     ],
+     "jobs": 45685,
+     "hot": [
+      [
+       -71.4991,
+       42.3446,
+       2363
+      ],
+      [
+       -71.4797,
+       42.3018,
+       2300
+      ],
+      [
+       -71.4905,
+       42.2933,
+       2013
+      ],
+      [
+       -71.5843,
+       42.3245,
+       1812
+      ],
+      [
+       -71.5792,
+       42.3365,
+       1804
+      ]
+     ]
+    },
+    {
+     "name": "Hopkinton",
+     "towns": [
+      "Hopkinton",
+      "Ashland",
+      "Holliston"
+     ],
+     "center": [
+      -71.4808,
+      42.2313
+     ],
+     "jobs": 11586,
+     "hot": [
+      [
+       -71.5418,
+       42.2218,
+       823
+      ],
+      [
+       -71.5049,
+       42.223,
+       746
+      ],
+      [
+       -71.4226,
+       42.2242,
+       504
+      ],
+      [
+       -71.5241,
+       42.2256,
+       495
+      ],
+      [
+       -71.4349,
+       42.209,
+       486
+      ]
+     ]
+    },
+    {
+     "name": "Maynard",
+     "towns": [
+      "Maynard",
+      "Hudson",
+      "Stow",
+      "Sudbury"
+     ],
+     "center": [
+      -71.4929,
+      42.4115
+     ],
+     "jobs": 10189,
+     "hot": [
+      [
+       -71.4585,
+       42.4278,
+       1152
+      ],
+      [
+       -71.5564,
+       42.3739,
+       814
+      ],
+      [
+       -71.4416,
+       42.3938,
+       542
+      ],
+      [
+       -71.4924,
+       42.398,
+       460
+      ],
+      [
+       -71.4626,
+       42.4448,
+       441
+      ]
+     ]
+    },
+    {
+     "name": "Hudson",
+     "towns": [
+      "Hudson",
+      "Marlborough"
+     ],
+     "center": [
+      -71.5901,
+      42.3844
+     ],
+     "jobs": 9652,
+     "hot": [
+      [
+       -71.6183,
+       42.3523,
+       1763
+      ],
+      [
+       -71.5941,
+       42.3949,
+       958
+      ],
+      [
+       -71.5921,
+       42.3976,
+       835
+      ],
+      [
+       -71.6216,
+       42.3492,
+       585
+      ],
+      [
+       -71.5686,
+       42.3952,
+       540
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2501724960",
+     "name": "Framingham",
+     "people": 72362,
+     "jobs": 44496,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501738715",
+     "name": "Marlborough",
+     "people": 41793,
+     "jobs": 34997,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501743895",
+     "name": "Natick",
+     "people": 37006,
+     "jobs": 23632,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501731085",
+     "name": "Hopkinton",
+     "people": 18758,
+     "jobs": 9968,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501731540",
+     "name": "Hudson",
+     "people": 20092,
+     "jobs": 9665,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502763165",
+     "name": "Southborough",
+     "people": 10450,
+     "jobs": 8372,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501768260",
+     "name": "Sudbury",
+     "people": 18934,
+     "jobs": 6519,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501730700",
+     "name": "Holliston",
+     "people": 14996,
+     "jobs": 6136,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501702130",
+     "name": "Ashland",
+     "people": 18832,
+     "jobs": 4541,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501739625",
+     "name": "Maynard",
+     "people": 10746,
+     "jobs": 4005,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501773790",
+     "name": "Wayland",
+     "people": 13943,
+     "jobs": 3666,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502139765",
+     "name": "Medfield",
+     "people": 12799,
+     "jobs": 3586,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501768050",
+     "name": "Stow",
+     "people": 7174,
+     "jobs": 1955,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502117405",
+     "name": "Dover",
+     "people": 5923,
+     "jobs": 1008,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501761380",
+     "name": "Sherborn",
+     "people": 4401,
+     "jobs": 642,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Bose Corporation",
+    "Staples Inc.",
+    "MathWorks",
+    "Boston Scientific",
+    "TJX Companies",
+    "Cognex Corporation",
+    "International Data Corporation",
+    "T.J. Maxx",
+    "The Princeton Review",
+    "Tilted Mill Entertainment",
+    "Marshalls",
+    "Hologic",
+    "Netezza",
+    "Sunovion",
+    "A K Peters, Ltd.",
+    "Cumberland Farms",
+    "TK Maxx",
+    "Advanced Cell Technology",
+    "Kurzweil Educational Systems"
+   ],
+   "parts": {
+    "jobs not on the map yet": 30.0,
+    "jobs in its best map area": 17.5,
+    "a busy center": 7.0,
+    "people": 11.6,
+    "famous names not on the map": 7.2,
+    "close to what we have": 8.7
+   },
+   "adjusted": null,
+   "score": 82.0,
+   "target": 190,
+   "status": "to do",
+   "depth": "full",
+   "order": 7,
+   "wave": 1,
+   "reach": 0.594
+  },
+  {
+   "id": "danvers",
+   "name": "North Shore (Danvers, Salem and Lynn)",
+   "at": [
+    -70.93,
+    42.5442
+   ],
+   "people": 376560,
+   "jobs": 158929,
+   "mapped": 0.0,
+   "variety": 0.853,
+   "knownFor": [],
+   "noIndustry": [],
+   "distance": 24,
+   "busiest": 6958,
+   "after": 0.909,
+   "areas": [
+    {
+     "name": "Danvers",
+     "towns": [
+      "Danvers",
+      "Beverly",
+      "Peabody",
+      "Salem"
+     ],
+     "center": [
+      -70.9151,
+      42.5466
+     ],
+     "jobs": 77902,
+     "hot": [
+      [
+       -70.8881,
+       42.5606,
+       5122
+      ],
+      [
+       -70.8755,
+       42.5647,
+       3215
+      ],
+      [
+       -70.9073,
+       42.5125,
+       2739
+      ],
+      [
+       -70.9448,
+       42.5445,
+       2477
+      ],
+      [
+       -70.9742,
+       42.5238,
+       2124
+      ]
+     ]
+    },
+    {
+     "name": "Lynn",
+     "towns": [
+      "Lynn",
+      "Salem",
+      "Swampscott",
+      "Marblehead"
+     ],
+     "center": [
+      -70.9313,
+      42.4749
+     ],
+     "jobs": 33005,
+     "hot": [
+      [
+       -70.9477,
+       42.4573,
+       2111
+      ],
+      [
+       -70.9625,
+       42.4615,
+       1932
+      ],
+      [
+       -70.9796,
+       42.5012,
+       1304
+      ],
+      [
+       -70.9003,
+       42.4783,
+       810
+      ],
+      [
+       -70.9538,
+       42.4758,
+       740
+      ]
+     ]
+    },
+    {
+     "name": "Lynnfield",
+     "towns": [
+      "Lynnfield",
+      "Peabody",
+      "Middleton",
+      "Danvers"
+     ],
+     "center": [
+      -71.0199,
+      42.5466
+     ],
+     "jobs": 14329,
+     "hot": [
+      [
+       -70.9896,
+       42.5644,
+       1725
+      ],
+      [
+       -71.018,
+       42.5091,
+       1188
+      ],
+      [
+       -71.0341,
+       42.5157,
+       1031
+      ],
+      [
+       -70.9951,
+       42.5776,
+       978
+      ],
+      [
+       -70.9877,
+       42.5285,
+       888
+      ]
+     ]
+    },
+    {
+     "name": "Beverly",
+     "towns": [
+      "Danvers",
+      "Beverly",
+      "Topsfield",
+      "Hamilton",
+      "Middleton",
+      "Wenham"
+     ],
+     "center": [
+      -70.9223,
+      42.6187
+     ],
+     "jobs": 10898,
+     "hot": [
+      [
+       -70.9108,
+       42.5854,
+       2110
+      ],
+      [
+       -70.9841,
+       42.5857,
+       749
+      ],
+      [
+       -70.9659,
+       42.5935,
+       603
+      ],
+      [
+       -70.8839,
+       42.5871,
+       546
+      ],
+      [
+       -70.9792,
+       42.5892,
+       541
+      ]
+     ]
+    },
+    {
+     "name": "Ipswich",
+     "towns": [
+      "Ipswich",
+      "Rowley",
+      "Topsfield"
+     ],
+     "center": [
+      -70.8721,
+      42.6922
+     ],
+     "jobs": 8341,
+     "hot": [
+      [
+       -70.8384,
+       42.6781,
+       1045
+      ],
+      [
+       -70.8963,
+       42.7142,
+       751
+      ],
+      [
+       -70.9082,
+       42.7254,
+       600
+      ],
+      [
+       -70.8446,
+       42.6841,
+       470
+      ],
+      [
+       -70.9184,
+       42.7009,
+       378
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500916250",
+     "name": "Danvers",
+     "people": 28087,
+     "jobs": 28091,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500905595",
+     "name": "Beverly",
+     "people": 42670,
+     "jobs": 26424,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500952490",
+     "name": "Peabody",
+     "people": 54481,
+     "jobs": 24146,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500937490",
+     "name": "Lynn",
+     "people": 101253,
+     "jobs": 23761,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500959105",
+     "name": "Salem",
+     "people": 44480,
+     "jobs": 19515,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500937560",
+     "name": "Lynnfield",
+     "people": 13000,
+     "jobs": 6884,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500932310",
+     "name": "Ipswich",
+     "people": 13785,
+     "jobs": 5830,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500941095",
+     "name": "Middleton",
+     "people": 9779,
+     "jobs": 5669,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500938400",
+     "name": "Marblehead",
+     "people": 20441,
+     "jobs": 5356,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500968645",
+     "name": "Swampscott",
+     "people": 15111,
+     "jobs": 3465,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500958405",
+     "name": "Rowley",
+     "people": 6161,
+     "jobs": 2920,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500970150",
+     "name": "Topsfield",
+     "people": 6569,
+     "jobs": 2116,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500974595",
+     "name": "Wenham",
+     "people": 4979,
+     "jobs": 1742,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500927900",
+     "name": "Hamilton",
+     "people": 7561,
+     "jobs": 1578,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500907420",
+     "name": "Boxford",
+     "people": 8203,
+     "jobs": 1432,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "The Satanic Temple",
+    "Deathwish Inc.",
+    "AbioMed",
+    "Affiliated Managers Group",
+    "Hasbro Interactive",
+    "Salem State University",
+    "Altova",
+    "Cell Signaling Technology",
+    "Axcelis Technologies",
+    "Brigham's Ice Cream",
+    "Peabody Museum of Salem"
+   ],
+   "parts": {
+    "jobs not on the map yet": 29.9,
+    "jobs in its best map area": 18.6,
+    "a busy center": 6.8,
+    "people": 12.0,
+    "famous names not on the map": 4.7,
+    "close to what we have": 8.6
+   },
+   "adjusted": null,
+   "score": 80.6,
+   "target": 190,
+   "status": "to do",
+   "depth": "full",
+   "order": 8,
+   "wave": 1,
+   "reach": 0.634
+  },
+  {
+   "id": "lowell",
+   "name": "Lowell and Andover area",
+   "at": [
+    -71.2988,
+    42.6173
+   ],
+   "people": 361956,
+   "jobs": 173138,
+   "mapped": 0.0,
+   "variety": 0.866,
+   "knownFor": [
+    "manufacturing"
+   ],
+   "noIndustry": [],
+   "distance": 26,
+   "busiest": 7007,
+   "after": 0.924,
+   "areas": [
+    {
+     "name": "Lowell",
+     "towns": [
+      "Lowell",
+      "Chelmsford",
+      "Tewksbury",
+      "Billerica"
+     ],
+     "center": [
+      -71.3013,
+      42.6187
+     ],
+     "jobs": 68588,
+     "hot": [
+      [
+       -71.3246,
+       42.5911,
+       5343
+      ],
+      [
+       -71.3232,
+       42.6513,
+       3542
+      ],
+      [
+       -71.31,
+       42.646,
+       3457
+      ],
+      [
+       -71.3254,
+       42.6146,
+       2786
+      ],
+      [
+       -71.2487,
+       42.6383,
+       2414
+      ]
+     ]
+    },
+    {
+     "name": "Andover",
+     "towns": [
+      "Andover",
+      "Tewksbury"
+     ],
+     "center": [
+      -71.1764,
+      42.6653
+     ],
+     "jobs": 30189,
+     "hot": [
+      [
+       -71.1926,
+       42.6402,
+       4367
+      ],
+      [
+       -71.1947,
+       42.6932,
+       2521
+      ],
+      [
+       -71.1464,
+       42.6746,
+       2318
+      ],
+      [
+       -71.2176,
+       42.6902,
+       1855
+      ],
+      [
+       -71.2086,
+       42.6876,
+       1616
+      ]
+     ]
+    },
+    {
+     "name": "Billerica",
+     "towns": [
+      "Billerica",
+      "Tewksbury"
+     ],
+     "center": [
+      -71.2524,
+      42.5556
+     ],
+     "jobs": 22274,
+     "hot": [
+      [
+       -71.2738,
+       42.5612,
+       1348
+      ],
+      [
+       -71.2326,
+       42.5206,
+       1259
+      ],
+      [
+       -71.2134,
+       42.5929,
+       1196
+      ],
+      [
+       -71.2531,
+       42.5287,
+       1184
+      ],
+      [
+       -71.295,
+       42.5704,
+       1018
+      ]
+     ]
+    },
+    {
+     "name": "Westford",
+     "towns": [
+      "Westford",
+      "Littleton",
+      "Chelmsford"
+     ],
+     "center": [
+      -71.4489,
+      42.5565
+     ],
+     "jobs": 17738,
+     "hot": [
+      [
+       -71.4328,
+       42.5584,
+       1203
+      ],
+      [
+       -71.4474,
+       42.5419,
+       1150
+      ],
+      [
+       -71.425,
+       42.5566,
+       1068
+      ],
+      [
+       -71.4284,
+       42.5651,
+       1065
+      ],
+      [
+       -71.4106,
+       42.572,
+       1065
+      ]
+     ]
+    },
+    {
+     "name": "Tewksbury",
+     "towns": [
+      "Andover",
+      "Tewksbury"
+     ],
+     "center": [
+      -71.167,
+      42.6007
+     ],
+     "jobs": 10155,
+     "hot": [
+      [
+       -71.1723,
+       42.6117,
+       3443
+      ],
+      [
+       -71.2165,
+       42.6063,
+       1688
+      ],
+      [
+       -71.1939,
+       42.614,
+       993
+      ],
+      [
+       -71.1582,
+       42.614,
+       792
+      ],
+      [
+       -71.1721,
+       42.6083,
+       281
+      ]
+     ]
+    },
+    {
+     "name": "Tyngsborough",
+     "towns": [
+      "Tyngsborough",
+      "Chelmsford",
+      "Dracut",
+      "Lowell",
+      "Westford"
+     ],
+     "center": [
+      -71.3868,
+      42.6532
+     ],
+     "jobs": 10976,
+     "hot": [
+      [
+       -71.3681,
+       42.6174,
+       1105
+      ],
+      [
+       -71.3848,
+       42.6526,
+       520
+      ],
+      [
+       -71.3714,
+       42.6414,
+       498
+      ],
+      [
+       -71.3561,
+       42.6831,
+       456
+      ],
+      [
+       -71.3659,
+       42.6455,
+       427
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2501737000",
+     "name": "Lowell",
+     "people": 115554,
+     "jobs": 39117,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500901465",
+     "name": "Andover",
+     "people": 36569,
+     "jobs": 35168,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501705805",
+     "name": "Billerica",
+     "people": 42119,
+     "jobs": 25188,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501713135",
+     "name": "Chelmsford",
+     "people": 36392,
+     "jobs": 23490,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501769415",
+     "name": "Tewksbury",
+     "people": 31342,
+     "jobs": 16445,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501776135",
+     "name": "Westford",
+     "people": 24643,
+     "jobs": 12055,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501717475",
+     "name": "Dracut",
+     "people": 32617,
+     "jobs": 7041,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501735950",
+     "name": "Littleton",
+     "people": 10141,
+     "jobs": 6935,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501771025",
+     "name": "Tyngsborough",
+     "people": 12380,
+     "jobs": 4790,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501752805",
+     "name": "Pepperell",
+     "people": 11604,
+     "jobs": 1707,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501711525",
+     "name": "Carlisle",
+     "people": 5237,
+     "jobs": 908,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501717825",
+     "name": "Dunstable",
+     "people": 3358,
+     "jobs": 294,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "University of Massachusetts Lowell",
+    "Bruker",
+    "Millipore Corporation",
+    "Automatix",
+    "E Ink Corporation",
+    "Entegris",
+    "M/A-COM Technology Solutions",
+    "MKS Instruments",
+    "Market Basket",
+    "Shawsheen Indians",
+    "Wellfleet Communications",
+    "Aras Corp",
+    "Fishman",
+    "Konarka Technologies",
+    "NetScout Systems",
+    "SofTech, Inc.",
+    "Telebit"
+   ],
+   "parts": {
+    "jobs not on the map yet": 30.4,
+    "jobs in its best map area": 18.1,
+    "a busy center": 6.8,
+    "people": 11.9,
+    "famous names not on the map": 4.8,
+    "close to what we have": 8.4
+   },
+   "adjusted": null,
+   "score": 80.4,
+   "target": 200,
+   "status": "to do",
+   "depth": "full",
+   "order": 9,
+   "wave": 2,
+   "reach": 0.677
+  },
+  {
+   "id": "lawrence",
+   "name": "Merrimack Valley (Lawrence and Haverhill)",
+   "at": [
+    -71.0811,
+    42.7459
+   ],
+   "people": 318956,
+   "jobs": 109806,
+   "mapped": 0.0,
+   "variety": 0.829,
+   "knownFor": [
+    "manufacturing",
+    "construction"
+   ],
+   "noIndustry": [
+    "construction"
+   ],
+   "distance": 41,
+   "busiest": 4782,
+   "after": 0.87,
+   "areas": [
+    {
+     "name": "Lawrence",
+     "towns": [
+      "Lawrence",
+      "Methuen",
+      "North Andover"
+     ],
+     "center": [
+      -71.1573,
+      42.7108
+     ],
+     "jobs": 54377,
+     "hot": [
+      [
+       -71.1404,
+       42.7045,
+       2730
+      ],
+      [
+       -71.1505,
+       42.7105,
+       2026
+      ],
+      [
+       -71.1666,
+       42.704,
+       1676
+      ],
+      [
+       -71.16,
+       42.7081,
+       1501
+      ],
+      [
+       -71.1563,
+       42.7029,
+       1337
+      ]
+     ]
+    },
+    {
+     "name": "Haverhill",
+     "towns": [
+      "Haverhill",
+      "Groveland"
+     ],
+     "center": [
+      -71.0807,
+      42.7775
+     ],
+     "jobs": 21535,
+     "hot": [
+      [
+       -71.0767,
+       42.7784,
+       2286
+      ],
+      [
+       -71.1077,
+       42.7613,
+       1866
+      ],
+      [
+       -71.1102,
+       42.7738,
+       663
+      ],
+      [
+       -71.1231,
+       42.7919,
+       596
+      ],
+      [
+       -71.1199,
+       42.7527,
+       564
+      ]
+     ]
+    },
+    {
+     "name": "Newburyport",
+     "towns": [
+      "Newburyport",
+      "Amesbury",
+      "Salisbury",
+      "Newbury"
+     ],
+     "center": [
+      -70.8941,
+      42.8247
+     ],
+     "jobs": 19669,
+     "hot": [
+      [
+       -70.8873,
+       42.8011,
+       1418
+      ],
+      [
+       -70.8911,
+       42.8124,
+       1410
+      ],
+      [
+       -70.9016,
+       42.8209,
+       1153
+      ],
+      [
+       -70.8858,
+       42.845,
+       614
+      ],
+      [
+       -70.8836,
+       42.7978,
+       578
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500934550",
+     "name": "Lawrence",
+     "people": 89143,
+     "jobs": 30815,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500929405",
+     "name": "Haverhill",
+     "people": 67787,
+     "jobs": 20681,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500940675",
+     "name": "Methuen",
+     "people": 53059,
+     "jobs": 16033,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500946365",
+     "name": "North Andover",
+     "people": 30915,
+     "jobs": 13889,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500945245",
+     "name": "Newburyport",
+     "people": 18289,
+     "jobs": 12285,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500901185",
+     "name": "Amesbury",
+     "people": 17366,
+     "jobs": 5129,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500959245",
+     "name": "Salisbury",
+     "people": 9236,
+     "jobs": 3396,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500925625",
+     "name": "Georgetown",
+     "people": 8470,
+     "jobs": 2930,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500945175",
+     "name": "Newbury",
+     "people": 6716,
+     "jobs": 1726,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500927620",
+     "name": "Groveland",
+     "people": 6752,
+     "jobs": 1166,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500940430",
+     "name": "Merrimac",
+     "people": 6723,
+     "jobs": 981,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500977150",
+     "name": "West Newbury",
+     "people": 4500,
+     "jobs": 775,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Dodge",
+    "Alfa Aesar",
+    "Malden Mills",
+    "Muzzy Lane"
+   ],
+   "parts": {
+    "jobs not on the map yet": 27.7,
+    "jobs in its best map area": 17.1,
+    "a busy center": 5.7,
+    "people": 11.7,
+    "famous names not on the map": 4.0,
+    "close to what we have": 7.5
+   },
+   "adjusted": null,
+   "score": 73.7,
+   "target": 155,
+   "status": "to do",
+   "depth": "full",
+   "order": 10,
+   "wave": 2,
+   "reach": 0.704
+  },
+  {
+   "id": "milford",
+   "name": "Milford and Franklin area",
+   "at": [
+    -71.3882,
+    42.0869
+   ],
+   "people": 250569,
+   "jobs": 111346,
+   "mapped": 0.0,
+   "variety": 0.886,
+   "knownFor": [
+    "arts and recreation",
+    "construction",
+    "manufacturing",
+    "retail"
+   ],
+   "noIndustry": [
+    "construction"
+   ],
+   "distance": 36,
+   "busiest": 3891,
+   "after": 0.845,
+   "areas": [
+    {
+     "name": "Milford",
+     "towns": [
+      "Milford",
+      "Franklin",
+      "Bellingham",
+      "Medway",
+      "Hopedale"
+     ],
+     "center": [
+      -71.46,
+      42.1232
+     ],
+     "jobs": 29590,
+     "hot": [
+      [
+       -71.4856,
+       42.141,
+       2360
+      ],
+      [
+       -71.4969,
+       42.1552,
+       2297
+      ],
+      [
+       -71.5166,
+       42.1426,
+       1534
+      ],
+      [
+       -71.4219,
+       42.089,
+       1257
+      ],
+      [
+       -71.5205,
+       42.1518,
+       1082
+      ]
+     ]
+    },
+    {
+     "name": "Foxborough",
+     "towns": [
+      "Foxborough",
+      "Wrentham",
+      "Plainville",
+      "Norfolk"
+     ],
+     "center": [
+      -71.2784,
+      42.0691
+     ],
+     "jobs": 19805,
+     "hot": [
+      [
+       -71.2454,
+       42.0951,
+       3526
+      ],
+      [
+       -71.2651,
+       42.0934,
+       1043
+      ],
+      [
+       -71.304,
+       42.0318,
+       954
+      ],
+      [
+       -71.2733,
+       42.0883,
+       811
+      ],
+      [
+       -71.3291,
+       42.0772,
+       811
+      ]
+     ]
+    },
+    {
+     "name": "Franklin",
+     "towns": [
+      "Franklin",
+      "Wrentham"
+     ],
+     "center": [
+      -71.3902,
+      42.0666
+     ],
+     "jobs": 13576,
+     "hot": [
+      [
+       -71.3431,
+       42.0515,
+       2014
+      ],
+      [
+       -71.4358,
+       42.0769,
+       1755
+      ],
+      [
+       -71.3781,
+       42.0827,
+       1320
+      ],
+      [
+       -71.4052,
+       42.0615,
+       1003
+      ],
+      [
+       -71.4194,
+       42.075,
+       826
+      ]
+     ]
+    },
+    {
+     "name": "North Attleborough",
+     "towns": [
+      "North Attleborough",
+      "Plainville",
+      "Foxborough"
+     ],
+     "center": [
+      -71.3149,
+      41.9934
+     ],
+     "jobs": 12916,
+     "hot": [
+      [
+       -71.2954,
+       41.9901,
+       1033
+      ],
+      [
+       -71.2982,
+       41.9981,
+       707
+      ],
+      [
+       -71.3032,
+       41.9825,
+       696
+      ],
+      [
+       -71.3212,
+       41.9999,
+       630
+      ],
+      [
+       -71.2969,
+       41.9712,
+       575
+      ]
+     ]
+    },
+    {
+     "name": "Walpole",
+     "towns": [
+      "Walpole",
+      "Norfolk"
+     ],
+     "center": [
+      -71.2465,
+      42.1405
+     ],
+     "jobs": 11905,
+     "hot": [
+      [
+       -71.2167,
+       42.1429,
+       852
+      ],
+      [
+       -71.2419,
+       42.115,
+       759
+      ],
+      [
+       -71.2453,
+       42.1337,
+       750
+      ],
+      [
+       -71.2489,
+       42.1496,
+       593
+      ],
+      [
+       -71.3041,
+       42.1192,
+       581
+      ]
+     ]
+    },
+    {
+     "name": "Mendon",
+     "towns": [
+      "Milford",
+      "Mendon",
+      "Hopedale",
+      "Uxbridge"
+     ],
+     "center": [
+      -71.5689,
+      42.1051
+     ],
+     "jobs": 6330,
+     "hot": [
+      [
+       -71.5328,
+       42.1351,
+       1945
+      ],
+      [
+       -71.5343,
+       42.1291,
+       372
+      ],
+      [
+       -71.564,
+       42.1009,
+       327
+      ],
+      [
+       -71.6267,
+       42.0892,
+       316
+      ],
+      [
+       -71.5763,
+       42.1252,
+       276
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2502741165",
+     "name": "Milford",
+     "people": 30379,
+     "jobs": 19074,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502125172",
+     "name": "Franklin",
+     "people": 33261,
+     "jobs": 16092,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502124820",
+     "name": "Foxborough",
+     "people": 18618,
+     "jobs": 13529,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500546598",
+     "name": "North Attleborough",
+     "people": 30834,
+     "jobs": 12060,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502172495",
+     "name": "Walpole",
+     "people": 26383,
+     "jobs": 11614,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502182315",
+     "name": "Wrentham",
+     "people": 12178,
+     "jobs": 6949,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502104930",
+     "name": "Bellingham",
+     "people": 16945,
+     "jobs": 6701,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502154100",
+     "name": "Plainville",
+     "people": 9945,
+     "jobs": 4896,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502139975",
+     "name": "Medway",
+     "people": 13115,
+     "jobs": 4715,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502771620",
+     "name": "Uxbridge",
+     "people": 14162,
+     "jobs": 4131,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502146050",
+     "name": "Norfolk",
+     "people": 11662,
+     "jobs": 3257,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502730945",
+     "name": "Hopedale",
+     "people": 6017,
+     "jobs": 2556,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502141515",
+     "name": "Millis",
+     "people": 8460,
+     "jobs": 2225,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502740255",
+     "name": "Mendon",
+     "people": 6228,
+     "jobs": 1943,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502706015",
+     "name": "Blackstone",
+     "people": 9208,
+     "jobs": 1308,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502741585",
+     "name": "Millville",
+     "people": 3174,
+     "jobs": 296,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "New England Patriots",
+    "New England Revolution",
+    "Waters Corporation",
+    "Robert F. Kennedy Jr. 2024 presidential campaign",
+    "New England Revolution II",
+    "The Kraft Group"
+   ],
+   "parts": {
+    "jobs not on the map yet": 27.8,
+    "jobs in its best map area": 14.6,
+    "a busy center": 5.2,
+    "people": 11.2,
+    "famous names not on the map": 5.4,
+    "close to what we have": 7.8
+   },
+   "adjusted": null,
+   "score": 72.0,
+   "target": 160,
+   "status": "to do",
+   "depth": "full",
+   "order": 11,
+   "wave": 2,
+   "reach": 0.729
+  },
+  {
+   "id": "taunton",
+   "name": "Taunton and Attleboro area",
+   "at": [
+    -71.1409,
+    41.929
+   ],
+   "people": 227208,
+   "jobs": 91770,
+   "mapped": 0.0,
+   "variety": 0.875,
+   "knownFor": [
+    "wholesale",
+    "manufacturing"
+   ],
+   "noIndustry": [
+    "wholesale"
+   ],
+   "distance": 48,
+   "busiest": 3649,
+   "after": 0.846,
+   "areas": [
+    {
+     "name": "Taunton",
+     "towns": [
+      "Taunton",
+      "Raynham",
+      "Norton"
+     ],
+     "center": [
+      -71.0857,
+      41.9219
+     ],
+     "jobs": 29927,
+     "hot": [
+      [
+       -71.1218,
+       41.9417,
+       3046
+      ],
+      [
+       -71.0268,
+       41.8988,
+       1811
+      ],
+      [
+       -71.1321,
+       41.9602,
+       1781
+      ],
+      [
+       -71.095,
+       41.9066,
+       1297
+      ],
+      [
+       -71.0985,
+       41.9014,
+       1066
+      ]
+     ]
+    },
+    {
+     "name": "Attleboro",
+     "towns": [
+      "Attleboro",
+      "Norton"
+     ],
+     "center": [
+      -71.2976,
+      41.9352
+     ],
+     "jobs": 17234,
+     "hot": [
+      [
+       -71.2702,
+       41.951,
+       2019
+      ],
+      [
+       -71.275,
+       41.9418,
+       1409
+      ],
+      [
+       -71.3005,
+       41.9441,
+       1136
+      ],
+      [
+       -71.3281,
+       41.9163,
+       986
+      ],
+      [
+       -71.2982,
+       41.9382,
+       749
+      ]
+     ]
+    },
+    {
+     "name": "Mansfield",
+     "towns": [
+      "Mansfield",
+      "Norton"
+     ],
+     "center": [
+      -71.1924,
+      42.015
+     ],
+     "jobs": 14811,
+     "hot": [
+      [
+       -71.2346,
+       42.0228,
+       1629
+      ],
+      [
+       -71.2533,
+       42.0274,
+       1329
+      ],
+      [
+       -71.2389,
+       42.0282,
+       1006
+      ],
+      [
+       -71.2166,
+       42.0241,
+       673
+      ],
+      [
+       -71.2235,
+       42.0042,
+       650
+      ]
+     ]
+    },
+    {
+     "name": "Middleborough",
+     "towns": [
+      "Middleborough",
+      "Lakeville",
+      "Taunton"
+     ],
+     "center": [
+      -70.9392,
+      41.8912
+     ],
+     "jobs": 9282,
+     "hot": [
+      [
+       -70.9528,
+       41.9072,
+       587
+      ],
+      [
+       -70.9171,
+       41.8959,
+       571
+      ],
+      [
+       -70.968,
+       41.9133,
+       535
+      ],
+      [
+       -70.9501,
+       41.8929,
+       481
+      ],
+      [
+       -70.9595,
+       41.9126,
+       478
+      ]
+     ]
+    },
+    {
+     "name": "Dighton",
+     "towns": [
+      "Taunton",
+      "Dighton",
+      "Berkley"
+     ],
+     "center": [
+      -71.0717,
+      41.8529
+     ],
+     "jobs": 6353,
+     "hot": [
+      [
+       -71.0685,
+       41.8804,
+       1102
+      ],
+      [
+       -71.0331,
+       41.8648,
+       733
+      ],
+      [
+       -71.0566,
+       41.8793,
+       488
+      ],
+      [
+       -71.0633,
+       41.8766,
+       451
+      ],
+      [
+       -71.1144,
+       41.8322,
+       334
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500569170",
+     "name": "Taunton",
+     "people": 59408,
+     "jobs": 26224,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500502690",
+     "name": "Attleboro",
+     "people": 46461,
+     "jobs": 18690,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500538225",
+     "name": "Mansfield",
+     "people": 23860,
+     "jobs": 13035,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500556060",
+     "name": "Raynham",
+     "people": 15142,
+     "jobs": 10025,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502340850",
+     "name": "Middleborough",
+     "people": 24245,
+     "jobs": 9021,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500549970",
+     "name": "Norton",
+     "people": 19202,
+     "jobs": 6613,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502333920",
+     "name": "Lakeville",
+     "people": 11523,
+     "jobs": 3247,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500556375",
+     "name": "Rehoboth",
+     "people": 12502,
+     "jobs": 2112,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500516950",
+     "name": "Dighton",
+     "people": 8101,
+     "jobs": 1922,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500505280",
+     "name": "Berkley",
+     "people": 6764,
+     "jobs": 881,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Samsonite",
+    "Ocean Spray",
+    "DePuy"
+   ],
+   "parts": {
+    "jobs not on the map yet": 26.7,
+    "jobs in its best map area": 14.6,
+    "a busy center": 5.0,
+    "people": 11.0,
+    "famous names not on the map": 3.0,
+    "close to what we have": 7.1
+   },
+   "adjusted": null,
+   "score": 67.4,
+   "target": 145,
+   "status": "to do",
+   "depth": "full",
+   "order": 12,
+   "wave": 2,
+   "reach": 0.751
+  },
+  {
+   "id": "leominster",
+   "name": "Leominster and Fitchburg area",
+   "at": [
+    -71.7488,
+    42.5434
+   ],
+   "people": 252058,
+   "jobs": 86337,
+   "mapped": 0.0,
+   "variety": 0.846,
+   "knownFor": [
+    "manufacturing",
+    "government"
+   ],
+   "noIndustry": [],
+   "distance": 47,
+   "busiest": 2253,
+   "after": 0.649,
+   "areas": [
+    {
+     "name": "Leominster",
+     "towns": [
+      "Leominster",
+      "Fitchburg",
+      "Lunenburg"
+     ],
+     "center": [
+      -71.769,
+      42.5539
+     ],
+     "jobs": 25743,
+     "hot": [
+      [
+       -71.75,
+       42.5312,
+       1401
+      ],
+      [
+       -71.7599,
+       42.5244,
+       1235
+      ],
+      [
+       -71.7435,
+       42.5511,
+       849
+      ],
+      [
+       -71.796,
+       42.5713,
+       793
+      ],
+      [
+       -71.7876,
+       42.5897,
+       771
+      ]
+     ]
+    },
+    {
+     "name": "Ayer",
+     "towns": [
+      "Ayer",
+      "Harvard",
+      "Shirley"
+     ],
+     "center": [
+      -71.5975,
+      42.5523
+     ],
+     "jobs": 13989,
+     "hot": [
+      [
+       -71.6229,
+       42.5325,
+       1883
+      ],
+      [
+       -71.6011,
+       42.5475,
+       1203
+      ],
+      [
+       -71.6499,
+       42.5272,
+       1049
+      ],
+      [
+       -71.5687,
+       42.554,
+       628
+      ],
+      [
+       -71.622,
+       42.5499,
+       616
+      ]
+     ]
+    },
+    {
+     "name": "Gardner",
+     "towns": [
+      "Gardner",
+      "Westminster",
+      "Ashburnham"
+     ],
+     "center": [
+      -71.9623,
+      42.5701
+     ],
+     "jobs": 8459,
+     "hot": [
+      [
+       -71.9953,
+       42.5859,
+       631
+      ],
+      [
+       -71.9417,
+       42.5798,
+       404
+      ],
+      [
+       -71.9763,
+       42.567,
+       357
+      ],
+      [
+       -71.9925,
+       42.572,
+       331
+      ],
+      [
+       -71.9829,
+       42.575,
+       318
+      ]
+     ]
+    },
+    {
+     "name": "Sterling",
+     "towns": [
+      "Leominster",
+      "Sterling",
+      "Lancaster"
+     ],
+     "center": [
+      -71.7291,
+      42.4837
+     ],
+     "jobs": 7817,
+     "hot": [
+      [
+       -71.73,
+       42.4938,
+       666
+      ],
+      [
+       -71.7537,
+       42.4832,
+       623
+      ],
+      [
+       -71.6726,
+       42.4608,
+       428
+      ],
+      [
+       -71.7274,
+       42.4963,
+       392
+      ],
+      [
+       -71.7125,
+       42.4489,
+       263
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2502735075",
+     "name": "Leominster",
+     "people": 43782,
+     "jobs": 19486,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502723875",
+     "name": "Fitchburg",
+     "people": 41946,
+     "jobs": 13600,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502725485",
+     "name": "Gardner",
+     "people": 21287,
+     "jobs": 7295,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501703005",
+     "name": "Ayer",
+     "people": 8479,
+     "jobs": 6348,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502728950",
+     "name": "Harvard",
+     "people": 6851,
+     "jobs": 5932,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502714395",
+     "name": "Clinton",
+     "people": 15428,
+     "jobs": 4029,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501707350",
+     "name": "Boxborough",
+     "people": 5506,
+     "jobs": 3395,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501727480",
+     "name": "Groton",
+     "people": 11315,
+     "jobs": 3363,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501761590",
+     "name": "Shirley",
+     "people": 7431,
+     "jobs": 3144,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502767385",
+     "name": "Sterling",
+     "people": 7985,
+     "jobs": 2680,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502737420",
+     "name": "Lunenburg",
+     "people": 11782,
+     "jobs": 2667,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502734165",
+     "name": "Lancaster",
+     "people": 8441,
+     "jobs": 2372,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502777010",
+     "name": "Westminster",
+     "people": 8213,
+     "jobs": 2094,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501770360",
+     "name": "Townsend",
+     "people": 9127,
+     "jobs": 1968,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502780405",
+     "name": "Winchendon",
+     "people": 10364,
+     "jobs": 1659,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502706365",
+     "name": "Bolton",
+     "people": 5665,
+     "jobs": 1611,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502769275",
+     "name": "Templeton",
+     "people": 8149,
+     "jobs": 1539,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502755395",
+     "name": "Princeton",
+     "people": 3495,
+     "jobs": 1014,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502701885",
+     "name": "Ashburnham",
+     "people": 6315,
+     "jobs": 999,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501701955",
+     "name": "Ashby",
+     "people": 3193,
+     "jobs": 414,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502731435",
+     "name": "Hubbardston",
+     "people": 4328,
+     "jobs": 368,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502753225",
+     "name": "Phillipston",
+     "people": 1726,
+     "jobs": 231,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502758580",
+     "name": "Royalston",
+     "people": 1250,
+     "jobs": 129,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Commonwealth Fusion Systems",
+    "Fitchburg State University",
+    "25th Marine Regiment",
+    "American Superconductor"
+   ],
+   "parts": {
+    "jobs not on the map yet": 26.3,
+    "jobs in its best map area": 14.0,
+    "a busy center": 3.8,
+    "people": 11.2,
+    "famous names not on the map": 2.4,
+    "close to what we have": 7.2
+   },
+   "adjusted": null,
+   "score": 64.9,
+   "target": 140,
+   "status": "to do",
+   "depth": "full",
+   "order": 13,
+   "wave": 2,
+   "reach": 0.766
+  },
+  {
+   "id": "new-bedford",
+   "name": "New Bedford area",
+   "at": [
+    -70.9295,
+    41.6564
+   ],
+   "people": 178987,
+   "jobs": 67277,
+   "mapped": 0.0,
+   "variety": 0.839,
+   "knownFor": [
+    "manufacturing"
+   ],
+   "noIndustry": [],
+   "distance": 80,
+   "busiest": 4794,
+   "after": 0.936,
+   "areas": [
+    {
+     "name": "New Bedford",
+     "towns": [
+      "New Bedford",
+      "Fairhaven",
+      "Dartmouth"
+     ],
+     "center": [
+      -70.9298,
+      41.6451
+     ],
+     "jobs": 42905,
+     "hot": [
+      [
+       -70.9319,
+       41.6347,
+       2165
+      ],
+      [
+       -70.9383,
+       41.6266,
+       2026
+      ],
+      [
+       -70.9863,
+       41.6674,
+       1750
+      ],
+      [
+       -70.8826,
+       41.6557,
+       1694
+      ],
+      [
+       -70.88,
+       41.6479,
+       1272
+      ]
+     ]
+    },
+    {
+     "name": "Acushnet",
+     "towns": [
+      "New Bedford",
+      "Acushnet",
+      "Dartmouth"
+     ],
+     "center": [
+      -70.9455,
+      41.7095
+     ],
+     "jobs": 8621,
+     "hot": [
+      [
+       -70.9556,
+       41.7261,
+       1381
+      ],
+      [
+       -70.9785,
+       41.7048,
+       964
+      ],
+      [
+       -70.9379,
+       41.69,
+       463
+      ],
+      [
+       -70.9575,
+       41.6905,
+       393
+      ],
+      [
+       -70.9363,
+       41.7019,
+       356
+      ]
+     ]
+    },
+    {
+     "name": "Dartmouth",
+     "towns": [
+      "Dartmouth"
+     ],
+     "center": [
+      -71.0268,
+      41.6637
+     ],
+     "jobs": 7206,
+     "hot": [
+      [
+       -70.9997,
+       41.6296,
+       1379
+      ],
+      [
+       -70.9984,
+       41.6467,
+       1140
+      ],
+      [
+       -71.002,
+       41.6707,
+       1099
+      ],
+      [
+       -71.0058,
+       41.6415,
+       527
+      ],
+      [
+       -71.0076,
+       41.6457,
+       526
+      ]
+     ]
+    },
+    {
+     "name": "Mattapoisett",
+     "towns": [
+      "Mattapoisett",
+      "Marion",
+      "Fairhaven"
+     ],
+     "center": [
+      -70.789,
+      41.6879
+     ],
+     "jobs": 4240,
+     "hot": [
+      [
+       -70.7786,
+       41.7129,
+       469
+      ],
+      [
+       -70.8109,
+       41.6739,
+       378
+      ],
+      [
+       -70.7712,
+       41.7158,
+       366
+      ],
+      [
+       -70.7692,
+       41.7056,
+       350
+      ],
+      [
+       -70.7992,
+       41.672,
+       308
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500545000",
+     "name": "New Bedford",
+     "people": 101079,
+     "jobs": 34317,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500516425",
+     "name": "Dartmouth",
+     "people": 33783,
+     "jobs": 17100,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500522130",
+     "name": "Fairhaven",
+     "people": 15924,
+     "jobs": 8486,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502339450",
+     "name": "Mattapoisett",
+     "people": 6508,
+     "jobs": 2187,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502338540",
+     "name": "Marion",
+     "people": 5347,
+     "jobs": 2122,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500500520",
+     "name": "Acushnet",
+     "people": 10559,
+     "jobs": 1785,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502357600",
+     "name": "Rochester",
+     "people": 5717,
+     "jobs": 1259,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500726325",
+     "name": "Gosnold",
+     "people": 70,
+     "jobs": 21,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Titleist",
+    "Acushnet Company"
+   ],
+   "parts": {
+    "jobs not on the map yet": 24.9,
+    "jobs in its best map area": 16.1,
+    "a busy center": 5.7,
+    "people": 10.5,
+    "famous names not on the map": 2.2,
+    "close to what we have": 5.2
+   },
+   "adjusted": null,
+   "score": 64.6,
+   "target": 125,
+   "status": "to do",
+   "depth": "full",
+   "order": 14,
+   "wave": 2,
+   "reach": 0.783
+  },
+  {
+   "id": "fall-river",
+   "name": "Fall River area",
+   "at": [
+    -71.1636,
+    41.7266
+   ],
+   "people": 170523,
+   "jobs": 66689,
+   "mapped": 0.0,
+   "variety": 0.83,
+   "knownFor": [
+    "transport and warehousing",
+    "retail",
+    "manufacturing"
+   ],
+   "noIndustry": [
+    "transport and warehousing"
+   ],
+   "distance": 71,
+   "busiest": 4812,
+   "after": 0.9,
+   "areas": [
+    {
+     "name": "Fall River",
+     "towns": [
+      "Fall River",
+      "Somerset",
+      "Swansea"
+     ],
+     "center": [
+      -71.1474,
+      41.7121
+     ],
+     "jobs": 39384,
+     "hot": [
+      [
+       -71.1512,
+       41.7074,
+       2431
+      ],
+      [
+       -71.146,
+       41.7096,
+       1922
+      ],
+      [
+       -71.1638,
+       41.693,
+       1534
+      ],
+      [
+       -71.1105,
+       41.7397,
+       1403
+      ],
+      [
+       -71.1708,
+       41.7255,
+       1317
+      ]
+     ]
+    },
+    {
+     "name": "Freetown",
+     "towns": [
+      "Fall River",
+      "Freetown",
+      "Somerset"
+     ],
+     "center": [
+      -71.0986,
+      41.7667
+     ],
+     "jobs": 8586,
+     "hot": [
+      [
+       -71.0971,
+       41.7598,
+       2075
+      ],
+      [
+       -71.1087,
+       41.7525,
+       1990
+      ],
+      [
+       -71.0871,
+       41.7785,
+       1689
+      ],
+      [
+       -71.0986,
+       41.7786,
+       581
+      ],
+      [
+       -71.1451,
+       41.7807,
+       527
+      ]
+     ]
+    },
+    {
+     "name": "Seekonk",
+     "towns": [
+      "Seekonk",
+      "Swansea"
+     ],
+     "center": [
+      -71.3086,
+      41.7907
+     ],
+     "jobs": 7690,
+     "hot": [
+      [
+       -71.3383,
+       41.8013,
+       698
+      ],
+      [
+       -71.3089,
+       41.78,
+       673
+      ],
+      [
+       -71.2635,
+       41.7692,
+       624
+      ],
+      [
+       -71.3236,
+       41.7946,
+       603
+      ],
+      [
+       -71.3319,
+       41.7983,
+       487
+      ]
+     ]
+    },
+    {
+     "name": "Westport",
+     "towns": [
+      "Westport",
+      "Fall River"
+     ],
+     "center": [
+      -71.1096,
+      41.6532
+     ],
+     "jobs": 4334,
+     "hot": [
+      [
+       -71.1577,
+       41.6714,
+       692
+      ],
+      [
+       -71.0944,
+       41.6213,
+       526
+      ],
+      [
+       -71.1598,
+       41.6658,
+       334
+      ],
+      [
+       -71.1034,
+       41.6655,
+       331
+      ],
+      [
+       -71.0624,
+       41.6533,
+       220
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500523000",
+     "name": "Fall River",
+     "people": 94000,
+     "jobs": 39351,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500560645",
+     "name": "Seekonk",
+     "people": 15531,
+     "jobs": 8165,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500568750",
+     "name": "Swansea",
+     "people": 17144,
+     "jobs": 5462,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500562430",
+     "name": "Somerset",
+     "people": 18303,
+     "jobs": 5182,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500577570",
+     "name": "Westport",
+     "people": 16339,
+     "jobs": 4346,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500525240",
+     "name": "Freetown",
+     "people": 9206,
+     "jobs": 4183,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Diocese of Fall River",
+    "Fall River Rovers"
+   ],
+   "parts": {
+    "jobs not on the map yet": 24.8,
+    "jobs in its best map area": 15.8,
+    "a busy center": 5.7,
+    "people": 10.4,
+    "famous names not on the map": 2.1,
+    "close to what we have": 5.7
+   },
+   "adjusted": null,
+   "score": 64.5,
+   "target": 125,
+   "status": "to do",
+   "depth": "full",
+   "order": 15,
+   "wave": 3,
+   "reach": 0.8
+  },
+  {
+   "id": "northampton",
+   "name": "Northampton and Amherst area",
+   "at": [
+    -72.6026,
+    42.339
+   ],
+   "people": 143824,
+   "jobs": 68251,
+   "mapped": 0.0,
+   "variety": 0.752,
+   "knownFor": [
+    "education"
+   ],
+   "noIndustry": [],
+   "distance": 114,
+   "busiest": 9747,
+   "after": 0.908,
+   "areas": [
+    {
+     "name": "Amherst",
+     "towns": [
+      "Amherst",
+      "Hadley",
+      "Northampton",
+      "Hatfield"
+     ],
+     "center": [
+      -72.5657,
+      42.3484
+     ],
+     "jobs": 18398,
+     "hot": [
+      [
+       -72.5279,
+       42.3589,
+       2368
+      ],
+      [
+       -72.5206,
+       42.3721,
+       1542
+      ],
+      [
+       -72.558,
+       42.3599,
+       672
+      ],
+      [
+       -72.5308,
+       42.3251,
+       602
+      ],
+      [
+       -72.5554,
+       42.355,
+       582
+      ]
+     ]
+    },
+    {
+     "name": "Northampton",
+     "towns": [
+      "Northampton",
+      "Easthampton"
+     ],
+     "center": [
+      -72.6629,
+      42.3034
+     ],
+     "jobs": 20674,
+     "hot": [
+      [
+       -72.6346,
+       42.3188,
+       3629
+      ],
+      [
+       -72.6583,
+       42.3314,
+       1725
+      ],
+      [
+       -72.6646,
+       42.2715,
+       982
+      ],
+      [
+       -72.6315,
+       42.3166,
+       886
+      ],
+      [
+       -72.6636,
+       42.2802,
+       758
+      ]
+     ]
+    },
+    {
+     "name": "Whately",
+     "towns": [
+      "Amherst",
+      "Whately",
+      "Hatfield"
+     ],
+     "center": [
+      -72.5657,
+      42.4205
+     ],
+     "jobs": 13103,
+     "hot": [
+      [
+       -72.5357,
+       42.407,
+       9683
+      ],
+      [
+       -72.6168,
+       42.3894,
+       547
+      ],
+      [
+       -72.6179,
+       42.4423,
+       418
+      ],
+      [
+       -72.601,
+       42.4558,
+       394
+      ],
+      [
+       -72.5323,
+       42.3867,
+       274
+      ]
+     ]
+    },
+    {
+     "name": "South Hadley",
+     "towns": [
+      "South Hadley",
+      "Granby"
+     ],
+     "center": [
+      -72.5672,
+      42.2407
+     ],
+     "jobs": 6115,
+     "hot": [
+      [
+       -72.574,
+       42.2588,
+       1180
+      ],
+      [
+       -72.5924,
+       42.2148,
+       575
+      ],
+      [
+       -72.5586,
+       42.2317,
+       389
+      ],
+      [
+       -72.5678,
+       42.2399,
+       353
+      ],
+      [
+       -72.5719,
+       42.2217,
+       232
+      ]
+     ]
+    },
+    {
+     "name": "Hatfield",
+     "towns": [
+      "Northampton",
+      "Hatfield",
+      "Williamsburg"
+     ],
+     "center": [
+      -72.6751,
+      42.3664
+     ],
+     "jobs": 3676,
+     "hot": [
+      [
+       -72.6821,
+       42.3511,
+       897
+      ],
+      [
+       -72.6381,
+       42.3622,
+       360
+      ],
+      [
+       -72.6497,
+       42.3534,
+       269
+      ],
+      [
+       -72.6432,
+       42.3422,
+       235
+      ],
+      [
+       -72.6309,
+       42.371,
+       199
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2501546330",
+     "name": "Northampton",
+     "people": 29571,
+     "jobs": 22290,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501501370",
+     "name": "Amherst",
+     "people": 39263,
+     "jobs": 21007,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501519365",
+     "name": "Easthampton",
+     "people": 16211,
+     "jobs": 5408,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501564145",
+     "name": "South Hadley",
+     "people": 18150,
+     "jobs": 5248,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501527690",
+     "name": "Hadley",
+     "people": 5325,
+     "jobs": 5178,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501529265",
+     "name": "Hatfield",
+     "people": 3352,
+     "jobs": 1847,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501179110",
+     "name": "Whately",
+     "people": 1607,
+     "jobs": 1434,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501562745",
+     "name": "Southampton",
+     "people": 6224,
+     "jobs": 1355,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501526535",
+     "name": "Granby",
+     "people": 6110,
+     "jobs": 1081,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501168400",
+     "name": "Sunderland",
+     "people": 3663,
+     "jobs": 687,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501579915",
+     "name": "Williamsburg",
+     "people": 2504,
+     "jobs": 530,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501531785",
+     "name": "Huntington",
+     "people": 2094,
+     "jobs": 522,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501576380",
+     "name": "Westhampton",
+     "people": 1622,
+     "jobs": 351,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501554030",
+     "name": "Plainfield",
+     "people": 633,
+     "jobs": 221,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501513590",
+     "name": "Chesterfield",
+     "people": 1186,
+     "jobs": 219,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501552560",
+     "name": "Pelham",
+     "people": 1280,
+     "jobs": 207,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501526290",
+     "name": "Goshen",
+     "people": 960,
+     "jobs": 198,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501582175",
+     "name": "Worthington",
+     "people": 1193,
+     "jobs": 171,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501313485",
+     "name": "Chester",
+     "people": 1228,
+     "jobs": 162,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501516040",
+     "name": "Cummington",
+     "people": 829,
+     "jobs": 102,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501342530",
+     "name": "Montgomery",
+     "people": 819,
+     "jobs": 33,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Smith College",
+    "University of Massachusetts Amherst",
+    "Mount Holyoke College",
+    "Ecstatic Peace!",
+    "Sophia Smith Collection",
+    "Yiddish Book Center"
+   ],
+   "parts": {
+    "jobs not on the map yet": 24.9,
+    "jobs in its best map area": 12.6,
+    "a busy center": 7.7,
+    "people": 10.1,
+    "famous names not on the map": 4.8,
+    "close to what we have": 3.1
+   },
+   "adjusted": null,
+   "score": 63.2,
+   "target": 125,
+   "status": "to do",
+   "depth": "full",
+   "order": 16,
+   "wave": 3,
+   "reach": 0.817
+  },
+  {
+   "id": "barnstable",
+   "name": "Cape Cod (Barnstable to Provincetown)",
+   "at": [
+    -70.2295,
+    41.6985
+   ],
+   "people": 157303,
+   "jobs": 60389,
+   "mapped": 0.0,
+   "variety": 0.851,
+   "knownFor": [
+    "arts and recreation",
+    "construction",
+    "hotels and restaurants",
+    "retail"
+   ],
+   "noIndustry": [
+    "construction"
+   ],
+   "distance": 102,
+   "busiest": 4773,
+   "after": 0.87,
+   "areas": [
+    {
+     "name": "Barnstable",
+     "towns": [
+      "Barnstable",
+      "Yarmouth"
+     ],
+     "center": [
+      -70.2617,
+      41.667
+     ],
+     "jobs": 25922,
+     "hot": [
+      [
+       -70.2743,
+       41.6548,
+       3022
+      ],
+      [
+       -70.2827,
+       41.6522,
+       1381
+      ],
+      [
+       -70.2951,
+       41.668,
+       976
+      ],
+      [
+       -70.2036,
+       41.6885,
+       846
+      ],
+      [
+       -70.3049,
+       41.6739,
+       798
+      ]
+     ]
+    },
+    {
+     "name": "Dennis",
+     "towns": [
+      "Dennis",
+      "Harwich",
+      "Yarmouth"
+     ],
+     "center": [
+      -70.1293,
+      41.6848
+     ],
+     "jobs": 6990,
+     "hot": [
+      [
+       -70.1448,
+       41.6939,
+       559
+      ],
+      [
+       -70.1483,
+       41.6895,
+       490
+      ],
+      [
+       -70.154,
+       41.6918,
+       422
+      ],
+      [
+       -70.0736,
+       41.6869,
+       307
+      ],
+      [
+       -70.1283,
+       41.6983,
+       251
+      ]
+     ]
+    },
+    {
+     "name": "Sandwich",
+     "towns": [
+      "Sandwich"
+     ],
+     "center": [
+      -70.4705,
+      41.7314
+     ],
+     "jobs": 5218,
+     "hot": [
+      [
+       -70.4903,
+       41.7038,
+       589
+      ],
+      [
+       -70.466,
+       41.7199,
+       493
+      ],
+      [
+       -70.4832,
+       41.7579,
+       431
+      ],
+      [
+       -70.4182,
+       41.74,
+       363
+      ],
+      [
+       -70.4796,
+       41.7167,
+       275
+      ]
+     ]
+    },
+    {
+     "name": "Orleans",
+     "towns": [
+      "Orleans",
+      "Brewster"
+     ],
+     "center": [
+      -70.0203,
+      41.7628
+     ],
+     "jobs": 4898,
+     "hot": [
+      [
+       -69.9886,
+       41.7823,
+       530
+      ],
+      [
+       -69.9911,
+       41.7914,
+       258
+      ],
+      [
+       -70.0566,
+       41.7665,
+       182
+      ],
+      [
+       -70.0704,
+       41.7609,
+       169
+      ],
+      [
+       -70.0011,
+       41.7811,
+       149
+      ]
+     ]
+    },
+    {
+     "name": "Barnstable",
+     "towns": [
+      "Barnstable"
+     ],
+     "center": [
+      -70.3769,
+      41.6524
+     ],
+     "jobs": 5073,
+     "hot": [
+      [
+       -70.3848,
+       41.63,
+       361
+      ],
+      [
+       -70.4253,
+       41.6491,
+       281
+      ],
+      [
+       -70.378,
+       41.647,
+       251
+      ],
+      [
+       -70.3812,
+       41.6273,
+       205
+      ],
+      [
+       -70.3884,
+       41.6422,
+       198
+      ]
+     ]
+    },
+    {
+     "name": "Chatham",
+     "towns": [
+      "Chatham",
+      "Harwich"
+     ],
+     "center": [
+      -69.9962,
+      41.6907
+     ],
+     "jobs": 4417,
+     "hot": [
+      [
+       -69.9783,
+       41.6965,
+       606
+      ],
+      [
+       -69.9575,
+       41.6775,
+       304
+      ],
+      [
+       -69.9521,
+       41.6842,
+       247
+      ],
+      [
+       -70.018,
+       41.7154,
+       221
+      ],
+      [
+       -69.9553,
+       41.6824,
+       205
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500103690",
+     "name": "Barnstable",
+     "people": 48916,
+     "jobs": 26012,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500182525",
+     "name": "Yarmouth",
+     "people": 25023,
+     "jobs": 7742,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500159735",
+     "name": "Sandwich",
+     "people": 20259,
+     "jobs": 6133,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500116775",
+     "name": "Dennis",
+     "people": 14674,
+     "jobs": 4640,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500129020",
+     "name": "Harwich",
+     "people": 13440,
+     "jobs": 4141,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500112995",
+     "name": "Chatham",
+     "people": 6594,
+     "jobs": 3279,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500151440",
+     "name": "Orleans",
+     "people": 6307,
+     "jobs": 3146,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500107980",
+     "name": "Brewster",
+     "people": 10318,
+     "jobs": 2581,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500119295",
+     "name": "Eastham",
+     "people": 5752,
+     "jobs": 1071,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500174385",
+     "name": "Wellfleet",
+     "people": 3566,
+     "jobs": 1034,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500170605",
+     "name": "Truro",
+     "people": 2454,
+     "jobs": 610,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Cape Air",
+    "Cape Cod Potato Chips"
+   ],
+   "parts": {
+    "jobs not on the map yet": 24.2,
+    "jobs in its best map area": 14.0,
+    "a busy center": 5.7,
+    "people": 10.2,
+    "famous names not on the map": 2.0,
+    "close to what we have": 3.8
+   },
+   "adjusted": {
+    "points": 3,
+    "why": "Job figures are averaged over quiet months, so they understate a summer economy of hotels, theaters and harbors."
+   },
+   "score": 62.9,
+   "target": 115,
+   "status": "to do",
+   "depth": "full",
+   "order": 17,
+   "wave": 3,
+   "reach": 0.831
+  },
+  {
+   "id": "plymouth",
+   "name": "Plymouth and the South Shore",
+   "at": [
+    -70.6766,
+    41.9448
+   ],
+   "people": 158382,
+   "jobs": 56273,
+   "mapped": 0.0,
+   "variety": 0.853,
+   "knownFor": [
+    "hotels and restaurants",
+    "retail",
+    "construction"
+   ],
+   "noIndustry": [
+    "construction"
+   ],
+   "distance": 58,
+   "busiest": 3929,
+   "after": 0.78,
+   "areas": [
+    {
+     "name": "Plymouth",
+     "towns": [
+      "Plymouth",
+      "Kingston"
+     ],
+     "center": [
+      -70.6804,
+      41.9516
+     ],
+     "jobs": 24660,
+     "hot": [
+      [
+       -70.7007,
+       41.9524,
+       3674
+      ],
+      [
+       -70.6487,
+       41.9373,
+       2224
+      ],
+      [
+       -70.7171,
+       41.954,
+       1640
+      ],
+      [
+       -70.6584,
+       41.9537,
+       1416
+      ],
+      [
+       -70.655,
+       41.9337,
+       1245
+      ]
+     ]
+    },
+    {
+     "name": "Wareham",
+     "towns": [
+      "Wareham"
+     ],
+     "center": [
+      -70.7072,
+      41.7661
+     ],
+     "jobs": 7880,
+     "hot": [
+      [
+       -70.7517,
+       41.7824,
+       1408
+      ],
+      [
+       -70.7407,
+       41.7741,
+       791
+      ],
+      [
+       -70.7219,
+       41.7589,
+       460
+      ],
+      [
+       -70.7393,
+       41.7857,
+       378
+      ],
+      [
+       -70.6622,
+       41.7587,
+       340
+      ]
+     ]
+    },
+    {
+     "name": "Marshfield",
+     "towns": [
+      "Marshfield",
+      "Duxbury"
+     ],
+     "center": [
+      -70.7125,
+      42.0993
+     ],
+     "jobs": 5887,
+     "hot": [
+      [
+       -70.7442,
+       42.1021,
+       1006
+      ],
+      [
+       -70.7285,
+       42.099,
+       463
+      ],
+      [
+       -70.7102,
+       42.0918,
+       407
+      ],
+      [
+       -70.7469,
+       42.1078,
+       352
+      ],
+      [
+       -70.7531,
+       42.1084,
+       265
+      ]
+     ]
+    },
+    {
+     "name": "Duxbury",
+     "towns": [
+      "Duxbury",
+      "Kingston"
+     ],
+     "center": [
+      -70.7154,
+      42.0223
+     ],
+     "jobs": 5455,
+     "hot": [
+      [
+       -70.7387,
+       42.0127,
+       578
+      ],
+      [
+       -70.6811,
+       42.0514,
+       525
+      ],
+      [
+       -70.7402,
+       42.03,
+       362
+      ],
+      [
+       -70.6712,
+       42.0363,
+       323
+      ],
+      [
+       -70.7327,
+       42.0085,
+       298
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2502354310",
+     "name": "Plymouth",
+     "people": 61217,
+     "jobs": 26283,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502372985",
+     "name": "Wareham",
+     "people": 23303,
+     "jobs": 8546,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502338855",
+     "name": "Marshfield",
+     "people": 25825,
+     "jobs": 6783,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502333220",
+     "name": "Kingston",
+     "people": 13708,
+     "jobs": 5315,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502317895",
+     "name": "Duxbury",
+     "people": 16090,
+     "jobs": 3366,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502311665",
+     "name": "Carver",
+     "people": 11645,
+     "jobs": 2646,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500155500",
+     "name": "Provincetown",
+     "people": 3664,
+     "jobs": 2130,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502354415",
+     "name": "Plympton",
+     "people": 2930,
+     "jobs": 1204,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "The Mayflower Society",
+    "Factory Five Racing",
+    "PartyLite"
+   ],
+   "parts": {
+    "jobs not on the map yet": 23.8,
+    "jobs in its best map area": 13.8,
+    "a busy center": 5.2,
+    "people": 10.3,
+    "famous names not on the map": 2.0,
+    "close to what we have": 6.5
+   },
+   "adjusted": null,
+   "score": 61.6,
+   "target": 115,
+   "status": "to do",
+   "depth": "full",
+   "order": 18,
+   "wave": 3,
+   "reach": 0.843
+  },
+  {
+   "id": "pittsfield",
+   "name": "The Berkshires (Pittsfield and North Adams)",
+   "at": [
+    -73.2381,
+    42.4442
+   ],
+   "people": 128422,
+   "jobs": 55750,
+   "mapped": 0.0,
+   "variety": 0.851,
+   "knownFor": [],
+   "noIndustry": [],
+   "distance": 166,
+   "busiest": 5483,
+   "after": 0.82,
+   "areas": [
+    {
+     "name": "Pittsfield",
+     "towns": [
+      "Pittsfield",
+      "Dalton"
+     ],
+     "center": [
+      -73.2363,
+      42.4545
+     ],
+     "jobs": 24598,
+     "hot": [
+      [
+       -73.2493,
+       42.4595,
+       3239
+      ],
+      [
+       -73.214,
+       42.4585,
+       1740
+      ],
+      [
+       -73.2533,
+       42.4466,
+       1259
+      ],
+      [
+       -73.2501,
+       42.456,
+       1170
+      ],
+      [
+       -73.1979,
+       42.4667,
+       822
+      ]
+     ]
+    },
+    {
+     "name": "North Adams",
+     "towns": [
+      "North Adams",
+      "Williamstown",
+      "Clarksburg"
+     ],
+     "center": [
+      -73.143,
+      42.6908
+     ],
+     "jobs": 8055,
+     "hot": [
+      [
+       -73.2023,
+       42.7134,
+       1307
+      ],
+      [
+       -73.109,
+       42.7054,
+       536
+      ],
+      [
+       -73.1025,
+       42.6842,
+       286
+      ],
+      [
+       -73.1075,
+       42.6993,
+       275
+      ],
+      [
+       -73.1017,
+       42.6855,
+       267
+      ]
+     ]
+    },
+    {
+     "name": "Lee",
+     "towns": [
+      "Lee",
+      "Lenox",
+      "Stockbridge"
+     ],
+     "center": [
+      -73.2769,
+      42.3124
+     ],
+     "jobs": 5666,
+     "hot": [
+      [
+       -73.3076,
+       42.2799,
+       478
+      ],
+      [
+       -73.2787,
+       42.3452,
+       440
+      ],
+      [
+       -73.2842,
+       42.3498,
+       322
+      ],
+      [
+       -73.2334,
+       42.2972,
+       313
+      ],
+      [
+       -73.244,
+       42.2892,
+       312
+      ]
+     ]
+    },
+    {
+     "name": "Great Barrington",
+     "towns": [
+      "Great Barrington",
+      "Egremont"
+     ],
+     "center": [
+      -73.3677,
+      42.1957
+     ],
+     "jobs": 4484,
+     "hot": [
+      [
+       -73.3434,
+       42.2132,
+       705
+      ],
+      [
+       -73.3654,
+       42.1888,
+       438
+      ],
+      [
+       -73.3804,
+       42.2096,
+       345
+      ],
+      [
+       -73.3615,
+       42.194,
+       284
+      ],
+      [
+       -73.3626,
+       42.1952,
+       226
+      ]
+     ]
+    },
+    {
+     "name": "Lenox",
+     "towns": [
+      "Lenox",
+      "Pittsfield"
+     ],
+     "center": [
+      -73.2769,
+      42.3844
+     ],
+     "jobs": 2915,
+     "hot": [
+      [
+       -73.2884,
+       42.4151,
+       387
+      ],
+      [
+       -73.288,
+       42.3798,
+       363
+      ],
+      [
+       -73.2954,
+       42.3881,
+       265
+      ],
+      [
+       -73.2757,
+       42.394,
+       219
+      ],
+      [
+       -73.2833,
+       42.3588,
+       210
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500353960",
+     "name": "Pittsfield",
+     "people": 43927,
+     "jobs": 24898,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500346225",
+     "name": "North Adams",
+     "people": 12961,
+     "jobs": 4940,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500326815",
+     "name": "Great Barrington",
+     "people": 7172,
+     "jobs": 4265,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500379985",
+     "name": "Williamstown",
+     "people": 7513,
+     "jobs": 3693,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500334970",
+     "name": "Lenox",
+     "people": 5095,
+     "jobs": 3639,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500334655",
+     "name": "Lee",
+     "people": 5788,
+     "jobs": 3021,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500316180",
+     "name": "Dalton",
+     "people": 6330,
+     "jobs": 1939,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500300555",
+     "name": "Adams",
+     "people": 8166,
+     "jobs": 1664,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500361065",
+     "name": "Sheffield",
+     "people": 3327,
+     "jobs": 1518,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500367595",
+     "name": "Stockbridge",
+     "people": 2018,
+     "jobs": 1362,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500334340",
+     "name": "Lanesborough",
+     "people": 3038,
+     "jobs": 700,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500313345",
+     "name": "Cheshire",
+     "people": 3258,
+     "jobs": 527,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500321360",
+     "name": "Egremont",
+     "people": 1372,
+     "jobs": 502,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500328180",
+     "name": "Hancock",
+     "people": 757,
+     "jobs": 414,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500345420",
+     "name": "New Marlborough",
+     "people": 1528,
+     "jobs": 384,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500377990",
+     "name": "West Stockbridge",
+     "people": 1343,
+     "jobs": 366,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500351580",
+     "name": "Otis",
+     "people": 1634,
+     "jobs": 307,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500304545",
+     "name": "Becket",
+     "people": 1931,
+     "jobs": 252,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500330315",
+     "name": "Hinsdale",
+     "people": 1919,
+     "jobs": 218,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500314010",
+     "name": "Clarksburg",
+     "people": 1657,
+     "jobs": 201,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500353050",
+     "name": "Peru",
+     "people": 814,
+     "jobs": 142,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500342460",
+     "name": "Monterey",
+     "people": 1095,
+     "jobs": 133,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500356795",
+     "name": "Richmond",
+     "people": 1407,
+     "jobs": 114,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500300975",
+     "name": "Alford",
+     "people": 486,
+     "jobs": 100,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500373335",
+     "name": "Washington",
+     "people": 494,
+     "jobs": 82,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500380685",
+     "name": "Windsor",
+     "people": 831,
+     "jobs": 68,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500324120",
+     "name": "Florida",
+     "people": 694,
+     "jobs": 65,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500371095",
+     "name": "Tyringham",
+     "people": 427,
+     "jobs": 63,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500360225",
+     "name": "Savoy",
+     "people": 645,
+     "jobs": 58,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501540990",
+     "name": "Middlefield",
+     "people": 385,
+     "jobs": 53,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500343300",
+     "name": "Mount Washington",
+     "people": 160,
+     "jobs": 42,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500344385",
+     "name": "New Ashford",
+     "people": 250,
+     "jobs": 20,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "American Institute for Economic Research",
+    "Geekcorps",
+    "Black Rock FC",
+    "Williams College Museum of Art"
+   ],
+   "parts": {
+    "jobs not on the map yet": 23.8,
+    "jobs in its best map area": 13.8,
+    "a busy center": 6.1,
+    "people": 9.8,
+    "famous names not on the map": 2.1,
+    "close to what we have": 0.0
+   },
+   "adjusted": {
+    "points": 3,
+    "why": "Its museums, music and theater festivals matter far more to the map than their job counts suggest."
+   },
+   "score": 58.6,
+   "target": 110,
+   "status": "to do",
+   "depth": "full",
+   "order": 19,
+   "wave": 3,
+   "reach": 0.856
+  },
+  {
+   "id": "greenfield",
+   "name": "Greenfield area",
+   "at": [
+    -72.5279,
+    42.5839
+   ],
+   "people": 77704,
+   "jobs": 27325,
+   "mapped": 0.0,
+   "variety": 0.839,
+   "knownFor": [
+    "manufacturing",
+    "government",
+    "education"
+   ],
+   "noIndustry": [],
+   "distance": 110,
+   "busiest": 2030,
+   "after": 0.757,
+   "areas": [
+    {
+     "name": "Greenfield",
+     "towns": [
+      "Greenfield",
+      "Montague",
+      "Gill"
+     ],
+     "center": [
+      -72.5634,
+      42.6097
+     ],
+     "jobs": 12434,
+     "hot": [
+      [
+       -72.5926,
+       42.5958,
+       780
+      ],
+      [
+       -72.5804,
+       42.6142,
+       514
+      ],
+      [
+       -72.5218,
+       42.5975,
+       440
+      ],
+      [
+       -72.623,
+       42.5767,
+       402
+      ],
+      [
+       -72.6012,
+       42.5927,
+       402
+      ]
+     ]
+    },
+    {
+     "name": "Athol",
+     "towns": [
+      "Athol",
+      "Orange"
+     ],
+     "center": [
+      -72.2456,
+      42.5878
+     ],
+     "jobs": 4456,
+     "hot": [
+      [
+       -72.2243,
+       42.5964,
+       392
+      ],
+      [
+       -72.2302,
+       42.5934,
+       337
+      ],
+      [
+       -72.202,
+       42.5733,
+       307
+      ],
+      [
+       -72.2855,
+       42.5874,
+       226
+      ],
+      [
+       -72.3006,
+       42.5771,
+       185
+      ]
+     ]
+    },
+    {
+     "name": "Deerfield",
+     "towns": [
+      "Deerfield",
+      "Conway"
+     ],
+     "center": [
+      -72.6366,
+      42.5106
+     ],
+     "jobs": 3783,
+     "hot": [
+      [
+       -72.6072,
+       42.4836,
+       604
+      ],
+      [
+       -72.6066,
+       42.5419,
+       550
+      ],
+      [
+       -72.6117,
+       42.4973,
+       277
+      ],
+      [
+       -72.6154,
+       42.4755,
+       272
+      ],
+      [
+       -72.6143,
+       42.4916,
+       229
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2501127060",
+     "name": "Greenfield",
+     "people": 17768,
+     "jobs": 9865,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501116670",
+     "name": "Deerfield",
+     "people": 5090,
+     "jobs": 3716,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502702480",
+     "name": "Athol",
+     "people": 11945,
+     "jobs": 3616,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501142285",
+     "name": "Montague",
+     "people": 8580,
+     "jobs": 2782,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501151265",
+     "name": "Orange",
+     "people": 7569,
+     "jobs": 1947,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501125730",
+     "name": "Gill",
+     "people": 1551,
+     "jobs": 689,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501161135",
+     "name": "Shelburne",
+     "people": 1884,
+     "jobs": 648,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501121780",
+     "name": "Erving",
+     "people": 1665,
+     "jobs": 524,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501105560",
+     "name": "Bernardston",
+     "people": 2102,
+     "jobs": 504,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501112505",
+     "name": "Charlemont",
+     "people": 1185,
+     "jobs": 485,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501147835",
+     "name": "Northfield",
+     "people": 2866,
+     "jobs": 406,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501109595",
+     "name": "Buckland",
+     "people": 1816,
+     "jobs": 385,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501115200",
+     "name": "Conway",
+     "people": 1761,
+     "jobs": 268,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501114885",
+     "name": "Colrain",
+     "people": 1606,
+     "jobs": 225,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501102095",
+     "name": "Ashfield",
+     "people": 1695,
+     "jobs": 210,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501135285",
+     "name": "Leyden",
+     "people": 734,
+     "jobs": 210,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501161905",
+     "name": "Shutesbury",
+     "people": 1717,
+     "jobs": 172,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501135180",
+     "name": "Leverett",
+     "people": 1865,
+     "jobs": 167,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501145490",
+     "name": "New Salem",
+     "people": 983,
+     "jobs": 132,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501158335",
+     "name": "Rowe",
+     "people": 424,
+     "jobs": 103,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501174525",
+     "name": "Wendell",
+     "people": 924,
+     "jobs": 88,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501129475",
+     "name": "Hawley",
+     "people": 353,
+     "jobs": 83,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501129650",
+     "name": "Heath",
+     "people": 723,
+     "jobs": 69,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501142040",
+     "name": "Monroe",
+     "people": 118,
+     "jobs": 19,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501173265",
+     "name": "Warwick",
+     "people": 780,
+     "jobs": 12,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Yankee Candle Company",
+    "Northfield Mount Hermon School",
+    "The L. S. Starrett Company"
+   ],
+   "parts": {
+    "jobs not on the map yet": 19.7,
+    "jobs in its best map area": 11.1,
+    "a busy center": 3.6,
+    "people": 8.8,
+    "famous names not on the map": 2.2,
+    "close to what we have": 3.4
+   },
+   "adjusted": null,
+   "score": 48.8,
+   "target": 80,
+   "status": "to do",
+   "depth": "medium",
+   "order": 20,
+   "wave": 3,
+   "reach": 0.861
+  },
+  {
+   "id": "falmouth",
+   "name": "Falmouth and Bourne area",
+   "at": [
+    -70.5776,
+    41.628
+   ],
+   "people": 68029,
+   "jobs": 25156,
+   "mapped": 0.0,
+   "variety": 0.847,
+   "knownFor": [
+    "arts and recreation",
+    "construction",
+    "government",
+    "retail"
+   ],
+   "noIndustry": [
+    "construction"
+   ],
+   "distance": 92,
+   "busiest": 2127,
+   "after": 0.949,
+   "areas": [
+    {
+     "name": "Falmouth",
+     "towns": [
+      "Falmouth"
+     ],
+     "center": [
+      -70.6004,
+      41.5678
+     ],
+     "jobs": 9577,
+     "hot": [
+      [
+       -70.6231,
+       41.5631,
+       973
+      ],
+      [
+       -70.595,
+       41.5618,
+       849
+      ],
+      [
+       -70.6209,
+       41.5595,
+       678
+      ],
+      [
+       -70.6362,
+       41.5601,
+       551
+      ],
+      [
+       -70.6032,
+       41.5552,
+       540
+      ]
+     ]
+    },
+    {
+     "name": "Mashpee",
+     "towns": [
+      "Mashpee",
+      "Falmouth"
+     ],
+     "center": [
+      -70.4913,
+      41.6236
+     ],
+     "jobs": 5209,
+     "hot": [
+      [
+       -70.4901,
+       41.6168,
+       1078
+      ],
+      [
+       -70.4983,
+       41.6567,
+       655
+      ],
+      [
+       -70.4933,
+       41.5997,
+       500
+      ],
+      [
+       -70.4909,
+       41.6215,
+       290
+      ],
+      [
+       -70.4612,
+       41.6315,
+       272
+      ]
+     ]
+    },
+    {
+     "name": "Bourne",
+     "towns": [
+      "Bourne"
+     ],
+     "center": [
+      -70.5584,
+      41.7628
+     ],
+     "jobs": 4659,
+     "hot": [
+      [
+       -70.588,
+       41.7323,
+       504
+      ],
+      [
+       -70.5357,
+       41.7996,
+       482
+      ],
+      [
+       -70.5961,
+       41.7414,
+       453
+      ],
+      [
+       -70.5798,
+       41.7445,
+       283
+      ],
+      [
+       -70.5384,
+       41.7891,
+       201
+      ]
+     ]
+    },
+    {
+     "name": "Falmouth",
+     "towns": [
+      "Falmouth",
+      "Bourne"
+     ],
+     "center": [
+      -70.6063,
+      41.6387
+     ],
+     "jobs": 2740,
+     "hot": [
+      [
+       -70.6183,
+       41.608,
+       378
+      ],
+      [
+       -70.6206,
+       41.6252,
+       289
+      ],
+      [
+       -70.5732,
+       41.6753,
+       213
+      ],
+      [
+       -70.5988,
+       41.621,
+       158
+      ],
+      [
+       -70.6028,
+       41.6133,
+       144
+      ]
+     ]
+    },
+    {
+     "name": "Bourne",
+     "towns": [
+      "Bourne"
+     ],
+     "center": [
+      -70.6013,
+      41.7066
+     ],
+     "jobs": 1694,
+     "hot": [
+      [
+       -70.6251,
+       41.7394,
+       322
+      ],
+      [
+       -70.5974,
+       41.7011,
+       171
+      ],
+      [
+       -70.5866,
+       41.6984,
+       154
+      ],
+      [
+       -70.5969,
+       41.694,
+       114
+      ],
+      [
+       -70.6053,
+       41.6848,
+       105
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500123105",
+     "name": "Falmouth",
+     "people": 32517,
+     "jobs": 12770,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500107175",
+     "name": "Bourne",
+     "people": 20452,
+     "jobs": 7096,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500139100",
+     "name": "Mashpee",
+     "people": 15060,
+     "jobs": 5290,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Woods Hole Oceanographic Institution",
+    "Marine Biological Laboratory"
+   ],
+   "parts": {
+    "jobs not on the map yet": 19.2,
+    "jobs in its best map area": 10.1,
+    "a busy center": 3.7,
+    "people": 8.6,
+    "famous names not on the map": 2.6,
+    "close to what we have": 4.5
+   },
+   "adjusted": null,
+   "score": 48.7,
+   "target": 75,
+   "status": "to do",
+   "depth": "medium",
+   "order": 21,
+   "wave": 3,
+   "reach": 0.868
+  },
+  {
+   "id": "gloucester",
+   "name": "Gloucester area",
+   "at": [
+    -70.6839,
+    42.6182
+   ],
+   "people": 45791,
+   "jobs": 15337,
+   "mapped": 0.0,
+   "variety": 0.852,
+   "knownFor": [
+    "manufacturing",
+    "hotels and restaurants"
+   ],
+   "noIndustry": [],
+   "distance": 44,
+   "busiest": 2946,
+   "after": 0.986,
+   "areas": [
+    {
+     "name": "Gloucester",
+     "towns": [
+      "Gloucester",
+      "Rockport"
+     ],
+     "center": [
+      -70.6554,
+      42.623
+     ],
+     "jobs": 11391,
+     "hot": [
+      [
+       -70.6466,
+       42.6271,
+       2946
+      ],
+      [
+       -70.6572,
+       42.6215,
+       703
+      ],
+      [
+       -70.6661,
+       42.6094,
+       693
+      ],
+      [
+       -70.6859,
+       42.6288,
+       476
+      ],
+      [
+       -70.6586,
+       42.6144,
+       368
+      ]
+     ]
+    },
+    {
+     "name": "Manchester-by-the-Sea",
+     "towns": [
+      "Manchester-by-the-Sea",
+      "Essex",
+      "Gloucester"
+     ],
+     "center": [
+      -70.7575,
+      42.6097
+     ],
+     "jobs": 3732,
+     "hot": [
+      [
+       -70.7238,
+       42.5897,
+       385
+      ],
+      [
+       -70.8044,
+       42.6341,
+       357
+      ],
+      [
+       -70.7962,
+       42.5822,
+       340
+      ],
+      [
+       -70.7747,
+       42.5802,
+       168
+      ],
+      [
+       -70.7743,
+       42.6291,
+       152
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500926150",
+     "name": "Gloucester",
+     "people": 29729,
+     "jobs": 11150,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500937995",
+     "name": "Manchester-by-the-Sea",
+     "people": 5395,
+     "jobs": 1648,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500921850",
+     "name": "Essex",
+     "people": 3675,
+     "jobs": 1522,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500957880",
+     "name": "Rockport",
+     "people": 6992,
+     "jobs": 1017,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Gorton's of Gloucester",
+    "C. B. Fisk"
+   ],
+   "parts": {
+    "jobs not on the map yet": 16.4,
+    "jobs in its best map area": 10.7,
+    "a busy center": 4.5,
+    "people": 7.8,
+    "famous names not on the map": 1.7,
+    "close to what we have": 7.4
+   },
+   "adjusted": null,
+   "score": 48.5,
+   "target": 60,
+   "status": "to do",
+   "depth": "medium",
+   "order": 22,
+   "wave": 3,
+   "reach": 0.872
+  },
+  {
+   "id": "oak-bluffs",
+   "name": "Martha's Vineyard",
+   "at": [
+    -70.5927,
+    41.4243
+   ],
+   "people": 20530,
+   "jobs": 8020,
+   "mapped": 0.0,
+   "variety": 0.863,
+   "knownFor": [
+    "arts and recreation",
+    "construction",
+    "government",
+    "retail"
+   ],
+   "noIndustry": [
+    "construction"
+   ],
+   "distance": 112,
+   "busiest": 920,
+   "after": 0.671,
+   "areas": [
+    {
+     "name": "Oak Bluffs",
+     "towns": [
+      "Oak Bluffs",
+      "Tisbury",
+      "Edgartown",
+      "West Tisbury"
+     ],
+     "center": [
+      -70.592,
+      41.4294
+     ],
+     "jobs": 5378,
+     "hot": [
+      [
+       -70.5796,
+       41.4607,
+       491
+      ],
+      [
+       -70.5571,
+       41.458,
+       417
+      ],
+      [
+       -70.6073,
+       41.3942,
+       353
+      ],
+      [
+       -70.6524,
+       41.4185,
+       265
+      ],
+      [
+       -70.5952,
+       41.4534,
+       174
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500750390",
+     "name": "Oak Bluffs",
+     "people": 5341,
+     "jobs": 2454,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500721150",
+     "name": "Edgartown",
+     "people": 5168,
+     "jobs": 2069,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500769940",
+     "name": "Tisbury",
+     "people": 4815,
+     "jobs": 1867,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500778235",
+     "name": "West Tisbury",
+     "people": 3555,
+     "jobs": 1186,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500713800",
+     "name": "Chilmark",
+     "people": 1212,
+     "jobs": 292,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500701585",
+     "name": "Aquinnah",
+     "people": 439,
+     "jobs": 152,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [],
+   "parts": {
+    "jobs not on the map yet": 12.9,
+    "jobs in its best map area": 7.9,
+    "a busy center": 2.1,
+    "people": 6.2,
+    "famous names not on the map": 0.0,
+    "close to what we have": 3.3
+   },
+   "adjusted": null,
+   "score": 32.4,
+   "target": 45,
+   "status": "to do",
+   "depth": "light",
+   "order": 23,
+   "wave": 3,
+   "reach": 0.874
+  },
+  {
+   "id": "nantucket",
+   "name": "Nantucket area",
+   "at": [
+    -70.0866,
+    41.2704
+   ],
+   "people": 14255,
+   "jobs": 6694,
+   "mapped": 0.0,
+   "variety": 0.852,
+   "knownFor": [
+    "construction",
+    "arts and recreation",
+    "business support"
+   ],
+   "noIndustry": [
+    "construction",
+    "business support"
+   ],
+   "distance": 147,
+   "busiest": 1010,
+   "after": 0.907,
+   "areas": [
+    {
+     "name": "Nantucket",
+     "towns": [
+      "Nantucket"
+     ],
+     "center": [
+      -70.0879,
+      41.2706
+     ],
+     "jobs": 6071,
+     "hot": [
+      [
+       -70.0992,
+       41.2761,
+       397
+      ],
+      [
+       -70.102,
+       41.2766,
+       363
+      ],
+      [
+       -70.0871,
+       41.2671,
+       313
+      ],
+      [
+       -70.0773,
+       41.263,
+       200
+      ],
+      [
+       -70.0967,
+       41.2855,
+       183
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2501943790",
+     "name": "Nantucket",
+     "people": 14255,
+     "jobs": 6694,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [],
+   "parts": {
+    "jobs not on the map yet": 12.0,
+    "jobs in its best map area": 8.3,
+    "a busy center": 2.3,
+    "people": 5.5,
+    "famous names not on the map": 0.0,
+    "close to what we have": 1.2
+   },
+   "adjusted": null,
+   "score": 29.3,
+   "target": 40,
+   "status": "to do",
+   "depth": "light",
+   "order": 24,
+   "wave": 3,
+   "reach": 0.875
+  }
+ ]
+}

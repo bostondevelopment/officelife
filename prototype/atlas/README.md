@@ -92,3 +92,15 @@ Fields:
 `shapes` makes the lit shell for each entry, and `compile` writes `public/atlas/<id>/plain.json`. A building drops out by itself once a site claims it.
 
 `shapes` also uses the floor count for towers whose mapped height is too low: 6 to 40 floors, footprint under 4,000 square metres, and not one of our sites.
+
+## State plans
+
+We cover whole states in order. `rollout.py` divides a state into sections, places map areas over its jobs, and ranks them. `states/STATE/` holds:
+
+| File | What it is |
+|---|---|
+| `profile.json` | This state's sources: job and population figures, parcel services and which counties each covers, what the use codes mean, where facts are proven, and local quirks |
+| `adjust.json` | Judgment: names, moved towns, extra sections and score changes of up to 15 points, each with a reason |
+| `plan.json`, `PLAN.md`, `map.svg` | Generated. The same data always gives the same plan. Do not edit |
+
+Start a state with `rollout.py enter`, then `sources`, `parcels`, `plan`. Use `next` for the areas to do now and `find` to look up a town. An area counts as captured when it holds at least 60% of the organizations its jobs call for, measured against our fullest map (`states/benchmark.json`). Downloads are kept in `cache/`, outside git.

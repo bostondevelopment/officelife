@@ -348,6 +348,12 @@ def compile_():
     import shutil
     tax, orgs, terr = check()
     write(OUT / "index.json", {"territories": [{"id": k, "name": t["record"]["name"], "parent": t["record"].get("parent")} for k, t in sorted(terr.items(), key=lambda x: (not x[1]["record"].get("default"), x[1]["record"]["name"])) if (ROOT / f"territories/{k}/cache/sites.json").exists()], **{k: v for k, v in tax.items()}})
+    # Every organization and the area it is in, so search and connections can point from one area to another.
+    where = {}
+    for oid, o in orgs.items():
+        for p in o["presences"]:
+            if p["status"] == "open": where.setdefault((p["site"].split(":")[0], oid), {"id": oid, "name": o["name"], "industry": o["industries"][0], "territory": p["site"].split(":")[0], "site": p["site"].split(":")[1]})
+    write(OUT / "everywhere.json", sorted(where.values(), key=lambda x: (x["name"].lower(), x["territory"])))
     for tid, t in terr.items():
         cache = ROOT / f"territories/{tid}/cache"
         if not (cache / "sites.json").exists(): print(f"{tid}: run shapes first, skipped"); continue
@@ -467,17 +473,20 @@ def coverage(only=None):
         old = sorted(i for i, o in here.items() if any((today - datetime.date.fromisoformat((f["checked"] + "-01-01")[:10])).days > 180 for f in o["facts"])); print(f"\nLast checked over 6 months ago ({len(old)}): {', '.join(old)}")
 
 def new_territory(tid, name, lng, lat, *more):
-    """--like SIBLING copies the time zone, state and parcel service from a city in the same state. --km WIDTH HEIGHT sets the area, --tz the time zone."""
+    """--state XX takes the time zone and parcel service from that state's profile (see rollout.py). --like SIBLING copies the time zone, state and parcel service from a city in the same state. --km WIDTH HEIGHT sets the area, --tz the time zone."""
     d = ROOT / f"territories/{tid}"
     if d.exists(): die(f"{tid} already exists")
     like = read(ROOT / f"territories/{more[more.index('--like') + 1]}/territory.json") if "--like" in more else {}
-    if not like and "--tz" not in more: die("give --like CITY for a city in the same state, or --tz, for example --tz America/Chicago")
+    if "--state" in more:
+        import rollout
+        st = more[more.index("--state") + 1]; like = {**like, **rollout.here(st, lng, lat), "state": st}
+    if not like and "--tz" not in more: die("give --state XX, or --like CITY for a city in the same state, or --tz, for example --tz America/Chicago")
     kw, kh = map(float, more[more.index("--km") + 1:][:2]) if "--km" in more else (10, 8)
     lng, lat = float(lng), float(lat); dx, dy = kw / 2 / (111.32 * math.cos(math.radians(lat))), kh / 2 / 110.99
     try: rel = curl("https://stac.overturemaps.org/catalog.json")["latest"]
     except Exception: rel = like.get("buildings", {}).get("release") or die("could not read the latest building release; try again, or use --like")
     (d / "sites").mkdir(parents=True)
-    write(d / "territory.json", {"$schema": "../../schema/territory.schema.json", "id": tid, "name": name, **{k: like[k] for k in ("parent", "country") if k in like}, "timezone": more[more.index("--tz") + 1] if "--tz" in more else like.get("timezone"), "origin": [lng, lat], "bbox": [round(lng - dx, 3), round(lat - dy, 3), round(lng + dx, 3), round(lat + dy, 3)], "home": {"center": [lng, lat], "zoom": 14, "pitch": 60, "bearing": -18}, "buildings": {"provider": "overture", "release": rel}, "parcels": like.get("parcels"), "transit": None}, True)
+    write(d / "territory.json", {"$schema": "../../schema/territory.schema.json", "id": tid, "name": name, **{k: like[k] for k in ("parent", "state", "country") if k in like}, "timezone": more[more.index("--tz") + 1] if "--tz" in more else like.get("timezone"), "origin": [lng, lat], "bbox": [round(lng - dx, 3), round(lat - dy, 3), round(lng + dx, 3), round(lat + dy, 3)], "home": {"center": [lng, lat], "zoom": 14, "pitch": 60, "bearing": -18}, "buildings": {"provider": "overture", "release": rel}, "parcels": like.get("parcels"), "transit": None}, True)
     write(d / "plain.json", [], True)
     print(f"Made territories/{tid}, building data {rel}. " + f"Next: fetch {tid}, then survey.py rank.")
 

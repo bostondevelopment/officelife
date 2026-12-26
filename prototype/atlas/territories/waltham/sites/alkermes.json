@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "alkermes",
+  "name": "900 Winter Street",
+  "type": "lab",
+  "address": "900 Winter Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "76caa1f7"
+    ]
+  }
+}
