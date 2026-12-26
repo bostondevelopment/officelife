@@ -26,5 +26,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "With a $5,000 cap per work, the Rose's first director used a $50,000 gift to buy art including Warhol, Johns and Rauschenberg.",
+      "source": "https://en.wikipedia.org/wiki/Rose_Art_Museum"
+    }
+  ]
 }

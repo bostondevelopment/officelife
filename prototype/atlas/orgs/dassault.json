@@ -36,5 +36,11 @@
     }
   ],
   "people": [],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Dassault Systèmes began as an aircraft maker's spinoff, an R&D lab of 20 or so people with one brand, CATIA.",
+      "source": "https://www.3ds.com/newsroom/corporate-blog/dassault-systemes-40-french-startup-global-enterprise"
+    }
+  ]
 }

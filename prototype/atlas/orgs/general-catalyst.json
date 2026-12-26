@@ -43,5 +43,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The firm says it hatched the travel search site Kayak together with founders Paul English and Steve Hafner.",
+      "source": "https://generalcatalyst.com/stories/hatching-success"
+    }
+  ]
 }

@@ -31,5 +31,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The software brain in Vecna's warehouse robots grew out of BEAR, a humanoid rescue robot.",
+      "source": "https://en.wikipedia.org/wiki/Vecna_Robotics"
+    }
+  ]
 }

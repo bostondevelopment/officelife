@@ -26,5 +26,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "MLRI advanced the Chapter 40B zoning reforms of 1969, which it credits with creating over 50,000 affordable homes.",
+      "source": "https://mlri.org/history"
+    }
+  ]
 }

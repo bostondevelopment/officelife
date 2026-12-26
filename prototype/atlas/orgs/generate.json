@@ -42,5 +42,12 @@
       "source": "https://finviz.com/news/421549/generate-biomedicines-reports-third-quarter-2026-financial-results-and-provides-business-update",
       "checked": "2026-12-25"
     }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Generate grew from two Flagship projects, FL56 and FL57, one starting from protein shapes and one from sequences, that fused in 2019.",
+      "source": "https://www.flagshippioneering.com/companies/generate-biosciences"
+    }
   ]
 }

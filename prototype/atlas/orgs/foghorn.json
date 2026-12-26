@@ -38,5 +38,12 @@
       "source": "https://ir.foghorntx.com/news-releases/news-release-details/foghorn-therapeutics-strengthens-financial-leadership-0",
       "checked": "2026-12-25"
     }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Foghorn grew partly from a link its co-founder Cigall Kadoch spotted while still a graduate student at Stanford.",
+      "source": "https://flagshippioneering.com/stories/a-conversation-with-cigall-kadoch"
+    }
   ]
 }

@@ -31,5 +31,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It opened on November 10, 1870, as the first bank in Watertown.",
+      "source": "https://en.wikipedia.org/wiki/Watertown_Savings_Bank_Building"
+    }
+  ]
 }

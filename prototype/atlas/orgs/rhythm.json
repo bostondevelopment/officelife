@@ -43,5 +43,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its drug setmelanotide became in 2020 the first FDA-approved treatment for certain rare genetic forms of obesity.",
+      "source": "https://en.wikipedia.org/wiki/Setmelanotide"
+    }
+  ]
 }

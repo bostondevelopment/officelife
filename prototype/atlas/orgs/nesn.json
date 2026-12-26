@@ -31,5 +31,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 2006 NESN became the first regional sports network to show all its Major League Baseball games in high definition.",
+      "source": "https://en.wikipedia.org/wiki/NESN"
+    }
+  ]
 }

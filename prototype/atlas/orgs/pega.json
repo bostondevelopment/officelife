@@ -45,5 +45,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Pega founder Alan Trefler is a chess master who beat the odds to tie for first at the 1975 World Open.",
+      "source": "https://www.pega.com/node/132071"
+    }
+  ]
 }

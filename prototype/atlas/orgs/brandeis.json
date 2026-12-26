@@ -57,5 +57,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The campus's Usen Castle was built in 1928 in the style of a Norman castle, and students lived in it until 2017.",
+      "source": "https://en.wikipedia.org/wiki/Usen_Castle"
+    }
+  ]
 }

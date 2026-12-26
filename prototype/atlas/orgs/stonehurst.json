@@ -24,5 +24,11 @@
   ],
   "facts": [],
   "people": [],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It is believed to be the only home designed together by H.H. Richardson and Frederick Law Olmsted that is open to the public.",
+      "source": "https://en.wikipedia.org/wiki/Robert_Treat_Paine_Estate"
+    }
+  ]
 }

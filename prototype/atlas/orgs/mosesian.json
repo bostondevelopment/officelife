@@ -32,5 +32,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its home is an 1894 manufacturing shop of the U.S. Army's Watertown Arsenal.",
+      "source": "https://en.wikipedia.org/wiki/Mosesian_Center_for_the_Arts"
+    }
+  ]
 }

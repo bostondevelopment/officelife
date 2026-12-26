@@ -32,5 +32,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 1933 the NBER lent economist Simon Kuznets to Washington to lead a pioneering study of America's national income.",
+      "source": "https://apps.bea.gov/scb/2020/10-october/1020-origins-scb.htm"
+    }
+  ]
 }

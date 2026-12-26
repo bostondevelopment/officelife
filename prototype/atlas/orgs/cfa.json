@@ -31,5 +31,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 1850, astronomers at the Harvard Observatory here made the first daguerreotype of a star, Vega.",
+      "source": "https://en.wikipedia.org/wiki/Harvard_College_Observatory"
+    }
+  ]
 }

@@ -27,5 +27,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "American Tower bought old AT&T Long Lines microwave relay towers and turned them into cell towers, lifting off the giant horn antennas.",
+      "source": "https://en.wikipedia.org/wiki/American_Tower"
+    }
+  ]
 }

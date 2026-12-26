@@ -31,5 +31,12 @@
       "source": "https://investors.wynnresorts.com/management/jenny-holaday",
       "checked": "2026-12-25"
     }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its public Harborwalk has gardens, a picnic park, viewing decks and waterfront paths for both walkers and cyclists.",
+      "source": "https://www.encorebostonharbor.com/amenities/harborwalk"
+    }
   ]
 }

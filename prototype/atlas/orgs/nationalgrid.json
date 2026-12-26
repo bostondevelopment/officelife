@@ -26,5 +26,11 @@
       "checked": "2026-12-26"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "National Grid runs the Sandy Pond converter station, part of the world's first multi-terminal bipole high-voltage DC system.",
+      "source": "https://www.tdworld.com/overhead-transmission/national-grid-and-abb-celebrate-25th-anniversary-hvdc-new-england"
+    }
+  ]
 }

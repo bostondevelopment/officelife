@@ -19,5 +19,11 @@
   ],
   "facts": [],
   "people": [],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The name, from \"accent on the future\", was suggested by Kim Petersen, a Danish employee in the Oslo office.",
+      "source": "https://en.wikipedia.org/wiki/Accenture"
+    }
+  ]
 }

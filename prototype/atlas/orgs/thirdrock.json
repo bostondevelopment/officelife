@@ -44,5 +44,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Third Rock is named for Earth, the third rock from the sun, inspired by a news report rather than the TV show.",
+      "source": "https://fortune.com/2015/02/19/third-rock-ventures-giving-birth-to-a-new-generation-of-biotechs/"
+    }
+  ]
 }
