@@ -46,6 +46,7 @@ ROUND is a folder under atlas/drafts/. It holds:
 The log is written to ROUND/import.log (a dry run puts it in the temporary folder and prints where).
 """
 import collections, copy, datetime, hashlib, json, math, pathlib, re, shutil, subprocess, sys, tempfile, warnings
+from atlas import storefront
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
@@ -228,6 +229,7 @@ def run(P, tid, round_name):
             a = k.get("address", {})
             if not ok(a): leave("address not confirmed", f"address {a.get('verdict')} {k.get('note', '')}"); continue
             pl = o.get("place") or {}
+            if storefront(pl.get("role")): leave("shop or restaurant", f"{pl.get('role')} is a storefront, not a workplace for the map"); continue
             if banned(a.get("source") or pl.get("source")): leave("only proof is a banned site", "the only proof of its address is a banned domain"); continue
             joined = joined_of.get(i); chosen = D["place"].get(i)
             if chosen == "campus" and i not in CAMPUS: sys.exit(f"decisions.json: \"place\" says campus for {i}, but \"campus\" has no entry")
@@ -350,6 +352,7 @@ def run(P, tid, round_name):
     extras += [{**x, "_decided": True} for x in D["add_extra"]]
     attached = []
     def rule(x, o, b, role):
+        if storefront(role): out("shop or restaurant", f"extra {o} {b}: {role} is a storefront"); return False
         if f"{o}:{b}" in D["skip_extra"]: out("extra building skipped by decision", f"extra {o} {b}: skipped by hand"); return False
         if not x.get("_decided") and GONE.search(role + " " + x.get("_note", "")): out("not moved in or leaving", f"extra {o} {b}: not moved in or leaving: {role} | {x.get('_note', '')}"); return False
         if not orgfile(o).exists():

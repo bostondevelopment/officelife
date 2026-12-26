@@ -17,7 +17,7 @@
 
 Building survey and scorecard: survey.py. Importing a research round: import_round.py. Logos: logos.py.
 """
-import array, datetime, json, math, pathlib, subprocess, sys, warnings
+import array, datetime, json, math, pathlib, re, subprocess, sys, warnings
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse
 
@@ -29,6 +29,10 @@ def write(p, o, pretty=False):
     p = pathlib.Path(p); p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(o, ensure_ascii=False, **({"indent": 2} if pretty else {"separators": (",", ":")})) + "\n")
 def die(msg): sys.exit(f"atlas: {msg}")
+
+# The map shows where organizations work, not where people shop or eat. A chain's corporate office belongs; its shops and restaurants do not.
+STOREFRONT = re.compile(r"(?:(?!and\b|repair\b|machine\b)[\w'-]+ ){0,2}(?:restaurant|caf[eé]|coffee shop|bar|pub|diner|store|shop|boutique|supermarket|grocery|pharmacy)s?(?: and (?:restaurant|caf[eé]|bar|store|shop|market)s?)?(?: \(.*\))?", re.I)
+def storefront(role): return bool(STOREFRONT.fullmatch((role or "").strip()))
 
 # ---------------------------------------------------------------- records
 
@@ -110,6 +114,7 @@ def check(quiet=False):
             tid, _, sid = p.get("site", "").partition(":")
             if tid not in terr or sid not in terr[tid]["sites"]: bad.append(f"org {oid}: unknown site {p.get('site')}")
             elif p.get("status") == "open": used.add(p["site"])
+            if storefront(p.get("role")): bad.append(f"org {oid}: {p.get('role')!r} is a storefront; only corporate offices and other workplaces go on the map")
         for f in o.get("facts", []):
             if f.get("metric") not in ids["metrics"]: bad.append(f"org {oid}: unknown metric {f.get('metric')}")
             tp, _, sp = f.get("place", "").partition(":")

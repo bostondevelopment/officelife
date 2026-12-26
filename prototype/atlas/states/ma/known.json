@@ -257,8 +257,8 @@
   "fame": 38,
   "town": "Waltham",
   "unit": "2501772600",
-  "org": null,
-  "status": "missing"
+  "org": "brandeis",
+  "status": "on the map"
  },
  {
   "id": "Q503592",
@@ -1300,8 +1300,8 @@
   "fame": 12,
   "town": "Waltham",
   "unit": "2501772600",
-  "org": null,
-  "status": "missing"
+  "org": "bentley",
+  "status": "on the map"
  },
  {
   "id": "Q17007851",
@@ -2581,8 +2581,8 @@
   "fame": 6,
   "town": "Watertown",
   "unit": "2501773405",
-  "org": null,
-  "status": "missing"
+  "org": "hairenik",
+  "status": "on the map"
  },
  {
   "id": "Q4906701",
@@ -3236,8 +3236,8 @@
   "fame": 5,
   "town": "Watertown",
   "unit": "2501773405",
-  "org": null,
-  "status": "missing"
+  "org": "catholictv",
+  "status": "on the map"
  },
  {
   "id": "Q3392342",
@@ -3544,8 +3544,8 @@
   "fame": 5,
   "town": "Watertown",
   "unit": "2501773405",
-  "org": null,
-  "status": "missing"
+  "org": "nesn",
+  "status": "on the map"
  },
  {
   "id": "Q7059380",
@@ -4007,8 +4007,9 @@
   "fame": 4,
   "town": "Boston",
   "unit": "2502507000",
-  "org": "cheers",
-  "status": "on the map"
+  "org": null,
+  "status": "left out",
+  "why": "Not a workplace for this map: A restaurant; only corporate offices of restaurant and shop brands belong"
  },
  {
   "id": "Q1075379",
@@ -4204,7 +4205,7 @@
   "fame": 4,
   "town": "Boston",
   "unit": "2502507000",
-  "org": "historicnewengland",
+  "org": "lymanestate",
   "status": "on the map"
  },
  {
@@ -4719,8 +4720,9 @@
   "fame": 4,
   "town": "Boston",
   "unit": "2502507000",
-  "org": "unionoysterhouse",
-  "status": "on the map"
+  "org": null,
+  "status": "left out",
+  "why": "Not a workplace for this map: A restaurant; only corporate offices of restaurant and shop brands belong"
  },
  {
   "id": "Q7897209",

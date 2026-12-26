@@ -4461,19 +4461,6 @@
   },
   {
    "from": "lesley",
-   "to": "portersquarebooks",
-   "type": "client",
-   "label": "is landlord to",
-   "detail": "Lesley University is Porter Square Books' landlord at University Hall.",
-   "since": "2024-10",
-   "until": null,
-   "current": true,
-   "source": "https://www.shelf-awareness.com/theshelf/2024-08-20/porter_square_books_moving_flagship_cambridge_mass._store.html",
-   "how": "opened page",
-   "checked": "2026-12-25"
-  },
-  {
-   "from": "lesley",
    "to": "bunkerhill",
    "type": "partner",
    "label": "joint admissions with",

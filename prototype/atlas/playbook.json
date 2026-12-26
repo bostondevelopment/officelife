@@ -87,6 +87,14 @@
    "why": "A third of the links in the last Boston round had the wrong type or were out of date",
    "from": "boston-5",
    "learned": "2026-12-25"
+  },
+  {
+   "id": "no-storefronts",
+   "kind": "rule",
+   "what": "Leave out restaurants, cafes, bars and shops, however famous. Add a restaurant or shop brand only at its corporate office, never at a branch: Stop & Shop's headquarters, not a Stop & Shop store.",
+   "why": "The user removed five restaurants and shops that earlier rounds had added, because there would be too many of them and they are not offices",
+   "from": "user-2026-12-25",
+   "learned": "2026-12-25"
   }
  ],
  "covered": {
