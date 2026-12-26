@@ -4,10 +4,10 @@ import './style.css';
 import maplibregl from 'maplibre-gl';
 import { CityScene } from './scene.js';
 import { heights, sheet } from './sheets.js';
-import { Connections } from './connections/index.js';
+import { Connections, swatch } from './connections/index.js';
 import './phone.css'; // after the rest, so the phone layout wins
 import './filters/filters.css';
-import { Filters, PRESETS, drawable, floorArea, inDollars, money } from './filters/state.js';
+import { Filters, VIEWS, drawable, floorArea, inDollars, money } from './filters/state.js';
 import { mountFilters } from './filters/panel.js';
 import { TYPES } from './connections/arcs.js';
 import linkData from './connections/data.json';
@@ -17,9 +17,14 @@ import { Trains } from './trains.js';
 import { card } from './panel.js';
 import { Plain } from './plain.js';
 import { amount, best, esc } from './format.js';
+import { Book, enrich } from './pages/render.js';
+import { Pages } from './pages/index.js';
 
 const $ = id => document.getElementById(id);
 const load = (url, as = 'json') => fetch(url).then(r => { if (!r.ok) throw new Error(`${url}: ${r.status}`); return r[as](); });
+// Pages live in folders (boston/ey/), so everything the app loads is found from the site's root.
+const ROOT = import.meta.env.DEV ? '/' : new URL('.', document.baseURI).pathname;
+if (!document.querySelector('base')) document.head.prepend(Object.assign(document.createElement('base'), { href: ROOT }));
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const GROUND = '#0b1219';
 // Each light stands for `per` people or jobs; `spread` and `dot` are sizes in metres.
@@ -52,18 +57,18 @@ async function baseStyle() {
 }
 
 async function start() {
-  const index = await load('atlas/index.json'), asked = new URLSearchParams(location.search).get('territory');
+  const index = await load('atlas/index.json'), folder = location.pathname.startsWith(ROOT) ? location.pathname.slice(ROOT.length).split('/')[0] : '', asked = index.territories.some(t => t.id === folder) ? folder : new URLSearchParams(location.search).get('territory');
   const here = index.territories.find(t => t.id === asked) ?? index.territories[0], dir = `atlas/${here.id}`;
   const [style, T, sites, orgs, bin, plainList] = await Promise.all([baseStyle(), load(`${dir}/territory.json`), load(`${dir}/sites.json`), load(`${dir}/orgs.json`), load(`${dir}/city.bin`, 'arrayBuffer'), load(`${dir}/plain.json`).catch(() => [])]);
-  for (const o of orgs) { const p = profiles.orgs[o.id]; if (!p) continue; o.ownership = p.ownership; o.ticker = p.ticker; o.owner = p.parent; for (const f of p.facts ?? []) if (!best(o, f.metric)) o.facts.push(f); }
+  enrich(orgs, profiles);
   const industries = index.industries.filter(i => orgs.some(o => o.industries.includes(i.id))).sort((a, b) => a.order - b.order);
   document.title = `Office Life: ${T.name}`; $('map').setAttribute('aria-label', `3D map of ${T.name}`);
   // Organizations in the other areas we cover, for search and for connections that leave this one.
   const mine = new Set(orgs.map(o => o.id)), away = new Map();
   if (index.territories.length > 1) {
-    for (const x of await load('atlas/everywhere.json').catch(() => [])) if (x.territory !== here.id && !mine.has(x.id) && !away.has(x.id)) away.set(x.id, { ...x, area: index.territories.find(t => t.id === x.territory)?.name ?? x.territory, href: `${location.pathname}?territory=${x.territory}#${x.site}` });
+    for (const x of await load('atlas/everywhere.json').catch(() => [])) if (x.territory !== here.id && !mine.has(x.id) && !away.has(x.id)) away.set(x.id, { ...x, area: index.territories.find(t => t.id === x.territory)?.name ?? x.territory, href: `${ROOT}?territory=${x.territory}#${x.site}` });
     const pick = $('city'); pick.hidden = false; pick.replaceChildren(...index.territories.map(t => new Option(t.name, t.id, false, t.id === here.id)));
-    pick.onchange = () => { location.href = `${location.pathname}?territory=${pick.value}`; };
+    pick.onchange = () => { location.href = `${ROOT}?territory=${pick.value}`; };
   }
   const [w, s, e, n] = T.bbox, home = T.home, small = () => innerWidth <= 720;
   const map = new maplibregl.Map({
@@ -76,9 +81,12 @@ async function start() {
   const city = new CityScene({ background: unpack(bin, T.frame.mid, T.frame.step), sites, orgs, industries, activities: index.activities, casts: index.casts, frame: T.frame, mercator: maplibregl.MercatorCoordinate.fromLngLat(T.origin) });
   const filters = new Filters({ orgs, sites, industries, types: TYPES, links: drawable(linkData, new Set(orgs.map(o => o.id))) });
   const plain = new Plain(city, plainList, index['plain-reasons'] ?? []);
-  let trains = null;
+  let trains = null, pages = null;
+  /** The map's own address: the city if it is not the first, any filters, and the open building. */
+  let query = location.search;
+  const mapUrl = spot => { const q = new URLSearchParams(query); if (here !== index.territories[0]) q.set('territory', here.id); const t = q.toString().replaceAll('%2C', ','); return `${ROOT}${t ? `?${t}` : ''}${spot ? `#${spot.id}` : ''}`; };
   let links = null; // lines between organizations, a layer over the finished city
-  if (import.meta.env.DEV) window.app = { map, city, plain, filters, get trains() { return trains; } };
+  if (import.meta.env.DEV) window.app = { map, city, plain, filters, get trains() { return trains; }, get pages() { return pages; }, get links() { return links; } };
 
   const pool = [];
   let last = 0, spin = false, flight = 0, flying = null, arrived = true, opened = false;
@@ -86,14 +94,14 @@ async function start() {
   city.onChange = wake;
   const layer = {
     id: 'city', type: 'custom', renderingMode: '3d',
-    onAdd: (_, gl) => { city.attach(gl, map.getCanvas()); links ??= new Connections(city, filters, away); },
+    onAdd: (_, gl) => { city.attach(gl, map.getCanvas()); links ??= new Connections(city, filters, away); links.menu = ui; links.pick = (spot, i) => drawPanel(spot, i); },
     render: (_, args) => {
       const now = performance.now(), dt = Math.min(.1, (now - last) / 1000 || .016); last = now;
       links.before(); let moving = city.step(dt, map, args.defaultProjectionData.mainMatrix); moving = links.after(dt, map) || moving; moving = plain.step(dt, calm) || moving;
       if (trains?.step(calm ? 9 : dt, 512 * 2 ** map.getZoom() * city.unit, city.selected || city.measure ? .45 : 1)) moving = true;
       city.render(); drawCounts();
-      if (spin && !map.isMoving()) map.setBearing(map.getBearing() + dt * 2.4);
-      if (moving || spin) map.triggerRepaint();
+      if (spin && !map.isMoving()) map.setBearing(map.getBearing() + dt * (pages?.open ? 1.1 : 2.4));
+      if ((moving || spin) && !pages?.covered) map.triggerRepaint(); // a page scrolled over the picture needs no new frames
     },
   };
   map.on('style.load', () => {
@@ -102,7 +110,8 @@ async function start() {
     // On phones the open credits would cover the filters; the info button still shows them.
     if (small()) { const a = document.querySelector('.maplibregl-ctrl-attrib'); a?.classList.remove('maplibregl-compact-show'); a?.removeAttribute('open'); }
     map.setSky({ 'sky-color': '#070c12', 'horizon-color': '#16242f', 'fog-color': GROUND, 'sky-horizon-blend': .6, 'horizon-fog-blend': .6, 'fog-ground-blend': .85 });
-    map.addLayer(layer); $('status').hidden = true; document.body.classList.add('ready');
+    map.addLayer(layer); $('status').hidden = true; document.body.classList.add('ready'); map.resize(); // the window may have changed size while the city was loading
+    if (pages.start()) { if (T.transit) startTrains(); return; }
     const first = city.spots.find(x => x.id === decodeURIComponent(location.hash.slice(1)));
     if (first) select(first); else if (!calm) map.flyTo({ ...home, duration: 5200, essential: true });
     if (T.transit) startTrains();
@@ -118,9 +127,9 @@ async function start() {
     if (plain.chosen === p) return;
     if (p && city.selected) select(null);
     plain.choose(p); $('tip').hidden = true; $('panel').hidden = !p; document.body.classList.toggle('chosen', !!p); wake();
-    if (!p) { glide({ center: map.getCenter(), zoom: Math.min(map.getZoom(), 15.2), pitch: map.getPitch(), bearing: map.getBearing(), elevation: 0, padding: { right: 0, bottom: 0 } }, 900, () => map.setCenterClampedToGround(true)); return; }
+    if (!p) { glide({ center: map.getCenter(), zoom: Math.min(map.getZoom(), 15.2), pitch: map.getPitch(), bearing: map.getBearing(), elevation: 0, padding: { left: 0, right: 0, bottom: 0 } }, 900, () => map.setCenterClampedToGround(true)); return; }
     closeList(); if (small()) ui.close(); const el = $('panel'); el.innerHTML = plain.card(p); el.scrollTop = 0; $('close').onclick = () => { selectPlain(null); $('listBtn').focus(); };
-    glide({ center: place(p.center), zoom: Math.min(16.3, fit({ ...p, radius: Math.max(p.radius, 60) })), pitch: 60, bearing: map.getBearing() + 12, elevation: p.top * .5, padding: small() ? { right: 0, bottom: 58 + heights.half() } : { right: 300, bottom: 0 } }, 1800);
+    glide({ center: place(p.center), zoom: Math.min(16.3, fit({ ...p, radius: Math.max(p.radius, 60) })), pitch: 60, bearing: map.getBearing() + 12, elevation: p.top * .5, padding: small() ? { left: 0, right: 0, bottom: 58 + heights.half() } : { left: ui.isOpen() ? 400 : 0, right: 300, bottom: 0 } }, 1800);
   }
   function select(spot, { orbit = true } = {}) {
     if (plain.chosen) { if (spot) plain.choose(null); else { selectPlain(null); return; } }
@@ -128,19 +137,20 @@ async function start() {
     city.selected = spot; spin = false; $('tip').hidden = true;
     if (spot && small()) ui.close();
     $('panel').hidden = !spot; document.body.classList.toggle('chosen', !!spot);
-    history.replaceState(null, '', spot ? `#${spot.id}` : location.pathname + location.search);
+    if (!spot) city.focus = null;
+    if (!pages?.open) history.replaceState(null, '', mapUrl(spot));
     if (spot) {
       if (city.measure) setMode('city');
       drawPanel(spot); closeList();
       approach(spot, orbit);
-    } else glide({ center: map.getCenter(), zoom: Math.min(map.getZoom(), 15.2), pitch: Math.min(map.getPitch(), 62), bearing: map.getBearing(), elevation: 0, padding: { right: 0, bottom: 0 } }, 1200, () => map.setCenterClampedToGround(true));
+    } else glide({ center: map.getCenter(), zoom: Math.min(map.getZoom(), 15.2), pitch: Math.min(map.getPitch(), 62), bearing: map.getBearing(), elevation: 0, padding: { left: 0, right: 0, bottom: 0 } }, 1200, () => map.setCenterClampedToGround(true));
     wake();
   }
   function approach(spot, orbit) {
     // Aim at the middle of the lifted building, so scrolling in leads to its windows; look down into a ballpark.
     const campus = spot.radius > 130, park = !!spot.home; arrived = false;
     const signs = spot.tenants.length, back = campus ? 0 : signs > 4 ? (small() ? .45 : .15) : signs > 2 && small() ? .2 : 0; // leave room for a tall group of signs
-    glide({ center: place(campus ? spot.center : spot.roof), zoom: fit(spot) - back + (park ? .35 : 0), pitch: park ? 50 : campus ? 58 : 66, bearing: park ? spot.toward - 4 : map.getBearing() + 35, elevation: 62 + (campus ? 0 : spot.top * .55 + back * 130), padding: small() ? { right: 0, bottom: 58 + heights.half() } : { right: 300, bottom: 0 } }, 2600, () => { arrived = true; if (city.selected === spot && !calm && orbit && !park) { spin = true; wake(); } });
+    glide({ center: place(campus ? spot.center : spot.roof), zoom: fit(spot) - back + (park ? .35 : 0), pitch: park ? 50 : campus ? 58 : 66, bearing: park ? spot.toward - 4 : map.getBearing() + 35, elevation: 62 + (campus ? 0 : spot.top * .55 + back * 130), padding: small() ? { left: 0, right: 0, bottom: 58 + heights.half() } : { left: ui.isOpen() ? 400 : 0, right: 300, bottom: 0 } }, 2600, () => { arrived = true; if (city.selected === spot && !calm && orbit && !park) { spin = true; wake(); } });
   }
   /** Let go of the camera. If it was on its way down to street level, put it there without a jump. */
   function stop() {
@@ -162,7 +172,7 @@ async function start() {
     const frame = now => {
       if (id !== flight) return;
       const t = calm ? 1 : Math.min(1, Math.max(0, (now - t0) / ms)), k = t < .5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2, m = (x, y) => x + (y - x) * k;
-      map.jumpTo({ center: [m(c.lng, goal.lng), m(c.lat, goal.lat)], zoom: m(from.zoom, to.zoom) - Math.sin(Math.PI * k) * hop, pitch: m(from.pitch, to.pitch), bearing: from.bearing + turn * k, elevation: m(from.elevation, to.elevation), padding: { top: 0, left: 0, right: m(from.pad.right, to.padding.right), bottom: m(from.pad.bottom, to.padding.bottom) } });
+      map.jumpTo({ center: [m(c.lng, goal.lng), m(c.lat, goal.lat)], zoom: m(from.zoom, to.zoom) - Math.sin(Math.PI * k) * hop, pitch: m(from.pitch, to.pitch), bearing: from.bearing + turn * k, elevation: m(from.elevation, to.elevation), padding: { top: m(from.pad.top ?? 0, to.padding.top ?? 0), left: m(from.pad.left ?? 0, to.padding.left ?? 0), right: m(from.pad.right, to.padding.right), bottom: m(from.pad.bottom, to.padding.bottom) } });
       if (t < 1) requestAnimationFrame(frame); else { flying = null; done?.(); }
     };
     requestAnimationFrame(frame);
@@ -170,12 +180,15 @@ async function start() {
   const place = ([x, y]) => { const m = city.local.elements; return new maplibregl.MercatorCoordinate(m[12] + x * m[0], m[13] + y * m[5], 0).toLngLat(); };
 
   // ---- panel
-  function drawPanel(spot, open = 0) {
-    const el = $('panel'), many = spot.tenants.length > 1;
+  /** One organization's card. A shared building first asks which one you want: open is -1 for that list. */
+  function drawPanel(spot, open = spot.tenants.length > 1 ? -1 : 0) {
+    const el = $('panel'), many = spot.tenants.length > 1, org = spot.tenants[open]; city.focus = org && many ? org.id : null;
     const lead = spot.tenants.some(o => o.name === spot.name) ? spot.address : spot.name || spot.address;
-    el.innerHTML = `<button id="close" aria-label="Close">×</button><h2>${esc(lead)}</h2>${lead !== spot.address ? `<p class="where">${esc(spot.address)}</p>` : ''}${many ? `<div class="tabs" role="group" aria-label="Organizations here">${spot.tenants.map((o, i) => `<button aria-pressed="${i === open}" style="--c:${o.color}">${esc(o.name)}</button>`).join('')}</div>` : ''}${card(spot.tenants[open], spot, index)}`;
+    el.innerHTML = `<button id="close" aria-label="Close">×</button><h2>${esc(lead)}</h2>${lead !== spot.address ? `<p class="where">${esc(spot.address)}</p>` : ''}${org ? `${many ? `<button class="up">All ${spot.tenants.length} here</button>` : ''}${card(org, spot, index)}` : book.directory(spot)}`;
+    el.querySelector('.kind')?.insertAdjacentHTML('afterend', `<a class="full" href="${book.href(org, spot)}">Open full page</a>`);
     el.scrollTop = 0; $('close').onclick = () => { endTour(); select(null); $('listBtn').focus(); };
-    el.querySelectorAll('.tabs button').forEach((b, i) => { b.onclick = () => { drawPanel(spot, i); el.querySelectorAll('.tabs button')[i].focus(); }; });
+    el.querySelector('.up')?.addEventListener('click', () => { drawPanel(spot); el.querySelector('.rows a').focus(); });
+    pages.light(el.querySelectorAll('.rows a'), () => !pages.open && city.selected === spot); wake();
   }
 
   // ---- filters
@@ -193,15 +206,13 @@ async function start() {
     $('plainBtn')?.setAttribute('aria-pressed', String(on)); if (plain.chosen) selectPlain(null);
     if (on && filters.active) filters.reset(); else applyFilters();
   }
-  const sizes = Object.entries(MEASURES).map(([id, m]) => ({ id, name: m.name })), modeOf = { employees: 'people', openings: 'jobs' };
+  const lights = Object.fromEntries(Object.entries(MEASURES).map(([id, m]) => [id, m.legend.replace('{place}', T.name)]));
   const ui = mountFilters({
-    filters, presets: PRESETS, sizes, calm,
-    setSize: id => { endTour(); if (links?.on && id) $('linkBtn').click(); setMode(id ?? 'city'); },
-    usePreset: p => {
-      endTour(); if (city.selected) select(null); if (!!p.linking !== !!links?.on) $('linkBtn').click();
-      setMode(p.size ? modeOf[p.size] ?? p.size : 'city'); filters.read(new URLSearchParams(p.q));
-    },
-    onOpen: open => { if (open) { closeList(); if (small() && (city.selected || plain.chosen)) select(null); } if (links?.on) $('linkTray').hidden = open || !$('list').hidden; },
+    filters, views: VIEWS, lights, swatch, calm, colors: Object.fromEntries(industries.map(i => [i.id, i.color])),
+    setLights: id => { endTour(); if (id) links?.on && links.toggle(false); setMode(id ?? 'city'); },
+    setLines: on => { if (!links || links.on === on) return; endTour(); if (on) { if (plain.chosen) selectPlain(null); setPlain(false); } links.toggle(on); },
+    show: o => { const spot = city.spots.find(s => s.id === o.presences[0].site); endTour(); select(spot); if (city.selected === spot) drawPanel(spot, spot.tenants.findIndex(t => t.id === o.id)); },
+    onOpen: open => { if (open) { closeList(); if (small() && (city.selected || plain.chosen)) select(null); } },
   });
   filters.onChange(() => {
     if (filters.active && plain.on) { plain.on = false; plain.only = null; $('plainKey').hidden = true; $('plainBtn')?.setAttribute('aria-pressed', 'false'); if (plain.chosen) selectPlain(null); }
@@ -209,7 +220,7 @@ async function start() {
   });
   /** Keep filters in the address bar, so a link brings back the same view. */
   let later = 0;
-  const address = () => { clearTimeout(later); later = setTimeout(() => { const q = filters.write(new URLSearchParams(location.search)).toString().replaceAll('%2C', ','); history.replaceState(null, '', `${location.pathname}${q ? `?${q}` : ''}${location.hash}`); }, 250); };
+  const address = () => { clearTimeout(later); later = setTimeout(() => { const q = filters.write(new URLSearchParams(query)).toString().replaceAll('%2C', ','); query = q ? `?${q}` : ''; if (!pages?.open) history.replaceState(null, '', mapUrl(city.selected)); }, 250); };
 
   if (plainList.length) {
     const btn = document.createElement('button'); btn.dataset.id = 'plain'; btn.id = 'plainBtn'; btn.textContent = 'Why no company?'; btn.style.setProperty('--c', '#dfe7ec'); btn.setAttribute('aria-pressed', 'false');
@@ -224,13 +235,16 @@ async function start() {
   let sized = 'city';
   function setMode(mode) {
     const m = MEASURES[mode] ?? null;
-    for (const b of $('modes').children) b.setAttribute('aria-pressed', String(b.dataset.mode === mode)); ui.setSizeId(m ? mode : null);
+    for (const b of $('modes').children) b.setAttribute('aria-pressed', String(b.dataset.mode === mode)); ui.setLights(m ? mode : null);
+    // People and Open jobs have their own buttons; any other figure gets one for as long as it is lit.
+    $('modes').querySelector('.extra')?.remove();
+    if (m && ![...$('modes').children].some(b => b.dataset.mode === mode)) { const b = document.createElement('button'); b.className = 'extra'; b.dataset.mode = mode; b.textContent = m.name; b.setAttribute('aria-pressed', 'true'); $('modes').append(b); }
     if (sized === mode) return; sized = mode;
     if (m && (city.selected || plain.chosen)) select(null);
     if (m) setPlain(false);
     city.setMeasure(m && { ...m, of: (o, s) => m.of(o, s, filters) }); $('legend').hidden = !m; $('legend').textContent = m?.legend.replace('{place}', T.name) ?? '';
-    if (m) glide({ center: [home.center[0] + .006, home.center[1]], zoom: home.zoom - (small() ? 1 : .05), pitch: 64, bearing: home.bearing, elevation: 230, padding: { right: 0, bottom: 0 } }, 2200);
-    else if (!city.selected) glide({ center: map.getCenter(), zoom: map.getZoom(), pitch: 60, bearing: map.getBearing(), elevation: 0, padding: { right: 0, bottom: 0 } }, 900, () => map.setCenterClampedToGround(true));
+    if (m) glide({ center: [home.center[0] + .006, home.center[1]], zoom: home.zoom - (small() ? 1 : .05), pitch: 64, bearing: home.bearing, elevation: 230, padding: { left: 0, right: 0, bottom: 0 } }, 2200);
+    else if (!city.selected) glide({ center: map.getCenter(), zoom: map.getZoom(), pitch: 60, bearing: map.getBearing(), elevation: 0, padding: { left: 0, right: 0, bottom: 0 } }, 900, () => map.setCenterClampedToGround(true));
     wake();
   }
   for (const b of $('modes').children) b.onclick = () => { endTour(); if (small()) { closeList(); if (city.selected || plain.chosen) select(null); } setMode(b.dataset.mode); };
@@ -240,8 +254,9 @@ async function start() {
     pool.forEach((p, i) => {
       const l = list[i]; if (!l) { p.hidden = true; return; }
       p.hidden = false;
-      const text = l.unit === 'area' ? `${amount(l.fact, 'count')} sq ft` : amount(l.fact, l.unit ?? 'count'); if (p.textContent !== text) p.textContent = text;
-      p.style.transform = `translate(-50%,0) translate(${l.x.toFixed(1)}px,${(l.y + 3).toFixed(1)}px)`;
+      p.classList.toggle('more', !!l.more);
+      const text = l.more ? `+${l.more}` : l.unit === 'area' ? `${amount(l.fact, 'count')} sq ft` : amount(l.fact, l.unit ?? 'count'); if (p.textContent !== text) p.textContent = text;
+      p.style.transform = `translate(-50%,${l.more ? '-50%' : 0}) translate(${l.x.toFixed(1)}px,${(l.y + (l.more ? 0 : 3)).toFixed(1)}px)`;
     });
   }
 
@@ -278,7 +293,7 @@ async function start() {
     clearTimeout(timer); stopAt = i;
     if (i >= stops.length) { select(null); filters.reset(); setMode('people'); stopAt = i; caption('Everyone at once', 'Every ball of lights is one employer, sized by how many people work there.', i); return; }
     const spot = stops[i], o = spot.tenants[0]; if (city.measure) setMode('city'); if (filters.active) { filters.reset(); stopAt = i; } setPlain(false);
-    select(spot); caption(o.name, o.stories.find(x => x.kind === 'fact')?.text ?? `${o.here.role} at ${spot.address}.`, i);
+    select(spot); if (spot.tenants.length > 1) drawPanel(spot, 0); caption(o.name, o.stories.find(x => x.kind === 'fact')?.text ?? `${o.here.role} at ${spot.address}.`, i);
     if (!calm) timer = setTimeout(() => tour(i + 1), 11000);
   }
   function caption(title, text, i) {
@@ -315,6 +330,32 @@ async function start() {
 
   if (location.search) filters.read(new URLSearchParams(location.search));
 
+  // ---- pages
+  /** Frame a building beside its page's title, turning slowly. */
+  function pose(spot, ms) {
+    const campus = spot.radius > 130, park = !!spot.home, wide = !small(), n = spot.tenants.length, W = innerWidth, H = innerHeight; spin = false; arrived = false;
+    // Room for the stack of signs above the roof, then as close as still shows the roof, the signs and the full width.
+    const rows = n > 6 ? Math.ceil(n / 3) : n > 3 ? Math.ceil(n / 2) : n, sign = (n > 3 ? 62 : n > 1 ? 78 : 96) * (wide ? 1 : .78), signs = sign * (rows * 1.16 + .5);
+    const pad = wide ? { left: Math.round(W * .44), right: 0, top: n > 1 ? Math.min(signs, H * .4) : 40, bottom: Math.round(H * (n > 1 ? .1 : .14)) } : { left: 0, right: 0, top: n > 1 ? Math.min(signs, H * .25) + 20 : 40, bottom: Math.round(H * .4) };
+    const pitch = park ? 52 : campus ? 58 : 63, elevation = 62 + (campus ? 0 : spot.top * .5), middle = pad.top + (H - pad.top - pad.bottom) / 2, rise = Math.max(8, 62 + spot.top - elevation) * Math.sin(pitch * Math.PI / 180) * 1.12;
+    const near = Math.log2(Math.max(24, middle - signs - (wide ? 14 : 62)) / rise / 512 / city.unit), broad = wide ? Math.log2(W * .54 / (1.7 * spot.radius) / 512 / city.unit) : 99;
+    glide({ center: place(campus && n < 2 ? spot.center : spot.roof), zoom: Math.min(fit(spot) + (n > 3 ? wide ? .06 : -.2 : spot.top > 160 ? .3 : 0), near, broad), pitch, bearing: park ? spot.toward - 8 : map.getBearing() + 14, elevation, padding: pad }, ms, () => { arrived = true; if (!calm && city.selected === spot && pages.open) { spin = true; wake(); } });
+  }
+  const book = new Book({ city: here, places: city.spots, index, links: linkData.links, away, root: ROOT });
+  pages = new Pages({
+    book, city, calm, wake, pose, mapUrl, mapTitle: document.title, select: spot => select(spot, { orbit: false }),
+    box: () => { const c = map.getContainer(); return [c.clientWidth, c.clientHeight]; },
+    view: () => ({ center: map.getCenter(), zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing(), elevation: map.getCenterElevation(), padding: { ...map.getPadding() } }),
+    // A page shows one place, so filters and connection lines step aside while it is open, then come back as they were.
+    enter: () => { endTour(); closeList(); setPlain(false); city.setOnly(null); links?.rest(true); },
+    exited: (spot, org, view) => {
+      spin = false; city.setOnly(filters.active ? o => filters.passes(o) : null);
+      if (!spot) { links?.rest(false); select(null); return; }
+      if (city.selected !== spot) select(spot); else { arrived = true; drawPanel(spot, org ? spot.tenants.findIndex(t => t.id === org.id) : undefined); if (view) glide(view, 1300); else approach(spot, false); }
+      links?.rest(false, !!view);
+    },
+  });
+
   // ---- pointer and keys
   const box = () => { const c = map.getContainer(); return [c.clientWidth, c.clientHeight]; };
   map.on('click', ev => { const hit = city.pick(ev.point.x, ev.point.y, ...box()); const p = plain.on || !hit ? plainAt(ev.point) : null; if (stopAt >= 0 && (hit || p)) endTour(); if (p) { selectPlain(p); return; } select(hit?.spot ?? null); if (hit?.company && hit.spot === city.selected) { const i = hit.spot.tenants.findIndex(o => o.id === hit.company.id); if (i >= 0) drawPanel(hit.spot, i); } });
@@ -329,7 +370,7 @@ async function start() {
     });
   });
   map.on('mouseout', () => { cancelAnimationFrame(hover); $('tip').hidden = true; });
-  addEventListener('hashchange', () => { const spot = city.spots.find(x => x.id === decodeURIComponent(location.hash.slice(1))); if (spot) { endTour(); select(spot); } });
+  addEventListener('hashchange', () => { if (pages.open || performance.now() - pages.left < 200) return; const spot = city.spots.find(x => x.id === decodeURIComponent(location.hash.slice(1))); if (spot) { endTour(); select(spot); } });
   addEventListener('keydown', ev => {
     if (ev.key !== 'Escape') return;
     if (!$('list').hidden) { closeList(); $('listBtn').focus(); } else if (stopAt >= 0) endTour(); else if (city.selected || plain.chosen) { const held = $('panel').contains(document.activeElement); select(null); if (held) $('listBtn').focus(); } else if (city.measure) setMode('city'); else if (ui.isOpen()) ui.close(); else if (plain.on) setPlain(false); else if (filters.active) filters.reset();

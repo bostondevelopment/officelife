@@ -20,20 +20,16 @@
     <button data-mode="city" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l6-3v14M9 21V3l7 3v15M16 11l5 2v8M2 21h20"/></svg>City</button><button data-mode="people" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 5a3.500 3.500 0 0 1 0 6.500M18 14.500c2.300.8 3.500 2.700 3.500 5.500"/></svg>People</button><button data-mode="jobs" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3M3 13h18"/></svg>Open jobs</button>
   </div>
   <button id="trainBtn" class="plate" aria-pressed="false" hidden>Live trains</button>
-  <button id="linkBtn" class="plate" aria-pressed="false" aria-controls="linkTray"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="2.500"/><circle cx="19" cy="18" r="2.500"/><path d="M5.500 15.500C6 8 9 5 12 5s6 3 6.500 10.500"/></svg>Connections</button>
+  <button id="linkBtn" class="plate" aria-pressed="false" aria-controls="filters"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="2.500"/><circle cx="19" cy="18" r="2.500"/><path d="M5.500 15.500C6 8 9 5 12 5s6 3 6.500 10.500"/></svg>Connections</button>
 </header>
-<section id="linkTray" hidden aria-label="Connections">
-  <div id="linkTools"></div>
-  <div id="linkTypes" role="group" aria-label="Kinds of connection"></div>
+<div id="linkMore" hidden>
   <form id="linkPath">
-    <h2>How are these two connected?</h2>
-    <label>From <select id="linkFrom"></select></label>
-    <label>To <select id="linkTo"></select></label>
+    <h3>How are these two connected?</h3>
+    <div><label>From <select id="linkFrom"></select></label><label>To <select id="linkTo"></select></label></div>
     <ol id="linkSteps" aria-live="polite" hidden></ol>
   </form>
-  <div id="linkThreads"><h2>Threads to pull</h2></div>
-  <p id="linkNote"></p>
-</section>
+  <section id="linkThreads"><h3>Stories to follow</h3><div></div></section>
+</div>
 <aside id="hubPanel" hidden aria-live="polite"></aside>
 <p id="linkTip" hidden></p>
 <nav id="list" hidden aria-label="Browse organizations">

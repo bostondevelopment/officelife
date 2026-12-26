@@ -107,3 +107,6 @@ We cover whole states in order. `rollout.py` divides a state into sections, plac
 | `plan.json`, `PLAN.md`, `map.svg` | Generated. The same data always gives the same plan. Do not edit |
 
 Start a state with `rollout.py enter`, then `sources`, `parcels`, `plan`. Use `next` for the areas to do now and `find` to look up a town. An area counts as captured when it holds at least 60% of the organizations its jobs call for, measured against our fullest map (`states/benchmark.json`). Downloads are kept in `cache/`, outside git.
+
+## After any change
+Every organization and shared building also has a page with a share picture. After `compile`, run `npm run share`, then `npm run build && npm run check`. The check covers every city.

@@ -31,25 +31,26 @@ export function floorArea(site) {
 }
 
 const RANGES = [
-  { id: 'employees', name: 'Employees', unit: 'count', log: true, of: o => best(o, 'employees')?.value, note: 'Most counts cover the whole organization, not just this city.' },
+  { id: 'employees', lights: 'people', name: 'Employees', unit: 'count', log: true, of: o => best(o, 'employees')?.value, note: 'Most counts cover the whole organization, not just this city.' },
   { id: 'founded', name: 'Founded', unit: 'year', of: o => o.founded },
-  { id: 'revenue', name: 'Revenue', unit: 'money', log: true, of: o => dollars(money(o)), note: 'Yearly, for the whole organization. Hospitals report operating revenue.' },
-  { id: 'market', name: 'Market value', unit: 'money', log: true, of: o => dollars(best(o, 'market-value')), note: 'Companies listed on a stock exchange only.' },
-  { id: 'raised', name: 'Money raised', unit: 'money', log: true, of: o => dollars(best(o, 'raised')), note: 'For investors, this is usually their latest fund.' },
-  { id: 'openings', name: 'Open jobs', unit: 'count', log: true, of: o => best(o, 'openings')?.value, note: 'Some employers list all their locations together.' },
-  { id: 'connections', name: 'Number of connections', unit: 'count', log: true, of: (o, x) => x.degree.get(o.id) ?? 0 },
-  { id: 'building', name: 'Building size', unit: 'area', log: true, of: (o, x) => Math.max(...o.presences.map(p => x.area.get(p.site) ?? 0)) || null, note: 'Estimated for the whole building or campus, not the space one tenant uses.' },
+  { id: 'revenue', lights: 'revenue', name: 'Revenue', unit: 'money', log: true, of: o => dollars(money(o)), note: 'Yearly, for the whole organization. Hospitals report operating revenue.' },
+  { id: 'market', lights: 'market', name: 'Market value', unit: 'money', log: true, of: o => dollars(best(o, 'market-value')), note: 'Companies listed on a stock exchange only.' },
+  { id: 'raised', lights: 'raised', name: 'Money raised', unit: 'money', log: true, of: o => dollars(best(o, 'raised')), note: 'For investors, this is usually their latest fund.' },
+  { id: 'openings', lights: 'jobs', name: 'Open jobs', unit: 'count', log: true, of: o => best(o, 'openings')?.value, note: 'Some employers list all their locations together.' },
+  { id: 'connections', lights: 'connections', name: 'Connection count', unit: 'count', log: true, of: (o, x) => x.degree.get(o.id) ?? 0 },
+  { id: 'building', lights: 'building', name: 'Building size', unit: 'area', log: true, of: (o, x) => Math.max(...o.presences.map(p => x.area.get(p.site) ?? 0)) || null, note: 'Estimated for the whole building or campus, not the space one tenant uses.' },
 ];
 
-const OWNERSHIP = [['public', 'Public company'], ['private', 'Private company'], ['subsidiary', 'Part of a larger company'], ['nonprofit', 'Nonprofit'], ['government', 'Government']];
+const OWNERSHIP = [['public', 'Public'], ['private', 'Private'], ['subsidiary', 'Subsidiary'], ['nonprofit', 'Nonprofit'], ['government', 'Government']];
 
-/** Ready-made combinations. `q` is the same text that goes in the address bar. */
-export const PRESETS = [
-  { name: 'Young and well funded', q: 'founded=2015-&raised=100000000-' },
-  { name: 'Hiring now', q: 'openings=20-', size: 'openings' },
-  { name: 'Most connected', q: 'connections=8-' },
-  { name: 'Biotech and its investors', q: 'industry=biotech,venture&links=money&ends=both', linking: true },
-  { name: 'Over 100 years old', q: 'founded=-1926' },
+/** Ready-made filters, each answering a question. `q` is the same text that goes in the address bar. They only ever set filters. */
+export const VIEWS = [
+  { name: 'Who is young and well funded?', how: 'Founded since 2015, raised $100M or more', q: 'founded=2015-&raised=100000000-' },
+  { name: 'Who is hiring the most?', how: '20 or more open jobs', q: 'openings=20-' },
+  { name: 'Who is tied to everyone?', how: '8 or more known connections', q: 'connections=8-' },
+  { name: 'Who has been here a century?', how: 'Founded in 1926 or earlier', q: 'founded=-1926' },
+  { name: 'Who are the giants?', how: 'Yearly revenue of $10B or more', q: 'revenue=10000000000-' },
+  { name: 'Who funds biotech?', how: 'Biotech and venture capital with money between them', q: 'industry=biotech,venture&links=money&ends=both' },
 ];
 
 /**
@@ -137,12 +138,27 @@ export class Filters {
     const v = Math.exp(Math.log(r.low) + (Math.log(r.max) - Math.log(r.low)) * t), p = 10 ** Math.floor(Math.log10(v)), k = v / p;
     return Math.max(1, Math.round((k < 2 ? Math.round(k * 10) / 10 : k < 5 ? Math.round(k * 5) / 5 : Math.round(k * 2) / 2) * p));
   }
-  /** Bars for a slider: { bars, known, unknown }, counting only what the other filters let through. */
-  histogram(id, n = 24) {
-    const r = this.rangeOf(id), bars = new Array(n).fill(0); let known = 0, unknown = 0;
-    for (const o of this.orgs) if (this.test(o, id)) { const v = r.values.get(o.id); if (v === undefined) { unknown++; continue; } known++; bars[Math.min(n - 1, Math.floor(this.toSlider(r, v) * n))]++; }
-    return { bars, known, unknown };
+  /** The organizations in each column of a chart, counting only what the other filters let through. */
+  columns(id, n) {
+    const r = this.rangeOf(id), cols = Array.from({ length: n }, () => []); let known = 0, unknown = 0;
+    for (const o of this.orgs) if (this.test(o, id)) { const v = r.values.get(o.id); if (v === undefined) { unknown++; continue; } known++; cols[Math.min(n - 1, Math.floor(this.toSlider(r, v) * n))].push(o); }
+    return { cols, known, unknown };
   }
+  /** Round values to label along a slider: powers of ten, or even steps of years. */
+  ticks(r) {
+    const out = [];
+    if (r.log) { const a = Math.ceil(Math.log10(r.low)), b = Math.floor(Math.log10(r.max)), step = Math.max(1, Math.ceil((b - a + 1) / 5)); for (let e = a; e <= b; e += step) out.push(10 ** e); }
+    else { const step = [5, 10, 20, 25, 50, 100].find(s => (r.max - r.low) / s <= 5) ?? 100; for (let v = Math.ceil(r.low / step) * step; v <= r.max; v += step) out.push(v); }
+    const all = out.map(v => ({ text: this.short(r, v).replace(' sq ft', ''), at: this.toSlider(r, v) }));
+    // The first column can hold everything earlier, so it says so.
+    return r.low > r.min ? [{ text: `Before ${r.low}`, at: 0 }, ...all.filter(t => t.at > .24)] : all;
+  }
+  /** Whether the filters now are exactly those written in `q`. */
+  same(q) { const flat = x => [...x].map(([k, v]) => `${k}=${v.split(',').sort()}`).sort().join('&'); return flat(this.write(new URLSearchParams())) === flat(new URLSearchParams(q)); }
+  /** How many organizations `q` would leave, without changing anything. Zero when this area lacks a figure or choice it needs. */
+  matches(q) {
+    for (const [k, v] of new URLSearchParams(q)) if (k !== 'ends' && !this.rangeOf(k) && !v.split(',').every(i => this.group(k)?.items.some(x => x.id === i))) return 0;
+    const now = this.write(new URLSearchParams()); this.read(new URLSearchParams(q), true); const n = this.passing.size; this.read(now, true); return n; }
   /** 1500000000 -> "$1.5B", for tags and slider ends. */
   short(r, v) {
     if (r.unit === 'year') return String(v);
@@ -177,12 +193,12 @@ export class Filters {
     return q;
   }
   /** Reads them back. Anything it does not recognize is ignored. */
-  read(q) {
+  read(q, quiet) {
     this.clear();
     for (const g of this.groups) { const v = q.get(g.id); if (v === 'none') g.set = new Set(); else if (v) { const ok = v.split(',').filter(i => g.items.some(x => x.id === i)); if (ok.length && ok.length < g.items.length) g.set = new Set(ok); } }
     for (const r of this.ranges) { const m = /^(\d*)-(\d*)$/.exec(q.get(r.id) ?? ''); if (m && (m[1] || m[2])) r.range = [m[1] ? +m[1] : null, m[2] ? +m[2] : null]; }
     for (const id of (q.get('unknown') ?? '').split(',')) { const r = this.rangeOf(id); if (r?.range) r.unknown = true; }
     if (q.get('ends') === 'both') this.ends = 'both';
-    this.changed();
+    if (quiet) this.refresh(); else this.changed();
   }
 }

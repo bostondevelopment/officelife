@@ -26,7 +26,7 @@ export class CityScene {
     this.scene = new THREE.Scene();
     this.camera = new THREE.Camera();
     this.camera.matrixAutoUpdate = false;
-    this.only = null; this.few = true; this.selected = null; this.measure = null;
+    this.only = null; this.few = true; this.selected = null; this.measure = null; this.focus = null; // focus: the organization singled out in the selected building
     this.view = new THREE.Matrix4(); this.inverse = new THREE.Matrix4(); this.eye = new THREE.Vector3();
     city.uFrame.value.set(...frame.mid, ...frame.half);
     this.add(new THREE.Mesh(extrude(background), buildingMaterial()), 0);
@@ -66,7 +66,7 @@ export class CityScene {
         const mesh = this.add(new THREE.Mesh(signs[c.logo.aspect] ??= signGeometry(c.logo.aspect), [face, edge]), 11);
         return { mesh, company: c, show: 0, climb: 0 };
       });
-      const spot = { ...s, act: acts[s.activity], tenants, tint, group, building, slab, lid, pitWalls, floor, shaft, beam, lamps, logos, lift: 0, speed: 0, scale: 1, dim: 1, sel: 0, turn: s.angle, rank: tenants[0].rank };
+      const spot = { ...s, act: acts[s.activity], tenants, tint, group, building, slab, lid, pitWalls, floor, shaft, beam, lamps, logos, lift: 0, fan: 0, speed: 0, scale: 1, dim: 1, sel: 0, turn: s.angle, rank: tenants[0].rank };
       building.userData = { spot }; logos.forEach(l => { l.mesh.userData = { spot, company: l.company }; });
       return spot;
     });
@@ -228,18 +228,23 @@ export class CityScene {
     this.labels = [];
     const placed = [], flatQ = new THREE.Quaternion(), Z = new THREE.Vector3(0, 0, 1), P = new THREE.Vector3(), V = new THREE.Vector3();
     const far = smooth(15.2, 13.2, zoom), small = W < 720 ? .78 : 1;
-    // A shared tower shows its three main tenants; selecting it brings out all of them, side by side when there are many.
+    // From afar a shared tower shows its three main tenants and a count of the rest. Up close, or when selected, it fans out to show every one.
     for (const s of this.spots) {
-      const list = s === sel ? s.logos : s.logos.filter(l => !ind || ind(l.company)).slice(0, 3);
-      s.cols = s === sel ? list.length > 6 ? 3 : list.length > 3 ? 2 : 1 : 1; s.rows = Math.max(1, Math.ceil(list.length / s.cols)); s.base = list.at(-1) ?? s.logos.at(-1);
+      const all = s === sel ? s.logos : s.logos.filter(l => !ind || ind(l.company));
+      s.wide = !sel && !this.measure && all.length > 3 && s.px > (s.wide ? .62 : .72); s.fan = ease(s.fan, s.wide ? 1 : 0, 5); s.match = all.length;
+      if (s.wide) s.gap = .22 + Math.max(...all.map(l => Math.sqrt(l.company.logo.aspect) * (l.company.logo.aspect > 1 ? 1.1 : 1)));
+      const list = s === sel || s.wide ? all : all.slice(0, 3);
+      s.cols = s === sel || s.wide ? list.length > 6 ? 3 : list.length > 3 ? 2 : 1 : 1; s.rows = Math.max(1, Math.ceil(list.length / s.cols)); s.base = list.at(-1) ?? s.logos.at(-1);
       for (const l of s.logos) { const k = list.indexOf(l); l.in = k >= 0; if (l.in) { l.row = k % s.rows; l.col = Math.floor(k / s.rows); } else { l.row ??= 0; l.col ??= 0; } }
     }
-    for (const { s, l, i } of this.signs) {
-      const n = s.rows, a = l.company.logo.aspect, chosen = s === sel, match = !ind || ind(l.company);
+    // A fanned tower is placed as a group before its neighbours, so its signs keep their rows and the others climb around them.
+    for (const { s, l } of [...this.signs.filter(q => q.s.wide), ...this.signs.filter(q => !q.s.wide)]) {
+      const lay = Math.max(s.sel, s.fan), n = s.rows, a = l.company.logo.aspect, chosen = s === sel, match = !ind || ind(l.company);
       const flatH = Math.max(11, s.roof[3] * 2.15 / Math.hypot(1, a) / (s.logos.length > 1 ? 1.25 : 1));
-      const raised = Math.max(s.sel, 1 - smooth(44, 82, flatH * s.px), sel ? 0 : clamp(s.lift / 30));
+      const raised = Math.max(lay, 1 - smooth(44, 82, flatH * s.px), sel ? 0 : clamp(s.lift / 30));
       const px = mix((l.company.rank < 14 ? 58 : 45) * mix(1, 1.12, far), s.cols > 1 ? 62 : s.logos.length > 1 ? 78 : 96, s.sel) * small / Math.sqrt(a) * (a > 1 ? 1.1 : 1);
-      const size = mix(flatH, Math.max(flatH * mix(1, .8, s.sel), px / s.px), raised) * (chosen ? Math.min(1, 150 * small / (Math.max(flatH * .8, px / s.px) * s.px)) : 1);
+      const alone = mix(flatH, Math.max(flatH * mix(1, .8, s.sel), px / s.px), raised) * (chosen ? Math.min(1, 150 * small / (Math.max(flatH * .8, px / s.px) * s.px)) : 1);
+      const size = mix(alone, 54 * clamp(s.px / 1.4, 1, 1.5) * small / Math.sqrt(a) * (a > 1 ? 1.1 : 1) / s.px, s.fan * (1 - s.sel));
       const roofZ = s.roof[2] * s.scale + s.lift;
       const anchor = mix(roofZ, Math.max(roofZ, 170 + s.lift), far * (1 - s.sel));
       const slot = Math.min(l.row, n - 1) - (n - 1) / 2;
@@ -247,7 +252,7 @@ export class CityScene {
       const fx = Math.cos(s.turn), fy = Math.sin(s.turn), gap = slot * flatH * 1.12;
       P.x += fy * gap * (1 - raised); P.y -= fx * gap * (1 - raised);
       P.z = mix(P.z, anchor + size * .85, raised);
-      const even = size * Math.sqrt(a) / (a > 1 ? 1.1 : 1), step1 = mix(size * 1.16, even * 1.16, s.sel), side = (l.col - (s.cols - 1) / 2) * even * 2.05 * raised;
+      const even = size * Math.sqrt(a) / (a > 1 ? 1.1 : 1), step1 = mix(size * 1.16, even * 1.16, lay), side = (l.col - (s.cols - 1) / 2) * even * mix(2.05, s.gap ?? 2.05, s.fan) * raised;
       l.up = ease(l.up ?? n - 1 - l.row, Math.max(0, n - 1 - l.row), 7); l.side = ease(l.side ?? 0, side, 7);
       P.addScaledVector(up, l.up * step1 * raised).addScaledVector(right, l.side);
       // Where the sign would sit without climbing. Crowding is judged from here, so a sign's own movement never changes the answer.
@@ -265,23 +270,25 @@ export class CityScene {
       let ok = w > 0 && (l.in || !!ball) && (match || chosen) && (!sel || chosen) && (!this.measure || !!sel || !!ball) && !this.quiet;
       let climb = 0;
       if (ok && raised > .35 && !chosen && up1 < .5) {
-        const held = l.goal ?? 0;
-        // Crowded signs climb a taller post; only the hopeless cases hide.
+        const held = l.goal ?? 0, most = s.px > .72 ? 8.8 : 4.4;
+        // Crowded signs climb a taller post; taller still up close, so only the hopeless cases hide.
         const step = size * s.px, base = sy0, hit = (c, slack = 0) => placed.some(q => Math.abs(q.x - sx) < q.w + hw - slack && Math.abs(q.y - (base - c * step)) < q.h + hh - slack);
-        while (climb <= 4.4 && hit(climb)) climb += .55;
-        ok = climb <= 4.4; if (!ok) climb = 0;
+        while (climb <= most && hit(climb)) climb += .55;
+        ok = climb <= most; if (!ok) climb = 0;
         // Stay put when the current height still works, so signs do not hop about.
-        if (held <= 4.4 && Math.abs(held - climb) < 1.7 && !hit(held, 7)) { climb = held; ok = true; }
+        if (held <= most && Math.abs(held - climb) < 1.7 && !hit(held, 7)) { climb = held; ok = true; }
         if (ok) placed.push({ x: sx, y: base - climb * step, w: hw, h: hh });
       } else if (ok && raised > .35 && up1 < .5) placed.push({ x: sx, y: sy, w: hw, h: hh });
       const was = l.climb, seen = l.show; l.goal = climb;
       l.climb = ease(l.climb, climb, 7);
-      l.show = ease(l.show, ok ? 1 : 0, 9);
+      l.show = ease(l.show, ok ? 1 : 0, 9); l.at = ok && raised > .6 ? [sx + hw - 3, sy - hh + 3] : null;
       if (calm && (was !== l.climb || seen !== l.show)) moving = true;
       l.mesh.visible = l.show > .01;
-      l.mesh.scale.setScalar(size2 * (.6 + .4 * l.show));
+      // In a shared building, the chosen organization's sign stands out and the others step back.
+      const only = chosen && s.logos.length > 1 ? this.focus : null; l.tone = ease(l.tone ?? 1, only && l.company.id !== only ? .3 : 1, 7); l.pop = ease(l.pop ?? 0, only === l.company.id ? 1 : 0, 7);
+      l.mesh.scale.setScalar(size2 * (.6 + .4 * l.show) * (1 + .24 * l.pop));
       if (ball && ok && up1 > .8) this.labels.push({ x: sx, y: sy + size2 * s.px / 2, fact: ball.fact, unit: ball.m.unit, id: l.company.id, big: ball.radius * s.px });
-      for (const m of l.mesh.material) m.opacity = l.show;
+      for (const m of l.mesh.material) m.opacity = l.show * l.tone;
       if (l === s.base) {
         const on = raised * (match ? 1 : 0) * (sel && !chosen ? 0 : 1) * (this.measure && !sel || this.quiet ? 0 : 1);
         s.beam.visible = on > .02;
@@ -292,6 +299,11 @@ export class CityScene {
     // Bigger employers keep their number when two would overlap.
     const kept = [];
     this.labels = this.labels.filter(q => q.big > 17).sort((p1, p2) => p2.big - p1.big).filter(q => !kept.some(k => Math.abs(k.x - q.x) < 74 && Math.abs(k.y - q.y) < 17) && kept.push(q));
+    // A count on the corner of the top sign says how many more are in the building.
+    if (!sel && !this.measure && !this.quiet && !this.linking) for (const s of this.spots) {
+      if (s.match < 4) continue; const shown = s.logos.filter(l => l.at && l.show > .5), top = shown.sort((p1, p2) => p1.at[1] - p2.at[1])[0];
+      if (top && shown.length < s.match) this.labels.push({ x: top.at[0], y: top.at[1], more: s.match - shown.length });
+    }
     return moving;
   }
 

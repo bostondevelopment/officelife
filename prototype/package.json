@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port 5178 --strictPort",
-    "build": "vite build --base=./",
+    "build": "vite build",
+    "share": "node --experimental-websocket --no-warnings tools/share.mjs",
+    "check": "node --experimental-websocket --no-warnings tools/check.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

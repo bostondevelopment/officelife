@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { city as shared } from '../materials.js';
 import { esc, link as safe } from '../format.js';
-import { heights, setSize, sheet } from '../sheets.js';
+import { heights, sheet } from '../sheets.js';
 import { Arcs, TYPES, height } from './arcs.js';
 import './connections.css';
 import data from './data.json';
@@ -34,7 +34,7 @@ export class Connections {
   /** Signs the layer has put away must not catch the pointer. */
   ownPick() {
     const city = this.city, pick = city.pick;
-    city.pick = (...a) => { if (!this.on || city.measure) return pick.apply(city, a); const all = city.signs; city.signs = all.filter(q => q.s === city.selected || q.l.lit > .5).map(q => ({ ...q, l: { ...q.l, show: 1 } })); try { return pick.apply(city, a); } finally { city.signs = all; } };
+    city.pick = (...a) => { if (!this.on || this.resting || city.measure) return pick.apply(city, a); const all = city.signs; city.signs = all.filter(q => q.s === city.selected || q.l.lit > .5).map(q => ({ ...q, l: { ...q.l, show: 1 } })); try { return pick.apply(city, a); } finally { city.signs = all; } };
   }
 
   /** The closest pair of buildings, for organizations with several. */
@@ -75,29 +75,32 @@ export class Connections {
     const spot = n.homes[0].spot; this.wanted = id;
     if (this.city.selected === spot) this.tab(id); else location.hash = spot.id;
   }
-  tab(id) { const b = [...document.querySelectorAll('#panel .tabs button')].find(x => x.textContent === this.nodes.get(id).name); if (b && b.getAttribute('aria-pressed') !== 'true') b.click(); else this.panelChanged(); }
+  tab(id) { const sel = this.city.selected, i = sel?.tenants.findIndex(t => t.id === id) ?? -1; if (i >= 0 && document.querySelector('#panel article h3')?.textContent !== sel.tenants[i].name) this.pick(sel, i); else this.panelChanged(); }
+  /** Step aside while a page is open, and come back the same. `still` keeps the camera where the page put it. */
+  rest(on, still = false) { if (!this.on) { this.resting = false; return; } this.resting = on; this.city.linking = !on; clearTimeout(this.later2); if (!on) { this.wasSelected = this.city.selected; this.still = still; if (this.wasSelected) this.panelChanged(); else this.setFocus(null); this.still = false; } this.wake(); }
   openHub(n) {
-    if (this.city.selected) { this.wasSelected = null; $('close')?.click(); }
+    if (this.city.selected) { this.wasSelected = null; $('close')?.click(); } if (small()) this.menu?.close();
     clearTimeout(this.later); this.later = setTimeout(() => { this.focusOn(n.id); this.hubOpen = n.id; const el = $('hubPanel'); el.innerHTML = `<button class="shut" aria-label="Close">×</button><h2>${esc(n.name)}</h2><p>${n.kind === 'parent' ? 'Parent organization' : n.kind === 'investor' ? 'Investor' : 'Organization'}, not based at a building on this map</p>${this.rows(n.id)}`; el.hidden = false; this.wire(el); el.querySelector('.shut').onclick = () => this.clear(); }, 30);
   }
   clear() { this.hubOpen = null; $('hubPanel').hidden = true; $('linkSteps').hidden = true; $('linkFrom').value = $('linkTo').value = ''; this.setFocus(null); }
 
   // ---- camera
   frame() {
-    const f = this.focus, map = this.map; if (!map) return;
-    // With nothing chosen, frame the well-connected core rather than every far corner.
-    const pts = f ? [...f.links].flatMap(i => this.links[i].ends.map(e => e.spot ? e.spot.roof : e.at)) : this.order.filter(q => (this.byLogo.get(q.l)?.length ?? 0) > 2).map(q => q.s.roof); if (!pts.length) return;
+    const f = this.focus, map = this.map; if (!map || this.resting || this.still) return;
+    // With nothing chosen, frame the well-connected core rather than every far corner, or every link where there are only a few.
+    const linked = n => this.order.filter(q => (this.byLogo.get(q.l)?.length ?? 0) > n), core = linked(2);
+    const pts = f ? [...f.links].flatMap(i => this.links[i].ends.map(e => e.spot ? e.spot.roof : e.at)) : (core.length > 3 ? core : linked(0)).map(q => q.s.roof); if (!pts.length) return;
     clearTimeout(this.later2); this.later2 = setTimeout(() => {
       map.fire('mousedown'); map.setCenterClampedToGround(true);
-      const tray = !$('linkTray').hidden, side = !!this.city.selected || !!this.hubOpen, wide = !small(), M = this.city.local.elements, lngLat = q => { const X = M[12] + q[0] * M[0], Y = M[13] + q[1] * M[5]; return [X * 360 - 180, 360 / Math.PI * Math.atan(Math.exp((1 - 2 * Y) * Math.PI)) - 90]; };
-      const pad = wide ? { left: tray ? 340 : 20, right: side ? 350 : 20, top: 60, bottom: 110 } : { left: 0, right: 0, top: side ? 10 : 50, bottom: 58 + (side ? heights.half() : tray ? heights[$('linkTray').dataset.size === 'peek' ? 'peek' : 'half']() : 50) + 14 };
+      const tray = !$('filters').hidden, side = !!this.city.selected || !!this.hubOpen, wide = !small(), M = this.city.local.elements, lngLat = q => { const X = M[12] + q[0] * M[0], Y = M[13] + q[1] * M[5]; return [X * 360 - 180, 360 / Math.PI * Math.atan(Math.exp((1 - 2 * Y) * Math.PI)) - 90]; };
+      const pad = wide ? { left: tray ? 440 : 20, right: side ? 350 : 20, top: 60, bottom: 110 } : { left: 0, right: 0, top: side ? 10 : 50, bottom: 58 + (side ? heights.half() : tray ? heights.half() : 50) + 14 };
       // Try the view on a copy of the camera, and correct it until every rooftop falls inside the free part of the screen, with room above for signs.
       const box = [pad.left + (side && wide ? 105 : 45), pad.top + (wide ? 150 : 120), innerWidth - pad.right - (side && wide ? 85 : 45), innerHeight - pad.bottom - 20], tr = map.transform.clone(), at = pts.map(q => lngLat(q)), mean = k => at.reduce((t, q) => t + q[k], 0) / at.length;
       tr.setPadding({ top: 0, bottom: 0, left: 0, right: 0 }); tr.setElevation(0); tr.setPitch(56); let zoom = 13, center = { lng: mean(0), lat: mean(1) }; const LL = map.getCenter().constructor;
       for (let i = 0; i < 14; i++) {
         tr.setZoom(zoom); tr.setCenter(new LL(center.lng, center.lat)); const px = at.map(q => tr.locationToScreenPoint(new LL(...q))), x0 = Math.min(...px.map(q => q.x)), x1 = Math.max(...px.map(q => q.x)), y0 = Math.min(...px.map(q => q.y)), y1 = Math.max(...px.map(q => q.y));
         const P = tr, mid = new (px[0].constructor)(P.width / 2 + (x0 + x1) / 2 - (box[0] + box[2]) / 2, P.height / 2 + (y0 + y1) / 2 - (box[1] + box[3]) / 2), c = tr.screenPointToLocation(mid);
-        center = { lng: c.lng, lat: c.lat }; zoom = clamp(zoom + Math.log2(Math.min((box[2] - box[0]) / Math.max(60, x1 - x0), (box[3] - box[1]) / Math.max(60, y1 - y0))) * .6, map.getMinZoom(), 15.6);
+        center = { lng: c.lng, lat: c.lat }; zoom = clamp(zoom + Math.log2(Math.min(Math.max(80, box[2] - box[0]) / Math.max(60, x1 - x0), Math.max(80, box[3] - box[1]) / Math.max(60, y1 - y0))) * .6, map.getMinZoom(), 15.6);
       }
       map.easeTo({ center: [center.lng, center.lat], zoom, pitch: 56, padding: { left: 0, right: 0, bottom: 0, top: 0 }, duration: calm ? 0 : 1900, essential: true });
     }, 20);
@@ -109,13 +112,14 @@ export class Connections {
   after(dt, map) {
     const c = this.city, sel = c.selected; if (!this.map) { this.map = map; this.pointer(); }
     this.held = { uDim: shared.uDim.value, uFlat: shared.uFlat.value };
-    if (this.on && c.measure) this.toggle(false);
-    if (this.on && sel !== this.wasSelected) { this.wasSelected = sel; queueMicrotask(() => { if (sel) { this.hubOpen = null; $('hubPanel').hidden = true; $('linkSteps').hidden = true; if (this.wanted) this.tab(this.wanted); else this.panelChanged(true); this.wanted = null; } else if (!this.hubOpen && !this.keep) this.setFocus(null); this.keep = false; }); }
-    const overview = this.on && !this.focus && !sel && !c.measure; if (!overview) this.peek = null; const f = this.on ? this.focus ?? this.peek : null; let moving = false;
+    const on = this.on && !this.resting;
+    if (on && c.measure) this.toggle(false);
+    if (on && sel !== this.wasSelected) { this.wasSelected = sel; queueMicrotask(() => { if (sel) { this.hubOpen = null; $('hubPanel').hidden = true; $('linkSteps').hidden = true; if (this.wanted) this.tab(this.wanted); else this.panelChanged(true); this.wanted = null; } else if (!this.hubOpen && !this.keep) this.setFocus(null); this.keep = false; }); }
+    const overview = on && !this.focus && !sel && !c.measure; if (!overview) this.peek = null; const f = on ? this.focus ?? this.peek : null; let moving = false;
     const ease = (a, b, rate) => { const n = a + (b - a) * (calm ? 1 : 1 - Math.exp(-dt * rate)); if (Math.abs(b - n) < .004) return b; moving = true; return n; };
     this.fade = ease(this.fade, f && !sel ? 1 : 0, 4); this.quiet = ease(this.quiet, overview ? 1 : 0, 4);
     shared.uDim.value *= 1 - Math.max(this.fade * .45, this.quiet * .5); shared.uFlat.value *= 1 - this.quiet * .6;
-    const any = this.on || this.links.some(l => l.amt > 0); this.arcs.mesh.visible = any; if (!any && !this.lit) return moving;
+    const any = on || this.links.some(l => l.amt > 0); this.arcs.mesh.visible = any; if (!any && !this.lit) return moving;
 
     const e = c.view.elements, W = map.getContainer().clientWidth, H = map.getContainer().clientHeight, b = map.getBearing() * Math.PI / 180, p = map.getPitch() * Math.PI / 180;
     const right = new THREE.Vector3(Math.cos(b), -Math.sin(b), 0), toward = new THREE.Vector3(-Math.sin(b) * Math.sin(p), -Math.cos(b) * Math.sin(p), Math.cos(p)), up = new THREE.Vector3().crossVectors(toward, right), facing = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(right, up, toward));
@@ -128,12 +132,12 @@ export class Connections {
     const thin = clamp(165 / Math.max(1, this.links.filter(l => l.live).length), .62, 1);
     for (const l of this.links) {
       const passes = this.filters.linkPasses(l);
-      const hub = l.ends.some(x => x.at); l.live = this.on && !l.roofless && !c.measure && passes;
-      const goal = !this.on || l.roofless || c.measure ? 0 : f ? (f.links.has(l.i) ? 1 : this.peek && passes && !hub ? .06 : 0) : !passes ? 0 : this.hover === l.i ? 1 : this.hover >= 0 ? .08 : hub ? 0 : (small() ? .24 : .46) * thin;
+      const hub = l.ends.some(x => x.at); l.live = on && !l.roofless && !c.measure && passes;
+      const goal = !on || l.roofless || c.measure ? 0 : f ? (f.links.has(l.i) ? 1 : this.peek && passes && !hub ? .06 : 0) : !passes ? 0 : this.hover === l.i ? 1 : this.hover >= 0 ? .08 : hub ? 0 : (small() ? .24 : .46) * thin;
       l.amt = ease(l.amt, goal, 5); const A = at(l.ends[0]), B = at(l.ends[1]); l.h = hub ? 40 : height(A, B) * (1 + l.nth * .45);
       l.A = A; l.B = B; this.arcs.set(l.i, A, B, l.h, l.amt, l.seed, l.type === 'money' || l.type === 'client' || l.type === 'family');
     }
-    this.arcs.flush(); const u = this.arcs.uniforms; u.uSize.value.set(W, H); u.uPxm.value = pxm; u.uWide.value = small() ? 1 - .4 * this.quiet : 1; u.uDash.value = 2 ** Math.round(Math.log2(30 / pxm)); if (this.on && !calm) { this.time += dt; moving = true; } u.uTime.value = this.time;
+    this.arcs.flush(); const u = this.arcs.uniforms; u.uSize.value.set(W, H); u.uPxm.value = pxm; u.uWide.value = small() ? 1 - .4 * this.quiet : 1; u.uDash.value = 2 ** Math.round(Math.log2(30 / pxm)); if (on && !calm) { this.time += dt; moving = true; } u.uTime.value = this.time;
 
     // Signs: the lit organizations keep theirs, the rest step back.
     const front = sel?.logos[0]?.mesh, placed = [...this.nodes.values()].filter(n => n.hub && n.show > .3).flatMap(n => { const s = project(n.at), h = small() ? 21 : 26; return s ? [[s[0], s[1], h * n.aspect / 2 + 4, h / 2 + 4]] : []; }), lit = f && f.ids.size > 0; this.lit = false;
@@ -163,7 +167,7 @@ export class Connections {
     }
     this.wasLit = this.lit;
     for (const n of this.nodes.values()) if (n.hub) {
-      const used = this.links.some(l => (l.from === n.id || l.to === n.id) && l.amt > .1); n.show = ease(n.show, this.on && used ? (f || this.hover >= 0 ? 1 : .8) : 0, 5); n.mesh.visible = n.show > .01; if (n.show > 0) this.lit = true;
+      const used = this.links.some(l => (l.from === n.id || l.to === n.id) && l.amt > .1); n.show = ease(n.show, on && used ? (f || this.hover >= 0 ? 1 : .8) : 0, 5); n.mesh.visible = n.show > .01; if (n.show > 0) this.lit = true;
       if (n.mesh.visible) { const k = scale / Math.max(1e-6, w(...n.at)); n.mesh.position.set(...n.at); n.mesh.quaternion.copy(facing); n.mesh.scale.setScalar((small() ? 21 : 26) / k); n.mesh.material.opacity = n.show; }
     }
     return moving;
@@ -205,15 +209,17 @@ export class Connections {
   wire(el) { el.querySelectorAll('.links button').forEach(b => { b.onclick = () => { if (b.dataset.href) location.href = b.dataset.href; else this.open(b.dataset.id); }; }); }
   watchPanel() { new MutationObserver(() => { if (this.on && !$('panel').querySelector('.linkCard')) this.panelChanged(); }).observe($('panel'), { childList: true }); }
   panelChanged(first) {
-    const el = $('panel'), sel = this.city.selected; el.querySelector('.linkCard')?.remove(); if (!this.on || !sel) return;
+    const el = $('panel'), sel = this.city.selected; el.querySelector('.linkCard')?.remove(); if (!this.on || this.resting || !sel) return;
+    // A shared building with nobody chosen: show everyone's lines, but name none of them as the building's own.
+    if (!el.querySelector('article')) { const ids = new Set(sel.tenants.map(t => t.id)), ls = this.links.filter(l => this.filters.isOn('links', l.type) && (ids.has(l.from) || ids.has(l.to))); this.setFocus([...ids, ...ls.flatMap(l => [l.from, l.to])], ls, ls.some(l => !l.roofless)); return; }
     const name = el.querySelector('article h3')?.textContent, o = sel.tenants.find(t => t.name === name) ?? sel.tenants[0], card = document.createElement('section'); card.className = 'linkCard'; card.innerHTML = `<h4>Connections</h4>${this.rows(o.id)}`; this.wire(card);
     const before = small() ? el.querySelector('article dl, article > .lead, article > .story') : el.querySelector('article > .lead, article > .story, article > details'); before ? before.before(card) : el.querySelector('article')?.append(card);
     this.focusOn(o.id, this.of(o.id).some(l => !l.roofless));
   }
 
-  // ---- tray
+  // ---- switching on and off, and the parts of the panel's Connections tab that need the lines
   toggle(on) {
-    this.on = on; this.widen(on); $('linkBtn').setAttribute('aria-pressed', String(on)); $('linkTray').hidden = !on; $('hubPanel').hidden = true; $('linkTip').hidden = true; document.body.classList.toggle('linking', on); this.hover = -1; this.hubOpen = null; this.wasSelected = this.city.selected;
+    this.on = this.city.linking = on; this.widen(on); $('linkBtn').setAttribute('aria-pressed', String(on)); $('hubPanel').hidden = true; $('linkTip').hidden = true; document.body.classList.toggle('linking', on); this.hover = -1; this.hubOpen = null; this.wasSelected = this.city.selected;
     const trains = $('trainBtn'); // live trains use similar colors, so they rest while the layer is on
     if (on) { this.hadTrains = trains.getAttribute('aria-pressed') === 'true'; if (this.hadTrains) trains.click(); } else if (this.hadTrains) { if (trains.getAttribute('aria-pressed') !== 'true') trains.click(); this.hadTrains = false; }
     if (on) { if (!$('list').hidden) $('listBtn').click(); if (this.city.measure) document.querySelector('#modes [data-mode=city]').click(); if (this.city.selected) this.panelChanged(); else { this.setFocus(null); this.frame(); } }
@@ -223,28 +229,25 @@ export class Connections {
   widen(on) {
     const map = this.map; if (!map) return; clearTimeout(this.narrow);
     if (on) { if (this.limits) return; const b = map.getMaxBounds(), [w, s, e, n] = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]; this.limits = { bounds: b, min: map.getMinZoom() }; map.setMaxBounds([[w - .25, s - .2], [e + .25, n + .2]]); map.setMinZoom(10); }
-    else if (this.limits) { const l = this.limits, back = () => { if (this.on) return; map.setMaxBounds(l.bounds); map.setMinZoom(l.min); this.limits = null; }; if (map.getZoom() < 12.6) { map.easeTo({ zoom: 13, center: [-71.075, 42.357], duration: calm ? 0 : 800 }); this.narrow = setTimeout(back, calm ? 0 : 850); } else back(); }
+    else if (this.limits) { const l = this.limits, back = () => { if (this.on) return; map.setMaxBounds(l.bounds); map.setMinZoom(l.min); this.limits = null; }; if (map.getZoom() < 12.6) { map.easeTo({ zoom: 13, center: l.bounds.getCenter(), duration: calm ? 0 : 800 }); this.narrow = setTimeout(back, calm ? 0 : 850); } else back(); }
   }
   tray() {
-    $('linkBtn').onclick = () => { if (small() && this.on && (this.city.selected || this.hubOpen)) { if (this.city.selected) $('close').click(); else { this.clear(); this.frame(); } return; } this.toggle(!this.on); };
+    // One button, one panel: it draws the lines and opens the Connections tab, then puts both away.
+    $('linkBtn').onclick = () => {
+      if (small() && this.on && (this.city.selected || this.hubOpen || !this.menu?.isOpen())) { if (this.city.selected) $('close').click(); else if (this.hubOpen) this.clear(); this.menu?.open('ties'); this.frame(); return; }
+      this.toggle(!this.on); if (!this.on) this.menu?.leave(); else if (!(small() && this.city.selected)) this.menu?.open('ties', true);
+    };
     // On a phone the tabs are one row, so City also leaves this layer.
-    document.querySelector('#modes [data-mode=city]').addEventListener('click', () => { if (small() && this.on) this.toggle(false); });
-    sheet($('linkTray'), ['peek', 'half', 'full'], 'peek', () => this.toggle(false)); sheet($('hubPanel'), ['half', 'full'], 'half', () => { this.clear(); this.frame(); });
-    $('listBtn').addEventListener('click', () => { $('linkTray').hidden = !this.on || !$('list').hidden; }); $('tourBtn').addEventListener('click', () => { if (this.on) this.toggle(false); }, true);
-    new MutationObserver(() => { if (this.on) $('linkTray').hidden = !$('list').hidden; }).observe($('list'), { attributes: true, attributeFilter: ['hidden'] });
-    const group = this.filters.group('links'), rows = (group?.items ?? []).map(({ id, name }) => {
-      const b = document.createElement('button'); b.type = 'button'; b.innerHTML = `${swatch(id)}<span>${name}</span><em></em>`;
-      b.onclick = () => this.filters.pick('links', id); $('linkTypes').append(b); return { id, b };
-    });
-    const show = () => { if (!group) return; const n = this.filters.counts('links'); for (const { id, b } of rows) { b.setAttribute('aria-pressed', String(this.filters.isOn('links', id))); b.querySelector('em').textContent = n.get(id); } };
-    show(); this.filters.onChange(() => {
-      show(); if (this.on) { if (this.city.selected) this.panelChanged(); else if (this.hubOpen) this.openHub(this.nodes.get(this.hubOpen)); else if ($('linkTo').value) this.find(); else if (this.focus) this.setFocus(null); } this.wake();
+    document.querySelector('#modes [data-mode=city]').addEventListener('click', () => { if (small() && this.on) { this.toggle(false); this.menu?.close(); } });
+    sheet($('hubPanel'), ['half', 'full'], 'half', () => { this.clear(); this.frame(); });
+    $('tourBtn').addEventListener('click', () => { if (this.on) this.toggle(false); }, true);
+    this.filters.onChange(() => {
+      if (this.on) { if (this.city.selected) this.panelChanged(); else if (this.hubOpen) this.openHub(this.nodes.get(this.hubOpen)); else if ($('linkTo').value) this.find(); else if (this.focus) this.setFocus(null); } this.wake();
     });
     const linked = [...this.nodes.values()].filter(n => this.links.some(l => l.from === n.id || l.to === n.id)).sort((a, b) => a.name.localeCompare(b.name));
-    for (const s of [$('linkFrom'), $('linkTo')]) { s.append(new Option('Choose', ''), ...linked.map(n => new Option(n.name, n.id))); s.onchange = () => this.find(); }
+    for (const s of [$('linkFrom'), $('linkTo')]) { s.append(new Option('Choose', ''), ...linked.map(n => new Option(n.name, n.id))); s.onchange = () => { if ($('linkFrom').value && $('linkTo').value) this.menu?.lines(true); this.find(); }; }
     $('linkPath').onsubmit = ev => ev.preventDefault();
-    for (const t of data.threads) if (this.nodes.has(t.start)) { const b = document.createElement('button'); b.type = 'button'; b.textContent = t.name; b.onclick = () => { $('linkFrom').value = $('linkTo').value = ''; $('linkSteps').hidden = true; if (t.end) { $('linkFrom').value = t.start; $('linkTo').value = t.end; this.find(); } else this.open(t.start); }; $('linkThreads').append(b); }
-    $('linkNote').textContent = `${this.links.length} known connections, each with a source. This is not a complete list.`;
+    for (const t of data.threads) if (this.nodes.has(t.start)) { const b = document.createElement('button'); b.type = 'button'; b.textContent = t.name; b.onclick = () => { this.menu?.lines(true); $('linkFrom').value = $('linkTo').value = ''; $('linkSteps').hidden = true; if (t.end) { $('linkFrom').value = t.start; $('linkTo').value = t.end; this.find(); } else this.open(t.start); }; $('linkThreads').querySelector('div').append(b); }
   }
   find() {
     const a = $('linkFrom').value, b = $('linkTo').value, out = $('linkSteps'); if (!a || !b) { out.hidden = true; return; }
@@ -253,7 +256,7 @@ export class Connections {
       if (a === b) { out.innerHTML = '<li>Pick two different organizations.</li>'; return; }
       const steps = this.route(a, b); if (!steps) { out.innerHTML = '<li>No published chain between them, with the kinds switched on.</li>'; this.setFocus(null); return; }
       out.innerHTML = steps.map(s => `<li>${swatch(s.l.type)}<span><b>${esc(this.nodes.get(s.id).name)} to ${esc(this.nodes.get(s.to).name)}</b>${esc(s.l.detail)}</span></li>`).join('');
-      if (small()) { setSize($('linkTray'), 'half'); out.scrollIntoView({ block: 'nearest' }); $('linkTray').scrollTop = $('linkPath').offsetTop - 30; }
+      this.menu?.reveal($('linkPath'));
       this.setFocus([a, ...steps.map(s => s.to)], steps.map(s => s.l));
     };
     if (this.city.selected) { this.keep = true; $('close').click(); setTimeout(go, 40); } else go();
@@ -261,4 +264,4 @@ export class Connections {
 }
 
 const LINES = ['<path d="M1 6H33"/>', '<path d="M1 6H33" stroke-dasharray="8 4"/>', '<path d="M1 3.5H33M1 8.5H33" stroke-width="1.6"/>', '<path d="M1 6H33" stroke-dasharray="9 4 2 4"/>', '<path d="M2 6H33" stroke-dasharray="0.1 6" stroke-linecap="round" stroke-width="4"/>'];
-function swatch(type) { return `<svg class="kindline" viewBox="0 0 34 12" aria-hidden="true" stroke="${TYPES[type].color}" stroke-width="2.6" fill="none">${LINES[TYPES[type].pattern]}</svg>`; }
+export function swatch(type) { return `<svg class="kindline" viewBox="0 0 34 12" aria-hidden="true" stroke="${TYPES[type].color}" stroke-width="2.6" fill="none">${LINES[TYPES[type].pattern]}</svg>`; }

@@ -19,7 +19,8 @@ Then open http://localhost:5178.
 - **People and Open jobs.** Every employer becomes a ball of lights, sized by its number.
 - **Live trains.** Real MBTA trains, updated every 12 seconds.
 - **Why no company?** Lights up 412 of the largest buildings that have no organization, each coloured by one of 10 reasons (homes, hotel, offices and labs, and so on). Click one for a card with the reason, year built, height and source.
-- **Filters.** Industry, kind of connection, ownership, employees, founding year, revenue, market value, money raised, open jobs, connections and building size. The first click shows only that item; more clicks add or remove. The address keeps the filters, so a link brings back the same view.
+- **Filters.** Industry, kind of connection, ownership, employees, founding year, revenue, market value, money raised, open jobs, connections and building size. Figures are drawn as a skyline with one lit window per organization: drag its handles to filter, click a window to open that organization, or show the figure as lights on the map. The first click shows only that item; more clicks add or remove. The address keeps the filters, so a link brings back the same view.
+- **Pages.** Every organization and shared building has its own page: press Open full page in its panel. The live map stays as the picture at the top, and going back returns the camera to where it was. In a shared building you choose an organization first, or click its sign.
 - **Tour and Browse.** Add `#fenway` or another site id to the address to open a place directly.
 
 ## Where things are
@@ -33,7 +34,11 @@ Then open http://localhost:5178.
 | `src/materials.js` | Windows and the silhouettes in them, glow, ground |
 | `src/main.js` | Map, camera, buttons, tour |
 | `src/panel.js` | The information panel |
-| `src/filters/` | `state.js` decides what is shown, `panel.js` draws the controls, `profiles.json` holds ownership, market value and extra revenue with sources |
+| `src/pages/` | `render.js` holds the words and addresses of every page (used by the app and the build), `index.js` opens pages over the map |
+| `public/share/` | The picture shown when a page's link is shared. Made by `npm run share`; do not edit |
+| `vite.config.js` | Writes a file for each page, the sitemap and the public address |
+| `tools/` | `share.mjs` makes the pictures, `check.mjs` tests every page in every city |
+| `src/filters/` | `state.js` decides what is shown, `panel.js` draws the controls, `skyline.js` the chart, `profiles.json` holds ownership, market value and extra revenue with sources |
 | `src/trains.js` | Live trains |
 
 ## Known limits
@@ -50,12 +55,33 @@ Data: Overture Maps, OpenStreetMap, MassGIS, MBTA. Every fact links to its own s
 
 ## Connections
 
-The Connections button draws lines of light between organizations that are linked: money, shared people, family tree, partners, clients and tools. Unlinked places flatten into the background. Point at a place to preview its links, click it to see only those, or ask how any two are connected.
+The Connections button opens the Connections tab of the one left-hand panel and draws lines of light between organizations that are linked: money, shared people, family tree, partners, clients and tools. Unlinked places flatten into the background. Point at a place to preview its links, click it to see only those, or ask how any two are connected.
 
 - `src/connections/` holds the layer: `index.js` the behavior, `arcs.js` the lines, `data.json` the links it draws.
 - `atlas/connections/` holds each research batch with its independent check. `build_links.py` keeps only checked links and writes `data.json`; `threads.json` lists the ready-made threads.
 - Rebuild: `sh atlas/connections/rebuild.sh` (picks up every batch that has a `.check.json`)
 - Links that ended stay in the data with `current: false` and are not drawn. The list is what could be sourced, never complete.
+
+## Pages
+
+Each page is a real file, such as `boston/ey/`, so links open directly, show a picture when shared, and can be found by search. Pages come from the atlas, so a new city or organization gets them with no extra work.
+
+```bash
+npm run share
+```
+
+Photographs new and changed places from the real map (needs Chrome). Run it after any change to the atlas.
+
+```bash
+npm run build && npm run check
+```
+
+Reads every page in every city, then walks through the map, pages, shared buildings and sharing in a real browser, on a computer and a phone size.
+
+- An organization with several addresses in a city has one main page; the others point search engines to it.
+- A shared building's page is only a directory. Figures and connections belong to the organizations.
+- If the site moves, change `SITE` in `vite.config.js`. Shared links and pictures are built from it.
+- Renaming an organization changes its page address.
 
 ## Phone layout
 
