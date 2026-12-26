@@ -54,5 +54,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The firm began in 1873 when co-founder Francis Lewis noted in his diary that he had \"moved table into Morgan's office.\"",
+      "source": "https://www.fundinguniverse.com/company-histories/morgan-lewis-bockius-llp-history/"
+    }
+  ]
 }

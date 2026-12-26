@@ -19,5 +19,11 @@
   ],
   "facts": [],
   "people": [],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In the 1940s and 1950s, the dress code set by McKinsey's Marvin Bower included the routine wearing of a hat.",
+      "source": "https://gulfnews.com/amp/story/uae%2Ffirst-impressions-are-lasting-1.286830"
+    }
+  ]
 }

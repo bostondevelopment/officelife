@@ -42,5 +42,12 @@
       "source": "https://www.morningstar.com/news/business-wire/20261022693654/foundation-medicine-appoints-chadi-nabhan-md-mba-as-chief-medical-officer",
       "checked": "2026-12-25"
     }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its FoundationOne CDx was billed at FDA approval as the first and only comprehensive genomic profiling test for all solid tumors.",
+      "source": "https://www.ajmc.com/view/firstofakind-companion-test-for-cancer-gene-profiling-gets-fda-approval"
+    }
   ]
 }

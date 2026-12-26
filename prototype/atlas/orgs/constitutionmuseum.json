@@ -31,5 +31,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The museum's granite home was the dry dock's engine house, holding the steam engine that pumped the dock dry.",
+      "source": "https://ussconstitutionmuseum.org/2015/05/21/engine-house/"
+    }
+  ]
 }

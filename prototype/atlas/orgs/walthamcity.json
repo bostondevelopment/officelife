@@ -32,5 +32,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "City Hall took over from Rumford Hall, home of the institute that gave Waltham its first circulating library.",
+      "source": "https://mass.historicbuildingsct.com/?p=1051"
+    }
+  ]
 }

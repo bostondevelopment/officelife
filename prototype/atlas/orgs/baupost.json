@@ -27,5 +27,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The name Baupost is an acronym of its founders' names, settled before Seth Klarman joined to help run the firm.",
+      "source": "https://en.wikipedia.org/wiki/Seth_Klarman"
+    }
+  ]
 }

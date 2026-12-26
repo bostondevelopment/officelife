@@ -31,5 +31,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Underscore shares profits from its investments with the experts in its community who advise its startups.",
+      "source": "https://underscore.vc/core"
+    }
+  ]
 }

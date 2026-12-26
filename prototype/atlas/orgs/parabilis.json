@@ -44,5 +44,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The name Parabilis draws on Greek and Latin roots to mean both \"beyond what's possible\" and \"obtainable\".",
+      "source": "https://www.biospace.com/press-releases/parabilis-medicines-formerly-fogpharma-announces-new-company-name-and-unveils-ai-and-physics-based-discovery-platform"
+    }
+  ]
 }

@@ -41,5 +41,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Agios won FDA approval in 2022 for mitapivat, the first drug for a rare inherited anemia called pyruvate kinase deficiency.",
+      "source": "https://medcitynews.com/2022/02/agios-strategy-shift-pays-off-with-fda-approval-of-first-drug-for-rare-anemia/"
+    }
+  ]
 }

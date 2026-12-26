@@ -32,5 +32,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 2012 Lionbridge began donating translation so the Special Olympics website could speak Arabic, Chinese, French, Russian and Spanish.",
+      "source": "https://prnewswire.co.uk/news-releases/special-olympics-and-lionbridge-expand-partnership-to-offer-special-olympics-website-in-six-languages-144618615.html"
+    }
+  ]
 }

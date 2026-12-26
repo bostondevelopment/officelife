@@ -31,5 +31,12 @@
       "source": "https://www.businesswire.com/news/home/20250314398238/en/Lightkeeper-Secures-Growth-Investment-from-PSG",
       "checked": "2026-12-25"
     }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Lightkeeper's three co-founders had teamed up before, to start a company called Tamale Software.",
+      "source": "https://www.lightkeeper.com/about"
+    }
   ]
 }

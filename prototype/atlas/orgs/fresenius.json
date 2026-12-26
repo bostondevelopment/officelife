@@ -23,5 +23,11 @@
   ],
   "facts": [],
   "people": [],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Fresenius Medical Care traces its roots to the Hirsch Pharmacy, founded in Frankfurt in 1462.",
+      "source": "https://www.freseniusmedicalcare.com/en/about-us/history"
+    }
+  ]
 }

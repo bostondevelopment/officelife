@@ -43,5 +43,11 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "ECOG began in 1955 as one of the first publicly funded groups running cancer trials across many medical centers.",
+      "source": "https://en.wikipedia.org/wiki/Eastern_Cooperative_Oncology_Group"
+    }
+  ]
 }
