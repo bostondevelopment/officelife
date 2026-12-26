@@ -9,10 +9,10 @@ const at = p => fileURLToPath(new URL(p, import.meta.url)), json = p => JSON.par
 
 /** Every city's pages, from the same data and words the app uses. */
 export function books(root) {
-  const index = json('public/atlas/index.json'), links = json('src/connections/data.json').links, profiles = json('src/filters/profiles.json'), all = json('public/atlas/everywhere.json');
+  const index = json('public/atlas/index.json'), links = json('src/connections/data.json').links, profiles = json('src/filters/profiles.json'), whole = json('public/atlas/map.json');
   const cities = index.territories.map(city => ({ city, orgs: enrich(json(`public/atlas/${city.id}/orgs.json`), profiles), sites: json(`public/atlas/${city.id}/sites.json`) }));
   return cities.map(({ city, orgs, sites }) => {
-    const mine = new Set(orgs.map(o => o.id)), away = new Map(all.filter(x => !mine.has(x.id)).reverse().map(x => [x.id, { ...x, area: index.territories.find(t => t.id === x.territory).name }]));
+    const mine = new Set(orgs.map(o => o.id)), away = new Map(whole.orgs.filter(o => !mine.has(o.id)).map(o => { const id = whole.sites[o.presences[0].site].area; return [o.id, { ...o, territory: id, area: index.territories.find(t => t.id === id).name }]; }));
     return new Book({ city, places: placesOf(sites, orgs, index.industries), index, links, away, root });
   });
 }

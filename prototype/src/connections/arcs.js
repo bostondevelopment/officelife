@@ -48,4 +48,5 @@ export class Arcs {
   flush() { for (const a of [this.a, this.b, this.look]) a.needsUpdate = true; this.tint.needsUpdate = this.tint.version < 1; }
 }
 
-export const height = (a, b) => Math.min(620, Math.max(70, Math.hypot(a[0] - b[0], a[1] - b[1]) * .27));
+/** Lines between cities rise higher, so they still read as arcs from far out. */
+export const height = (a, b) => { const d = Math.hypot(a[0] - b[0], a[1] - b[1]); return Math.min(620, Math.max(70, d * .27)) + Math.min(9000, Math.max(0, d - 4000) * .16); };

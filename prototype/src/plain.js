@@ -8,24 +8,30 @@ const nearer = (mesh, n) => Object.assign(mesh.material, { polygonOffset: true, 
 
 /** Large buildings with no company on the map: lit by reason when asked, and named when pointed at. */
 export class Plain {
-  constructor(city, list, reasons) {
-    this.city = city; this.reasons = reasons; this.kind = Object.fromEntries(reasons.map(r => [r.id, r])); this.on = false; this.chosen = null; this.amt = 0; this.only = null;
-    const lit = id => id === 'empty' ? .12 : id === 'garage' ? .3 : 1;
-    this.list = list.map(p => { const probe = new THREE.Mesh(extrude(p.volumes)); probe.userData = p; return { ...p, probe }; });
-    this.list.forEach(p => { p.probe.userData = p; });
-    this.groups = reasons.map(r => {
-      const mine = list.filter(p => p.reason === r.id); if (!mine.length) return null;
-      const mesh = city.add(new THREE.Mesh(extrude(mine.flatMap(p => p.volumes)), buildingMaterial(r.color, { busy: 0, lit: lit(r.id) })), 1); mesh.visible = false; nearer(mesh, 1);
-      return { id: r.id, mesh, dim: 1, count: mine.length };
-    }).filter(Boolean);
-    this.lit = lit;
+  constructor(city, reasons) {
+    this.city = city; this.reasons = reasons; this.kind = Object.fromEntries(reasons.map(r => [r.id, r])); this.on = false; this.chosen = null; this.amt = 0; this.only = null; this.list = []; this.groups = [];
+    this.lit = id => id === 'empty' ? .12 : id === 'garage' ? .3 : 1;
   }
+
+  /** An area's buildings join when it arrives and leave with it. */
+  add(area, list) {
+    area.group.updateMatrixWorld(true);
+    for (const p of list) { const probe = new THREE.Mesh(extrude(p.volumes)), q = { ...p, area, center: area.out(p.center), top: p.top * area.k, probe }; probe.matrixWorld.copy(area.group.matrixWorld); probe.userData = q; this.list.push(q); }
+    for (const r of this.reasons) {
+      const mine = list.filter(p => p.reason === r.id); if (!mine.length) continue;
+      const mesh = this.city.add(new THREE.Mesh(extrude(mine.flatMap(p => p.volumes)), buildingMaterial(r.color, { busy: 0, lit: this.lit(r.id), own: area.uniforms })), 1, area.group); mesh.visible = false; nearer(mesh, 1);
+      this.groups.push({ id: r.id, area, mesh, dim: 1, count: mine.length });
+    }
+  }
+  remove(area) { for (const p of this.list) if (p.area === area) p.probe.geometry.dispose(); this.list = this.list.filter(p => p.area !== area); this.groups = this.groups.filter(g => g.area !== area); }
+  /** How many buildings there are for each reason, over every area on the map now. */
+  counts() { return this.reasons.map(r => ({ id: r.id, count: this.groups.reduce((n, g) => n + (g.id === r.id ? g.count : 0), 0) })).filter(r => r.count); }
 
   /** Bring one building forward. */
   choose(p) {
-    if (this.shell) { this.city.scene.remove(this.shell); this.shell.material.dispose(); this.shell = null; }
+    if (this.shell) { this.shell.removeFromParent(); this.shell.material.dispose(); this.shell = null; }
     this.chosen = p; this.city.quiet = !!p;
-    if (p) { this.shell = this.city.add(new THREE.Mesh(p.probe.geometry, buildingMaterial(this.kind[p.reason].color, { busy: 0, lit: this.lit(p.reason) })), 1); this.shell.scale.set(1.0002, 1.0002, 1); this.shell.material.uniforms.uOwnDim.value = 1.5; nearer(this.shell, 3); }
+    if (p) { this.shell = this.city.add(new THREE.Mesh(p.probe.geometry, buildingMaterial(this.kind[p.reason].color, { busy: 0, lit: this.lit(p.reason), own: p.area.uniforms })), 1, p.area.group); this.shell.scale.set(1.0002, 1.0002, 1); this.shell.material.uniforms.uOwnDim.value = 1.5; nearer(this.shell, 3); }
   }
 
   step(dt, calm) {
@@ -42,7 +48,7 @@ export class Plain {
   pick(x, y, W, H) {
     const c = this.city, at = z => { const q = new THREE.Vector4(x / W * 2 - 1, 1 - y / H * 2, z, 1).applyMatrix4(c.inverse); return new THREE.Vector3(q.x / q.w, q.y / q.w, q.z / q.w); };
     const target = at(.5), ray = new THREE.Raycaster(c.eye, target.sub(c.eye).normalize());
-    return ray.intersectObjects(this.list.filter(p => !this.on || !this.only || p.reason === this.only).map(p => p.probe), false)[0]?.object.userData ?? null;
+    return ray.intersectObjects(this.list.filter(p => p.area.group.visible && (!this.on || !this.only || p.reason === this.only)).map(p => p.probe), false)[0]?.object.userData ?? null;
   }
 
   label(p) { return `${p.name || p.address || 'Building'}: ${this.kind[p.reason].name.toLowerCase()}`; }

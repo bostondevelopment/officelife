@@ -21,7 +21,9 @@ Then open http://localhost:5178.
 - **Why no company?** Lights up 412 of the largest buildings that have no organization, each coloured by one of 10 reasons (homes, hotel, offices and labs, and so on). Click one for a card with the reason, year built, height and source.
 - **Filters.** Industry, kind of connection, ownership, employees, founding year, revenue, market value, money raised, open jobs, connections and building size. Figures are drawn as a skyline with one lit window per organization: drag its handles to filter, click a window to open that organization, or show the figure as lights on the map. The first click shows only that item; more clicks add or remove. The address keeps the filters, so a link brings back the same view.
 - **Pages.** Every organization and shared building has its own page: press Open full page in its panel. The live map stays as the picture at the top, and going back returns the camera to where it was. In a shared building you choose an organization first, or click its sign.
-- **Tour and Browse.** Add `#fenway` or another site id to the address to open a place directly.
+- **One map.** Drag from Boston to Waltham, or type in the search box: a city, organization, street or industry. Cities load as you get near and are dropped when you are far away.
+- **Zoom far out.** Each covered city becomes a light with its name and number of organizations. Click one to fly in.
+- **Addresses.** The address keeps your exact view (`?at=lat,lng,zoom,pitch,bearing`). Add `#fenway` or another site id to open a place directly, or `?territory=waltham` for a city.
 
 ## Where things are
 | Path | What it holds |
@@ -29,6 +31,9 @@ Then open http://localhost:5178.
 | `atlas/` | All the data, one file per record. See [atlas/README.md](atlas/README.md) |
 | `public/atlas/` | What the app loads. Made by the atlas tool; do not edit |
 | `public/logos/` | One sign image per organization, 256 px high |
+| `src/areas/` | Loads and drops cities as you move, and decides which city draws a building where two meet. `worker.js` prepares buildings off the main thread |
+| `src/search/` | The search box: `match.js` finds and ranks, `index.js` draws |
+| `src/overview/` | The lights that stand for cities when far out |
 | `src/scene.js` | Lifting, signs, balls of lights |
 | `src/life.js` | People outdoors, the ball game, soccer, ambulances, trees |
 | `src/materials.js` | Windows and the silhouettes in them, glow, ground |
@@ -76,7 +81,7 @@ Photographs new and changed places from the real map (needs Chrome). Run it afte
 npm run build && npm run check
 ```
 
-Reads every page in every city, then walks through the map, pages, shared buildings and sharing in a real browser, on a computer and a phone size.
+Reads every page in every city, then walks through the one map (search, flights between cities, saved views, the view from far out), pages, shared buildings and sharing in a real browser, on a computer and a phone size.
 
 - An organization with several addresses in a city has one main page; the others point search engines to it.
 - A shared building's page is only a directory. Figures and connections belong to the organizations.

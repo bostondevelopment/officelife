@@ -58,9 +58,9 @@ export const VIEWS = [
  * Ranges: `range` is null when untouched, else [low, high] in real units, either end null when open.
  */
 export class Filters {
-  constructor({ orgs, sites, industries, types, links }) {
+  constructor({ orgs, floors, industries, types, links }) {
     this.orgs = orgs; this.links = links; this.ends = 'either'; this.listeners = new Set();
-    const ids = new Set(orgs.map(o => o.id)), kinds = new Map(), degree = new Map(), area = new Map(sites.map(s => [s.id, floorArea(s)]));
+    const ids = new Set(orgs.map(o => o.id)), kinds = new Map(), degree = new Map(), area = floors; // site id -> square feet
     for (const l of links) for (const id of [l.from, l.to]) if (ids.has(id)) { degree.set(id, (degree.get(id) ?? 0) + 1); if (!kinds.has(id)) kinds.set(id, new Set()); kinds.get(id).add(l.type); }
     this.ids = ids; this.area = area; this.degree = degree;
     const has = (id, items, of) => ({ id, items: items.filter(i => orgs.some(o => of(o).includes(i.id))), of, set: null });

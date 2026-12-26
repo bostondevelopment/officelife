@@ -9,26 +9,40 @@ import data from './data.json';
 const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, small = () => innerWidth <= 720;
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), HUB_HEIGHT = 780;
 
-/** A layer of lines between organizations. It reads the city and restores everything it borrows. */
+const at0 = e => e.spot ? e.spot.roof : e.at;
+
+/** A layer of lines between organizations, over the whole map. It reads the city and restores everything it borrows.
+    An organization whose area is not on the map yet still has its place, so its lines reach there; the sign and building join when the area does. */
 export class Connections {
-  constructor(city, filters, away = new Map()) {
-    this.away = away; this.city = city; this.filters = filters; this.on = false; this.focus = null; this.hover = -1; this.wasSelected = null; this.held = {}; this.time = 0; this.fade = 0; this.quiet = 0; this.peek = null;
-    this.nodes = new Map();
-    for (const s of city.spots) s.tenants.forEach((o, i) => { const n = this.nodes.get(o.id) ?? { id: o.id, name: o.name, org: o, color: o.color, homes: [] }; n.homes.push({ spot: s, logo: s.logos[i], rank: o.here.rank ?? 99 }); this.nodes.set(o.id, n); });
-    for (const n of this.nodes.values()) n.homes.sort((a, b) => a.rank - b.rank);
+  /** orgs and sites: the light list of the whole map. color: organization -> its color. go(org, site): how the app opens an organization anywhere. */
+  constructor(city, filters, { orgs, sites, color, go, closeSearch, areaName }) {
+    Object.assign(this, { go, closeSearch, areaName });
+    this.city = city; this.filters = filters; this.on = false; this.focus = null; this.hover = -1; this.wasSelected = null; this.held = {}; this.time = 0; this.fade = 0; this.quiet = 0; this.peek = null;
+    this.nodes = new Map(); this.bySite = new Map();
+    for (const o of orgs) this.nodes.set(o.id, { id: o.id, name: o.name, org: o, color: color(o), homes: o.presences.map(p => {
+      const s = sites[p.site], [x, y] = city.toLocal({ lng: s.at[0], lat: s.at[1] }), home = { org: o.id, site: p.site, area: s.area, at: [x, y, s.top], rank: p.rank ?? 99 };
+      this.bySite.set(p.site, [...(this.bySite.get(p.site) ?? []), home]); return home;
+    }).sort((a, b) => a.rank - b.rank) });
     this.links = data.links.filter(l => l.current !== false && l.from !== l.to && [l.from, l.to].every(id => this.nodes.has(id) || data.hubs.some(h => h.id === id)));
     for (const h of data.hubs) {
       const near = this.links.filter(l => l.from === h.id || l.to === h.id).map(l => this.nodes.get(l.from === h.id ? l.to : l.from)).filter(n => n?.homes);
       if (near.length > 1) this.nodes.set(h.id, this.makeHub(h, near)); 
     }
     this.links = this.links.filter(l => this.nodes.has(l.from) && this.nodes.has(l.to)).map((l, i) => ({ ...l, i, amt: 0, seed: (i * .618) % 1, ends: this.ends(l) }));
-    for (const l of this.links) l.roofless = l.ends.every(e => e.spot) && l.ends[0].spot === l.ends[1].spot;
+    for (const l of this.links) l.roofless = l.ends.every(e => e.site) && l.ends[0].site === l.ends[1].site;
     const pairs = {}; for (const l of this.links) { const k = [l.from, l.to].sort().join(); l.nth = pairs[k] = (pairs[k] ?? -1) + 1; } // two links between the same pair get separate arcs
     this.arcs = new Arcs(this.links); this.arcs.mesh.visible = false; city.scene.add(this.arcs.mesh);
-    // Which signs belong to which links; the best connected are placed first.
-    this.byLogo = new Map(); for (const l of this.links) if (!l.roofless) for (const x of l.ends) if (x.logo) this.byLogo.set(x.logo, [...(this.byLogo.get(x.logo) ?? []), l]);
-    this.order = [...city.signs].sort((a, b) => (this.byLogo.get(b.l)?.length ?? 0) - (this.byLogo.get(a.l)?.length ?? 0));
+    this.byLogo = new Map(); this.order = []; for (const a of city.areas) this.join(a);
     this.ownPick(); this.tray(); this.watchPanel();
+  }
+
+  /** Give the organizations of an area their buildings and signs, or take them back. */
+  join(area) { for (const s of area.spots) for (const h of this.bySite.get(s.id) ?? []) { h.spot = s; h.logo = s.logos.find(l => l.company.id === h.org); } this.rank(); }
+  leave(area) { for (const s of area.spots) for (const h of this.bySite.get(s.id) ?? []) h.spot = h.logo = null; this.rank(); }
+  /** Which signs belong to which links; the best connected are placed first. */
+  rank() {
+    this.byLogo = new Map(); for (const l of this.links) if (!l.roofless) for (const x of l.ends) if (x.logo) this.byLogo.set(x.logo, [...(this.byLogo.get(x.logo) ?? []), l]);
+    this.order = [...this.city.signs].sort((a, b) => (this.byLogo.get(b.l)?.length ?? 0) - (this.byLogo.get(a.l)?.length ?? 0));
   }
 
   /** Signs the layer has put away must not catch the pointer. */
@@ -40,13 +54,13 @@ export class Connections {
   /** The closest pair of buildings, for organizations with several. */
   ends(l) {
     const [a, b] = [this.nodes.get(l.from), this.nodes.get(l.to)], A = a.homes ?? [a], B = b.homes ?? [b]; let best = null;
-    const at = e => e.spot ? e.spot.roof : e.at;
+    const at = at0;
     for (const x of A) for (const y of B) { const d = Math.hypot(at(x)[0] - at(y)[0], at(x)[1] - at(y)[1]) + ((x.rank ?? 0) + (y.rank ?? 0)) * 4; if (!best || d < best.d) best = { d, e: [x, y] }; }
     return best.e;
   }
 
   makeHub(h, near) {
-    const m = [0, 1].map(k => near.reduce((s, n) => s + n.homes[0].spot.roof[k], 0) / near.length);
+    const m = [0, 1].map(k => near.reduce((s, n) => s + at0(n.homes[0])[k], 0) / near.length);
     // Keep floating hubs apart so their names stay readable.
     for (let tries = 0; tries < 40; tries++) { const clash = [...this.nodes.values()].find(o => o.at && Math.hypot(o.at[0] - m[0], o.at[1] - m[1]) < 420); if (!clash) break; const a = Math.atan2(m[1] - clash.at[1], m[0] - clash.at[0]) + .7; m[0] = clash.at[0] + Math.cos(a) * 440; m[1] = clash.at[1] + Math.sin(a) * 440; }
     const c = document.createElement('canvas'), x = c.getContext('2d'), font = '700 84px "Overpass Variable", sans-serif'; x.font = font; const wide = Math.ceil(x.measureText(h.name).width) + 96; c.width = wide; c.height = 168;
@@ -58,8 +72,6 @@ export class Connections {
 
   // ---- what is lit
   of(id) { return this.links.filter(l => this.filters.isOn('links', l.type) && (l.from === id || l.to === id)); }
-  /** Connections to organizations in another area we cover. No line can be drawn, so the panel lists them and links across. */
-  beyond(id) { return data.links.filter(l => l.current !== false && this.filters.isOn('links', l.type) && (l.from === id ? this.away.has(l.to) : l.to === id && this.away.has(l.from))).map(l => ({ ...l, far: this.away.get(l.from === id ? l.to : l.from) })); }
   other(l, id) { return this.nodes.get(l.from === id ? l.to : l.from); }
   route(a, b) {
     const seen = new Map([[a, null]]), queue = [a];
@@ -71,32 +83,34 @@ export class Connections {
 
   /** Go to an organization the way the site does, so its own building and panel behave as always. */
   open(id) {
-    const n = this.nodes.get(id); $('hubPanel').hidden = true; if (n.hub) return this.openHub(n);
-    const spot = n.homes[0].spot; this.wanted = id;
-    if (this.city.selected === spot) this.tab(id); else location.hash = spot.id;
+    const n = this.nodes.get(id), near = this.city.selected?.area.id; $('hubPanel').hidden = true; if (n.hub) return this.openHub(n);
+    const home = n.homes.find(h => h.area === near) ?? n.homes[0]; this.wanted = id;
+    if (this.city.selected?.id === home.site) this.tab(id); else this.go(id, home.site);
   }
   tab(id) { const sel = this.city.selected, i = sel?.tenants.findIndex(t => t.id === id) ?? -1; if (i >= 0 && document.querySelector('#panel article h3')?.textContent !== sel.tenants[i].name) this.pick(sel, i); else this.panelChanged(); }
   /** Step aside while a page is open, and come back the same. `still` keeps the camera where the page put it. */
   rest(on, still = false) { if (!this.on) { this.resting = false; return; } this.resting = on; this.city.linking = !on; clearTimeout(this.later2); if (!on) { this.wasSelected = this.city.selected; this.still = still; if (this.wasSelected) this.panelChanged(); else this.setFocus(null); this.still = false; } this.wake(); }
   openHub(n) {
     if (this.city.selected) { this.wasSelected = null; $('close')?.click(); } if (small()) this.menu?.close();
-    clearTimeout(this.later); this.later = setTimeout(() => { this.focusOn(n.id); this.hubOpen = n.id; const el = $('hubPanel'); el.innerHTML = `<button class="shut" aria-label="Close">×</button><h2>${esc(n.name)}</h2><p>${n.kind === 'parent' ? 'Parent organization' : n.kind === 'investor' ? 'Investor' : 'Organization'}, not based at a building on this map</p>${this.rows(n.id)}`; el.hidden = false; this.wire(el); el.querySelector('.shut').onclick = () => this.clear(); }, 30);
+    clearTimeout(this.later); this.later = setTimeout(() => { this.focusOn(n.id); this.hubOpen = n.id; const el = $('hubPanel'); el.innerHTML = `<button class="shut" aria-label="Close">×</button><h2>${esc(n.name)}</h2><p>${n.kind === 'parent' ? 'Parent organization' : n.kind === 'investor' ? 'Investor' : 'Organization'}, not based at a building on the map</p>${this.rows(n.id)}`; el.hidden = false; this.wire(el); el.querySelector('.shut').onclick = () => this.clear(); }, 30);
   }
   clear() { this.hubOpen = null; $('hubPanel').hidden = true; $('linkSteps').hidden = true; $('linkFrom').value = $('linkTo').value = ''; this.setFocus(null); }
 
   // ---- camera
+  /** The part of a chosen organization's lines worth framing: its own city when most of them stay there, or every end when they mostly lead away. */
+  close(ends) { const c = this.city.selected?.center; if (!c) return ends; const near = ends.filter(p => Math.hypot(p[0] - c[0], p[1] - c[1]) < 8000); return near.length < ends.length && near.length > ends.length * .7 && near.length > 6 ? near : ends; }
   frame() {
     const f = this.focus, map = this.map; if (!map || this.resting || this.still) return;
     // With nothing chosen, frame the well-connected core rather than every far corner, or every link where there are only a few.
-    const linked = n => this.order.filter(q => (this.byLogo.get(q.l)?.length ?? 0) > n), core = linked(2);
-    const pts = f ? [...f.links].flatMap(i => this.links[i].ends.map(e => e.spot ? e.spot.roof : e.at)) : (core.length > 3 ? core : linked(0)).map(q => q.s.roof); if (!pts.length) return;
+    const linked = n => this.order.filter(q => (this.byLogo.get(q.l)?.length ?? 0) > n), mine = this.here ? linked(0).filter(q => q.s.area.id === this.here) : [], core = mine.length ? mine.filter(q => this.byLogo.get(q.l).length > 2) : linked(2);
+    const pts = f ? this.close([...f.links].flatMap(i => this.links[i].ends.map(at0))) : (core.length > 3 ? core : mine.length ? mine : linked(0)).map(q => q.s.roof); if (!pts.length) return;
     clearTimeout(this.later2); this.later2 = setTimeout(() => {
       map.fire('mousedown'); map.setCenterClampedToGround(true);
       const tray = !$('filters').hidden, side = !!this.city.selected || !!this.hubOpen, wide = !small(), M = this.city.local.elements, lngLat = q => { const X = M[12] + q[0] * M[0], Y = M[13] + q[1] * M[5]; return [X * 360 - 180, 360 / Math.PI * Math.atan(Math.exp((1 - 2 * Y) * Math.PI)) - 90]; };
       const pad = wide ? { left: tray ? 440 : 20, right: side ? 350 : 20, top: 60, bottom: 110 } : { left: 0, right: 0, top: side ? 10 : 50, bottom: 58 + (side ? heights.half() : tray ? heights.half() : 50) + 14 };
       // Try the view on a copy of the camera, and correct it until every rooftop falls inside the free part of the screen, with room above for signs.
       const box = [pad.left + (side && wide ? 105 : 45), pad.top + (wide ? 150 : 120), innerWidth - pad.right - (side && wide ? 85 : 45), innerHeight - pad.bottom - 20], tr = map.transform.clone(), at = pts.map(q => lngLat(q)), mean = k => at.reduce((t, q) => t + q[k], 0) / at.length;
-      tr.setPadding({ top: 0, bottom: 0, left: 0, right: 0 }); tr.setElevation(0); tr.setPitch(56); let zoom = 13, center = { lng: mean(0), lat: mean(1) }; const LL = map.getCenter().constructor;
+      tr.setPadding({ top: 0, bottom: 0, left: 0, right: 0 }); tr.setElevation(0); tr.setPitch(56); let zoom = map.getZoom() < 11 ? 11 : 13, center = { lng: mean(0), lat: mean(1) }; const LL = map.getCenter().constructor;
       for (let i = 0; i < 14; i++) {
         tr.setZoom(zoom); tr.setCenter(new LL(center.lng, center.lat)); const px = at.map(q => tr.locationToScreenPoint(new LL(...q))), x0 = Math.min(...px.map(q => q.x)), x1 = Math.max(...px.map(q => q.x)), y0 = Math.min(...px.map(q => q.y)), y1 = Math.max(...px.map(q => q.y));
         const P = tr, mid = new (px[0].constructor)(P.width / 2 + (x0 + x1) / 2 - (box[0] + box[2]) / 2, P.height / 2 + (y0 + y1) / 2 - (box[1] + box[3]) / 2), c = tr.screenPointToLocation(mid);
@@ -132,7 +146,7 @@ export class Connections {
     const thin = clamp(165 / Math.max(1, this.links.filter(l => l.live).length), .62, 1);
     for (const l of this.links) {
       const passes = this.filters.linkPasses(l);
-      const hub = l.ends.some(x => x.at); l.live = on && !l.roofless && !c.measure && passes;
+      const hub = l.ends.some(x => x.hub); l.live = on && !l.roofless && !c.measure && passes;
       const goal = !on || l.roofless || c.measure ? 0 : f ? (f.links.has(l.i) ? 1 : this.peek && passes && !hub ? .06 : 0) : !passes ? 0 : this.hover === l.i ? 1 : this.hover >= 0 ? .08 : hub ? 0 : (small() ? .24 : .46) * thin;
       l.amt = ease(l.amt, goal, 5); const A = at(l.ends[0]), B = at(l.ends[1]); l.h = hub ? 40 : height(A, B) * (1 + l.nth * .45);
       l.A = A; l.B = B; this.arcs.set(l.i, A, B, l.h, l.amt, l.seed, l.type === 'money' || l.type === 'client' || l.type === 'family');
@@ -147,7 +161,7 @@ export class Connections {
       const mine = inFocus || (overview && !lit && live > 0), clear = lit || overview;
       q.l.lit = ease(q.l.lit ?? 0, mine && !chosen && !(roomy && q.l.crowded) ? 1 : 0, 6); q.l.away = ease(q.l.away ?? 0, clear && !(mine && !q.l.crowded) && !chosen ? 1 : 0, 6); if (!mine) q.l.crowded = false; if (q.l.lit > 0 || q.l.away > 0) this.lit = true;
       const m = q.l.mesh; for (const x of m.material) x.depthTest = !(q.l.lit > 0); // a lit sign is never hidden behind a tower
-      if (chosen) continue;
+      if (chosen || !q.s.area.group.visible) continue;
       if (q.l.lit > 0 || (mine && q.l.crowded)) {
         const a = q.l.company.logo.aspect, roof = at({ spot: q.s }), k = scale / Math.max(1e-6, w(...roof)), big = small() ? 36 : 46, plain = Math.min(big, (small() ? 17 : 21) + live * (small() ? 1.6 : 2.4)); q.l.px = ease(q.l.px ?? plain, overview ? plain : big, 6);
         const size = q.l.px / Math.sqrt(a) * (a > 1 ? 1.1 : 1) / k, hw = size * a * k / 2 + 4, hh = size * k / 2 + 4;
@@ -160,7 +174,7 @@ export class Connections {
       } else if (q.l.away > 0) { for (const x of m.material) x.opacity *= 1 - q.l.away; if (q.l.away === 1) m.visible = false; if (!q.s.logos.some(x => x.lit > 0)) q.s.beam.material.uniforms.uAmt.value *= 1 - q.l.away; }
     }
     // Places with nothing to show sink into the background, the way an industry filter does it.
-    for (const s of c.spots) {
+    for (const s of c.shown) {
       const linked = s.logos.some(x => this.byLogo.get(x)?.some(l => l.live)); s.hush = ease(s.hush ?? 0, overview && !linked ? 1 : 0, 4); if (!s.hush) continue;
       const u = s.building.material.uniforms; u.uOwn.value *= 1 - .7 * s.hush; u.uOwnDim.value *= 1 - .65 * s.hush; u.uGlow.value *= 1 - .85 * s.hush; this.lit = true;
       if (s.fieldMesh) s.fieldMesh.material.uniforms.uDim.value *= 1 - .6 * s.hush; for (const m of s.lamps ?? []) m.material.uniforms.uAmt.value *= 1 - s.hush;
@@ -202,11 +216,11 @@ export class Connections {
 
   // ---- panel
   rows(id) {
-    const ls = this.of(id).sort((a, b) => Object.keys(TYPES).indexOf(a.type) - Object.keys(TYPES).indexOf(b.type)); const far = this.beyond(id); if (!ls.length && !far.length) return '<p class="none">No published connections found yet.</p>';
-    const across = far.length ? `<h4>In other areas</h4><ul class="links">${far.map(l => `<li><button data-href="${esc(l.far.href)}">${swatch(l.type)}<span><b>${esc(l.far.name)}</b>${esc(l.detail)}${l.how === 'opened page' ? '' : '<i>Seen in search results only, not double-checked</i>'}<i>Opens the ${esc(l.far.area)} map</i></span></button>${safe(l.source) ? `<a href="${safe(l.source)}" target="_blank" rel="noopener" aria-label="Source: ${esc(l.far.name)}">Source</a>` : ''}</li>`).join('')}</ul>` : '';
-    return (ls.length ? `<ul class="links">${ls.map(l => `<li><button data-id="${esc(this.other(l, id).id)}">${swatch(l.type)}<span><b>${esc(this.other(l, id).name)}</b>${esc(l.detail)}${l.roofless ? ' Same building.' : ''}${l.how === 'opened page' ? '' : '<i>Seen in search results only, not double-checked</i>'}</span></button>${safe(l.source) ? `<a href="${safe(l.source)}" target="_blank" rel="noopener" aria-label="Source: ${esc(this.nodes.get(l.from).name)} and ${esc(this.nodes.get(l.to).name)}">Source</a>` : ''}</li>`).join('')}</ul>` : '') + across;
+    const ls = this.of(id).sort((a, b) => Object.keys(TYPES).indexOf(a.type) - Object.keys(TYPES).indexOf(b.type)); if (!ls.length) return '<p class="none">No published connections found yet.</p>';
+    const mine = this.nodes.get(id).homes?.map(h => h.area) ?? [], far = l => { const h = this.other(l, id).homes; return h && mine.length && !h.some(x => mine.includes(x.area)) ? `<i>In ${esc(this.areaName(h[0].area))}</i>` : ''; };
+    return `<ul class="links">${ls.map(l => `<li><button data-id="${esc(this.other(l, id).id)}">${swatch(l.type)}<span><b>${esc(this.other(l, id).name)}</b>${esc(l.detail)}${l.roofless ? ' Same building.' : ''}${far(l)}${l.how === 'opened page' ? '' : '<i>Seen in search results only, not double-checked</i>'}</span></button>${safe(l.source) ? `<a href="${safe(l.source)}" target="_blank" rel="noopener" aria-label="Source: ${esc(this.nodes.get(l.from).name)} and ${esc(this.nodes.get(l.to).name)}">Source</a>` : ''}</li>`).join('')}</ul>`;
   }
-  wire(el) { el.querySelectorAll('.links button').forEach(b => { b.onclick = () => { if (b.dataset.href) location.href = b.dataset.href; else this.open(b.dataset.id); }; }); }
+  wire(el) { el.querySelectorAll('.links button').forEach(b => { b.onclick = () => { this.open(b.dataset.id); }; }); }
   watchPanel() { new MutationObserver(() => { if (this.on && !$('panel').querySelector('.linkCard')) this.panelChanged(); }).observe($('panel'), { childList: true }); }
   panelChanged(first) {
     const el = $('panel'), sel = this.city.selected; el.querySelector('.linkCard')?.remove(); if (!this.on || this.resting || !sel) return;
@@ -219,17 +233,11 @@ export class Connections {
 
   // ---- switching on and off, and the parts of the panel's Connections tab that need the lines
   toggle(on) {
-    this.on = this.city.linking = on; this.widen(on); $('linkBtn').setAttribute('aria-pressed', String(on)); $('hubPanel').hidden = true; $('linkTip').hidden = true; document.body.classList.toggle('linking', on); this.hover = -1; this.hubOpen = null; this.wasSelected = this.city.selected;
+    this.on = this.city.linking = on; $('linkBtn').setAttribute('aria-pressed', String(on)); $('hubPanel').hidden = true; $('linkTip').hidden = true; document.body.classList.toggle('linking', on); this.hover = -1; this.hubOpen = null; this.wasSelected = this.city.selected;
     const trains = $('trainBtn'); // live trains use similar colors, so they rest while the layer is on
     if (on) { this.hadTrains = trains.getAttribute('aria-pressed') === 'true'; if (this.hadTrains) trains.click(); } else if (this.hadTrains) { if (trains.getAttribute('aria-pressed') !== 'true') trains.click(); this.hadTrains = false; }
-    if (on) { if (!$('list').hidden) $('listBtn').click(); if (this.city.measure) document.querySelector('#modes [data-mode=city]').click(); if (this.city.selected) this.panelChanged(); else { this.setFocus(null); this.frame(); } }
+    if (on) { this.closeSearch(); if (this.city.measure) document.querySelector('#modes [data-mode=city]').click(); if (this.city.selected) this.panelChanged(); else { this.setFocus(null); this.frame(); } }
     else { clearTimeout(this.later2); this.clear(); $('panel').querySelector('.linkCard')?.remove(); } this.wake();
-  }
-  /** Links can span the whole region, so allow a wider view while the layer is on, then give the site its limits back. */
-  widen(on) {
-    const map = this.map; if (!map) return; clearTimeout(this.narrow);
-    if (on) { if (this.limits) return; const b = map.getMaxBounds(), [w, s, e, n] = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]; this.limits = { bounds: b, min: map.getMinZoom() }; map.setMaxBounds([[w - .25, s - .2], [e + .25, n + .2]]); map.setMinZoom(10); }
-    else if (this.limits) { const l = this.limits, back = () => { if (this.on) return; map.setMaxBounds(l.bounds); map.setMinZoom(l.min); this.limits = null; }; if (map.getZoom() < 12.6) { map.easeTo({ zoom: 13, center: l.bounds.getCenter(), duration: calm ? 0 : 800 }); this.narrow = setTimeout(back, calm ? 0 : 850); } else back(); }
   }
   tray() {
     // One button, one panel: it draws the lines and opens the Connections tab, then puts both away.

@@ -29,7 +29,7 @@ export class Book {
   /** links: every known connection. away: organizations in other cities, id -> {name, territory, area}. root: address of the site. */
   constructor({ city, places, index, links = [], away = new Map(), root = '/' }) {
     Object.assign(this, { city, places, index, links, away, root }); this.routes = new Map(); this.names = new Map(); this.alias = new Map(); this.homes = new Map();
-    const put = (key, slug, r) => { this.routes.set(slug, { ...r, slug }); this.names.set(key, slug); };
+    const put = (key, slug, r) => { this.routes.set(slug, { ...r, slug, book: this }); this.names.set(key, slug); };
     const all = places.flatMap(spot => spot.tenants.map(org => ({ org, spot }))), first = ({ org, spot }) => org.presences[0].site === spot.id;
     for (const r of all) this.homes.set(r.org.id, [...(this.homes.get(r.org.id) ?? []), r]);
     // Main offices take the plain name, then buildings, then an organization's other addresses.
@@ -97,7 +97,7 @@ export class Book {
     const list = this.links.filter(l => (l.from === o.id || l.to === o.id) && l.from !== l.to && l.current !== false && l.detail && link(l.source)); if (!list.length) return '';
     const row = l => {
       const id = l.from === o.id ? l.to : l.from, here = this.homes.get(id)?.[0], far = !here && this.away.get(id);
-      const to = here ? { href: this.url(this.routes.get(this.names.get(id))), name: here.org.name } : far ? { href: `${this.root}${far.territory}/${slugify(far.name)}/`, name: `${far.name} on the ${far.area} map` } : null;
+      const to = here ? { href: this.url(this.routes.get(this.names.get(id))), name: here.org.name } : far ? { href: `${this.root}${far.territory}/${slugify(far.name)}/`, name: `${far.name} in ${far.area}` } : null;
       return `<li><p>${esc(l.detail)}</p><a class="from" href="${link(l.source)}" target="_blank" rel="noopener">${esc(host(l.source))}</a>${to ? `<a class="hop" href="${esc(to.href)}">See ${esc(to.name)}</a>` : ''}${l.how === 'opened page' ? '' : '<small>Seen in search results only, not double-checked</small>'}</li>`;
     };
     return `<section><h2>Connections</h2><ul class="links">${list.slice(0, 5).map(row).join('')}</ul>${list.length > 5 ? `<details><summary>${list.length - 5} more</summary><ul class="links">${list.slice(5).map(row).join('')}</ul></details>` : ''}</section>`;

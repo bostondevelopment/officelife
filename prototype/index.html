@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b1219">
-<meta name="description" content="A 3D night map of Boston and Cambridge: who works where, and how they are connected.">
+<meta name="description" content="A 3D night map of who works where, and how they are connected.">
 <title>Office Life: Boston</title>
 <link rel="icon" href="data:,">
 </head>
@@ -13,8 +13,7 @@
 <div id="counts" aria-hidden="true"></div>
 <header>
   <h1>Office Life</h1>
-  <select id="city" class="plate" aria-label="City" hidden></select>
-  <button id="listBtn" class="plate" aria-expanded="false" aria-controls="list"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>Browse</button>
+  <div id="find"></div>
   <button id="tourBtn" class="plate">Tour</button>
   <div id="modes" role="group" aria-label="View">
     <button data-mode="city" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l6-3v14M9 21V3l7 3v15M16 11l5 2v8M2 21h20"/></svg>City</button><button data-mode="people" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 5a3.500 3.500 0 0 1 0 6.500M18 14.500c2.300.8 3.500 2.700 3.500 5.500"/></svg>People</button><button data-mode="jobs" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3M3 13h18"/></svg>Open jobs</button>
@@ -32,10 +31,7 @@
 </div>
 <aside id="hubPanel" hidden aria-live="polite"></aside>
 <p id="linkTip" hidden></p>
-<nav id="list" hidden aria-label="Browse organizations">
-  <input id="search" type="search" placeholder="Name, street or industry" aria-label="Search organizations" autocomplete="off">
-  <div id="results"></div>
-</nav>
+<nav id="list" hidden></nav>
 <section id="filters" hidden aria-label="Filters"></section>
 <p id="legend" hidden></p>
 <div id="plainKey" hidden role="group" aria-label="Reasons"></div>
@@ -46,6 +42,7 @@
 </section>
 <aside id="panel" hidden aria-live="polite"></aside>
 <p id="tip" hidden></p>
+<p id="note" role="status" hidden></p>
 <p id="status">Building the city</p>
 <script type="module" src="/src/main.js"></script>
 </body>

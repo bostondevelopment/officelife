@@ -1,4 +1,5 @@
 import { esc } from '../format.js';
+import { Book } from './render.js';
 import './pages.css';
 
 const $ = id => document.getElementById(id);
@@ -9,29 +10,33 @@ export class Pages {
   constructor(ctx) {
     Object.assign(this, ctx); this.open = null; this.covered = false; this.left = 0;
     // A page opened from a link arrives with its words already in place; the app takes it over.
-    const el = this.el = $('page') ?? document.createElement('div'); if (!el.id) { el.id = 'page'; el.hidden = true; el.innerHTML = this.book.frame(); document.body.append(el); }
+    const el = this.el = $('page') ?? document.createElement('div'); if (!el.id) { el.id = 'page'; el.hidden = true; el.innerHTML = Book.prototype.frame(); document.body.append(el); }
     const q = s => el.querySelector(s); this.hero = q('.hero'); this.say = q('.say'); this.strip = q('.strip'); this.main = q('main'); this.card = q('#card'); this.back = q('.back');
     el.addEventListener('scroll', () => { const h = this.hero.offsetHeight, was = this.covered; el.classList.toggle('past', el.scrollTop > h - 130); this.covered = !!this.open && el.scrollTop > h; if (was && !this.covered) this.wake(); }, { passive: true });
     // A sign in the picture opens that organization; anything else goes back to the map.
     const at = ev => { const hit = this.city.pick(ev.clientX, ev.clientY, ...this.box()), s = this.open?.spot; return hit?.company && hit.spot === s && s.tenants.length > 1 ? hit.company : null; };
-    this.hero.addEventListener('click', ev => { if (!this.open || ev.target.closest('a,button,.say')) return; const org = at(ev); if (org) this.go(this.book.of(org, this.open.spot)); else this.exit(); });
+    this.hero.addEventListener('click', ev => { if (!this.open || ev.target.closest('a,button,.say')) return; const org = at(ev); if (org) this.go(this.open.book.of(org, this.open.spot)); else this.exit(); });
     this.hero.addEventListener('mousemove', ev => { if (this.open) this.hero.title = ev.target.closest('.say') ? '' : at(ev)?.name ?? 'Back to the map'; });
     q('.share').onclick = () => this.share();
     // Page links work as plain links too, so a new tab, a copied address and a page without the app all behave.
     document.addEventListener('click', ev => {
       const a = ev.target.closest?.('a[href]'); if (!a || ev.defaultPrevented || ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || a.target) return;
       if (a === this.back) { if (this.open) { ev.preventDefault(); this.exit(); } return; }
-      const r = this.match(a.href); if (r) { ev.preventDefault(); this.go(r); }
+      const to = this.match(a.href); if (to) { ev.preventDefault(); this.follow(to).then(ok => { if (!ok) location.href = a.href; }); }
     });
     addEventListener('popstate', () => this.route());
     addEventListener('keydown', ev => { if (ev.key === 'Escape' && this.open && !this.card.open) { ev.stopImmediatePropagation(); this.exit(); } }, true);
   }
 
-  match(href) { const u = new URL(href, location.href), base = `${this.book.root}${this.book.city.id}/`; return u.origin === location.origin && u.pathname.startsWith(base) ? this.book.find(decodeURIComponent(u.pathname.slice(base.length)).replace(/\/$/, '')) : undefined; }
-  go(r) { if (r === this.open) return; if (this.book.url(r) !== location.pathname) history.pushState(null, '', this.book.url(r)); this.show(r); }
+  /** The city and page an address names. The city may not be on the map yet, so the page itself comes later. */
+  match(href) { const u = new URL(href, location.href), m = u.origin === location.origin && u.pathname.startsWith(this.root) && /^([^/]+)\/([^/]+)\/?$/.exec(u.pathname.slice(this.root.length)); return m && this.knows(m[1]) ? { id: m[1], slug: decodeURIComponent(m[2]) } : null; }
+  /** The page at an address, once its city has arrived. If something else was asked for meanwhile, that wins. */
+  async find(to) { const turn = this.turn = (this.turn ?? 0) + 1, book = this.book(to.id) ?? await this.bring(to.id).catch(() => null); return turn === this.turn ? book?.find(to.slug) ?? null : undefined; }
+  async follow(to) { const r = await this.find(to); if (r) this.go(r); return r !== null; }
+  go(r) { if (r === this.open) return; if (r.book.url(r) !== location.pathname) history.pushState(null, '', r.book.url(r)); this.show(r); }
   exit() { const { spot } = this.open; history.pushState(null, '', this.mapUrl(spot)); this.leave(spot); }
-  start() { const r = this.match(location.href); if (r) { history.replaceState(null, '', this.book.url(r)); this.show(r, true); } else if (!this.el.hidden) { this.el.hidden = true; document.body.classList.remove('paging'); } return !!r; }
-  route() { const r = this.match(location.href); if (r) this.show(r); else if (this.open) this.leave(this.city.spots.find(s => s.id === decodeURIComponent(location.hash.slice(1))) ?? null); }
+  async start() { const to = this.match(location.href), r = to && await this.find(to); if (r) { history.replaceState(null, '', r.book.url(r)); this.show(r, true); } else if (!this.el.hidden) { this.el.hidden = true; document.body.classList.remove('paging'); } return !!r; }
+  async route() { const to = this.match(location.href), r = to && await this.find(to); if (r) this.show(r); else if (!to) { this.turn = (this.turn ?? 0) + 1; if (this.open) this.leave(this.city.spots.find(s => s.id === decodeURIComponent(location.hash.slice(1))) ?? null); } }
 
   show(r, now = false) {
     if (r === this.open) return; const from = this.open, same = from?.spot === r.spot, el = this.el; this.open = r;
@@ -42,7 +47,7 @@ export class Pages {
       if (now) el.classList.add('in'); else requestAnimationFrame(() => requestAnimationFrame(() => { if (this.open) el.classList.add('in'); }));
     }
     if (this.city.selected !== r.spot) this.select(r.spot);
-    this.back.href = this.mapUrl(r.spot); document.title = `${this.book.title(r)} | Office Life`;
+    this.back.href = this.mapUrl(r.spot); document.title = `${r.book.title(r)} | Office Life`;
     this.city.focus = r.org && r.spot.tenants.length > 1 ? r.org.id : null; this.wake();
     if (!same) this.pose(r.spot, now ? 0 : from ? 2300 : 1500);
     const fill = () => {
@@ -58,12 +63,12 @@ export class Pages {
     const { spot: was, org } = this.open, kept = this.kept; this.open = null; this.covered = false; this.left = performance.now(); clearTimeout(this.swapping); this.card.close();
     document.body.classList.remove('paging'); for (const x of document.querySelectorAll('[inert]')) x.inert = false;
     this.el.classList.remove('in', 'swap'); this.closing = setTimeout(() => { this.el.hidden = true; this.el.scrollTop = 0; this.say.textContent = this.strip.textContent = this.main.textContent = ''; this.strip.dataset.site = ''; }, this.calm ? 0 : 520);
-    document.title = this.mapTitle; this.exited(spot, spot === was ? org : null, kept?.spot === spot ? kept.view : null);
+    this.exited(spot, spot === was ? org : null, kept?.spot === spot ? kept.view : null);
     $('panel').querySelector('.full,.rows a')?.focus({ preventScroll: true }); this.wake();
   }
 
   draw(r) {
-    const { org, spot } = r, many = spot.tenants.length > 1, b = this.book; this.el.style.setProperty('--c', b.color(r)); this.say.innerHTML = b.say(r); this.strip.hidden = !many;
+    const { org, spot } = r, many = spot.tenants.length > 1, b = r.book; this.el.style.setProperty('--c', b.color(r)); this.say.innerHTML = b.say(r); this.strip.hidden = !many;
     if (many) {
       // Built once for each building, so the row keeps its place and the marker moves.
       if (this.strip.dataset.site !== spot.id) { this.strip.dataset.site = spot.id; this.strip.innerHTML = b.strip(r); }
@@ -76,7 +81,7 @@ export class Pages {
   light(links, still) { for (const a of links) { const set = id => () => { if (!still()) return; this.city.focus = id; this.wake(); }; a.onmouseenter = a.onfocus = set(a.dataset.id); a.onmouseleave = a.onblur = set(null); } }
 
   share() {
-    const r = this.open, b = this.book; if (!r) return; const url = new URL(b.url(b.main(r)), location.origin).href, title = b.title(r), text = b.lines(r).join('. ');
+    const r = this.open, b = r?.book; if (!r) return; const url = new URL(b.url(b.main(r)), location.origin).href, title = b.title(r), text = b.lines(r).join('. ');
     this.card.innerHTML = `<h2>Share ${esc(title)}</h2><figure><img alt="" width="1200" height="630" src="${esc(b.root)}share/${esc(b.city.id)}/${esc(b.main(r).slug)}.jpg"><figcaption><b>${esc(title)} | Office Life</b><span>${esc(text)}</span></figcaption></figure><div class="do"><button class="go">Copy link</button>${navigator.share ? '<button class="send">Send</button>' : ''}<button class="shut">Close</button></div>`;
     const on = (s, f) => { const x = this.card.querySelector(s); if (x) x.onclick = f; };
     this.card.querySelector('img').onerror = ev => ev.target.remove();

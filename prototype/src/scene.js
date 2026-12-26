@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { extrude, signGeometry } from './shapes.js';
+import { extrude, geometry, signGeometry } from './shapes.js';
 import { buildingMaterial, earthMaterial, beamMaterial, fieldMaterial, lampMaterial, swarmMaterial, swarmPoints, city } from './materials.js';
 import { SiteLife } from './life.js';
 import { best } from './format.js';
@@ -8,6 +8,7 @@ const SLAB = 20, PIT = 22, RISE = 62;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
 const mix = (a, b, t) => a + (b - a) * t;
+const FRUSTUM = new THREE.Frustum(), BALL = new THREE.Sphere();
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /** A plain sign with the name on it, for organizations without a logo file. */
@@ -19,70 +20,92 @@ function nameSign({ name, color, logo }) {
   return new THREE.CanvasTexture(c);
 }
 
+const free = root => root.traverse(o => { o.geometry?.dispose(); for (const m of [o.material].flat()) if (m) { m.map?.dispose(); m.dispose(); } });
+
+/** Everything drawn in 3D, in metres from one fixed point. Areas come and go; each keeps its own metres inside a group. */
 export class CityScene {
-  constructor({ background, sites, orgs, industries, activities, casts, frame, mercator }) {
+  constructor({ industries, activities, casts, mercator }) {
     this.unit = mercator.meterInMercatorCoordinateUnits();
     this.local = new THREE.Matrix4().makeTranslation(mercator.x, mercator.y, 0).scale(new THREE.Vector3(this.unit, -this.unit, this.unit));
     this.scene = new THREE.Scene();
     this.camera = new THREE.Camera();
     this.camera.matrixAutoUpdate = false;
     this.only = null; this.few = true; this.selected = null; this.measure = null; this.focus = null; // focus: the organization singled out in the selected building
-    this.view = new THREE.Matrix4(); this.inverse = new THREE.Matrix4(); this.eye = new THREE.Vector3();
-    city.uFrame.value.set(...frame.mid, ...frame.half);
-    this.add(new THREE.Mesh(extrude(background), buildingMaterial()), 0);
+    this.view = new THREE.Matrix4(); this.inverse = new THREE.Matrix4(); this.eye = new THREE.Vector3(); this.near = new THREE.Vector4(0, 0, 0, 1);
+    this.kinds = Object.fromEntries(industries.map(i => [i.id, i])); this.acts = Object.fromEntries(activities.map(a => [a.id, a])); this.casts = Object.fromEntries(casts.map(c => [c.id, c]));
+    this.plates = {}; this.areas = []; this.spots = []; this.signs = []; this.swarms = []; this.fade = [0, 1]; // fade: map zooms between which the buildings appear
+  }
 
-    const kinds = Object.fromEntries(industries.map(i => [i.id, i])), color = o => kinds[o.industries[0]].color, acts = Object.fromEntries(activities.map(a => [a.id, a]));
-    this.casts = Object.fromEntries(casts.map(c => [c.id, c]));
-    const loader = new THREE.TextureLoader(), signs = {};
-    this.spots = sites.map(s => {
-      const tenants = orgs.flatMap(o => o.presences.filter(p => p.site === s.id).map(p => ({ ...o, here: p, color: color(o), rank: p.rank ?? 99 }))).sort((a, b) => a.rank - b.rank);
-      const lead = kinds[tenants[0].industries[0]], tint = lead.color;
-      const crowd = Math.max(...tenants.map(o => best(o, 'employees', true)?.value ?? 0));
-      const group = new THREE.Group();
-      const building = new THREE.Mesh(extrude(s.volumes), buildingMaterial(tint, { scene: acts[s.activity].windows, busy: clamp(Math.log10(Math.max(crowd, 100)) / 2.6 - .75) }));
-      const layer = (top, base, opt) => extrude(s.lots.map(r => [top, base, r]), opt);
-      const slab = new THREE.Mesh(layer(.25, -SLAB), earthMaterial('slab', tint));
-      this.scene.add(group); group.add(building, slab);
-      building.renderOrder = 1; slab.renderOrder = 4;
-      if (s.field) {
-        const f = new THREE.Mesh(extrude([[.6, .3, s.field]]), fieldMaterial(s.home, s.toward)); f.renderOrder = 4; f.frustumCulled = false; group.add(f); s.fieldMesh = f;
-        const n = s.field[0].length; f.material.uniforms.uCenter.value.set(s.field[0].reduce((a, p) => a + p[0], 0) / n, s.field[0].reduce((a, p) => a + p[1], 0) / n);
-      }
-      const lamps = (s.features || []).includes('floodlights') ? this.lamps(s, group, tint) : null;
-      // The mask limits the pit to what is visible through the hole in the ground.
-      const lid = this.add(new THREE.Mesh(layer(.05, 0), new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false, stencilWrite: true, stencilRef: 1, stencilZPass: THREE.ReplaceStencilOp })), 2);
-      const pitWalls = this.add(new THREE.Mesh(layer(0, -PIT), earthMaterial('pit', tint)), 3);
-      const floor = this.add(new THREE.Mesh(layer(-PIT + .1, -PIT), pitWalls.material.clone()), 3);
-      floor.material.side = THREE.FrontSide;
-      const shaft = this.add(new THREE.Mesh(layer(1, 0, { roofs: false }), earthMaterial('shaft', tint)), 7);
-      const beamGeo = new THREE.BufferGeometry(); beamGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, 0, 0, 1, 0, 0, 1, 0, 1, -1, 0, 1]), 3)); beamGeo.setIndex([0, 1, 2, 0, 2, 3]);
-      const beam = this.add(new THREE.Mesh(beamGeo, beamMaterial(tint)), 8);
-      const logos = tenants.map(c => {
-        c.logo ??= { aspect: Math.min(4, Math.max(1.6, c.name.length * .3)) };
-        const map = c.logo.file ? loader.load(`logos/${c.logo.file}`, () => this.onChange?.()) : nameSign(c);
-        map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
-        const face = new THREE.MeshBasicMaterial({ map, transparent: true });
-        const edge = new THREE.MeshBasicMaterial({ color: c.color, transparent: true });
-        const mesh = this.add(new THREE.Mesh(signs[c.logo.aspect] ??= signGeometry(c.logo.aspect), [face, edge]), 11);
-        return { mesh, company: c, show: 0, climb: 0 };
-      });
-      const spot = { ...s, act: acts[s.activity], tenants, tint, group, building, slab, lid, pitWalls, floor, shaft, beam, lamps, logos, lift: 0, fan: 0, speed: 0, scale: 1, dim: 1, sel: 0, turn: s.angle, rank: tenants[0].rank };
-      building.userData = { spot }; logos.forEach(l => { l.mesh.userData = { spot, company: l.company }; });
-      return spot;
+  /** Puts an area on the map. `mesh` is its background, prepared by the worker. `rest` is awaited now and then so the page can draw a frame. */
+  async addArea({ id, name, mercator, mesh, sites, orgs, rest }) {
+    const m = this.local.elements, u = mercator.meterInMercatorCoordinateUnits(), k = u / this.unit, x = (mercator.x - m[12]) / this.unit, y = (m[13] - mercator.y) / this.unit;
+    const area = { id, name, k, x, y, group: new THREE.Group(), uniforms: { uFocus: { value: new THREE.Vector3(0, 0, 1) }, uVeil: { value: 0 } }, risen: 0, spots: [], out: p => [p[0] * k + x, p[1] * k + y, ...p.slice(2).map(v => v * k)] };
+    area.group.position.set(x, y, 0); area.group.scale.setScalar(k); area.group.visible = false;
+    const ground = this.add(new THREE.Mesh(geometry(mesh), buildingMaterial(null, { own: area.uniforms })), 0, area.group); ground.geometry.computeBoundingSphere(); area.ball = ground.geometry.boundingSphere;
+    for (const s of sites) { if (rest) await rest(); area.spots.push(this.makeSpot(s, orgs, area)); }
+    this.scene.add(area.group); this.areas.push(area); this.listSpots(); return area;
+  }
+
+  removeArea(area) {
+    this.scene.remove(area.group); free(area.group);
+    for (const s of area.spots) { this.scene.remove(s.beam); free(s.beam); for (const l of s.logos) { this.scene.remove(l.mesh); for (const m of l.mesh.material) { m.map?.dispose(); m.dispose(); } } }
+    for (const w of this.swarms) if (w.s.area === area) { this.scene.remove(w.mesh); w.mesh.material.dispose(); w.mesh.geometry.dispose(); }
+    this.swarms = this.swarms.filter(w => w.s.area !== area); this.areas = this.areas.filter(a => a !== area); this.listSpots();
+  }
+
+  listSpots() {
+    this.spots = this.areas.flatMap(a => a.spots); this.signs = this.spots.flatMap(s => s.logos.map((l, i) => ({ s, l, i }))).sort((a, b) => a.l.company.rank - b.l.company.rank);
+    this.setOnly(this.only); if (this.measure) this.setMeasure(this.measure);
+  }
+
+  makeSpot(s, orgs, area) {
+    const kinds = this.kinds, color = o => kinds[o.industries[0]].color, acts = this.acts, signs = this.plates, own = area.uniforms, home = area.group;
+    const loader = new THREE.TextureLoader();
+    const tenants = orgs.flatMap(o => o.presences.filter(p => p.site === s.id).map(p => ({ ...o, here: p, color: color(o), rank: p.rank ?? 99 }))).sort((a, b) => a.rank - b.rank);
+    const lead = kinds[tenants[0].industries[0]], tint = lead.color;
+    const crowd = Math.max(...tenants.map(o => best(o, 'employees', true)?.value ?? 0));
+    const group = new THREE.Group();
+    const building = new THREE.Mesh(extrude(s.volumes), buildingMaterial(tint, { scene: acts[s.activity].windows, busy: clamp(Math.log10(Math.max(crowd, 100)) / 2.6 - .75), own }));
+    const layer = (top, base, opt) => extrude(s.lots.map(r => [top, base, r]), opt);
+    const slab = new THREE.Mesh(layer(.25, -SLAB), earthMaterial('slab', tint));
+    home.add(group); group.add(building, slab);
+    building.renderOrder = 1; slab.renderOrder = 4;
+    if (s.field) {
+      const f = new THREE.Mesh(extrude([[.6, .3, s.field]]), fieldMaterial(s.home, s.toward)); f.renderOrder = 4; f.frustumCulled = false; group.add(f); s.fieldMesh = f;
+      const n = s.field[0].length; f.material.uniforms.uCenter.value.set(s.field[0].reduce((a, p) => a + p[0], 0) / n, s.field[0].reduce((a, p) => a + p[1], 0) / n);
+    }
+    const lamps = (s.features || []).includes('floodlights') ? this.lamps(s, group, tint) : null;
+    // The mask limits the pit to what is visible through the hole in the ground.
+    const lid = this.add(new THREE.Mesh(layer(.05, 0), new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false, stencilWrite: true, stencilRef: 1, stencilZPass: THREE.ReplaceStencilOp })), 2, home);
+    const pitWalls = this.add(new THREE.Mesh(layer(0, -PIT), earthMaterial('pit', tint)), 3, home);
+    const floor = this.add(new THREE.Mesh(layer(-PIT + .1, -PIT), pitWalls.material.clone()), 3, home);
+    floor.material.side = THREE.FrontSide;
+    const shaft = this.add(new THREE.Mesh(layer(1, 0, { roofs: false }), earthMaterial('shaft', tint)), 7, home);
+    const beamGeo = new THREE.BufferGeometry(); beamGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, 0, 0, 1, 0, 0, 1, 0, 1, -1, 0, 1]), 3)); beamGeo.setIndex([0, 1, 2, 0, 2, 3]);
+    const beam = this.add(new THREE.Mesh(beamGeo, beamMaterial(tint)), 8); beam.visible = false;
+    const logos = tenants.map(c => {
+      c.logo ??= { aspect: Math.min(4, Math.max(1.6, c.name.length * .3)) };
+      const map = c.logo.file ? loader.load(`logos/${c.logo.file}`, () => this.onChange?.()) : nameSign(c);
+      map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
+      const face = new THREE.MeshBasicMaterial({ map, transparent: true });
+      const edge = new THREE.MeshBasicMaterial({ color: c.color, transparent: true });
+      const mesh = this.add(new THREE.Mesh(signs[c.logo.aspect] ??= signGeometry(c.logo.aspect), [face, edge]), 11); mesh.visible = false; // until the area is on the map
+      return { mesh, company: c, show: 0, climb: 0 };
     });
-    this.signs = this.spots.flatMap(s => s.logos.map((l, i) => ({ s, l, i }))).sort((a, b) => a.l.company.rank - b.l.company.rank);
-    this.swarms = [];
+    const spot = { ...s, raw: s, area, roof: area.out(s.roof), center: area.out(s.center), radius: s.radius * area.k, top: s.top * area.k, act: acts[s.activity], tenants, tint, group, building, slab, lid, pitWalls, floor, shaft, beam, lamps, logos, lift: 0, fan: 0, speed: 0, scale: 1, dim: 1, sel: 0, turn: s.angle, rank: tenants[0].rank };
+    building.userData = { spot }; logos.forEach(l => { l.mesh.userData = { spot, company: l.company }; });
+    return spot;
   }
 
   /** Decide which sites show people, and build a site's crowd the first time it is needed (one per frame). */
   stepLife(dt, map, W, H, pxCenter, wAt, mc) {
     const e = this.view.elements; let any = false, built = false;
-    for (const s of this.spots) {
+    for (const s of this.shown) {
       const here = Math.hypot(mc[0] - s.center[0], mc[1] - s.center[1]) < s.radius, px = Math.max(0, here ? Math.max(pxCenter, s.px) : s.px);
       const w = wAt(s.center[0], s.center[1], 0), sx = (e[0] * s.center[0] + e[4] * s.center[1] + e[12]) / w, sy = (e[1] * s.center[0] + e[5] * s.center[1] + e[13]) / w, reach = 1 + s.radius * px * 2 / Math.min(W, H);
       const seen = here || w > 0 && Math.abs(sx) < reach && Math.abs(sy) < reach, chosen = s === this.selected;
       const on = seen && !this.measure && (chosen || !this.selected && px > (s.life.wide ?? (s.radius > 130 ? .75 : 1.5)) && (!this.only || s.tenants.some(this.only)));
-      if (on && !s.people && !built) { s.people = new SiteLife(s, s.tenants, s.act, this.casts, .3); s.group.add(s.people.group); built = true; }
+      if (on && !s.people && !built) { s.people = new SiteLife({ ...s, ...s.raw }, s.tenants, s.act, this.casts, .3); s.group.add(s.people.group); built = true; }
       if (on && !s.people) any = true;
       if (s.people?.step(dt, on, px, s.dim, calm)) any = true;
     }
@@ -115,17 +138,17 @@ export class CityScene {
 
   /** Show every organization as a ball of lights sized by a metric, or pass null to go back. */
   setMeasure(m) {
-    this.measure = m;
-    for (const w of this.swarms) w.on = false;
+    const same = m && this.measure?.id === m.id; this.measure = m;
+    if (!same) for (const w of this.swarms) w.on = false;
     if (!m) return;
     this.shared ??= new THREE.BufferAttribute(swarmPoints(65000), 4);
-    const seen = new Set();
+    const seen = new Set(same ? this.swarms.filter(w => w.on).map(w => w.key) : []);
     for (const { s, l } of this.signs) {
       const key = m.perSite ? s.id : l.company.id, f = seen.has(key) ? null : m.of(l.company, s); if (!f?.value) continue; seen.add(key);
       const n = Math.min(65000, Math.max(1, Math.round((f.size ?? f.value) / m.per)));
       const geo = new THREE.BufferGeometry(); geo.setAttribute('dot4', this.shared); geo.setAttribute('position', this.shared); geo.setDrawRange(0, n);
       const mesh = this.add(new THREE.Points(geo, swarmMaterial(l.company.color)), 9);
-      this.swarms.push({ s, l, m, mesh, fact: f, radius: Math.max(9, m.spread * Math.cbrt(n)), z: null, amt: 0, on: true, dim: 1 });
+      this.swarms.push({ key, s, l, m, mesh, fact: f, radius: Math.max(9, m.spread * Math.cbrt(n)), z: null, amt: 0, on: true, dim: 1 });
     }
     this.placeSwarms();
   }
@@ -142,7 +165,7 @@ export class CityScene {
     }
   }
 
-  add(mesh, order) { mesh.renderOrder = order; mesh.frustumCulled = false; this.scene.add(mesh); return mesh; }
+  add(mesh, order, home = this.scene) { mesh.renderOrder = order; mesh.frustumCulled = false; home.add(mesh); return mesh; }
 
   attach(gl, canvas) {
     this.renderer = new THREE.WebGLRenderer({ canvas, context: gl, antialias: true, stencil: true });
@@ -167,6 +190,7 @@ export class CityScene {
     const up = new THREE.Vector3().crossVectors(toward, right);
     const facing = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(right, up, toward));
 
+    this.near.set(mc[0], mc[1], 0, 1);
     let moving = false;
     const ease = (from, to, rate) => { const n = from + (to - from) * (calm ? 1 : 1 - Math.exp(-dt * rate)); if (Math.abs(to - n) < .002 * Math.max(1, Math.abs(to))) return to; moving = true; return n; };
     const sel = this.selected, ind = this.only;
@@ -174,10 +198,19 @@ export class CityScene {
     city.uFar.value = smooth(16.2, 13.6, zoom);
     city.uDim.value = ease(city.uDim.value, sel || this.quiet ? .6 : this.measure ? .34 : ind ? .58 : 1, 4);
     city.uFocusAmt.value = ease(city.uFocusAmt.value, sel ? 1 : 0, 3.2);
-    if (sel) city.uFocus.value.set(...sel.center, 160 + sel.top * 1.6 + sel.radius);
+    if (sel) this.focusBall = [...sel.center.slice(0, 2), 160 + sel.top * 1.6 + sel.radius];
+    // Each area rises out of the ground when it arrives, and sinks again as you zoom out and the cities become points of light.
+    const veil = smooth(...this.fade, zoom); this.veil = veil; this.shown = []; FRUSTUM.setFromProjectionMatrix(this.view);
+    for (const a of this.areas) {
+      a.risen = calm ? 1 : Math.min(1, a.risen + dt / 1.6); if (a.risen < 1) moving = true; a.uniforms.uVeil.value = veil * smooth(0, 1, a.risen);
+      const f = this.focusBall; if (f) a.uniforms.uFocus.value.set((f[0] - a.x) / a.k, (f[1] - a.y) / a.k, f[2] / a.k);
+      BALL.center.set(...a.out(a.ball.center.toArray())); BALL.radius = a.ball.radius * a.k + 400; const on = veil > 0 && FRUSTUM.intersectsSphere(BALL);
+      if (on) this.shown.push(...a.spots); else if (a.group.visible) for (const s of a.spots) { s.beam.visible = false; for (const l of s.logos) { l.mesh.visible = false; l.show = 0; l.at = null; } }
+      a.group.visible = on;
+    }
 
     let close = 512 * 2 ** zoom * this.unit > 1.6;
-    for (const s of this.spots) {
+    for (const s of this.shown) {
       const match = !ind || s.tenants.some(ind), chosen = s === sel;
       s.px = pxCenter / Math.max(1e-6, wAt(s.roof[0], s.roof[1], s.roof[2]));
       const mid = wAt(s.roof[0], s.roof[1], s.top / 2 + s.lift);
@@ -188,7 +221,7 @@ export class CityScene {
         for (let i = 0, h = Math.min(dt, .05) / 4; i < 4; i++) { s.speed += ((goal - s.lift) * 26 - s.speed * 7.4) * h; s.lift += s.speed * h; }
         if (Math.abs(goal - s.lift) + Math.abs(s.speed) < .04) { s.lift = goal; s.speed = 0; } else moving = true;
       }
-      const near = sel && !chosen ? 1 - smooth(city.uFocus.value.z * .55, city.uFocus.value.z, Math.hypot(s.center[0] - sel.center[0], s.center[1] - sel.center[1])) : 0;
+      const near = sel && !chosen ? 1 - smooth(this.focusBall[2] * .55, this.focusBall[2], Math.hypot(s.center[0] - sel.center[0], s.center[1] - sel.center[1])) : 0;
       s.scale = ease(s.scale, chosen ? 1 : mix(this.measure && !sel ? .3 : match || sel ? 1 : .38, .1, near), 3.5);
       s.dim = ease(s.dim, sel ? (chosen ? 1.12 : .5) : this.measure ? .34 : match ? 1 : .3, 4);
       s.sel = ease(s.sel, chosen ? 1 : 0, 4);
@@ -202,7 +235,7 @@ export class CityScene {
       if (s.lamps) for (const m of s.lamps) {
         m.material.uniforms.uAmt.value = (m.userData.outdoor ? 1.1 : .8) * s.dim * (this.measure ? .2 : 1);
         if (!m.userData.outdoor) { const q = m.userData.a + city.uTime.value * .12, tilt = .34 + .1 * Math.sin(city.uTime.value * .3 + m.userData.a); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(Math.cos(q) * tilt, Math.sin(q) * tilt, 1).normalize()); }
-        m.position.z = (m.userData.outdoor ? 46 : s.top) * s.scale;
+        m.position.z = (m.userData.outdoor ? 46 : s.raw.top) * s.scale;
       }
 
       // Walls set the sign's angle; it turns to whichever side you view it from.
@@ -219,9 +252,9 @@ export class CityScene {
       w.amt = calm ? +show : clamp(w.amt + (show ? 1 : -1.6) * dt / 2.6); if (w.amt > 0 && w.amt < 1) moving = true;
       if (w.goal != null) w.z = ease(w.z, w.goal, 3);
       const u = w.mesh.material.uniforms; u.uHome.value.set(w.s.roof[0], w.s.roof[1], w.s.roof[2] * w.s.scale + w.s.lift); u.uCenter.value.set(w.s.roof[0], w.s.roof[1], w.z); u.uRadius.value = w.radius; u.uAmt.value = w.amt;
-      w.dim = ease(w.dim, sel && w.s !== sel ? .12 : 1, 4); u.uDim.value = w.dim;
+      w.dim = ease(w.dim, sel && w.s !== sel ? .12 : 1, 4); u.uDim.value = w.dim * veil;
       u.uPx.value = pxCenter / Math.max(1e-6, wAt(w.s.roof[0], w.s.roof[1], w.z)) * devicePixelRatio; u.uSize.value = w.m.dot;
-      w.mesh.visible = w.amt > 0; if (!w.on && w.amt === 0) { this.scene.remove(w.mesh); w.mesh.geometry.dispose(); w.mesh.material.dispose(); return false; }
+      w.mesh.visible = w.amt > 0 && veil > 0; if (!w.on && w.amt === 0) { this.scene.remove(w.mesh); w.mesh.geometry.dispose(); w.mesh.material.dispose(); return false; }
       return true;
     });
     const balls = new Map(this.swarms.filter(w => w.on).map(w => [w.l, w]));
@@ -229,7 +262,7 @@ export class CityScene {
     const placed = [], flatQ = new THREE.Quaternion(), Z = new THREE.Vector3(0, 0, 1), P = new THREE.Vector3(), V = new THREE.Vector3();
     const far = smooth(15.2, 13.2, zoom), small = W < 720 ? .78 : 1;
     // From afar a shared tower shows its three main tenants and a count of the rest. Up close, or when selected, it fans out to show every one.
-    for (const s of this.spots) {
+    for (const s of this.shown) {
       const all = s === sel ? s.logos : s.logos.filter(l => !ind || ind(l.company));
       s.wide = !sel && !this.measure && all.length > 3 && s.px > (s.wide ? .62 : .72); s.fan = ease(s.fan, s.wide ? 1 : 0, 5); s.match = all.length;
       if (s.wide) s.gap = .22 + Math.max(...all.map(l => Math.sqrt(l.company.logo.aspect) * (l.company.logo.aspect > 1 ? 1.1 : 1)));
@@ -238,7 +271,8 @@ export class CityScene {
       for (const l of s.logos) { const k = list.indexOf(l); l.in = k >= 0; if (l.in) { l.row = k % s.rows; l.col = Math.floor(k / s.rows); } else { l.row ??= 0; l.col ??= 0; } }
     }
     // A fanned tower is placed as a group before its neighbours, so its signs keep their rows and the others climb around them.
-    for (const { s, l } of [...this.signs.filter(q => q.s.wide), ...this.signs.filter(q => !q.s.wide)]) {
+    const signs = this.shown.length === this.spots.length ? this.signs : this.signs.filter(q => q.s.area.group.visible);
+    for (const { s, l } of [...signs.filter(q => q.s.wide), ...signs.filter(q => !q.s.wide)]) {
       const lay = Math.max(s.sel, s.fan), n = s.rows, a = l.company.logo.aspect, chosen = s === sel, match = !ind || ind(l.company);
       const flatH = Math.max(11, s.roof[3] * 2.15 / Math.hypot(1, a) / (s.logos.length > 1 ? 1.25 : 1));
       const raised = Math.max(lay, 1 - smooth(44, 82, flatH * s.px), sel ? 0 : clamp(s.lift / 30));
@@ -267,7 +301,7 @@ export class CityScene {
       // The more important sign wins when two would overlap on screen.
       const w = wAt(P.x, P.y, P.z), sx = ((e[0] * P.x + e[4] * P.y + e[8] * P.z + e[12]) / w * .5 + .5) * W, sy = (.5 - (e[1] * P.x + e[5] * P.y + e[9] * P.z + e[13]) / w * .5) * H;
       const hw = size * a * s.px / 2 + 3, hh = size * s.px / 2 + 3;
-      let ok = w > 0 && (l.in || !!ball) && (match || chosen) && (!sel || chosen) && (!this.measure || !!sel || !!ball) && !this.quiet;
+      let ok = w > 0 && veil > .6 && (l.in || !!ball) && (match || chosen) && (!sel || chosen) && (!this.measure || !!sel || !!ball) && !this.quiet;
       let climb = 0;
       if (ok && raised > .35 && !chosen && up1 < .5) {
         const held = l.goal ?? 0, most = s.px > .72 ? 8.8 : 4.4;
@@ -298,9 +332,9 @@ export class CityScene {
     }
     // Bigger employers keep their number when two would overlap.
     const kept = [];
-    this.labels = this.labels.filter(q => q.big > 17).sort((p1, p2) => p2.big - p1.big).filter(q => !kept.some(k => Math.abs(k.x - q.x) < 74 && Math.abs(k.y - q.y) < 17) && kept.push(q));
+    this.labels = this.labels.filter(q => q.big > 17 && veil > .5).sort((p1, p2) => p2.big - p1.big).filter(q => !kept.some(k => Math.abs(k.x - q.x) < 74 && Math.abs(k.y - q.y) < 17) && kept.push(q));
     // A count on the corner of the top sign says how many more are in the building.
-    if (!sel && !this.measure && !this.quiet && !this.linking) for (const s of this.spots) {
+    if (!sel && !this.measure && !this.quiet && !this.linking) for (const s of this.shown) {
       if (s.match < 4) continue; const shown = s.logos.filter(l => l.at && l.show > .5), top = shown.sort((p1, p2) => p1.at[1] - p2.at[1])[0];
       if (top && shown.length < s.match) this.labels.push({ x: top.at[0], y: top.at[1], more: s.match - shown.length });
     }
@@ -311,7 +345,8 @@ export class CityScene {
     const r = this.renderer, gl = r.getContext();
     r.resetState();
     gl.depthMask(true); gl.stencilMask(255); gl.clear(gl.DEPTH_BUFFER_BIT | gl.STENCIL_BUFFER_BIT);
-    this.camera.projectionMatrix.copy(this.view); this.camera.projectionMatrixInverse.copy(this.inverse);
+    // Work from the middle of the view, not from the fixed point: far from it, the graphics card's short numbers would make buildings shake.
+    const { x, y } = this.near; this.camera.matrix.makeTranslation(x, y, 0); this.camera.matrixWorldNeedsUpdate = true; this.camera.projectionMatrix.copy(this.view).multiply(this.camera.matrix); this.camera.projectionMatrixInverse.copy(this.camera.projectionMatrix).invert();
     r.render(this.scene, this.camera);
     r.resetState();
   }
@@ -324,8 +359,8 @@ export class CityScene {
   pick(x, y, W, H) {
     const at = z => { const q = new THREE.Vector4(x / W * 2 - 1, 1 - y / H * 2, z, 1).applyMatrix4(this.inverse); return new THREE.Vector3(q.x / q.w, q.y / q.w, q.z / q.w); };
     const target = at(.5), ray = new THREE.Raycaster(this.eye, target.sub(this.eye).normalize());
-    const signs = this.signs.filter(q => q.l.show > .5).map(q => q.l.mesh);
-    const hit = ray.intersectObjects(signs, false)[0] || ray.intersectObjects(this.spots.filter(s => s.scale > .8).map(s => s.building), false)[0];
+    const signs = this.signs.filter(q => q.l.show > .5 && q.s.area.group.visible).map(q => q.l.mesh);
+    const hit = ray.intersectObjects(signs, false)[0] || ray.intersectObjects(this.spots.filter(s => s.scale > .8 && s.area.group.visible).map(s => s.building), false)[0];
     return hit?.object.userData;
   }
 }

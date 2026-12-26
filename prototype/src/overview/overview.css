@@ -1,0 +1,23 @@
+/* The zoomed-out view: cities as they look from a plane at night. It sits just above the map and under everything else. */
+#overview{position:absolute;inset:0;z-index:0;overflow:clip;pointer-events:none;visibility:hidden;opacity:0}
+#overview button{position:absolute;left:0;top:0;width:44px;height:44px;margin:0;padding:0;border:0;border-radius:50%;background:none;pointer-events:auto;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#overview button:focus-visible{outline:2px solid var(--text);outline-offset:0}
+/* Children take their visibility from the button, so a hidden button never leaves its words behind. */
+/* The glow is 100px before scaling; the bright middle is the town, the wide faint ring the light it throws. */
+#overview i{position:absolute;left:-28px;top:-28px;width:100px;height:100px;border-radius:50%;pointer-events:none;transition:filter .2s,opacity .2s;
+ background:radial-gradient(closest-side,#fff3dc 0,#ffd394f2 7%,#ffcc858c 18%,#ffbb6a47 40%,#ffaa5519 68%,#ffaa5500 100%)}
+#overview button:hover i,#overview button:focus-visible i{filter:brightness(1.35)}
+#overview span{position:absolute;left:50%;top:33px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;white-space:nowrap;line-height:1.2;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+#overview b{padding:0 3px;font-size:15px;font-weight:750;color:var(--text);text-shadow:0 0 8px var(--ink),0 0 4px var(--ink),0 0 2px var(--ink),0 0 2px var(--ink)}
+#overview small{padding:0 3px;font-size:12.5px;font-weight:600;color:var(--soft);font-variant-numeric:tabular-nums;text-shadow:0 0 6px var(--ink),0 0 3px var(--ink),0 0 2px var(--ink)}
+#overview [data-label="1"] small{visibility:hidden}
+#overview [data-label="1"] span,#overview [data-label="2"] span{visibility:inherit;opacity:1}
+#overview button:hover,#overview button:focus-visible{z-index:999!important}
+#overview button:hover span,#overview button:focus-visible span{visibility:inherit;opacity:1}
+#overview button.none i{opacity:.22;filter:saturate(.3)}
+#overview button.none span b{color:var(--soft)}
+@media(max-width:720px){
+ #overview b{font-size:13.5px}
+ #overview small{font-size:11.5px}
+}
+@media(prefers-reduced-motion:reduce){#overview i,#overview span{transition:none}}

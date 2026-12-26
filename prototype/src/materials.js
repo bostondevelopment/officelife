@@ -1,26 +1,25 @@
 import * as THREE from 'three';
 
-/** Shared by every building, so one change moves the whole city. */
+/** Shared by every building, so one change moves the whole map. Each area brings its own uFocus (in its own metres) and uVeil (how far it has risen out of the ground). */
 export const city = {
-  uFlat: { value: 1 }, uDim: { value: 1 }, uFocus: { value: new THREE.Vector3(0, 0, 1) }, uFocusAmt: { value: 0 }, uFar: { value: 0 }, uTime: { value: 0 }, uFrame: { value: new THREE.Vector4(0, 0, 9e3, 9e3) },
+  uFlat: { value: 1 }, uDim: { value: 1 }, uFocus: { value: new THREE.Vector3(0, 0, 1) }, uFocusAmt: { value: 0 }, uFar: { value: 0 }, uTime: { value: 0 }, uVeil: { value: 1 },
 };
 const INFO = `attribute vec4 info; vec4 unpackInfo(){ return vec4(info.xyz * vec3(.1, 1./65535., .1), mod(info.w, 2.)); }`;
 export const SCENES = { office: 0, hospital: 1, classroom: 2, lab: 3, crowd: 4, gallery: 5, robots: 6, studio: 7, hotel: 8 };
 
-export function buildingMaterial(tint, { scene = 'office', busy = .5, lit = 1 } = {}) {
+export function buildingMaterial(tint, { scene = 'office', busy = .5, lit = 1, own = {} } = {}) {
   return new THREE.ShaderMaterial({
     defines: tint ? { PEOPLE: 1, SCENE: SCENES[scene] } : {},
-    uniforms: { ...city, uOwn: { value: tint ? 1 : -1 }, uTint: { value: new THREE.Color(tint || '#000') }, uGlow: { value: tint ? 1 : 0 }, uOwnDim: { value: 1 }, uBusy: { value: busy }, uLit: { value: lit } },
+    uniforms: { ...city, ...own, uOwn: { value: tint ? 1 : -1 }, uTint: { value: new THREE.Color(tint || '#000') }, uGlow: { value: tint ? 1 : 0 }, uOwnDim: { value: 1 }, uBusy: { value: busy }, uLit: { value: lit } },
     vertexShader: `
       attribute vec4 nor; attribute vec2 mid; ${INFO}
-      uniform float uFlat, uFocusAmt, uOwn; uniform vec3 uFocus; uniform vec4 uFrame;
+      uniform float uFlat, uFocusAmt, uOwn, uVeil; uniform vec3 uFocus;
       varying vec4 vInfo; varying float vZ, vLight, vEdge, vNear, vHome;
       void main(){
         float d = distance(mid, uFocus.xy);
         vNear = uFocusAmt * (1. - smoothstep(uFocus.z*.55, uFocus.z, d));
         float s = uOwn >= 0. ? uOwn : uFlat * mix(1., .1, vNear);
-        vec2 e = smoothstep(uFrame.zw - 60., uFrame.zw - 950., abs(mid - uFrame.xy));
-        vEdge = uOwn >= 0. ? 1. : e.x * e.y;
+        vEdge = uVeil * (uOwn >= 0. ? 1. : nor.z);
         vInfo = unpackInfo(); vHome = step(1.5, info.w); vZ = position.z;
         vLight = vInfo.w > .5 ? 1. : .5 + .5 * dot(nor.xy, normalize(vec2(-.55,-.85)));
         gl_Position = projectionMatrix * modelViewMatrix * vec4(position.xy, position.z * s * mix(.25,1.,vEdge), 1.);

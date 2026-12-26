@@ -60,7 +60,7 @@ uv run atlas/atlas.py new-territory ID "Name" LNG LAT --tz America/Chicago --km 
 ```bash
 uv run atlas/atlas.py fetch ID
 ```
-For a city in the same state as one we have, use `--like boston` instead of `--tz`; it copies the time zone, state and parcel service. Then add sites and presences, and run `shapes ID` and `compile`. A city picker appears once there are two. Building data covers the whole world. Setup was tried on 25 December 2026 with a small town, two US cities in other states and a city in Ireland.
+For a city in the same state as one we have, use `--like boston` instead of `--tz`; it copies the time zone, state and parcel service. Then add sites and presences, and run `shapes ID` and `compile`. It joins the one map, the search box and the far-out view by itself. Site ids must be unique across every city, because the address and search use them alone; `check` stops on a repeat. `compile` also writes `public/atlas/map.json`, the light list of every city's places, organizations and towns that search, filters and connections use before a city has loaded. Building data covers the whole world. Setup was tried on 25 December 2026 with a small town, two US cities in other states and a city in Ireland.
 
 - Parcel and transit services are optional. Without parcels, lots follow the building outline. The parcel reader expects an ArcGIS service and the train reader expects the MBTA's format; other formats need a small addition to the code.
 

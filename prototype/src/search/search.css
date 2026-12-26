@@ -1,0 +1,40 @@
+/* The search box and its list. Complete on its own: nothing here leans on the app's #list rules. */
+#find.find{display:flex;align-items:center;gap:8px;flex:0 1 300px;width:300px;min-width:150px;height:40px;padding:0 4px 0 12px;background:var(--plate);border:1px solid var(--line);border-radius:6px;cursor:text}
+#find.find:hover,#find.find.on{border-color:var(--soft)}
+#find.find:focus-within{border-color:var(--text)}
+#find.find svg{display:block;flex:none;width:17px;height:17px;fill:none;stroke:var(--soft);stroke-width:2;stroke-linecap:round}
+#find.find input{flex:1;min-width:0;width:100%;height:100%;margin:0;padding:3px 8px 0 0;border:0;outline:0;background:none;color:var(--text);font:inherit;font-size:15px;font-weight:600;text-overflow:ellipsis}
+#find.find input::placeholder{color:var(--soft);font-size:14px;font-weight:500;opacity:1}
+#find.find .find-clear{flex:none;width:32px;height:32px;padding:0;border:0;border-radius:4px;background:none;color:var(--soft);font-size:22px;line-height:1}
+#find.find .find-clear:hover{color:var(--text)}
+.find-said{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+#list.find-list{position:absolute;left:20px;top:70px;right:auto;bottom:auto;width:340px;height:auto;max-height:calc(100dvh - var(--chips,46px) - 114px);display:flex;flex-direction:column;padding:0;overflow:hidden;background:var(--plate);border:1px solid var(--line);border-radius:8px;z-index:3;transition:none}
+#list.find-list[hidden]{display:none}
+.find-scroll{flex:1;min-height:0;overflow:hidden auto;overscroll-behavior:contain;padding:4px 6px 8px;scrollbar-color:var(--line) transparent}
+.find-head{margin:0;padding:12px 8px 4px;font-size:14px;font-weight:650;color:var(--soft)}
+[role=group]:first-child>.find-head{padding-top:6px}
+.find-row{display:flex;align-items:center;gap:12px;min-height:40px;padding:6px 8px 5px;border-radius:5px;font-size:15px;line-height:1.25;cursor:pointer}
+.find-row[aria-selected=true]{background:#1c2935;box-shadow:inset 0 0 0 1px var(--line)}
+.find-row i{flex:none;width:4px;align-self:stretch;border-radius:2px;background:var(--c,var(--line))}
+.find-row.industry i{width:11px;height:11px;align-self:center;margin-right:-7px}
+.find-row span{flex:1;min-width:0;overflow-wrap:anywhere}
+.find-row b{font-weight:800}
+.find-row small{display:block;font-size:13px;color:var(--soft)}
+.find-row small b{color:var(--text);font-weight:700}
+.find-off{display:block;color:var(--text)}
+.find-row em{flex:none;font-style:normal;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+.find-foot{padding:10px 8px}
+.find-foot p{margin:0 0 10px;font-size:15px;line-height:1.4;color:var(--soft)}
+.find-foot button{min-height:40px;padding:8px 14px 6px;background:none;border:1px solid var(--line);border-radius:6px;font-size:15px;font-weight:600}
+.find-foot button:hover{border-color:var(--soft)}
+
+@media(max-width:720px){
+ #find.find{flex:1 1 0;width:auto;min-width:0;border-radius:20px;padding-left:13px}
+ #find.find input{font-size:16px}
+ #find.find .find-clear{width:38px;height:38px;margin-right:-3px}
+ #list.find-list{position:fixed;left:0;right:0;top:calc(56px + env(safe-area-inset-top));bottom:0;width:auto;max-height:none;border-width:1px 0 0;border-radius:0;z-index:6}
+ .find-scroll{padding-bottom:calc(8px + env(safe-area-inset-bottom) + var(--covered,0px))}
+ .find-row{min-height:48px}
+ .find-foot button{min-height:48px}
+}

@@ -59,6 +59,23 @@ async function journey(b, phone) {
     t('city is right', await c.run('document.title') === `Office Life: ${b.city.name}`); t('no errors', !c.errors.length, [...new Set(c.errors)].slice(0, 3).join(' | '));
   } catch (e) { t('finished', false, e.message); } finally { await c.close(); }
 }
+
+// ---- one map: search, the way from city to city, saved views and the view from far out
+async function whole(phone) {
+  const who = `One map, ${phone ? 'phone' : 'computer'}`, c = await chrome(phone ? 390 : 1280, phone ? 844 : 800, { phone }), t = (n, pass, note) => ok(`${who}: ${n}`, pass, note), box = 'document.querySelector("#find input").value';
+  const search = (words, name) => c.run(`(()=>{const i=document.querySelector('#find input');i.focus();i.value=${JSON.stringify(words)};i.dispatchEvent(new Event('input',{bubbles:true}));const r=[...document.querySelectorAll('.find-row')].find(r=>r.querySelector('span').textContent.startsWith(${JSON.stringify(name)}));r?.click();return !!r})()`);
+  try {
+    const [a, b] = all.map(x => x.city), org = [...all[1].routes.values()].find(r => r.org && r.spot.tenants.length === 1);
+    await c.go(SITE + ROOT); t('opens', await c.until(ready)); await c.run('window.stayed=true');
+    t('the first city is named', await c.until(`${box}===${JSON.stringify(a.name)}`, 4000)); t('search finds a city', await search(b.name, b.name)); t('and flies there', await c.until(`${box}===${JSON.stringify(b.name)}&&document.title===${JSON.stringify(`Office Life: ${b.name}`)}`, 12000));
+    t('search finds an organization', await search(org.org.name, org.org.name)); t('and opens its card', await c.until(`${text('#panel article h3')}===${JSON.stringify(org.org.name)}`, 9000)); t('without loading a new page', await c.run('window.stayed===true')); t('no sideways scroll', await c.run('document.documentElement.scrollWidth<=innerWidth'));
+    await c.go('about:blank'); await c.go(`${SITE}${ROOT}?at=42.36000,-71.09000,10.50,0,0`); t('a saved view opens', await c.until(ready)); await wait(800);
+    t('far out, every city is a light', await c.run('document.querySelectorAll("#overview button").length') === all.length && await c.run('getComputedStyle(document.querySelector("#overview")).visibility') === 'visible');
+    await c.run(`[...document.querySelectorAll('#overview button')].find(x=>x.textContent.startsWith(${JSON.stringify(b.name)})).click()`); t('and a light leads in', await c.until(`document.title===${JSON.stringify(`Office Life: ${b.name}`)}&&getComputedStyle(document.querySelector("#overview")).visibility==='hidden'`, 12000));
+    t('no errors', !c.errors.length, [...new Set(c.errors)].slice(0, 3).join(' | '));
+  } catch (e) { t('finished', false, e.message); } finally { await c.close(); }
+}
+if (all.length > 1) await Promise.all([whole(false), whole(true)]);
 for (const phone of [false, true]) for (let i = 0; i < all.length; i += 2) await Promise.all(all.slice(i, i + 2).map(b => journey(b, phone)));
 server.close();
 console.log(`${seen.length} checks, ${fails.length} failed`); process.exit(fails.length ? 1 : 0);

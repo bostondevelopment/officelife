@@ -73,7 +73,7 @@ def check(quiet=False):
                 else: links(where, v)
         elif isinstance(x, list):
             for v in x: links(where, v)
-    used, claimed = set(), {}
+    used, claimed, homes = set(), {}, {}
     if sum(bool(t["record"].get("default")) for t in terr.values()) > 1: bad.append("only one territory can be the default")
     for tid, t in terr.items():
         valid("territory", f"{tid}/territory", t["record"])
@@ -90,6 +90,9 @@ def check(quiet=False):
         if len(set(names)) != len(names): bad.append(f"{tid}/plain: a building is listed twice")
         for sid, s in t["sites"].items():
             valid("site", f"{tid}:{sid}", s)
+            # All areas share one map and one set of addresses (#site), so an id can only be used once.
+            if sid in homes: bad.append(f"{tid}:{sid}: this id is already used in {homes[sid]}; add the town's name to it")
+            homes.setdefault(sid, tid)
             if s.get("id") != sid: bad.append(f"{tid}:{sid}: id does not match its file")
             if s.get("type") not in ids["site-types"]: bad.append(f"{tid}:{sid}: unknown type {s.get('type')}")
             g = s.get("geometry", {})
@@ -349,16 +352,49 @@ def land_class(c, cache, cls, L):
 
 # ---------------------------------------------------------------- output for the app
 
+FIGURES = ("employees", "revenue", "operating-revenue", "market-value", "raised", "openings")
+def floor_area(volumes):
+    """Square feet of floor, estimated from outlines and heights. The same sum as floorArea in src/filters/state.js."""
+    ring = lambda r: abs(sum(p[0] * q[1] - q[0] * p[1] for p, q in zip(r, r[1:] + r[:1]))) / 2; total = 0
+    for top, base, rings, *_ in volumes:
+        flat = ring(rings[0]) - sum(ring(h) for h in rings[1:]); total += flat * min(max(1, (top - base) / 3.9), 6 if flat > 20000 else math.inf)
+    return round(total * 10.764)
+
+def whole_map(orgs, live):
+    """The light list of everything on the map, loaded once: enough to search, filter, count and draw connections before an area's buildings arrive."""
+    sites = {}
+    for tid, t in live.items():
+        G = Grid(t["record"]["origin"])
+        for g in read(ROOT / f"territories/{tid}/cache/sites.json"):
+            if g["id"] not in t["sites"]: continue
+            s = t["sites"][g["id"]]; lng, lat = G.back(g["roof"][0], g["roof"][1])
+            sites[g["id"]] = {"area": tid, **({"name": s["name"]} if s.get("name") else {}), "address": s["address"], "at": [round(lng, 6), round(lat, 6)], "top": g["roof"][2], "radius": round(g["radius"]), "floor": floor_area(g["volumes"])}
+    out = []
+    for oid, o in orgs.items():
+        stays = [{"site": p["site"].split(":")[1], "role": p["role"], "rank": p.get("rank", 99)} for p in o["presences"] if p["status"] == "open" and p["site"].split(":")[0] in live]
+        if not stays: continue
+        best = {}  # the whole-organization figure where there is one, and the newest of those
+        for f in sorted(o["facts"], key=lambda f: (f.get("scopeLevel") not in ("region", "territory", "site"), f["checked"])):
+            if f["metric"] in FIGURES: best[f["metric"]] = {k: f[k] for k in ("metric", "value", "currency", "approx", "scope", "scopeLevel", "asOf", "label") if k in f}
+        out.append({"id": oid, "name": o["name"], "industries": o["industries"], **({"founded": o["founded"]} if o.get("founded") else {}), "leaders": [p["name"] for p in o["people"] if p["group"] == "leader"], "facts": list(best.values()), "presences": stays})
+    # Every town in the states we have planned, so search can answer for places that are not mapped yet. A town belongs to an area when its middle is inside it.
+    towns = []; inside = lambda b, p: b[0] < p[0] < b[2] and b[1] < p[1] < b[3]
+    for f in sorted((ROOT / "states").glob("*/plan.json")):
+        plan = read(f)
+        for x in plan["sections"]:
+            for t in x["towns"]:
+                if not t.get("at"): continue
+                area = next((k for k, v in live.items() if inside(v["record"]["bbox"], t["at"])), None)
+                towns.append({"name": t["name"], "state": plan["name"], "at": t["at"], "people": t["people"] or 0, **({"area": area} if area else {})})
+    return {"sites": sites, "orgs": out, "towns": sorted(towns, key=lambda t: -t["people"])}
+
 def compile_():
     import shutil
     tax, orgs, terr = check()
-    write(OUT / "index.json", {"territories": [{"id": k, "name": t["record"]["name"], "parent": t["record"].get("parent")} for k, t in sorted(terr.items(), key=lambda x: (not x[1]["record"].get("default"), x[1]["record"]["name"])) if (ROOT / f"territories/{k}/cache/sites.json").exists()], **{k: v for k, v in tax.items()}})
-    # Every organization and the area it is in, so search and connections can point from one area to another.
-    where = {}
-    for oid, o in orgs.items():
-        for p in o["presences"]:
-            if p["status"] == "open": where.setdefault((p["site"].split(":")[0], oid), {"id": oid, "name": o["name"], "industry": o["industries"][0], "territory": p["site"].split(":")[0], "site": p["site"].split(":")[1]})
-    write(OUT / "everywhere.json", sorted(where.values(), key=lambda x: (x["name"].lower(), x["territory"])))
+    live = {k: t for k, t in sorted(terr.items(), key=lambda x: (not x[1]["record"].get("default"), x[1]["record"]["name"])) if (ROOT / f"territories/{k}/cache/sites.json").exists()}
+    held = {k: sum(any(p["site"].startswith(k + ":") and p["status"] == "open" for p in o["presences"]) for o in orgs.values()) for k in live}
+    write(OUT / "index.json", {"territories": [{"id": k, "name": t["record"]["name"], "parent": t["record"].get("parent"), "origin": t["record"]["origin"], "bbox": t["record"]["bbox"], "home": t["record"]["home"], "organizations": held[k]} for k, t in live.items()], **tax})
+    write(OUT / "map.json", whole_map(orgs, live))
     for tid, t in terr.items():
         cache = ROOT / f"territories/{tid}/cache"
         if not (cache / "sites.json").exists(): print(f"{tid}: run shapes first, skipped"); continue
