@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "abcam",
+  "name": "Standard Thompson Building",
+  "type": "lab",
+  "address": "152 Grove Street, Suite 1100",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0ed96280"
+    ]
+  }
+}

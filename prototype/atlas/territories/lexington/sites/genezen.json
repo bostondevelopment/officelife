@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "genezen",
+  "name": "Genezen Lexington",
+  "type": "factory",
+  "address": "113 Hartwell Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b8d49269"
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "mit",
+   "to": "lumicell",
+   "type": "family",
+   "label": "spun out",
+   "detail": "Lumicell is an MIT startup whose founders include MIT professors Linda Griffith and Moungi Bawendi.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://news.mit.edu/2024/startup-lumicell-gives-surgeons-breast-cancer-view-during-surgery-1106",
+   "how": "opened page"
+  },
+  {
+   "from": "greathill",
+   "to": "paytronix",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Great Hill Partners bought Paytronix in 2017; The Access Group acquired it in 2024.",
+   "since": "2017",
+   "until": "2024",
+   "current": false,
+   "source": "https://www.paytronix.com/company/news-press/press-releases/the-access-group-to-acquire-us-digital-guest-engagement-provider-paytronix",
+   "how": "opened page"
+  },
+  {
+   "from": "amgen",
+   "to": "souffle",
+   "type": "partner",
+   "label": "research partner of",
+   "detail": "Amgen and Soufflé announced a broad, multiyear siRNA research collaboration in December 2026.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.souffletx.com/news/press-releases/122126/",
+   "how": "opened page"
+  },
+  {
+   "from": "souffle",
+   "to": "scholarrock",
+   "type": "people",
+   "label": "chief helped launch",
+   "detail": "Soufflé chief executive Amir Nashat helped launch Scholar Rock.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.souffletx.com/",
+   "how": "opened page"
+  },
+  {
+   "from": "alloytx",
+   "to": "biogen",
+   "type": "client",
+   "label": "licenses drug platform to",
+   "detail": "Biogen uses Alloy's AntiClastic platform to develop antisense medicines.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.biospace.com/press-releases/alloy-therapeutics-enters-into-multi-target-collaboration-and-license-agreement-with-biogen-for-use-of-alloys-anticlastic-aso-platform",
+   "how": "opened page"
+  },
+  {
+   "from": "agentcapital",
+   "to": "skyhawk",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Skyhawk Therapeutics is in Agent Capital's portfolio.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.agentcapital.com/portfolio/",
+   "how": "opened page"
+  },
+  {
+   "from": "agentcapital",
+   "to": "flaretx",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Flare Therapeutics is in Agent Capital's portfolio.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.agentcapital.com/portfolio/",
+   "how": "opened page"
+  },
+  {
+   "from": "merck",
+   "to": "skyhawk",
+   "type": "partner",
+   "label": "RNA drug research with",
+   "detail": "Merck and Skyhawk expanded their RNA splicing research collaboration in 2020.",
+   "since": "2019",
+   "until": null,
+   "current": true,
+   "source": "https://www.biospace.com/skyhawk-therapeutics-announces-expansion-of-its-collaboration-agreement-with-merck-to-discover-and-develop-novel-small-molecules-that-modulate-rna-splicing",
+   "how": "opened page"
+  }
+ ]
+}

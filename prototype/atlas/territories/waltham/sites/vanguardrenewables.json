@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "vanguardrenewables",
+  "name": "Weston Corporate Center",
+  "type": "office",
+  "address": "133 Boston Post Road, Building 15",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "acca6ec6"
+    ]
+  }
+}

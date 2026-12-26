@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "imprivata",
+  "name": "Imprivata",
+  "legalName": "Imprivata",
+  "industries": [
+    "software"
+  ],
+  "domain": "imprivata.com",
+  "logo": {
+    "file": "imprivata.png",
+    "aspect": 3.0,
+    "source": "https://www.imprivata.com/themes/imprivata/images/logo_v2.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:imprivata",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.imprivata.com/company/learn-more/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Fran Rosch",
+      "title": "Chief Executive Officer",
+      "source": "https://www.financialcontent.com/article/gnwcq-2026-4-9-imprivata-appoints-cindy-zhou-as-chief-marketing-officer",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its sign-in tools, made with hospitals especially in mind, are used in 45 countries.",
+      "date": "2026",
+      "source": "https://www.imprivata.com/company"
+    }
+  ]
+}

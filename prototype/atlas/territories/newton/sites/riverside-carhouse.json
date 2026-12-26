@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "riverside-carhouse",
+  "name": "Riverside Carhouse",
+  "type": "workshop",
+  "address": "355 Grove Street, Newton, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ad927a1d"
+    ]
+  }
+}

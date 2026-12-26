@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newtv",
+  "name": "23 Needham Street",
+  "type": "studio",
+  "address": "23 Needham Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "602600d2"
+    ]
+  }
+}

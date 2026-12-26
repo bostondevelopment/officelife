@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "williamjames",
+  "name": "1 Wells Avenue",
+  "type": "university",
+  "address": "1 Wells Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ddf15bd8"
+    ]
+  }
+}

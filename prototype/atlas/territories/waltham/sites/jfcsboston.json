@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "jfcsboston",
+  "name": "1430 Main Street",
+  "type": "office",
+  "address": "1430 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b12da67b"
+    ]
+  }
+}

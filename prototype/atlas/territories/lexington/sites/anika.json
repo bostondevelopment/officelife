@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "anika",
+  "name": "Anika",
+  "type": "factory",
+  "address": "32 Wiggins Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b8649479"
+    ]
+  }
+}

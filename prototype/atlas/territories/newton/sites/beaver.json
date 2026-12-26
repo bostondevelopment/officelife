@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "beaver",
+  "name": "Beaver Country Day School",
+  "type": "school",
+  "address": "791 Hammond Street, Chestnut Hill",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9a5376b5"
+    ]
+  }
+}

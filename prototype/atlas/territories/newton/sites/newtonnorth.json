@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newtonnorth",
+  "name": "Newton North High School",
+  "type": "school",
+  "address": "457 Walnut Street, Newtonville",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6a9aab5c"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "suzukinewton",
+  "name": "Suzuki School of Newton",
+  "legalName": "Suzuki School of Newton",
+  "industries": [
+    "education",
+    "venue"
+  ],
+  "domain": "suzukinewton.org",
+  "founded": 1986,
+  "logo": {
+    "file": "suzukinewton.png",
+    "aspect": 2.74,
+    "source": "https://images.squarespace-cdn.com/content/v1/5ec59420bf60052391613cbb/4d9736d9-e35b-4b28-96e5-6abe9cd5ec44/Suzuki+School+of+Newton+-+17.png?format=1500w"
+  },
+  "presences": [
+    {
+      "site": "newton:suzukinewton",
+      "role": "Music school (2026-27 location)",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.suzukinewton.org/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 300,
+      "approx": true,
+      "scope": "whole school, 'over 300'",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.suzukinewton.org/",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sachiko Isihara",
+      "title": "Executive Director",
+      "source": "https://www.suzukinewton.org/administration-and-board",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Waban farmstead home sits on a 1688 stone foundation laid for a house of Newton's first schoolmaster.",
+      "source": "https://en.wikipedia.org/wiki/Staples-Crafts-Wiswall_Farm"
+    }
+  ]
+}

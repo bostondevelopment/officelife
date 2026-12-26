@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "novonordisk",
+  "name": "Novo Nordisk research center",
+  "type": "lab",
+  "address": "60 Sylvan Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "351d6315"
+    ]
+  }
+}

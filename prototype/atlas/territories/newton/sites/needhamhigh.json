@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "needhamhigh",
+  "name": "Needham High School",
+  "type": "school",
+  "address": "609 Webster Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4a44fa70"
+    ]
+  }
+}

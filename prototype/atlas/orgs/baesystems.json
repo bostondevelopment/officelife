@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "baesystems",
+  "name": "BAE Systems",
+  "legalName": "BAE Systems Information and Electronic Systems Integration Inc.",
+  "industries": [
+    "robotics",
+    "manufacturing"
+  ],
+  "domain": "baesystems.com",
+  "founded": 1999,
+  "logo": {
+    "file": "baesystems.png",
+    "aspect": 3.0,
+    "source": "https://www.baesystems.com/.resources/bae-systems/themes/bae-systems-theme/libs/img/logo-red.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:baesystems",
+      "role": "FAST Labs research and development office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.builtinboston.com/company/bae-systems/offices"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 110000,
+      "approx": true,
+      "scope": "BAE Systems whole group, worldwide ('110,000+')",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.baesystems.com/en",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Timothy Grayson",
+      "title": "Vice President and General Manager, FAST Labs",
+      "source": "https://www.baesystems.com/en-us/story/pulse-volume-43-the-beacon-welcome-to-the-next-chapter-of-innovation",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "MIT faculty started Alphatech in 1979; BAE says the Burlington firm's legacy shows in its autonomy and tracking work today.",
+      "source": "https://www.baesystems.com/en-us/story/pulse-volume-43-the-beacon-welcome-to-the-next-chapter-of-innovation"
+    }
+  ]
+}

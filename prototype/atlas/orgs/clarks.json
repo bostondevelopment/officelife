@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "clarks",
+  "name": "Clarks",
+  "legalName": "C. & J. Clark America, Inc.",
+  "industries": [
+    "brand"
+  ],
+  "domain": "clarks.com",
+  "founded": 1825,
+  "presences": [
+    {
+      "site": "newton:baystate",
+      "role": "Corporate office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://nerej.com/newmark-brokers-132m-sale-of-140-kendrick-sold-by-bxp"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Nathan Clark based the Desert Boot on suede boots made in Cairo's bazaars, which he saw on soldiers in World War II.",
+      "source": "https://en.wikipedia.org/wiki/Clarks_(shoe_retailer)"
+    }
+  ]
+}

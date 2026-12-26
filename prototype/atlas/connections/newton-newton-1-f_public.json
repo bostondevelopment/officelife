@@ -1,0 +1,66 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "lasell",
+   "to": "lasellvillage",
+   "type": "family",
+   "label": "founded",
+   "detail": "Lasell Village, a retirement community tied to Lasell University, opened in 2000.",
+   "since": "2000",
+   "until": null,
+   "current": true,
+   "source": "https://www.lasell.edu/discover-lasell/facts-figures-and-faces/lasells-history.html",
+   "how": "opened page"
+  },
+  {
+   "from": "bc",
+   "to": "mcmullen",
+   "type": "family",
+   "label": "runs",
+   "detail": "The McMullen is Boston College's art museum.",
+   "since": "1993",
+   "until": null,
+   "current": true,
+   "source": "https://mcmullenmuseum.bc.edu/about",
+   "how": "opened page"
+  },
+  {
+   "from": "newtoncountryday",
+   "to": "williamjames",
+   "type": "partner",
+   "label": "gave first home to",
+   "detail": "William James College, then MSPP, opened on a former dormitory floor at Newton Country Day School.",
+   "since": "1977",
+   "until": null,
+   "current": false,
+   "source": "https://williamjames.edu/news/fifty-years-ago.html",
+   "how": "opened page"
+  },
+  {
+   "from": "brandeis",
+   "to": "newtonculture",
+   "type": "people",
+   "label": "sent its longtime quartet to",
+   "detail": "The Lydian String Quartet, 44 years in residence at Brandeis, is now ensemble in residence at the Allen Center.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://new.patch.com/massachusetts/newton/allen-center-announces-2025-26-season-exciting-new-partnerships-diverse-lineup",
+   "how": "opened page"
+  },
+  {
+   "from": "newtoncity",
+   "to": "newtonfarm",
+   "type": "partner",
+   "label": "co-founded with",
+   "detail": "Newton Community Farm was founded in 2006 in partnership with the City of Newton.",
+   "since": "2006",
+   "until": null,
+   "current": true,
+   "source": "https://www.newtoncommunityfarm.org/about",
+   "how": "opened page"
+  }
+ ]
+}

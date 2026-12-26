@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lifemine",
+  "name": "LifeMine Therapeutics",
+  "legalName": "LifeMine Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "lifeminetx.com",
+  "founded": 2017,
+  "logo": {
+    "file": "lifemine.png",
+    "aspect": 1.0,
+    "source": "https://lifeminetx.com/wp-content/uploads/2024/05/cropped-Favicon-B-192x192.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:lifemine",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonglobe.com/2026/08/10/business/biotech-entrepreneur-greg-verdine-scores-victory-after-leasing-big-office-watertown/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 263000000,
+      "approx": false,
+      "scope": "Series D and E announced August 2026",
+      "scopeLevel": "world",
+      "asOf": "August 2026",
+      "source": "https://www.biopharmadive.com/news/lifemine-organ-transplant-rejection-drug-greg-verdine-financing/827145/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Greg Verdine",
+      "title": "Co-founder and CEO",
+      "source": "https://www.biopharmadive.com/news/lifemine-organ-transplant-rejection-drug-greg-verdine-financing/827145/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "LifeMine searches the genomes of fungi for new medicines; fungi gave the world penicillin and the first statin.",
+      "source": "https://www.biopharmadive.com/news/lifemine-organ-transplant-rejection-drug-greg-verdine-financing/827145/"
+    }
+  ]
+}

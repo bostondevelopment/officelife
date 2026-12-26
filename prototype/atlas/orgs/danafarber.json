@@ -30,6 +30,13 @@
       "status": "open",
       "rank": 72,
       "source": "https://www.bulfinch.com/property/10-brookline-place/"
+    },
+    {
+      "site": "newton:life-time-center-former-atrium-mall",
+      "role": "Cancer center (Chestnut Hill)",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.dana-farber.org/locations/chestnut-hill"
     }
   ],
   "domain": "dana-farber.org",

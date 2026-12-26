@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "enanta",
+  "name": "4 Kingsbury Avenue",
+  "type": "lab",
+  "address": "4 Kingsbury Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e1c2c27d"
+    ]
+  }
+}

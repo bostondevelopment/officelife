@@ -1,0 +1,66 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "ginkgo",
+   "to": "novonordisk",
+   "type": "client",
+   "label": "is building an autonomous lab for",
+   "detail": "Ginkgo Bioworks announced it will build an autonomous lab at Novo's new research site in Waltham.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://s28.q4cdn.com/823357996/files/doc_news/2026/Sep/15/Ginkgo-Novo-Announcement.pdf",
+   "how": "opened page"
+  },
+  {
+   "from": "mit",
+   "to": "visterra",
+   "type": "family",
+   "label": "spun out",
+   "detail": "Visterra spun out of MIT, building on work from Ram Sasisekharan's lab.",
+   "since": "2008",
+   "until": null,
+   "current": true,
+   "source": "https://ki.mit.edu/news/2025/accelerated-fda-approval-for-kidney-drug",
+   "how": "opened page"
+  },
+  {
+   "from": "baincapital",
+   "to": "rocket",
+   "type": "money",
+   "label": "owns a majority of",
+   "detail": "Bain Capital bought a majority stake in Rocket Software in 2018.",
+   "since": "2018",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/Rocket_Software",
+   "how": "opened page"
+  },
+  {
+   "from": "flagship",
+   "to": "visterra",
+   "type": "money",
+   "label": "backed",
+   "detail": "Visterra was a Flagship Pioneering company until Otsuka acquired it in 2018.",
+   "since": "2008",
+   "until": "2018",
+   "current": false,
+   "source": "https://flagshippioneering.com/companies/visterra",
+   "how": "opened page"
+  },
+  {
+   "from": "biocytogen",
+   "to": "sanofi",
+   "type": "client",
+   "label": "licenses antibodies to",
+   "detail": "In December 2026 Sanofi signed to license fully human antibody sequences from Biocytogen.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.pharmexec.com/view/sanofi-biocytogen-enter-multi-antibody-binder-license-agreement",
+   "how": "opened page"
+  }
+ ]
+}

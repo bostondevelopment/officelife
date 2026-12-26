@@ -1,0 +1,58 @@
+[
+ {
+  "i": 0,
+  "from": "usace",
+  "to": "mit",
+  "verdict": "confirmed",
+  "source": "https://www.dvidshub.net/image/9110407/maj-gen-kimberly-colloton-tours-new-england-district-mit-lincoln-laboratory-project",
+  "how": "opened page",
+  "note": "HigherGov shows the construction contract open, 88% complete, Sept 2026.",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "gilbane",
+  "to": "usace",
+  "verdict": "confirmed",
+  "source": "https://www.highergov.com/contract/W912WJ22C0002/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "mit",
+  "to": "mitfcu",
+  "verdict": "confirmed",
+  "source": "https://mitfcu.org/learn/about",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "mit",
+  "to": "divtecs",
+  "verdict": "confirmed",
+  "source": "https://divtecs.com/about-us",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "genezen",
+  "to": "lilly",
+  "verdict": "confirmed",
+  "source": "https://www.genezen.com/insights/one-year-strong-reflecting-on-growth-momentum-and-whats-ahead-at-genezen/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 5,
+  "from": "wave",
+  "to": "gsk",
+  "verdict": "confirmed",
+  "source": "https://finviz.com/news/396931/wave-life-sciences-announces-gsks-selection-of-sirna-program-to-transition-to-gsk-for-further-development",
+  "how": "opened page",
+  "note": "Release dated 30 Sept 2026.",
+  "new": {}
+ }
+]

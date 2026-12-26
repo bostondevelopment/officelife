@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "rmr",
+  "name": "The RMR Group",
+  "legalName": "The RMR Group Inc.",
+  "industries": [
+    "investing"
+  ],
+  "domain": "rmrgroup.com",
+  "founded": 1986,
+  "logo": {
+    "file": "rmr.png",
+    "aspect": 2.57,
+    "source": "https://generous-badge-a8c9fe822a.media.strapiapp.com/rmr_logo_light_2a74811569.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:rmr",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1644378/000164437826000026/rmr-20260930.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "managed-assets",
+      "value": 36800000000,
+      "approx": false,
+      "scope": "whole company, September 30, 2026",
+      "scopeLevel": "world",
+      "asOf": "September 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/1644378/000164437826000026/rmr-20260930.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 800,
+      "approx": true,
+      "scope": "RMR LLC, over 800 real estate professionals, September 30, 2026",
+      "scopeLevel": "world",
+      "asOf": "September 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/1644378/000164437826000026/rmr-20260930.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Adam Portnoy",
+      "title": "President and CEO",
+      "source": "https://www.sec.gov/Archives/edgar/data/1644378/000164437826000026/rmr-20260930.htm",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "RMR rang Nasdaq's closing bell on June 16, 2026 to celebrate 40 years since its founding.",
+      "source": "https://www.rmrgroup.com/perspectives/rmr-rings-the-nasdaq-closing-bell-celebrating-40-years-of-performance/",
+      "date": "2026-06"
+    }
+  ]
+}

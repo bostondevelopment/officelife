@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "brighthorizons",
+  "name": "Two Wells Avenue",
+  "type": "office",
+  "address": "2 Wells Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "395afd16"
+    ]
+  }
+}

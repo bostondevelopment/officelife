@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ourladysacademy",
+  "name": "Our Lady's Academy",
+  "type": "school",
+  "address": "920 Trapelo Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7b95a7d0"
+    ]
+  }
+}

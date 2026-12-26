@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "deciphera",
+  "name": "Deciphera Pharmaceuticals",
+  "legalName": "Deciphera Pharmaceuticals, LLC",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "deciphera.com",
+  "founded": 2003,
+  "logo": {
+    "file": "deciphera.png",
+    "aspect": 1.0,
+    "source": "https://www.deciphera.com/sites/default/files/Deciphera_Favicon_64x64.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:bostondynamics",
+      "role": "Corporate office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.deciphera.com/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Ryota Udagawa",
+      "title": "President and Chief Executive Officer",
+      "source": "https://deciphera.com/leadership/ryota-udagawa",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Founded in Lawrence, Kansas, in 2003, Deciphera has since won FDA approval for two medicines for rare tumors.",
+      "date": "2025",
+      "source": "https://www.deciphera.com/our-company/who-we-are"
+    }
+  ]
+}

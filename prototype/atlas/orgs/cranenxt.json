@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cranenxt",
+  "name": "Crane NXT",
+  "legalName": "Crane NXT, Co.",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "cranenxt.com",
+  "logo": {
+    "file": "cranenxt.png",
+    "aspect": 2.24,
+    "source": "https://www.cranenxt.com/wp-content/themes/cranenxt/includes/images/logo--crane-nxt.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:cranenxt",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/25445/000002544526000041/cxt-20261006.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 6000,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/25445/000002544526000047/exhibit991-pressreleasexq3.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Aaron W. Saak",
+      "title": "President and Chief Executive Officer",
+      "source": "https://www.cranenxt.com/about/our-leadership/aaron-w-saak",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Crane Currency business has supplied the paper for U.S. banknotes since 1879.",
+      "date": "1879",
+      "source": "https://en.wikipedia.org/wiki/Crane_Currency"
+    }
+  ]
+}

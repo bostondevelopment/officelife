@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ourladysacademy",
+  "name": "Our Lady's Academy",
+  "legalName": "Our Lady's Academy",
+  "industries": [
+    "education"
+  ],
+  "domain": "ourladysacademy.org",
+  "logo": {
+    "file": "ourladysacademy.png",
+    "aspect": 1.0,
+    "source": "https://ourladysacademy.org/wp-content/uploads/2022/10/OLA_Logo.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:ourladysacademy",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://ourladysacademy.org/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Sisters of Notre Dame who staffed the school made their convent right above it.",
+      "source": "https://ourladysacademy.org/school-history/"
+    }
+  ]
+}

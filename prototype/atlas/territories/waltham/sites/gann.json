@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "gann",
+  "name": "333 Forest Street",
+  "type": "school",
+  "address": "333 Forest Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d668ce74"
+    ]
+  }
+}

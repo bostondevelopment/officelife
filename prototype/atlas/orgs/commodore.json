@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "commodore",
+  "name": "Commodore Builders",
+  "legalName": "Commodore Builders",
+  "industries": [
+    "services"
+  ],
+  "domain": "commodorebuilders.com",
+  "founded": 2002,
+  "logo": {
+    "file": "commodore.png",
+    "aspect": 2.88,
+    "source": "https://commodorebuilders.com/wp-content/themes/commodore-builders/images/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:commodore",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.commodorebuilders.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 240,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "April 2025",
+      "source": "https://bostonrealestatetimes.com/commodore-builders-relocates-headquarters-to-new-newton-office-building-as-part-of-strategic-purchase/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Joseph J. Albanese",
+      "title": "Chairman and CEO",
+      "source": "https://www.commodorebuilders.com/people/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Founder Joe Albanese is a retired Navy captain who once led more than 2,200 Seabees, the Navy's builders.",
+      "source": "https://www.bu.edu/questrom/?p=11977"
+    }
+  ]
+}

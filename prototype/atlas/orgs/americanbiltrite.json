@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "americanbiltrite",
+  "name": "American Biltrite",
+  "legalName": "American Biltrite Inc.",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "ambilt.com",
+  "founded": 1908,
+  "logo": {
+    "file": "americanbiltrite.png",
+    "aspect": 1.87,
+    "source": "https://ambilt.com/wp-content/uploads/2023/03/cropped-AM-favicon-192x192.png"
+  },
+  "presences": [
+    {
+      "site": "newton:americanbiltrite",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://ambilt.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "American Biltrite started in 1908 with rubber heels and soles for shoes; its lines now run from tapes and flooring to fashion jewelry.",
+      "source": "https://ambilt.com/about-us/"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "charlesrivercenter",
+  "name": "Charles River Center",
+  "legalName": "Charles River Center",
+  "industries": [
+    "health"
+  ],
+  "domain": "charlesrivercenter.org",
+  "founded": 1954,
+  "presences": [
+    {
+      "site": "newton:charlesrivercenter",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.charlesrivercenter.org/about-us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Anne-Marie Bajwa",
+      "title": "President and CEO",
+      "source": "https://www.charlesrivercenter.org/about-us/leadership/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It began when 15 parents met in 1954 to plan a preschool for children with disabilities; 12 children enrolled at $1 a month.",
+      "source": "https://www.charlesrivercenter.org/about-us/history/"
+    }
+  ]
+}

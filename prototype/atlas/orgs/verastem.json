@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "verastem",
+  "name": "Verastem Oncology",
+  "legalName": "Verastem, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "verastem.com",
+  "founded": 2010,
+  "logo": {
+    "file": "verastem.png",
+    "aspect": 3.0,
+    "source": "https://www.verastem.com/wp-content/uploads/2026/04/logo-verastem-r-mark-w428.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "newton:candel",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926023444/vstm-20251231x10k.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 102,
+      "approx": false,
+      "scope": "full-time equivalents, whole company",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926023444/vstm-20251231x10k.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Dan Paterson",
+      "title": "President and Chief Executive Officer",
+      "source": "https://www.verastem.com/about-us/leadership/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "In May 2025 Verastem won accelerated FDA approval for a two-drug treatment for certain recurrent KRAS-mutated low-grade ovarian cancers.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926023444/vstm-20251231x10k.htm",
+      "date": "2025-05"
+    }
+  ]
+}

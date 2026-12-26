@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nbcuboston",
+  "name": "NBCUniversal Boston Media Center",
+  "type": "studio",
+  "address": "189 B Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9766ebc1"
+    ]
+  }
+}

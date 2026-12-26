@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "morse",
+  "name": "Morse",
+  "legalName": "Morse",
+  "industries": [
+    "services"
+  ],
+  "domain": "morse.law",
+  "founded": 1993,
+  "logo": {
+    "file": "morse.png",
+    "aspect": 3.0,
+    "source": "https://www.morse.law/wp-content/themes/morse/assets/images/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:imprivata",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.morse.law/contact/office-location/waltham-ma/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The law firm says PitchBook ranked it New England's 6th most active in venture capital deals, four years running.",
+      "date": "2026",
+      "source": "https://www.morse.law/about/"
+    }
+  ]
+}

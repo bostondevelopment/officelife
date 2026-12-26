@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "argent",
+  "name": "200 Fifth Avenue",
+  "type": "office",
+  "address": "200 Fifth Avenue, 7th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "92f48f31"
+    ]
+  }
+}

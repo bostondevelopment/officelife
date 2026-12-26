@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "olin",
+  "name": "Olin College of Engineering",
+  "type": "university",
+  "address": "1000 Olin Way, Needham",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "a155e710"
+    ],
+    "landmark": "91c60ed3"
+  }
+}

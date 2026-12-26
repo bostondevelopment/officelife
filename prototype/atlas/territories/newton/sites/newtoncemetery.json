@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newtoncemetery",
+  "name": "Newton Cemetery & Arboretum",
+  "type": "civic",
+  "address": "791 Walnut Street, Newton",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "f488c044"
+    ],
+    "landmark": "888cbac8"
+  }
+}

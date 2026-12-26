@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "acecwatertown",
+  "name": "47 Nichols Avenue",
+  "type": "hall",
+  "address": "47 Nichols Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "fb0f21dc"
+    ]
+  }
+}

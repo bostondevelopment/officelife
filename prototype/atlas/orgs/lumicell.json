@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lumicell",
+  "name": "Lumicell",
+  "legalName": "Lumicell, Inc.",
+  "industries": [
+    "biotech",
+    "health"
+  ],
+  "domain": "lumicell.com",
+  "logo": {
+    "file": "lumicell.png",
+    "aspect": 2.4,
+    "source": "https://lumicell.com/wp-content/uploads/2026/04/logo-Lumicell.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:springwell",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://lumicell.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Marnie Curbow",
+      "title": "Chief Executive Officer",
+      "source": "https://lumicell.com/who-we-are/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Lumicell's early work began at MIT in 2008, and co-founder Moungi Bawendi went on to win the 2023 Nobel Prize in Chemistry.",
+      "source": "https://news.mit.edu/2024/startup-lumicell-gives-surgeons-breast-cancer-view-during-surgery-1106"
+    }
+  ]
+}

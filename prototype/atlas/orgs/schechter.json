@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "schechter",
+  "name": "Schechter Boston",
+  "legalName": "Solomon Schechter Day School of Greater Boston",
+  "industries": [
+    "education"
+  ],
+  "domain": "ssdsboston.org",
+  "founded": 1961,
+  "logo": {
+    "file": "schechter.png",
+    "aspect": 1.0,
+    "source": "https://images.squarespace-cdn.com/content/v1/68347c76ff171a3565caee87/ea1de278-5991-4fd3-8b99-bc9079923fc4/favicon.ico?format=100w",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "newton:schechter",
+      "role": "School (grades 3-8)",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.ssdsboston.org/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 500,
+      "approx": true,
+      "scope": "whole school, undated listing",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://en.wikipedia.org/wiki/Schechter_Day_School_Network",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rebecca Lurie",
+      "title": "Head of School",
+      "source": "https://www.ssdsboston.org/about",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Schechter Boston, teaching children from 6 months to grade 8, calls itself the largest Jewish day school in Greater Boston.",
+      "source": "https://aisne.org/schools/solomon-schechter-day-school-of-greater-boston/"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tectonic",
+  "name": "Tectonic Therapeutic",
+  "legalName": "Tectonic Therapeutic",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "tectonictx.com",
+  "founded": 2019,
+  "logo": {
+    "file": "tectonic.png",
+    "aspect": 1.0,
+    "source": "https://tectonictx.com/apple-touch-icon.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:c4therapeutics",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://tectonictx.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Alise Reicin",
+      "title": "President and Chief Executive Officer",
+      "source": "https://finviz.com/news/417570/tectonic-therapeutic-announces-third-quarter-2026-financial-results-and-recent-business-highlights",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

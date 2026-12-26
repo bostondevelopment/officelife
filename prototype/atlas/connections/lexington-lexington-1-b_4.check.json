@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "from": "statestreet",
+  "to": "crd",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.sec.gov/Archives/edgar/data/0000093751/000009375118000468/form8k-crdclose10x01x18.htm",
+  "how": "opened page",
+  "note": "Acquisition completed 1 Oct 2018 (WebFetch); CRD About page confirms parent today."
+ },
+ {
+  "i": 1,
+  "from": "mit",
+  "to": "baesystems",
+  "verdict": "corrected",
+  "new": {
+   "type": "people",
+   "label": "faculty founded Alphatech, now part of"
+  },
+  "source": "https://washingtontechnology.com/2004/09/bae-systems-makes-another-acquisition/342106",
+  "how": "opened page",
+  "note": "MIT itself did not found it, so not 'family'."
+ },
+ {
+  "i": 2,
+  "from": "mit",
+  "to": "haleyaldrich",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.haleyaldrich.com/about-us/",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "broad",
+  "to": "covaris",
+  "verdict": "corrected",
+  "new": {
+   "from": "covaris",
+   "to": "broad",
+   "type": "client",
+   "label": "developed DNA shearing for",
+   "detail": "Covaris developed high-throughput DNA fragmentation for the Broad and Wellcome Sanger institutes.",
+   "since": "2009"
+  },
+  "source": "https://www.covaris.com/about-covaris/",
+  "how": "opened page",
+  "note": "Page says 'developed for', under 2009."
+ },
+ {
+  "i": 4,
+  "from": "lahey",
+  "to": "bidmc",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://lahey.org/about/history",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "general-catalyst",
+  "to": "fractyl",
+  "verdict": "corrected",
+  "new": {
+   "current": false
+  },
+  "source": "https://techcrunch.com/2017/11/30/fractyl-labs-raises-44-million-in-series-d-to-develop-a-treatment-for-type-2-diabetes/",
+  "how": "opened page",
+  "note": "A 2017 round; nothing shows the stake is held today."
+ },
+ {
+  "i": 6,
+  "from": "flagship",
+  "to": "blackduck",
+  "verdict": "confirmed",
+  "new": {
+   "current": false
+  },
+  "source": "https://www.flagshippioneering.com/news/press-release/black-duck-software-secures-5-million-series-financing",
+  "how": "opened page",
+  "note": "End year: Synopsys acquisition, https://techcrunch.com/2017/11/02/fifteen-year-old-black-duck-software-gets-its-exit-selling-to-synopsys-for-565-million"
+ },
+ {
+  "i": 7,
+  "from": "general-catalyst",
+  "to": "blackduck",
+  "verdict": "confirmed",
+  "new": {
+   "current": false
+  },
+  "source": "https://www.flagshippioneering.com/news/press-release/black-duck-software-secures-5-million-series-financing",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "baincapital",
+  "to": "cardurion",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.genengnews.com/topics/drug-discovery/cardurion-builds-cardiovascular-pipeline-with-260m-series-b-financing/",
+  "how": "opened page"
+ },
+ {
+  "i": 9,
+  "from": "takeda",
+  "to": "cardurion",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.genengnews.com/topics/drug-discovery/cardurion-builds-cardiovascular-pipeline-with-260m-series-b-financing/",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "acronis",
+  "to": "redsox",
+  "verdict": "confirmed",
+  "source": "https://www.acronis.com/en/sports/red-sox/",
+  "how": "opened page",
+  "new": {}
+ }
+]

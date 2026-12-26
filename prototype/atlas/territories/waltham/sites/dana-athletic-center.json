@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "dana-athletic-center",
+  "name": "Dana Athletic Center",
+  "type": "office",
+  "address": "175 Forest Street, Waltham, MA 02452",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cb516c22"
+    ]
+  }
+}

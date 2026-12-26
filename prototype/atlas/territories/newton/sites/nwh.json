@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nwh",
+  "name": "Newton-Wellesley Hospital",
+  "type": "hospital",
+  "address": "2014 Washington Street, Newton",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "83bf8198"
+    ],
+    "landmark": "a159224b"
+  }
+}

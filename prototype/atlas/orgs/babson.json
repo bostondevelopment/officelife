@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "babson",
+  "name": "Babson College",
+  "legalName": "Babson College",
+  "industries": [
+    "education"
+  ],
+  "domain": "babson.edu",
+  "founded": 1919,
+  "logo": {
+    "file": "babson.png",
+    "aspect": 3.0,
+    "source": "https://babson.edu/"
+  },
+  "presences": [
+    {
+      "site": "newton:babson",
+      "role": "Main campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.babson.edu/office-of-the-president/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "undergraduates",
+      "value": 2800,
+      "approx": true,
+      "scope": "undergraduate students, more than",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "http://www.babson.edu/about/babson-at-a-glance",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "graduates",
+      "value": 1100,
+      "approx": true,
+      "scope": "graduate students, more than",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "http://www.babson.edu/about/babson-at-a-glance",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Stephen Spinelli Jr.",
+      "title": "President",
+      "source": "https://www.babson.edu/office-of-the-president/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Babson's giant globe was 28 feet across and weighed 25 tons when dedicated in 1955; it still stands on campus.",
+      "source": "http://www.babson.edu/about/babson-at-a-glance/our-story/babson-globe"
+    }
+  ]
+}

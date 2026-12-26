@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "natarchivesboston",
+  "name": "National Archives at Boston",
+  "type": "civic",
+  "address": "380 Trapelo Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ca19aa24"
+    ]
+  }
+}

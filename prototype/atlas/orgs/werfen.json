@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "werfen",
+  "name": "Werfen",
+  "legalName": "Instrumentation Laboratory Company",
+  "industries": [
+    "health",
+    "manufacturing"
+  ],
+  "domain": "werfen.com",
+  "founded": 1959,
+  "presences": [
+    {
+      "site": "lexington:werfen",
+      "role": "Headquarters for hemostasis and acute care diagnostics",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.werfen.com/na/en/our-locations"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1200,
+      "approx": true,
+      "scope": "Bedford site ('more than 1,200')",
+      "scopeLevel": "site",
+      "asOf": "December 2024",
+      "source": "https://www.werfen.com/na/en/werfen-expands-hemostasis-and-acute-care-diagnostics-technology-center-bedford-ma",
+      "status": "confirmed",
+      "place": "lexington",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Alejandro Risso",
+      "title": "CEO, Werfen",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Founded in 1959, Werfen's Instrumentation Laboratory says it made the first direct-reading pH and blood gas analyzer.",
+      "source": "https://www.biospace.com/instrumentation-laboratory-company-to-celebrate-50th-anniversary-with-50-and-forward-program"
+    }
+  ]
+}

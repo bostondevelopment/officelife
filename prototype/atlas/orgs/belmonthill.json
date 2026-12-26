@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "belmonthill",
+  "name": "Belmont Hill School",
+  "legalName": "Belmont Hill School",
+  "industries": [
+    "education"
+  ],
+  "domain": "belmonthill.org",
+  "founded": 1923,
+  "logo": {
+    "file": "belmonthill.png",
+    "aspect": 1.0,
+    "source": "https://www.belmonthill.org/uploaded/favicon.ico",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "waltham:belmonthill",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://resources.finalsite.net/images/v1785440099/belmonthillorg/vt47qzx9kxcxpbylobnf/2026-2027BelmontHillSchoolProfile.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 468,
+      "approx": false,
+      "scope": "the school, 2026-27",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://resources.finalsite.net/images/v1785440099/belmonthillorg/vt47qzx9kxcxpbylobnf/2026-2027BelmontHillSchoolProfile.pdf",
+      "status": "corrected",
+      "place": "waltham",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Gregory J. Schneider",
+      "title": "Head of School",
+      "source": "https://resources.finalsite.net/images/v1785440099/belmonthillorg/vt47qzx9kxcxpbylobnf/2026-2027BelmontHillSchoolProfile.pdf",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Belmont Hill opened in 1923 with 43 boys and a faculty of four.",
+      "source": "https://en.wikipedia.org/wiki/Belmont_Hill_School"
+    }
+  ]
+}

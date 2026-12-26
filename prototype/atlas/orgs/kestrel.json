@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kestrel",
+  "name": "Kestrel Therapeutics",
+  "legalName": "Kestrel Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "kestreltherapeutics.com",
+  "founded": 2020,
+  "presences": [
+    {
+      "site": "waltham:discmedicine",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.kestreltherapeutics.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Frank Haluska",
+      "title": "Founder, President and CEO",
+      "source": "https://www.biospace.com/press-releases/kestrel-therapeutics-announces-first-patient-dosed-in-the-phase-1-clinical-trial-of-kst-6051-a-potential-best-in-class-pan-kras-inhibitor-in-patients-with-kras-driven-malignancies",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Kestrel moved from Harvard's Pagliuca Life Lab in Allston into the Arsenal's Old Erecting Shop.",
+      "source": "https://watertownbio.beehiiv.com/p/what-we-re-looking-forward-to-in-2026-watertown-bio-news-roundup"
+    }
+  ]
+}

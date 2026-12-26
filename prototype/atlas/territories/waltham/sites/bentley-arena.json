@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bentley-arena",
+  "name": "Bentley Arena",
+  "type": "hall",
+  "address": "400 Beaver Street, Waltham, MA 02452",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2f9728c1"
+    ]
+  }
+}

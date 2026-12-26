@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "souffle",
+  "name": "Soufflé Therapeutics",
+  "legalName": "Soufflé Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "souffletx.com",
+  "logo": {
+    "file": "souffle.png",
+    "aspect": 2.37,
+    "source": "https://www.souffletx.com/themes/default/images/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:souffle",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.souffletx.com/news/press-releases/122126/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 135000000,
+      "approx": false,
+      "scope": "Series B round",
+      "scopeLevel": "world",
+      "asOf": "October 2026",
+      "source": "https://www.souffletx.com/news/press-releases/101326/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Amir Nashat",
+      "title": "Chief Executive Officer",
+      "source": "https://www.souffletx.com/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

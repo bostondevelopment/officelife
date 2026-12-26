@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "covaris",
+  "name": "3 Van de Graaff Drive, Suite 103",
+  "type": "factory",
+  "address": "3 Van de Graaff Drive, Suite 103",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "93a8ffb1"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "fbra",
+  "name": "Foley Buhl Roberts",
+  "legalName": "Foley Buhl Roberts & Associates, Inc.",
+  "industries": [
+    "services"
+  ],
+  "domain": "fbra.com",
+  "founded": 1985,
+  "presences": [
+    {
+      "site": "newton:fbra",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.fbra.com/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "locations",
+      "value": 4,
+      "approx": false,
+      "scope": "offices, whole firm",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.fbra.com/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jonathan D. Buhl",
+      "title": "President and co-founder",
+      "source": "https://www.fbra.com/personnel.html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "To link two 1800s buildings at Wesleyan, these Newton engineers held up the glass addition's roof with a steel inverted pendulum.",
+      "source": "https://www.fbra.com/"
+    }
+  ]
+}

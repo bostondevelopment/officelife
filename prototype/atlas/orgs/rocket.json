@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "rocket",
+  "name": "Rocket Software",
+  "legalName": "Rocket Software",
+  "industries": [
+    "software"
+  ],
+  "domain": "rocketsoftware.com",
+  "founded": 1990,
+  "presences": [
+    {
+      "site": "waltham:revvity",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001838126/000119312526098845/d58951d424b3.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 3000,
+      "approx": true,
+      "scope": "whole company, \"more than\"",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://en.wikipedia.org/wiki/Rocket_Software",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Milan Shetti",
+      "title": "CEO",
+      "source": "https://en.wikipedia.org/wiki/Rocket_Software",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

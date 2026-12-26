@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mclean",
+  "name": "Admissions",
+  "type": "hospital",
+  "address": "115 Mill Street, Belmont",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5484cbf8"
+    ]
+  }
+}

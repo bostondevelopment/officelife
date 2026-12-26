@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "reagle",
+  "name": "Reagle Music Theatre",
+  "legalName": "Reagle Music Theatre",
+  "industries": [
+    "venue"
+  ],
+  "domain": "reaglemusictheatre.org",
+  "founded": 1969,
+  "logo": {
+    "file": "reagle.png",
+    "aspect": 1.0,
+    "source": "https://reaglemusictheatre.org/images/RMT-icon.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "waltham:reagle",
+      "role": "Theater",
+      "status": "open",
+      "rank": 60,
+      "source": "https://walthamtimes.org/2026/12/03/reagles-christmastime-returns-to-the-stage-saturday/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jean-Alfred Chavier",
+      "title": "Board President",
+      "source": "https://www.reaglemusictheatre.org/leadership",
+      "group": "board",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its ChristmasTime show, a Waltham holiday staple for over four decades, fills the stage with more than 150 performers and a live orchestra.",
+      "source": "https://walthamtimes.org/2026/12/03/reagles-christmastime-returns-to-the-stage-saturday/"
+    }
+  ]
+}

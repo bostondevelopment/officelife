@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "286-waverley-avenue",
+  "name": "286 Waverley Avenue",
+  "type": "office",
+  "address": "286 Waverley Avenue, Newton",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6c317bba"
+    ]
+  }
+}

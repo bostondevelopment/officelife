@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newtonsouth",
+  "name": "Newton South High School",
+  "type": "school",
+  "address": "140 Lion Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "58a4fb7d"
+    ]
+  }
+}

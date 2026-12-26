@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "baystate",
+  "name": "140 Kendrick",
+  "type": "office",
+  "address": "140 Kendrick Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4361451d"
+    ]
+  }
+}

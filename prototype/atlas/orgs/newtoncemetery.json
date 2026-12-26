@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newtoncemetery",
+  "name": "Newton Cemetery & Arboretum",
+  "legalName": "Newton Cemetery & Arboretum",
+  "industries": [
+    "venue"
+  ],
+  "domain": "newcemcorp.org",
+  "founded": 1855,
+  "logo": {
+    "file": "newtoncemetery.png",
+    "aspect": 3.0,
+    "source": "https://www.newcemcorp.org/wp-content/uploads/2023/04/logo.png"
+  },
+  "presences": [
+    {
+      "site": "newton:newtoncemetery",
+      "role": "Arboretum and cemetery",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.newcemcorp.org/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Mary Ann Buras",
+      "title": "President",
+      "source": "https://www.newcemcorp.org/history",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 1885 cuttings from the cemetery's Newton Sentinel maple went to Boston's famed Arnold Arboretum.",
+      "source": "https://www.newcemcorp.org/history"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "arctaris",
+  "name": "Arctaris Impact Investors",
+  "legalName": "Arctaris Impact Investors, LLC",
+  "industries": [
+    "investing"
+  ],
+  "domain": "arctaris.com",
+  "logo": {
+    "file": "arctaris.png",
+    "aspect": 2.09,
+    "source": "https://www.arctaris.com/wp-content/themes/wps-theme/img/Arctaris_Impact_Investors_Logo_RGB.png"
+  },
+  "presences": [
+    {
+      "site": "newton:climbbio",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.arctaris.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 350000000,
+      "approx": true,
+      "scope": "across four private equity Opportunity Zone strategies since 2018, as reported by ImpactAlpha",
+      "scopeLevel": "world",
+      "asOf": "January 2025",
+      "source": "https://impactalpha.com/investors-look-for-opportunity-zones-to-get-an-extension-and-a-fresh-dose-of-tax-advantaged-capital/",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jonathan Tower",
+      "title": "Managing Partner",
+      "source": "https://www.arctaris.com/team/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 2020 it bought Saddleback, a ski mountain in Maine, with plans to bring skiers back and upgrade lifts and snowmaking.",
+      "source": "https://www.mainepublic.org/post/boston-investment-firm-officially-purchases-saddleback"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "stjohnsseminary",
+  "name": "Saint John's Seminary",
+  "legalName": "Saint John's Seminary",
+  "industries": [
+    "education"
+  ],
+  "domain": "sjs.edu",
+  "founded": 1884,
+  "logo": {
+    "file": "stjohnsseminary.png",
+    "aspect": 3.0,
+    "source": "https://img.hghlnd.com/imgix/https://sjs.highland.dev/SJS-Logo-2-1.png"
+  },
+  "presences": [
+    {
+      "site": "newton:stjohnsseminary",
+      "role": "Seminary",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sjs.edu/faculty/most-reverend-robert-p-reed"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "opened",
+      "value": 1884,
+      "approx": false,
+      "scope": "first class received",
+      "scopeLevel": "site",
+      "asOf": "1884",
+      "source": "https://www.sjs.edu/history",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Most Rev. Robert P. Reed",
+      "title": "Rector",
+      "source": "https://www.sjs.edu/news/archbishop-richard-henning-appoints-bishop-robert-p-reed-as-23rd-rector-of-saint-johns-seminary",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Romanesque chapel of 1899, by Maginnis and Walsh, holds artwork painted by Gonippo Raggi.",
+      "source": "https://www.sjs.edu/history"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+[
+ {
+  "i": 0,
+  "from": "hbre",
+  "to": "dassault",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.bisnow.com/boston/news/office/french-tech-company-renews-320k-sf-waltham-lease-132256"
+  },
+  "source": "https://www.bisnow.com/boston/news/office/french-tech-company-renews-320k-sf-waltham-lease-132256",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "hbre",
+  "to": "commonwealth",
+  "verdict": "confirmed",
+  "source": "https://nerej.com/hobbs-brook-151-765-sf-lease-commonwealth-financial-network",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "hbre",
+  "to": "pega",
+  "verdict": "confirmed",
+  "source": "https://bisnow.com/boston/news/office/hobbs-brook-signs-tech-firm-to-130k-sf-lease-at-massive-waltham-spec-project-109557",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "elevatebio",
+  "to": "moderna",
+  "verdict": "confirmed",
+  "source": "https://elevate.bio/press-releases/moderna-and-life-edit-therapeutics-enter-strategic-collaboration-to-accelerate-the-development-of-novel-in-vivo-gene-editing-therapies",
+  "how": "opened page",
+  "note": "2023 announcement; no end found",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "general-catalyst",
+  "to": "evolv",
+  "verdict": "corrected",
+  "new": {
+   "until": "2025",
+   "current": false
+  },
+  "source": "https://ir.evolvtechnology.com/sec-filings/all-sec-filings/content/0000905148-26-001716/0000905148-26-001716.pdf",
+  "how": "opened page",
+  "note": "GC 13G/A, event date 06/30/2025, shows 0 shares: ended, but in 2025 not 2026"
+ },
+ {
+  "i": 5,
+  "from": "tscan",
+  "to": "amgen",
+  "verdict": "ended",
+  "new": {
+   "until": "2026",
+   "current": false
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/1783328/000119312526355664/d143845d8k.htm",
+  "how": "opened page",
+  "note": "8-K: termination effective Nov 10, 2026"
+ },
+ {
+  "i": 6,
+  "from": "hms",
+  "to": "tscan",
+  "verdict": "confirmed",
+  "source": "https://www.biospace.com/tscan-therapeutics-formed-to-overcome-challenges-of-current-immunotherapies-with-novel-tcr-discovery-platform-and-48-million-in-funding",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 7,
+  "from": "mit",
+  "to": "sgh",
+  "verdict": "confirmed",
+  "source": "https://en.wikipedia.org/wiki/Simpson_Gumpertz_%26_Heger",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 8,
+  "from": "walthamcity",
+  "to": "walthamhigh",
+  "verdict": "confirmed",
+  "source": "https://smma.com/project/waltham-high-school/",
+  "how": "opened page",
+  "new": {}
+ }
+]

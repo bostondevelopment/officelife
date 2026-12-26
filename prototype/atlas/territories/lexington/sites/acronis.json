@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "acronis",
+  "name": "1 Van de Graaff Drive, Suite 301",
+  "type": "office",
+  "address": "1 Van de Graaff Drive, Suite 301",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d30388cc"
+    ]
+  }
+}

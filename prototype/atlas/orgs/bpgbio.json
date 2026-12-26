@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bpgbio",
+  "name": "BPGbio",
+  "legalName": "BPGbio",
+  "industries": [
+    "biotech",
+    "ai"
+  ],
+  "domain": "bpgbio.com",
+  "logo": {
+    "file": "bpgbio.png",
+    "aspect": 1.0,
+    "source": "https://bpgbio.com/wp-content/uploads/2023/03/BPGbioFaviconBonly.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:bpgbio",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bpgbio.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Niven R. Narain",
+      "title": "President and CEO",
+      "source": "https://www.bpgbio.com/about-us",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "BPGbio hunts for new drugs on Frontier, a supercomputer at Oak Ridge that can do more than a quintillion calculations a second.",
+      "source": "https://www.drugdiscoverytrends.com/pushing-the-frontier-of-drug-discovery-with-the-worlds-most-powerful-supercomputer/"
+    }
+  ]
+}

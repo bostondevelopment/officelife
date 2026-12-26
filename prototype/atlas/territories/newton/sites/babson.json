@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "babson",
+  "name": "Babson College",
+  "type": "university",
+  "address": "231 Forest Street, Wellesley",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "46262d26"
+    ],
+    "landmark": "e34c0eb4"
+  }
+}

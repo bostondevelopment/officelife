@@ -106,5 +106,1848 @@
 "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
 "basis": "tax-record",
 "checked": "2026-12-25"
+},
+{
+"building": "47a281c1",
+"name": "Former Waltham High School",
+"address": "617 Lexington Street",
+"reason": "multi",
+"why": "The 1969 high school building, now home to the Dual Language School, Waltham Valor School and district offices.",
+"built": 1969,
+"source": "https://walthamtimes.org/2026/06/18/school-committee-gets-first-look-at-ideas-for-re-utilization-of-617-lexington-st/",
+"basis": "researched",
+"asOf": "2026-06",
+"checked": "2026-12-26"
+},
+{
+"building": "e2fb2276",
+"name": "Watch Factory Lofts",
+"address": "241 Crescent Street",
+"reason": "homes",
+"why": "Loft apartments in the old Waltham watch factory.",
+"built": 1870,
+"source": "https://www.apartments.com/watch-factory-lofts-waltham-ma/yzgfd6v",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "17e8d090",
+"name": "230 CityPoint",
+"address": "230 Third Avenue",
+"reason": "multi",
+"why": "A six-story CityPoint office building, home to the life science consultancy Trinity.",
+"built": 1991,
+"tenants": [
+"trinity"
+],
+"source": "https://trinitylifesciences.com/contact/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "252591f7",
+"name": "Nova Biomedical",
+"address": "200 Prospect Street",
+"reason": "multi",
+"why": "Home of Nova Biomedical, maker of blood and cell culture analyzers.",
+"built": 1954,
+"tenants": [
+"novabiomedical"
+],
+"source": "https://www.aap.com.au/aapreleases/cision20251015ae98650",
+"basis": "researched",
+"asOf": "2025-10",
+"checked": "2026-12-26"
+},
+{
+"building": "e4bd0928",
+"name": "Cronin's Landing",
+"address": "211 Moody Street",
+"reason": "homes",
+"why": "Apartments on the Charles River at the north end of Moody Street.",
+"built": 1970,
+"source": "https://www.equityapartments.com/greater-boston/waltham/cronins-landing-apartments",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "dcc19325",
+"address": "20 Cooper Street",
+"reason": "homes",
+"why": "Apartments built in 2019.",
+"built": 2019,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "2f9dd4ac",
+"name": "Cityside One",
+"address": "1075 Main Street",
+"reason": "multi",
+"why": "A shared office building, one of the two Cityside blocks on Main Street.",
+"built": 1983,
+"source": "https://www.loopnet.com/Listing/1075-Main-St-Waltham-MA/27079654",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "59a32319",
+"name": "Boston Children's at Waltham",
+"address": "9 Hope Avenue",
+"reason": "multi",
+"why": "Boston Children's Hospital's Waltham center for specialist visits, lab work and X-rays.",
+"built": 1957,
+"tenants": [
+"childrens"
+],
+"source": "https://www.childrenshospital.org/locations/waltham",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "49521657",
+"name": "The Home Depot",
+"address": "100 First Avenue",
+"reason": "shops",
+"why": "A home improvement store.",
+"built": 1994,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "59b4016f",
+"name": "McDevitt Middle School",
+"address": "55 School Street",
+"reason": "multi",
+"why": "A middle school behind the front of Waltham's 1902 high school.",
+"built": 1902,
+"source": "https://en.wikipedia.org/wiki/Waltham_High_School_(historic)",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "acca6ec6",
+"name": "Weston Corporate Center",
+"address": "133 Boston Post Road",
+"reason": "multi",
+"why": "A large office campus building just over the line in Weston.",
+"built": 2009,
+"tenants": [
+"vanguardrenewables"
+],
+"source": "https://www.vanguardrenewables.com/contact-us",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "64720c4a",
+"name": "Francis Cabot Lowell Mill",
+"address": "174 Moody Street",
+"reason": "homes",
+"why": "Apartments in a historic textile mill on the Charles River.",
+"built": 1879,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "7d4431bb",
+"name": "Waltham Weston Corporate Center",
+"address": "201 Jones Road",
+"reason": "multi",
+"why": "A six-story office building shared by software, construction and senior living companies.",
+"built": 2001,
+"tenants": [
+"arisglobal",
+"cannistraro",
+"benchmarkseniorliving"
+],
+"source": "https://www.arisglobal.com/contact-us/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "92f48f31",
+"name": "200 Fifth Avenue",
+"address": "200 Fifth Avenue",
+"reason": "multi",
+"why": "An eight-story CityPoint-area office building shared by several firms.",
+"built": 1978,
+"tenants": [
+"argent"
+],
+"source": "https://argentwm.com/contact.html",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "1f9f48e6",
+"name": "Stony Brook Office Park",
+"address": "130 Turner Street",
+"reason": "multi",
+"why": "A seven-story building in an office park beside Route 128, shared by several companies.",
+"built": 1987,
+"tenants": [
+"alcresta"
+],
+"source": "https://www.alcresta.com/contact/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "b250124c",
+"name": "Longview Place",
+"address": "60 Hope Avenue",
+"reason": "homes",
+"why": "Apartments built in 2003.",
+"built": 2003,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "61e82eb6",
+"address": "9 Hope Avenue",
+"reason": "garage",
+"why": "A parking garage beside Boston Children's at Waltham.",
+"built": 1957,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "4a41e7a2",
+"name": "Costco",
+"address": "71 Second Avenue",
+"reason": "shops",
+"why": "A warehouse store.",
+"built": 1992,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "850262e5",
+"name": "Market Basket",
+"address": "Market Place Drive",
+"reason": "shops",
+"why": "A supermarket.",
+"built": 2017,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "73b0be93",
+"name": "Longview Place",
+"address": "70-80 Hope Avenue",
+"reason": "homes",
+"why": "Apartments built in 2003.",
+"built": 2003,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "ea112b26",
+"name": "Gosman Sports and Convocation Center",
+"address": "Brandeis University, South Street",
+"reason": "multi",
+"why": "Brandeis's main gym, opened in 1991; the Boston Celtics practiced here until 1999.",
+"built": 1960,
+"tenants": [
+"brandeis"
+],
+"source": "https://en.wikipedia.org/wiki/Brandeis_Judges",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "41a5d861",
+"name": "University Office Park",
+"address": "51 Sawyer Road",
+"reason": "multi",
+"why": "One of two office buildings shared by many firms at University Office Park.",
+"built": 1986,
+"source": "https://www.cushmanwakefield.com/en/united-states/news/2025/08/albany-road-extends-key-tenants-at-university-office-park-outside-of-boston",
+"basis": "researched",
+"asOf": "2025-08",
+"checked": "2026-12-26"
+},
+{
+"building": "0c4894d1",
+"address": "190 Moody Street",
+"reason": "homes",
+"why": "Apartments in a building dating to 1883.",
+"built": 1883,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "9e96cc9b",
+"name": "Shapiro Science Center",
+"address": "415 South Street",
+"reason": "multi",
+"why": "A science teaching and lab building at Brandeis University.",
+"built": 1930,
+"tenants": [
+"brandeis"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "9089abaf",
+"address": "275 Second Avenue",
+"reason": "multi",
+"why": "A four-story lab and office building on Second Avenue, home to the biotech company Visterra.",
+"built": 2000,
+"tenants": [
+"visterra"
+],
+"source": "https://visterrainc.com/contact/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "1091eee1",
+"name": "103 CityPoint",
+"address": "103 Fourth Avenue",
+"reason": "empty",
+"why": "A new lab building at CityPoint with about 112,000 square feet ready for its first tenant.",
+"built": 2023,
+"source": "https://www.fool.com/earnings/call-transcripts/2026/01/26/bxp-bxp-q3-2025-earnings-call-transcript/",
+"basis": "researched",
+"asOf": "2026-01",
+"checked": "2026-12-26"
+},
+{
+"building": "351d6315",
+"name": "Novo Nordisk research center",
+"address": "50-60 Sylvan Road",
+"reason": "multi",
+"why": "Novo Nordisk's research site, where robots and AI help run experiments.",
+"built": 2008,
+"tenants": [
+"novonordisk"
+],
+"source": "https://genengnews.com/topics/drug-discovery/novo-nordisk-expands-boston-area-research-and-early-development",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "1985190a",
+"name": "100 Fifth Avenue",
+"address": "100 Fifth Avenue",
+"reason": "multi",
+"why": "A multi-tenant office building on Prospect Hill.",
+"built": 1982,
+"source": "https://www.propertyshark.com/cre/commercial-property/us/ma/waltham/prospect-hill-office-park-100-fifth-avenue/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "7a58e36e",
+"name": "The Westin",
+"address": "70 Third Avenue",
+"reason": "hotel",
+"why": "A Westin hotel in the CityPoint area off Route 128.",
+"built": 1989,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "36e27884",
+"name": "The Point at Waltham",
+"address": "341 Second Avenue",
+"reason": "homes",
+"why": "Apartments built in 2021.",
+"built": 2021,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "3d1dba8e",
+"name": "Longview Place",
+"address": "70-80 Hope Avenue",
+"reason": "homes",
+"why": "Apartments built in 2003.",
+"built": 2003,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "34caf2e4",
+"name": "77 CityPoint",
+"address": "77 Fourth Avenue",
+"reason": "multi",
+"why": "A CityPoint office building shared by software and drug companies.",
+"built": 2008,
+"tenants": [
+"rocket",
+"sobi"
+],
+"source": "https://www.sobi.com/usa/en/contact-us",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "976ec1d9",
+"name": "Watermill Center",
+"address": "800 South Street",
+"reason": "multi",
+"why": "A six-story office building from 1984 on South Street.",
+"built": 1984,
+"source": "https://www.connectcre.com/stories/energy-supplier-plans-headquarters-relocation-from-waltham-to-newton/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "adc9af37",
+"name": "300 Third Avenue",
+"address": "300 Third Avenue",
+"reason": "multi",
+"why": "A lab building opened in 2021, now shared by two biotech companies.",
+"built": 2021,
+"tenants": [
+"bpgbio",
+"biocytogen"
+],
+"source": "https://www.lpc.com/local-news/lincoln-metlife-investment-full-lease-up-life-science-waltham/",
+"basis": "researched",
+"asOf": "2026-03",
+"checked": "2026-12-26"
+},
+{
+"building": "0e289bfb",
+"name": "Public Storage",
+"address": "945 Moody Street",
+"reason": "industrial",
+"why": "A self-storage building.",
+"built": 2010,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "2eedb6f7",
+"name": "Usdan Student Center",
+"address": "415 South Street",
+"reason": "multi",
+"why": "The student center at Brandeis University.",
+"built": 1930,
+"tenants": [
+"brandeis"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "9f05eada",
+"address": "48 Pine Street",
+"reason": "homes",
+"why": "Waltham Housing Authority apartments.",
+"built": 1976,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "585e55a8",
+"address": "200 Smith St, Waltham",
+"reason": "multi",
+"why": "A former postal plant turned into offices and labs, home to robot makers and drug developers.",
+"built": 1988,
+"tenants": [
+"bostondynamics",
+"elevatebio",
+"deciphera"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "da9acc55",
+"address": "920 Winter Street, Waltham",
+"reason": "multi",
+"why": "An office and lab building on Winter Street.",
+"built": 2007,
+"tenants": [
+"fresenius"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ee29da47",
+"name": "Tesaro",
+"address": "1000 Winter St, Waltham",
+"reason": "empty",
+"why": "A 1980s office building planned to make way for 283 apartments.",
+"built": 1987,
+"source": "https://app.thecommonnews.com/summary/waltham-ma-2026-10-08-commission-advances-283-unit-winter-street-redevelopment",
+"basis": "researched",
+"asOf": "2026-10",
+"checked": "2026-12-26"
+},
+{
+"building": "ff22843b",
+"address": "655 Lexington St, Waltham",
+"reason": "multi",
+"why": "Waltham's John F. Kennedy Middle School.",
+"built": 2009,
+"tenants": [
+"jfkwaltham"
+],
+"source": "https://kennedy.walthampublicschools.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=82690437",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "9a2b0d23",
+"address": "1601 Trapelo Rd, Waltham",
+"reason": "multi",
+"why": "Reservoir Place, a 1950s office complex that is home to Welch's.",
+"built": 1950,
+"tenants": [
+"welchs"
+],
+"source": "https://www.welchs.com/contact-us",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "de16f314",
+"address": "554 Lexington St, Waltham",
+"reason": "multi",
+"why": "Waltham High School's new building, opened in 2024.",
+"built": 2022,
+"tenants": [
+"walthamhigh"
+],
+"source": "https://www.cbsnews.com/boston/news/waltham-high-school-opening",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e393376e",
+"address": "275 Wyman St, Waltham",
+"reason": "multi",
+"why": "A five-story office building on the Wyman Street campus.",
+"built": 2015,
+"tenants": [
+"commonwealth"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "0780dd0e",
+"address": "225 Wyman St, Waltham",
+"reason": "multi",
+"why": "A large office and lab building finished in 2021, shared by several companies.",
+"built": 2021,
+"tenants": [
+"pega",
+"veralto",
+"elevatebio"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "36301373",
+"address": "225 Wyman St, Waltham",
+"reason": "garage",
+"why": "A parking garage for the Wyman Street offices.",
+"built": 2021,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "6c261b7c",
+"address": "275 Wyman St, Waltham",
+"reason": "garage",
+"why": "A parking garage for the Wyman Street offices.",
+"built": 2015,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f93b4ea6",
+"name": "830 Winter Street",
+"address": "830 Winter St, Waltham",
+"reason": "multi",
+"why": "A lab building on Winter Street, home to a developer of T cell therapies.",
+"built": 2000,
+"tenants": [
+"tscan"
+],
+"source": "https://www.tscan.com/contact/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "c5f76798",
+"address": "830 Winter St, Waltham",
+"reason": "garage",
+"why": "A parking garage for the Winter Street labs.",
+"built": 2000,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "0c9b96a7",
+"address": "404 Wyman St, Waltham",
+"reason": "multi",
+"why": "The main building of the Hobbs Brook office campus, where the landlord has its own offices.",
+"built": 1990,
+"tenants": [
+"hbre"
+],
+"source": "https://hobbsbrook.com/contact/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "8632dcb3",
+"address": "52 Second Ave, Waltham",
+"reason": "multi",
+"why": "A medical and office building on Second Avenue.",
+"built": 1992,
+"tenants": [
+"mgb"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "21bc371a",
+"name": "Dassault Systèmes Boston Campus",
+"address": "175 Wyman St, Waltham",
+"reason": "multi",
+"why": "Part of Dassault Systèmes' Boston campus.",
+"built": 2009,
+"tenants": [
+"dassault"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ef673910",
+"address": "500 Totten Pond Rd, Waltham",
+"reason": "multi",
+"why": "An office building at CityPoint, home to a maker of weapons-screening gates.",
+"built": 2015,
+"tenants": [
+"evolv"
+],
+"source": "https://evolv.com/contact",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "163a4f7b",
+"address": "1074 Lexington St, Waltham",
+"reason": "shops",
+"why": "Part of a neighborhood shopping center.",
+"built": 1960,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e4577f41",
+"address": "1050 Waltham St, Lexington",
+"reason": "multi",
+"why": "Revolution Labs, a lab and office building for life science companies, finished in 2023.",
+"built": 2022,
+"source": "https://www.commercialcafe.com/commercial-property/us/ma/lexington/revolution-labs/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "a29598a7",
+"address": "45-75 Hayden Ave, Lexington",
+"reason": "garage",
+"why": "A parking garage for the Hayden Avenue labs.",
+"built": 2019,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "c83acf7a",
+"address": "404 Wyman St, Waltham",
+"reason": "garage",
+"why": "A parking garage for the Wyman Street offices.",
+"built": 1990,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "3ec7c5c6",
+"address": "191 Spring St, Lexington",
+"reason": "multi",
+"why": "A 1970 office building, home to an email security company.",
+"built": 1970,
+"tenants": [
+"mimecast"
+],
+"source": "https://www.abinitio.com/en/contact/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "54528846",
+"address": "850 Winter St, Waltham",
+"reason": "garage",
+"why": "A parking garage for the Winter Street offices.",
+"built": 2007,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f8f2d1f0",
+"address": "52 Second Ave, Waltham",
+"reason": "garage",
+"why": "A parking garage for the Second Avenue offices.",
+"built": 1992,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "00ef5570",
+"name": "Embassy Suites by Hilton Boston Waltham",
+"address": "550 Winter St, Waltham",
+"reason": "hotel",
+"why": "An all-suite hotel on Winter Street.",
+"built": 1988,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "938d9dd2",
+"address": "950 Winter St, Waltham",
+"reason": "multi",
+"why": "A Bay Colony office building, home to the company behind U.S. banknote paper.",
+"built": 1986,
+"tenants": [
+"cranenxt"
+],
+"source": "https://www.sec.gov/Archives/edgar/data/25445/000002544526000041/cxt-20261006.htm",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "c1816958",
+"address": "1010 Waltham Street, Lexington",
+"reason": "homes",
+"why": "Part of Brookhaven at Lexington, a retirement community.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "3344e3df",
+"address": "97-103 Hayden Ave, Lexington",
+"reason": "multi",
+"why": "A lab and office building on Hayden Avenue.",
+"built": 1968,
+"tenants": [
+"hemanext"
+],
+"source": "https://hemanext.com/contact/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "fff1f435",
+"address": "1 First Ave, Waltham",
+"reason": "industrial",
+"why": "A data center, filled with computers rather than desks, so there is no office sign.",
+"built": 1960,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "61d658e8",
+"address": "890 Winter St, Waltham",
+"reason": "multi",
+"why": "A three-story office building in the Waltham Woods park.",
+"built": 1999,
+"tenants": [
+"lionbridge"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "97798bf2",
+"address": "480 Totten Pond Road, Waltham",
+"reason": "multi",
+"why": "A CityPoint office building shared by a sign-in software maker, engineers and lawyers.",
+"built": 2015,
+"tenants": [
+"imprivata",
+"sgh",
+"morse"
+],
+"source": "https://www.imprivata.com/company/learn-more/contact",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "b038023e",
+"address": "303 Wyman St, Waltham",
+"reason": "multi",
+"why": "A 1970s office building with space shared by different businesses.",
+"built": 1978,
+"source": "https://www.regus.com/en-us/united-states/massachusetts/waltham/303-wyman-street-1711",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "6b144097",
+"address": "185 Wyman St, Waltham",
+"reason": "multi",
+"why": "The second building of Dassault Systèmes' Boston campus.",
+"built": 2009,
+"tenants": [
+"dassault"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "7b95a7d0",
+"name": "Our Lady's Academy",
+"address": "880 Trapelo Rd, Waltham",
+"reason": "multi",
+"why": "A Catholic school for children from preschool to grade 8.",
+"built": 1963,
+"tenants": [
+"ourladysacademy"
+],
+"source": "https://ourladysacademy.org/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "0c84b541",
+"name": "New Erecting Shop",
+"address": "311 Arsenal Street, Watertown, MA",
+"reason": "multi",
+"why": "The largest building on the old Arsenal campus, once an army lab and now office space.",
+"source": "https://watertownbio.beehiiv.com/p/another-watertown-biotech-goes-public-via-reverse-merger-and-a-flurry-of-leasing-at-the-arsenal",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "c41b97f4",
+"address": "486 Arsenal Way, Watertown, MA",
+"reason": "multi",
+"why": "A data center: the plain walls hold racks of servers for many customers.",
+"tenants": [
+"csquare"
+],
+"source": "https://www.csquare.com/hubfs/CenterSquare/docs/Centersquare-BOS-SpecSheet.pdf",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "e7d78f3c",
+"name": "Target",
+"address": "550 Arsenal Street, Watertown, MA",
+"reason": "shops",
+"why": "A large store at the Watertown Mall.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "092c8133",
+"name": "Four Points by Sheraton",
+"address": "320 Washington Street, Newton, MA",
+"reason": "hotel",
+"why": "A hotel at Newton Corner.",
+"source": "https://www.marriott.com/en-us/hotels/bospn-four-points-boston-newton",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "a01cd772",
+"name": "The Arsenal on the Charles Garage - West",
+"address": "Arsenal on the Charles, Watertown, MA",
+"reason": "garage",
+"why": "The west parking garage of the Arsenal on the Charles campus.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "eb449871",
+"address": "49-55 Chapel Street, Newton, MA",
+"reason": "multi",
+"why": "A 1920s industrial block at Chapel Bridge Park, now offices and shared labs.",
+"built": 1923,
+"tenants": [
+"labshares"
+],
+"source": "https://labshares.com/",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "3c63054a",
+"name": "Elan Union Market Apartments",
+"address": "130 Arsenal Street, Watertown, MA",
+"reason": "homes",
+"why": "Elan Union Market apartments.",
+"built": 2017,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "2975410b",
+"address": "615 Arsenal Street, Watertown, MA",
+"reason": "shops",
+"why": "Part of the Arsenal Yards shopping blocks.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "a85b43df",
+"address": "480 Arsenal Way, Watertown, MA",
+"reason": "multi",
+"why": "A lab building on the Arsenal campus, home to drug hunters including a nonprofit ALS lab.",
+"built": 2002,
+"tenants": [
+"acrivon",
+"alstdi"
+],
+"source": "https://acrivon.com/contact/",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "6fe5e4c8",
+"name": "The Arsenal on the Charles Garage - East",
+"address": "Arsenal on the Charles, Watertown, MA",
+"reason": "garage",
+"why": "The east parking garage of the Arsenal on the Charles campus.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "699142f8",
+"address": "148 California Street, Newton, MA",
+"reason": "shops",
+"why": "A low row of shops.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "25a803ee",
+"name": "Gables Arsenal Street",
+"address": "204 Arsenal Street, Watertown, MA",
+"reason": "homes",
+"why": "Gables Arsenal Street apartments.",
+"built": 2015,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "5cfbd440",
+"address": "Arsenal Yards, Watertown, MA",
+"reason": "garage",
+"why": "A parking garage at Arsenal Yards.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "42e5c855",
+"name": "The Home Depot",
+"address": "615 Arsenal Street, Watertown, MA",
+"reason": "shops",
+"why": "A home improvement store.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "0a320ce1",
+"name": "Watertown Square Apartments",
+"address": "20 Watertown Street, Watertown, MA",
+"reason": "homes",
+"why": "Watertown Square apartments.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "75857628",
+"address": "300 Washington Street, Newton, MA",
+"reason": "multi",
+"why": "One Gateway Center, a multi-tenant office tower at Newton Corner.",
+"source": "https://www.crexi.com/lease/properties/324372/massachusetts-one-gateway-center",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "6c132cd2",
+"name": "66 Galen",
+"address": "66 Galen Street, Watertown, MA",
+"reason": "multi",
+"why": "A new lab building in Watertown Square, shared by biotech companies large and tiny.",
+"built": 2022,
+"tenants": [
+"lifemine",
+"labshares"
+],
+"source": "https://www.bostonglobe.com/2026/08/10/business/biotech-entrepreneur-greg-verdine-scores-victory-after-leasing-big-office-watertown/",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "e6ec9292",
+"address": "500 Forge Road, Watertown, MA",
+"reason": "garage",
+"why": "Parking deck at Arsenal Yards, beside the 500 Forge lab building.",
+"source": "https://www.wilderco.com/wp-content/uploads/AY_brochure_08-20-2026-Final.pdf",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "c6c16b26",
+"address": "100 Forge Road, Watertown, MA",
+"reason": "multi",
+"why": "A 130-foot tower that its developer calls Watertown's first purpose-built lab building.",
+"tenants": [
+"remix"
+],
+"source": "https://www.wilderco.com/wp-content/uploads/AY_brochure_08-20-2026-Final.pdf",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "d5de1b23",
+"address": "260 Arsenal Place / 101 Walnut Street, Watertown, MA",
+"reason": "multi",
+"why": "A 1930 building that now houses the headquarters of engineering firm VHB.",
+"built": 1930,
+"tenants": [
+"vhb"
+],
+"source": "https://www.vhb.com/watertown",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "acb2da7f",
+"address": "Arsenal Yards, Watertown, MA",
+"reason": "shops",
+"why": "A shop block at Arsenal Yards.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f6dd8d53",
+"name": "Carriage and Machine Shop",
+"address": "100 Talcott Avenue, Watertown, MA",
+"reason": "multi",
+"why": "The Arsenal's old carriage and machine shop, now lab and office space.",
+"source": "https://watertownbio.beehiiv.com/p/what-we-re-looking-forward-to-in-2026-watertown-bio-news-roundup",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "3995b9f7",
+"address": "180 Dexter Avenue, Watertown, MA",
+"reason": "multi",
+"why": "A working factory making industrial safety switches and sensors.",
+"built": 1981,
+"tenants": [
+"unitedelectric"
+],
+"source": "https://www.ueonline.com/about-ue/",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "0806b20d",
+"name": "Riverworks",
+"address": "5 Bridge Street, Watertown, MA",
+"reason": "multi",
+"why": "Riverworks, a former mill property at 5 Bridge Street, now office space.",
+"source": "https://gis.vgsi.com/watertownma/Parcel.aspx?pid=8943",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "5929181a",
+"address": "30 Parmenter Road, Waltham, MA",
+"reason": "public",
+"why": "A school.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "287b9607",
+"address": "21 Minot Place, Newton, MA",
+"reason": "public",
+"why": "A Newton school.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "76356ade",
+"address": "500 Arsenal Street, Watertown, MA",
+"reason": "multi",
+"why": "A lab building on the Arsenal campus where cancer drugs are being designed.",
+"built": 1981,
+"tenants": [
+"treeline"
+],
+"source": "https://www.sec.gov/Archives/edgar/data/1162194/000114036126039290/ny20077604x5_s4a.htm",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "58d3b455",
+"name": "Waterbridge Condominium",
+"address": "50 Watertown Street, Watertown, MA",
+"reason": "homes",
+"why": "Waterbridge condominiums.",
+"built": 1986,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "df7271d4",
+"name": "99 Tremont Street",
+"address": "99 Tremont Street, Brighton, MA",
+"reason": "homes",
+"why": "Apartments.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f1fd7a93",
+"address": "787 Washington Street, Newton, MA",
+"reason": "industrial",
+"why": "A 1939 telephone building, listed to Verizon.",
+"built": 1939,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ef31c652",
+"name": "Modera Newton",
+"address": "2 Los Angeles Street, Newton, MA",
+"reason": "homes",
+"why": "Modera Newton apartments.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ede9fa44",
+"name": "Old Erecting Shop",
+"address": "321 Arsenal Street, Watertown, MA",
+"reason": "multi",
+"why": "The Arsenal's Old Erecting Shop, now shared by an arts center and a biotech.",
+"tenants": [
+"mosesian",
+"kestrel"
+],
+"source": "https://www.mosesianarts.org/contact",
+"basis": "researched",
+"asOf": "2026-12-25",
+"checked": "2026-12-26"
+},
+{
+"building": "82ebb40c",
+"address": "125 Derby Street, Newton, MA",
+"reason": "public",
+"why": "A Newton school.",
+"built": 1929,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "5bc236ab",
+"address": "500 North Beacon Street, Watertown, MA",
+"reason": "multi",
+"why": "A copper-finned lab building near the Charles, where Kymera works on new medicines.",
+"built": 2021,
+"tenants": [
+"kymera"
+],
+"source": "https://www.sga-arch.com/projects/the-arsenal-on-the-charles/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "5b7914b7",
+"name": "Watertown Mall",
+"address": "550 Arsenal Street, Watertown, MA",
+"reason": "shops",
+"why": "The Watertown Mall.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ccea8830",
+"name": "Evans Park at Newton Corner",
+"address": "430 Centre Street, Newton, MA",
+"reason": "homes",
+"why": "Evans Park at Newton Corner, a senior residence.",
+"built": 1993,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "380c6026",
+"name": "Residence Inn Boston Watertown",
+"address": "570 Arsenal Street, Watertown, MA",
+"reason": "hotel",
+"why": "Residence Inn Boston Watertown.",
+"built": 2015,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "8eb12331",
+"name": "Best Buy",
+"address": "550 Arsenal Street, Watertown, MA",
+"reason": "shops",
+"why": "An electronics store.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "04d5372c",
+"name": "Lexus of Watertown",
+"address": "330 Arsenal Street, Watertown, MA",
+"reason": "shops",
+"why": "A car dealership.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e04cb791",
+"address": "1010 Waltham Street, Lexington",
+"reason": "homes",
+"why": "A retirement community.",
+"built": 1985,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "74764aa3",
+"address": "1000 Main Campus Drive, Lexington",
+"reason": "homes",
+"why": "Apartments.",
+"built": 1945,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "af283220",
+"name": "Currents on the Charles",
+"address": "36 River Street, Waltham",
+"reason": "homes",
+"why": "Apartments by the Charles River.",
+"built": 2014,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "03fa01f4",
+"address": "70-80 Grove Street, Watertown",
+"reason": "multi",
+"why": "A Newly Weds Foods plant; the company makes coatings, crumbs and seasonings for other food makers.",
+"built": 1947,
+"tenants": [
+"newlywedsfoods"
+],
+"source": "https://www.linkedin.com/company/newlywedsfoods",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "38a2d506",
+"address": "41 Seyon Street, Waltham",
+"reason": "multi",
+"why": "Part of the CenterPoint campus, used for life-science manufacturing and offices.",
+"built": 1950,
+"tenants": [
+"repligen"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "f8351c17",
+"name": "Linx",
+"address": "490 Arsenal Way, Watertown",
+"reason": "multi",
+"why": "A lab building shared by several biotech organizations.",
+"built": 2025,
+"tenants": [
+"c4therapeutics",
+"addgene",
+"tectonic"
+],
+"source": "https://www.addgene.org/contact/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "ca19aa24",
+"name": "National Archives at Boston",
+"address": "380 Trapelo Road, Waltham",
+"reason": "public",
+"why": "The National Archives keeps New England's federal records here.",
+"built": 1930,
+"tenants": [
+"natarchivesboston"
+],
+"source": "https://www.archives.gov/boston",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "c6e5a2c5",
+"address": "411 Waverley Oaks Road, Waltham",
+"reason": "multi",
+"why": "A low business-park building that is home to the Mighty Squirrel brewery.",
+"built": 1972,
+"tenants": [
+"mightysquirrel"
+],
+"source": "https://www.mightysquirrel.com/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "fdb7ec85",
+"address": "221 Concord Avenue, Belmont",
+"reason": "public",
+"why": "Belmont's public middle and high school.",
+"source": "https://perkinswill.com/project/belmont-middle-and-high-school/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "286d72b1",
+"name": "Arlington High School (New Building)",
+"address": "869 Massachusetts Avenue, Arlington",
+"reason": "public",
+"why": "Arlington High School's new building.",
+"built": 2022,
+"tenants": [
+"arlingtonhigh"
+],
+"source": "https://ahsbuilding.org/2025/10/29/ribbon/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "516e09b0",
+"address": "705 Mount Auburn Street, Watertown",
+"reason": "garage",
+"why": "A parking garage.",
+"built": 1913,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "a3578277",
+"address": "108 Clematis Avenue, Waltham",
+"reason": "industrial",
+"why": "A one-story warehouse building on Clematis Avenue.",
+"built": 1955,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "0ed96280",
+"name": "Standard Thompson Building",
+"address": "152 Grove Street, Waltham",
+"reason": "multi",
+"why": "A 1940s industrial building now used by life-science companies.",
+"built": 1941,
+"source": "https://www.sfn.org/meetings/neuroscience-2024/exhibits/exhibitor-prospectus/exhibitor-advisory-committee",
+"basis": "researched",
+"checked": "2026-12-26"
+},
+{
+"building": "5d1ca93f",
+"address": "66 Seyon Street, Waltham",
+"reason": "shops",
+"why": "A supermarket.",
+"built": 2010,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "7b3af797",
+"address": "869 Massachusetts Avenue, Arlington",
+"reason": "public",
+"why": "Part of Arlington High School.",
+"built": 2022,
+"tenants": [
+"arlingtonhigh"
+],
+"source": "https://ahs.arlington.k12.ma.us/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "3a5b4f0e",
+"name": "Parkside Place",
+"address": "704 Huron Avenue, Cambridge",
+"reason": "homes",
+"why": "Apartment tower.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "cb516c22",
+"name": "Dana Athletic Center",
+"address": "175 Forest Street, Waltham",
+"reason": "multi",
+"why": "Bentley University's athletic center.",
+"built": 2012,
+"tenants": [
+"bentley"
+],
+"source": "https://www.bentley.edu/university-life/athletics-recreation/dana-athletic-center",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "12929193",
+"name": "Watertown High School",
+"address": "50 Columbia Street, Watertown",
+"reason": "public",
+"why": "Watertown High School, whose new building opened in 2026.",
+"built": 2026,
+"tenants": [
+"watertownhigh"
+],
+"source": "https://whs.watertown.k12.ma.us/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "ebcfadc9",
+"address": "90-130 River Street, Waltham",
+"reason": "shops",
+"why": "A shopping plaza.",
+"built": 1965,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "deb2ea33",
+"address": "307 Waverley Oaks Road, Waltham",
+"reason": "multi",
+"why": "An office building in the Waverley Oaks business park.",
+"built": 1995,
+"tenants": [
+"springwell"
+],
+"source": "https://www.springwell.com/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "2f9728c1",
+"name": "Bentley Arena",
+"address": "400 Beaver Street, Waltham",
+"reason": "multi",
+"why": "Bentley University's ice hockey arena, opened in 2018.",
+"built": 2018,
+"tenants": [
+"bentley"
+],
+"source": "https://www.bentley.edu/bentley-arena",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "64f51b94",
+"address": "Repton Circle, Watertown",
+"reason": "homes",
+"why": "Apartments.",
+"built": 2013,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "91724f1c",
+"address": "275 Main Street, Watertown",
+"reason": "homes",
+"why": "Apartment tower.",
+"built": 1983,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "ef5eeec1",
+"name": "Riverbend on the Charles",
+"address": "270 Pleasant Street, Watertown",
+"reason": "homes",
+"why": "Apartments by the Charles River.",
+"built": 2012,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "68fced7e",
+"address": "63 Acton Street, Arlington",
+"reason": "public",
+"why": "Ottoson Middle School, an Arlington public school.",
+"built": 1921,
+"source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=00100410&orgtypecode=6",
+"basis": "researched",
+"checked": "2026-12-26"
+},
+{
+"building": "ddb8042d",
+"address": "101 Clematis Avenue, Waltham",
+"reason": "industrial",
+"why": "A one-story warehouse building on Clematis Avenue.",
+"built": 1955,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "ffeb2f6b",
+"name": "Brigham Square Apartments",
+"address": "30-50 Mill Street, Arlington",
+"reason": "homes",
+"why": "Apartments.",
+"built": 2012,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "4afc8691",
+"address": "9 Philip Road, Lexington",
+"reason": "public",
+"why": "A Lexington public school.",
+"built": 1964,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "deb30d16",
+"address": "68 Waverley Avenue, Watertown",
+"reason": "public",
+"why": "Watertown Middle School.",
+"source": "https://wms.watertown.k12.ma.us/",
+"basis": "researched",
+"checked": "2026-12-26"
+},
+{
+"building": "d772850c",
+"address": "43 Foundry Avenue, Waltham",
+"reason": "multi",
+"why": "A 1950 building on the CenterPoint campus with life-science space.",
+"built": 1950,
+"tenants": [
+"affinia"
+],
+"source": "https://affiniatx.com/contact/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "a373fe4c",
+"name": "Jordan Athletic Center",
+"address": "356 Prospect Street, Belmont",
+"reason": "multi",
+"why": "Belmont Hill School's athletic center.",
+"tenants": [
+"belmonthill"
+],
+"source": "https://www.nais.org/school-directory/school/38831",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "62bd0f29",
+"address": "799 Concord Avenue, Cambridge",
+"reason": "multi",
+"why": "A skilled nursing and rehabilitation home that began as a hospital.",
+"built": 1950,
+"tenants": [
+"sanctamaria"
+],
+"source": "https://sanctamaria.org/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "61daab40",
+"address": "95 Washington Street, Belmont",
+"reason": "public",
+"why": "Chenery Upper Elementary, a Belmont public school.",
+"source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=00260305&orgtypecode=6",
+"basis": "researched",
+"checked": "2026-12-26"
+},
+{
+"building": "5484cbf8",
+"name": "Admissions",
+"address": "115 Mill Street, Belmont",
+"reason": "multi",
+"why": "The admissions building on McLean Hospital's campus.",
+"tenants": [
+"mclean"
+],
+"source": "https://www.massgeneralbrigham.org/en/about/mclean-hospital",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "4de2a9ae",
+"name": "Stop & Shop",
+"address": "700 Pleasant Street, Watertown",
+"reason": "shops",
+"why": "A supermarket.",
+"built": 1994,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "a9fdb1c1",
+"address": "425 Waverley Oaks Road, Waltham",
+"reason": "multi",
+"why": "A research and light-industrial building in a business park.",
+"built": 1979,
+"tenants": [
+"vecna"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "b0a095e1",
+"address": "1 Concord Road, Watertown",
+"reason": "public",
+"why": "Hosmer Elementary School, a Watertown public school.",
+"built": 2021,
+"source": "https://hosmer.watertown.k12.ma.us/",
+"basis": "researched",
+"checked": "2026-12-26"
+},
+{
+"building": "caedc3d7",
+"name": "Extra Space Storage",
+"address": "190 Willow Street, Waltham",
+"reason": "industrial",
+"why": "A self-storage building.",
+"built": 1966,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "0bf8829c",
+"name": "LaCava Campus Center",
+"address": "385 Beaver Street, Waltham",
+"reason": "multi",
+"why": "Bentley University's campus center.",
+"built": 1974,
+"tenants": [
+"bentley"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
 }
 ]

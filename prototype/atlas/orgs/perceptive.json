@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "perceptive",
+  "name": "Perceptive",
+  "legalName": "Perceptive",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "perceptive.com",
+  "logo": {
+    "file": "perceptive.png",
+    "aspect": 3.0,
+    "source": "https://www.perceptive.com/wp-content/themes/Calyx/assets/img/perceptive-logo.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:perceptive",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.perceptive.com/about-us/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "locations",
+      "value": 11,
+      "approx": false,
+      "scope": "sites listed on the company's page, whole company",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.perceptive.com/about-us/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ben Murphy",
+      "title": "CEO, Perceptive Discovery (the Needham preclinical division)",
+      "source": "https://www.perceptive.com/about-us/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Perceptive said in April 2026 its Needham lab expansion brings about five times the tissue culture space for cancer research.",
+      "source": "https://www.perceptive.com/news/perceptive-discovery-expands-in-vitro-capabilities-at-needham-ma-site-to-accelerate-preclinical-oncology-research/",
+      "date": "2026-04"
+    }
+  ]
+}

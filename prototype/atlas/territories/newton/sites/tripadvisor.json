@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "tripadvisor",
+  "name": "400 First Avenue",
+  "type": "office",
+  "address": "400 1st Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "26888d07"
+    ]
+  }
+}

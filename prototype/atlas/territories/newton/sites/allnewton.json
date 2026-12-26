@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "allnewton",
+  "name": "321 Chestnut Street",
+  "type": "school",
+  "address": "321 Chestnut Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "28ac3cb3"
+    ]
+  }
+}

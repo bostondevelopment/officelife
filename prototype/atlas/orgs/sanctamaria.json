@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sanctamaria",
+  "name": "Sancta Maria Nursing Facility",
+  "legalName": "Sancta Maria Nursing Facility",
+  "industries": [
+    "health"
+  ],
+  "domain": "sanctamaria.org",
+  "founded": 1948,
+  "logo": {
+    "file": "sanctamaria.png",
+    "aspect": 3.0,
+    "source": "https://sanctamaria.org/wp-content/uploads/2025/05/SM-Logoblue_blue_long.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:sanctamaria",
+      "role": "Nursing home",
+      "status": "open",
+      "rank": 60,
+      "source": "https://sanctamaria.org/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "beds",
+      "value": 136,
+      "approx": false,
+      "scope": "this facility",
+      "scopeLevel": "site",
+      "asOf": "November 2025",
+      "source": "https://sanctamaria.org/wp-content/uploads/2026/02/Sancta-Maria-Brochure-11-18-25.pdf",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Alvin Lim",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://sanctamaria.org/meet-the-team/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The home says it was known as the 'Red Sox' hospital because so many players, Ted Williams among them, were cared for there.",
+      "source": "https://sanctamaria.org/"
+    }
+  ]
+}

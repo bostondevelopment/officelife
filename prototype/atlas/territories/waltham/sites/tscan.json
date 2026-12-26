@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "tscan",
+  "name": "830 Winter Street",
+  "type": "lab",
+  "address": "830 Winter Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f93b4ea6"
+    ]
+  }
+}

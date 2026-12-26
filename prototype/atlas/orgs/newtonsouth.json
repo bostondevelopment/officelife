@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newtonsouth",
+  "name": "Newton South High School",
+  "legalName": "Newton South High School",
+  "industries": [
+    "education"
+  ],
+  "domain": "newton.k12.ma.us",
+  "founded": 1960,
+  "presences": [
+    {
+      "site": "newton:newtonsouth",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://resources.finalsite.net/images/v1739383089/newtonk12maus/yhjjumrojklugyxxrmq1/2025-2026ProgramofStudies.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 1865,
+      "approx": false,
+      "scope": "this school, 2025-26",
+      "scopeLevel": "site",
+      "asOf": "2025-26",
+      "source": "https://en.wikipedia.org/wiki/Newton_South_High_School",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Caitlin Brown",
+      "title": "Interim Principal",
+      "source": "https://patch.com/massachusetts/newton/newton-south-high-school-selects-interim-leader-next-school-year",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Newton South students have not one but two newspapers, Denebola and The Lion's Roar.",
+      "source": "https://en.wikipedia.org/wiki/Newton_South_High_School"
+    }
+  ]
+}

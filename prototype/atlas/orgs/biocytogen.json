@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "biocytogen",
+  "name": "Biocytogen",
+  "legalName": "Biocytogen",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "biocytogen.com",
+  "logo": {
+    "file": "biocytogen.png",
+    "aspect": 3.0,
+    "source": "https://cdn.biocytogen.com/web/frontend/Public/Images/25logo-mobile-default.png?t=2025616"
+  },
+  "presences": [
+    {
+      "site": "waltham:bpgbio",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.lpc.com/local-news/lincoln-metlife-investment-full-lease-up-life-science-waltham/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Yuelei Shen",
+      "title": "President and CEO",
+      "source": "https://www.pharmexec.com/view/sanofi-biocytogen-enter-multi-antibody-binder-license-agreement",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Biocytogen breeds RenMice, mice engineered to make fully human antibodies that drug makers can test as medicines.",
+      "source": "https://www.pharmexec.com/view/sanofi-biocytogen-enter-multi-antibody-binder-license-agreement"
+    }
+  ]
+}

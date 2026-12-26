@@ -23,7 +23,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Bishop Robert P. Reed",
+      "title": "President, CatholicTV Network",
+      "group": "leader",
+      "source": "https://www.osvnews.com/boston-bishop-honored-to-be-named-rector-of-seminary-the-heart-of-the-diocese-it-serves/",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

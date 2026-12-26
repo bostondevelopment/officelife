@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cokenortheast",
+  "name": "Coca-Cola",
+  "type": "factory",
+  "address": "9 B Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5d97cabe"
+    ]
+  }
+}

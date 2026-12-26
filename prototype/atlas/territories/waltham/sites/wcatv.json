@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wcatv",
+  "name": "30 Common Street, Suite 120",
+  "type": "studio",
+  "address": "30 Common Street, Suite 120",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "43d45da5"
+    ]
+  }
+}

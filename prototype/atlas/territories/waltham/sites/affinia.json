@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "affinia",
+  "name": "43 Foundry Ave, Suite 120",
+  "type": "lab",
+  "address": "43 Foundry Ave, Suite 120",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d772850c"
+    ]
+  }
+}

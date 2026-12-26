@@ -1,0 +1,114 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "hbre",
+   "to": "dassault",
+   "type": "client",
+   "label": "leases the Wyman Street campus to",
+   "detail": "Hobbs Brook owns 175 and 185 Wyman Street, where Dassault Systèmes renewed its lease in 2025.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://hobbsbrook.com/peter-gottlieb-of-hobbs-brook-real-estate-leases-320694-sf-office-to-pascal-daloz-in-waltham/",
+   "how": "opened page"
+  },
+  {
+   "from": "hbre",
+   "to": "commonwealth",
+   "type": "client",
+   "label": "leases headquarters space to",
+   "detail": "Commonwealth Financial Network leased 151,765 square feet from Hobbs Brook at 275 Wyman Street.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://nerej.com/hobbs-brook-151-765-sf-lease-commonwealth-financial-network",
+   "how": "opened page"
+  },
+  {
+   "from": "hbre",
+   "to": "pega",
+   "type": "client",
+   "label": "leases 225 Wyman Street space to",
+   "detail": "Pegasystems signed on with Hobbs Brook for space at its new 225 Wyman Street building.",
+   "since": "2021",
+   "until": null,
+   "current": true,
+   "source": "https://bisnow.com/boston/news/office/hobbs-brook-signs-tech-firm-to-130k-sf-lease-at-massive-waltham-spec-project-109557",
+   "how": "opened page"
+  },
+  {
+   "from": "elevatebio",
+   "to": "moderna",
+   "type": "partner",
+   "label": "gene editing partnership with",
+   "detail": "ElevateBio's Life Edit company and Moderna teamed up to develop gene editing therapies.",
+   "since": "2023",
+   "until": null,
+   "current": true,
+   "source": "https://elevate.bio/press-releases/moderna-and-life-edit-therapeutics-enter-strategic-collaboration-to-accelerate-the-development-of-novel-in-vivo-gene-editing-therapies",
+   "how": "opened page"
+  },
+  {
+   "from": "general-catalyst",
+   "to": "evolv",
+   "type": "money",
+   "label": "backed early",
+   "detail": "General Catalyst joined Bill Gates and others in an early investment in Evolv in 2013.",
+   "since": "2013",
+   "until": "2026",
+   "current": false,
+   "source": "https://www.vcnewsdaily.com/access/getarticle.php?aid=vvsmvtkhgl",
+   "how": "opened page"
+  },
+  {
+   "from": "tscan",
+   "to": "amgen",
+   "type": "client",
+   "label": "searched for drug targets for",
+   "detail": "TScan and Amgen teamed up in 2023 to hunt for the T cell targets behind Crohn's disease.",
+   "since": "2023",
+   "until": "2026",
+   "current": false,
+   "source": "https://www.amgen.com/newsroom/press-releases/2023/05/amgen-and-tscan-therapeutics-announce-collaboration-to-identify-novel-targets-in-crohns-disease",
+   "how": "opened page"
+  },
+  {
+   "from": "hms",
+   "to": "tscan",
+   "type": "people",
+   "label": "professor's lab to company",
+   "detail": "Harvard Medical School professor Stephen Elledge led development of the discovery system TScan is built on.",
+   "since": "2018",
+   "until": null,
+   "current": true,
+   "source": "https://www.biospace.com/tscan-therapeutics-formed-to-overcome-challenges-of-current-immunotherapies-with-novel-tcr-discovery-platform-and-48-million-in-funding",
+   "how": "opened page"
+  },
+  {
+   "from": "mit",
+   "to": "sgh",
+   "type": "people",
+   "label": "professors to founders",
+   "detail": "Three former MIT professors founded Simpson Gumpertz & Heger in 1956.",
+   "since": "1956",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/Simpson_Gumpertz_%26_Heger",
+   "how": "opened page"
+  },
+  {
+   "from": "walthamcity",
+   "to": "walthamhigh",
+   "type": "family",
+   "label": "built the new home of",
+   "detail": "The City of Waltham was the client for the new Waltham High School building.",
+   "since": "2024",
+   "until": null,
+   "current": true,
+   "source": "https://smma.com/project/waltham-high-school/",
+   "how": "opened page"
+  }
+ ]
+}

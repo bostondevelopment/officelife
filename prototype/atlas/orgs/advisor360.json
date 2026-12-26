@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "advisor360",
+  "name": "Advisor360°",
+  "legalName": "Advisor360°",
+  "industries": [
+    "software"
+  ],
+  "domain": "advisor360.com",
+  "logo": {
+    "file": "advisor360.png",
+    "aspect": 3.0,
+    "source": "https://www.advisor360.com/hubfs/Advisor360%20new%20logo-1.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:tripadvisor",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.advisor360.com/press-release-advisor360-moves-headquarters-to-needham-massachusetts"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 500,
+      "approx": true,
+      "scope": "whole company, about",
+      "scopeLevel": "world",
+      "asOf": "March 2025",
+      "source": "https://www.advisor360.com/press-release-advisor360-moves-headquarters-to-needham-massachusetts",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "customers",
+      "value": 10000,
+      "approx": true,
+      "scope": "financial advisors served",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://www.advisor360.com/press-release-advisor360-appoints-milind-mehere-as-ceo",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Milind Mehere",
+      "title": "Chief Executive Officer",
+      "source": "https://www.advisor360.com/press-release-advisor360-appoints-milind-mehere-as-ceo",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Advisor360°'s Needham headquarters came with a 2,500-square-foot game room and an on-site pub.",
+      "source": "https://www.advisor360.com/press-release-advisor360-moves-headquarters-to-needham-massachusetts"
+    }
+  ]
+}

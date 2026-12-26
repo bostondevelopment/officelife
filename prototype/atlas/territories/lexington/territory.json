@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/territory.schema.json",
+  "id": "lexington",
+  "name": "Lexington",
+  "parent": "Massachusetts",
+  "state": "ma",
+  "country": "US",
+  "timezone": "America/New_York",
+  "origin": [
+    -71.2441,
+    42.4491
+  ],
+  "bbox": [
+    -71.308,
+    42.42,
+    -71.18,
+    42.487
+  ],
+  "home": {
+    "center": [
+      -71.268,
+      42.466
+    ],
+    "zoom": 14,
+    "pitch": 60,
+    "bearing": -18
+  },
+  "buildings": {
+    "provider": "overture",
+    "release": "2026-12-16.0"
+  },
+  "parcels": {
+    "provider": "arcgis",
+    "url": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Property_Tax_Parcels/FeatureServer/0/query",
+    "addressField": "SITE_ADDR",
+    "credit": "MassGIS",
+    "page": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels"
+  },
+  "transit": null
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wave",
+  "name": "Wave Life Sciences",
+  "legalName": "Wave Life Sciences Ltd.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "wavelifesciences.com",
+  "founded": 2012,
+  "logo": {
+    "file": "wave.png",
+    "aspect": 2.42,
+    "source": "https://wavelifesciences.com/wp-content/themes/wave/assets/img/wave_r_small.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:wave",
+      "role": "Manufacturing and lab site",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526324949/wve-ex10_1.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 317,
+      "approx": false,
+      "scope": "whole company, full-time",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Paul Bolno",
+      "title": "President and CEO",
+      "source": "https://www.biospace.com/press-releases/wave-life-sciences-to-present-at-upcoming-december-2026-investor-conferences",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Wave says its October 2024 trial results were the first clinical data for an RNA-editing drug in people.",
+      "source": "https://pharmaphorum.com/news/wave-surges-first-rna-editing-data-humans"
+    }
+  ]
+}

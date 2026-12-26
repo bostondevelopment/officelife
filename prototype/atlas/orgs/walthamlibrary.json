@@ -7,6 +7,7 @@
     "government"
   ],
   "domain": "waltham.lib.ma.us",
+  "founded": 1865,
   "logo": {
     "file": "walthamlibrary.png",
     "aspect": 3.0,
@@ -23,6 +24,20 @@
     }
   ],
   "facts": [],
-  "people": [],
-  "stories": []
+  "people": [
+    {
+      "name": "Kelly Linehan",
+      "title": "Library Director",
+      "group": "leader",
+      "source": "https://waltham.lib.ma.us/trustees/Minutes_September-2026.pdf",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The library's Main Street home stands where the old Central House stood, whose history went back to a tavern of 1679.",
+      "source": "https://waltham.lib.ma.us/history/"
+    }
+  ]
 }

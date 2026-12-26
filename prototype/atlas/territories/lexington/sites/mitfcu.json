@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mitfcu",
+  "name": "MIT Federal Credit Union",
+  "type": "office",
+  "address": "70 Westview Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cdeddf24"
+    ]
+  }
+}

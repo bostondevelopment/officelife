@@ -1,0 +1,79 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "bc",
+   "to": "stjohnsseminary",
+   "type": "partner",
+   "label": "bought much of the land of",
+   "detail": "Boston College bought most of the seminary's real estate, in 2004 and again in 2007.",
+   "since": "2004",
+   "until": "2007",
+   "current": false,
+   "source": "https://www.sjs.edu/history",
+   "how": "opened page"
+  },
+  {
+   "from": "newtonnorth",
+   "to": "newtonsouth",
+   "type": "partner",
+   "label": "shares a robotics team with",
+   "detail": "Newton North and Newton South students build robots together as the LigerBots.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://ligerbots.org/about/",
+   "how": "opened page"
+  },
+  {
+   "from": "newtoncity",
+   "to": "newtonlibrary",
+   "type": "family",
+   "label": "runs",
+   "detail": "The Newton Free Library's director holds the post of City Librarian.",
+   "since": "1875",
+   "until": null,
+   "current": true,
+   "source": "https://www.newtonma.gov/government/human-resources/library-director",
+   "how": "search text only"
+  },
+  {
+   "from": "newtoncity",
+   "to": "newtonnorth",
+   "type": "family",
+   "label": "runs",
+   "detail": "Newton North is one of the City of Newton's public high schools.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=02070505&orgtypecode=6",
+   "how": "opened page"
+  },
+  {
+   "from": "rmr",
+   "to": "royalsonesta",
+   "type": "client",
+   "label": "provides management services to the company behind",
+   "detail": "RMR provides management services to Sonesta, the hotel company whose name the Royal Sonesta Boston carries.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.sec.gov/Archives/edgar/data/1644378/000164437826000026/rmr-20260930.htm",
+   "how": "opened page"
+  },
+  {
+   "from": "stjohnsseminary",
+   "to": "catholictv",
+   "type": "people",
+   "label": "shares a leader with",
+   "detail": "Bishop Robert Reed wears two hats: rector of Saint John's Seminary and president of CatholicTV.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.sjs.edu/news/archbishop-richard-henning-appoints-bishop-robert-p-reed-as-23rd-rector-of-saint-johns-seminary",
+   "how": "opened page",
+   "note": "Still president: CatholicTV's media page and The Boston Pilot, October 2026 (thebostonpilot.com/article.php?ID=203446)."
+  }
+ ]
+}

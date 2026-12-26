@@ -1,0 +1,1 @@
+{"id":"newton","name":"Newton","timezone":"America/New_York","origin":[-71.2199,42.3216],"bbox":[-71.284,42.283,-71.156,42.36],"home":{"center":[-71.2199,42.3216],"zoom":14,"pitch":60,"bearing":-18},"transit":null,"frame":{"mid":[-8.2,-9.8],"half":[5261.8,4281.0],"step":0.16936314868084532,"volumes":45256},"credits":["MassGIS"]}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "globalpartners",
+  "name": "Global Partners",
+  "legalName": "Global Partners LP",
+  "industries": [
+    "energy"
+  ],
+  "domain": "globalp.com",
+  "founded": 1933,
+  "logo": {
+    "file": "globalpartners.png",
+    "aspect": 2.53,
+    "source": "https://www.globalp.com/wp-content/uploads/2025/03/logo-stacked.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:globalpartners",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.globalp.com/contact-us/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "locations",
+      "value": 1700,
+      "approx": true,
+      "scope": "retail locations owned, operated or supplied, whole company (\"more than\")",
+      "scopeLevel": "world",
+      "asOf": "January 2025",
+      "source": "https://gbfb.org/news/press-releases/global-partners-named-fuel-sponsor-of-gbfb",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Eric Slifka",
+      "title": "President and CEO",
+      "source": "https://www.cstoredive.com/news/global-partners-debuts-new-125k-square-foot-corporate-headquarters/830728/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Began in 1933 as Slifky's Reliable Oil Burner Service, delivering heating oil around Boston with a single truck.",
+      "source": "https://www.globalp.com/who-we-are/our-story"
+    }
+  ]
+}

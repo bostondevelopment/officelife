@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "fractyl",
+  "name": "Fractyl Health",
+  "legalName": "Fractyl Health, Inc.",
+  "industries": [
+    "health",
+    "biotech"
+  ],
+  "domain": "fractyl.com",
+  "founded": 2010,
+  "logo": {
+    "file": "fractyl.png",
+    "aspect": 2.93,
+    "source": "https://www.fractyl.com/wp-content/uploads/2024/09/Logo-1.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:covaris",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1572616/000119312526121793/guts-20251231.htm"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Harith Rajagopalan",
+      "title": "Co-founder and Chief Executive Officer",
+      "source": "https://www.biospace.com/fractyl-health-receives-fda-breakthrough-device-designation-for-revita-in-weight-maintenance-for-people-with-obesity-who-discontinue-glp-1-based-drugs",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "In 2024 the FDA named Fractyl's Revita a Breakthrough Device for helping people keep weight off after stopping GLP-1 drugs.",
+      "source": "https://www.biospace.com/fractyl-health-receives-fda-breakthrough-device-designation-for-revita-in-weight-maintenance-for-people-with-obesity-who-discontinue-glp-1-based-drugs",
+      "date": "2024-07"
+    }
+  ]
+}

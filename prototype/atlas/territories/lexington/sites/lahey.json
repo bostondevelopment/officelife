@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lahey",
+  "name": "Lahey Clinic",
+  "type": "hospital",
+  "address": "41 Burlington Mall Road, Burlington",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "1eee8b12"
+    ],
+    "landmark": "a90a441b"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lasell",
+  "name": "Lasell University",
+  "legalName": "Lasell University",
+  "industries": [
+    "education"
+  ],
+  "domain": "lasell.edu",
+  "founded": 1851,
+  "logo": {
+    "file": "lasell.png",
+    "aspect": 2.54,
+    "source": "https://www.lasell.edu/images/homepage/Lasell_logo_footer%20new.webp",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "newton:lasell",
+      "role": "Campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.lasell.edu/discover-lasell.html"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Eric Turner",
+      "title": "President",
+      "source": "https://www.lasell.edu/discover-lasell/president-and-leadership.html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Lasell's canoe tradition, River Day, goes back to 1882, when the school's first boat club formed.",
+      "source": "https://www.lasell.edu/discover-lasell/facts-figures-and-faces/lasells-history.html"
+    }
+  ]
+}

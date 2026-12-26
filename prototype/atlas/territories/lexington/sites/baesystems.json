@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "baesystems",
+  "name": "600 District Avenue",
+  "type": "office",
+  "address": "600 District Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "551fc775"
+    ]
+  }
+}

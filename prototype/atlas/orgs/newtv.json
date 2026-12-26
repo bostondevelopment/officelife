@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newtv",
+  "name": "NewTV",
+  "legalName": "NewTV",
+  "industries": [
+    "media"
+  ],
+  "domain": "newtv.org",
+  "founded": 1992,
+  "logo": {
+    "file": "newtv.png",
+    "aspect": 2.53,
+    "source": "https://static.wixstatic.com/media/0027e4_a78871be1b2c4946934b0d0dab3bb435%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/0027e4_a78871be1b2c4946934b0d0dab3bb435%7Emv2.png"
+  },
+  "presences": [
+    {
+      "site": "newton:newtv",
+      "role": "Community media center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.figcitynews.com/2026/02/newtv-members-network-meet-up-feb-25/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "members",
+      "value": 150,
+      "approx": true,
+      "scope": "members ('nearly 150')",
+      "scopeLevel": "site",
+      "asOf": "2024",
+      "source": "https://patch.com/massachusetts/newton/newton-television-station-launches-fundraising-campaign-its-future",
+      "status": "corrected",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Robert Kelly",
+      "title": "Executive Director",
+      "source": "https://patch.com/massachusetts/newton/mayor-declares-it-bob-kelly-day-newton",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "NewTV's team won four New England Emmys in one night in 2018, taking the Newton station's total to 13.",
+      "source": "https://patch.com/massachusetts/newton/newtv-awarded-four-more-emmy-awards"
+    }
+  ]
+}

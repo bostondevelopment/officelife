@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newtonfarm",
+  "name": "Newton Community Farm",
+  "legalName": "Newton Community Farm",
+  "industries": [
+    "venue"
+  ],
+  "domain": "newtoncommunityfarm.org",
+  "founded": 2006,
+  "logo": {
+    "file": "newtonfarm.png",
+    "aspect": 1.08,
+    "source": "https://images.squarespace-cdn.com/content/v1/677810919739287c77ea4662/997e8b81-8add-4f15-ad39-bca7b74ff528/Newton_ComFarm_Logo.jpeg?format=1500w"
+  },
+  "presences": [
+    {
+      "site": "newton:newtonfarm",
+      "role": "Farm",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.newtoncommunityfarm.org/about-the-farm"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Laila Bravo",
+      "title": "Executive Director",
+      "source": "https://www.figcitynews.com/2026/06/newton-community-farm-has-nourished-city-for-20-years/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Newton's last working farm grows over 50,000 pounds of food a year on about an acre and gives 10% of its produce to food pantries.",
+      "source": "https://www.newtoncommunityfarm.org/about"
+    }
+  ]
+}

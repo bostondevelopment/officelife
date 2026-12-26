@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "watertownhigh",
+  "name": "Watertown High School",
+  "legalName": "Watertown High School",
+  "industries": [
+    "education"
+  ],
+  "domain": "whs.watertown.k12.ma.us",
+  "logo": {
+    "file": "watertownhigh.png",
+    "aspect": 1.0,
+    "source": "https://files.smartsites.parentsquare.com/5171/favicon.ico"
+  },
+  "presences": [
+    {
+      "site": "waltham:watertownhigh",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://whs.watertown.k12.ma.us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Joel Giacobozzi",
+      "title": "Principal",
+      "source": "https://whs.watertown.k12.ma.us/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The district bills its new building as the first U.S. high school to reach both net-zero energy and LEED v4.1 Platinum.",
+      "source": "https://www.boston.com/news/local-news/2026/09/08/heres-what-it-looks-like-inside-watertowns-new-219-million-high-school/",
+      "date": "2026-09"
+    }
+  ]
+}

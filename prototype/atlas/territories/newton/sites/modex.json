@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "modex",
+  "name": "20 Riverside Road",
+  "type": "lab",
+  "address": "20 Riverside Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "acbf2b23"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "schwambmill",
+  "name": "17 Mill Lane, Arlington",
+  "type": "museum",
+  "address": "17 Mill Lane, Arlington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "04eab258"
+    ]
+  }
+}

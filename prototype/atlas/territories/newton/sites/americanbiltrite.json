@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "americanbiltrite",
+  "name": "57 River Street, Suite 302, Wellesley Hills",
+  "type": "office",
+  "address": "57 River Street, Suite 302, Wellesley Hills",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9505af11"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "vhb",
+  "name": "260 Arsenal Place",
+  "type": "office",
+  "address": "260 Arsenal Place",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d5de1b23"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "harvard",
+   "to": "addgene",
+   "type": "people",
+   "label": "lab where the idea began",
+   "detail": "Addgene co-founder Melina Fan hit the plasmid-sharing problem as a graduate student in a Harvard lab.",
+   "since": "2004",
+   "until": null,
+   "current": true,
+   "source": "https://www.addgene.org/news/cofounder-transition/",
+   "how": "opened page"
+  },
+  {
+   "from": "hms",
+   "to": "tectonic",
+   "type": "people",
+   "label": "professors co-founded",
+   "detail": "Harvard Medical School professors Andrew Kruse and Timothy Springer co-founded Tectonic.",
+   "since": "2019",
+   "until": null,
+   "current": true,
+   "source": "https://www.biospace.com/tectonic-therapeutic-launches-with-80-million-series-a-financing-to-transform-the-discovery-of-novel-g-protein-coupled-receptor-gpcr-targeted-therapies",
+   "how": "opened page"
+  },
+  {
+   "from": "mgb",
+   "to": "mclean",
+   "type": "family",
+   "label": "includes",
+   "detail": "McLean Hospital is a member of Mass General Brigham.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.massgeneralbrigham.org/en/about/mclean-hospital",
+   "how": "opened page"
+  },
+  {
+   "from": "mclean",
+   "to": "hms",
+   "type": "partner",
+   "label": "teaching hospital of",
+   "detail": "McLean is a teaching hospital of Harvard Medical School.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.massgeneralbrigham.org/en/about/mclean-hospital",
+   "how": "opened page"
+  },
+  {
+   "from": "lilly",
+   "to": "affinia",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Eli Lilly joined Affinia's $40 million Series C round.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://www.citybiz.co/article/755420/affinia-therapeutics-raises-40m-in-series-c/",
+   "how": "search text only"
+  }
+ ]
+}

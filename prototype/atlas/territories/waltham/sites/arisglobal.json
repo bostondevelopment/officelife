@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "arisglobal",
+  "name": "Waltham Weston Corporate Center",
+  "type": "office",
+  "address": "201 Jones Road, 3rd Floor East",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7d4431bb"
+    ]
+  }
+}

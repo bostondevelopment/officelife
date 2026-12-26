@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sanctamaria",
+  "name": "799 Concord Avenue, Cambridge",
+  "type": "hospital",
+  "address": "799 Concord Avenue, Cambridge",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "62bd0f29"
+    ]
+  }
+}

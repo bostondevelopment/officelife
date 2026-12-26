@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "divtecs",
+  "name": "Diversified Technologies",
+  "legalName": "Diversified Technologies, Inc.",
+  "industries": [
+    "manufacturing",
+    "energy"
+  ],
+  "domain": "divtecs.com",
+  "founded": 1987,
+  "logo": {
+    "file": "divtecs.png",
+    "aspect": 3.0,
+    "source": "https://img1.wsimg.com/isteam/ip/8810edc6-f535-44ad-9199-6c5f5efa901a/DTI_logo%20cmyk_300dpi_no%20addr.png/:/rs=h:200,cg:true,m/qt=q:95"
+  },
+  "presences": [
+    {
+      "site": "lexington:divtecs",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.prnewswire.com/news-releases/hybrid-mvdc-circuit-breaker-opens-under-full-voltage-and-current-302823265.html"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Diversified Technologies developed a fish barrier that uses pulsed electric fields to keep invasive Asian carp away.",
+      "source": "https://divtecs.com/"
+    }
+  ]
+}

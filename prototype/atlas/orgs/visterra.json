@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "visterra",
+  "name": "Visterra",
+  "legalName": "Visterra",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "visterrainc.com",
+  "founded": 2008,
+  "logo": {
+    "file": "visterra.png",
+    "aspect": 3.0,
+    "source": "https://visterrainc.com/wp-content/uploads/Visterra-logo-no-outline.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:visterra",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://visterrainc.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Zachary Shriver",
+      "title": "President and CEO",
+      "source": "https://www.visterrainc.com/about/leadership-team/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "An MIT spin-out, Visterra designed a kidney disease medicine that won FDA accelerated approval in 2025.",
+      "source": "https://www.otsuka-us.com/news/otsuka-receives-fda-accelerated-approval-voyxactr-sibeprenlimab-szsi-reduction-proteinuria"
+    }
+  ]
+}

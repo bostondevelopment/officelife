@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "climbbio",
+  "name": "20 William Street, Suite G50, Wellesley Hills",
+  "type": "office",
+  "address": "20 William Street, Suite G50, Wellesley Hills",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "83c99a0e"
+    ]
+  }
+}

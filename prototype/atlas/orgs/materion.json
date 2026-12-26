@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "materion",
+  "name": "Materion Newton",
+  "legalName": "Materion Newton Inc.",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "materion.com",
+  "founded": 1931,
+  "presences": [
+    {
+      "site": "newton:materion",
+      "role": "Factory",
+      "status": "open",
+      "rank": 60,
+      "source": "https://hkvxni.files.cmp.optimizely.com/download/assets/ISO+Certificate+2025-+Materion+Newton+Inc.pdf/32a5891c989311f0be6f8ed5345f2dea"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2880,
+      "approx": true,
+      "scope": "Materion, whole company",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1104657/000110465726000011/mtrn-20251231.htm",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jugal Vijayvargiya",
+      "title": "President and Chief Executive Officer of Materion",
+      "source": "https://s203.q4cdn.com/782025361/files/doc_financials/2025/q4/Final-Q4-2025-Earnings-Transcript.pdf",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Materion traces its Newton plant to the 1950s and counts freeze-dried coffee among the things pioneered there.",
+      "source": "https://materion.com/de/insights/blog/unveiling-the-legacy-newtons-evolution-in-tantalum-materials"
+    }
+  ]
+}

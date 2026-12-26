@@ -39,7 +39,7 @@ async function journey(b, phone) {
   const who = `${b.city.name}, ${phone ? 'phone' : 'computer'}`, c = await chrome(phone ? 390 : 1280, phone ? 844 : 800, { phone }), t = (n, pass, note) => ok(`${who}: ${n}`, pass, note), map = `${SITE}${ROOT}?territory=${b.city.id}`;
   const fits = () => c.run('document.documentElement.scrollWidth<=innerWidth&&document.querySelector("#page").scrollWidth<=innerWidth'), heading = async (n, h) => t(n, await c.until(`${text('#page h1')}===${JSON.stringify(h)}`, 4000), await c.run(text('#page h1')));
   try {
-    const shared = [...b.routes.values()].filter(r => !r.org).sort((x, y) => y.spot.tenants.length - x.spot.tenants.length)[0], solo = [...b.routes.values()].find(r => r.org && r.spot.tenants.length === 1 && b.main(r) === r), other = [...b.routes.values()].findLast(r => r.org && r.spot.tenants.length === 1 && r.spot !== solo.spot && b.main(r) === r);
+    const shared = [...b.routes.values()].filter(r => !r.org).sort((x, y) => y.spot.tenants.length - x.spot.tenants.length)[0], solo = [...b.routes.values()].find(r => r.org && r.spot.tenants.length === 1 && b.main(r) === r), other = [...b.routes.values()].findLast(r => r.org && r.spot.tenants.length === 1 && r.spot !== solo.spot && b.main(r) === r && b.homes.get(r.org.id).length === 1); // one place only, so Nearby always leads to another name
     // Map to page and back.
     await c.go(`${map}#${solo.spot.id}`); t('map opens', await c.until(ready)); await wait(3000);
     t('panel offers the page', await c.run(`document.querySelector('#panel .full').getAttribute('href')`) === b.url(solo)); const view = await c.run('document.querySelector("#map canvas").width');

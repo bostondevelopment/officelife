@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "chch",
+  "name": "785 Beaver Street",
+  "type": "school",
+  "address": "785 Beaver Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e5f20394"
+    ]
+  }
+}

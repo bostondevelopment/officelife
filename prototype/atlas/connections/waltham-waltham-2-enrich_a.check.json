@@ -1,0 +1,156 @@
+[
+ {
+  "i": 0,
+  "from": "walthamcity",
+  "to": "goreplace",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://goreplace.org/about/updates/thank-you-waltham-community-preservation-commission-for-320000-grant",
+  "how": "opened page",
+  "note": "$320,000 awarded October 2026 for 43 windows. Good link."
+ },
+ {
+  "i": 1,
+  "from": "watertowncity",
+  "to": "watertownlibrary",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.watertown-ma.gov/27/Departments",
+  "how": "opened page",
+  "note": "Library is on the city's departments list. Good link."
+ },
+ {
+  "i": 2,
+  "from": "watertowncity",
+  "to": "watertownhigh",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Watertown High's new $219 million project is the largest capital investment in the town's history."
+  },
+  "source": "https://www.boston.com/news/local-news/2026/09/08/heres-what-it-looks-like-inside-watertowns-new-219-million-high-school/",
+  "how": "opened page",
+  "note": "Exact wording: 'the $219 million project, the largest capital investment in the town’s history' (project, not building). City-runs-schools rests on the departments page https://www.watertown-ma.gov/27/Departments."
+ },
+ {
+  "i": 3,
+  "from": "morse",
+  "to": "pillar",
+  "verdict": "corrected",
+  "new": {
+   "label": "handled an office lease for"
+  },
+  "source": "https://pillar.vc/playlist/vendor/morse",
+  "how": "opened page",
+  "note": "Page says 'Pillar had a great experience working with the firm on our office lease'; it is Pillar's own recommendation. Undated. Weak-to-moderate."
+ },
+ {
+  "i": 4,
+  "from": "goodwin",
+  "to": "lionbridge",
+  "verdict": "unsupported",
+  "new": {},
+  "source": "https://prnewswire.com/news-releases/lionbridge-announces-stockholder-approval-and-closing-of-acquisition-by-hig-capital-300415056.html",
+  "how": "opened page",
+  "note": "Goodwin named adviser in the Dec 2016 agreement release (original source); deal closed Feb 2017. One old transaction: weak."
+ },
+ {
+  "i": 5,
+  "from": "bpgbio",
+  "to": "joslin",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bpgbio.com/partners",
+  "how": "opened page",
+  "note": "Partners page has a sentence on the work; undated. Moderate."
+ },
+ {
+  "i": 6,
+  "from": "revvity",
+  "to": "astrazeneca",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.biospace.com/article/releases/revvity-announces-new-license-agreement-for-next-generation-base-editing-technology/",
+  "how": "opened page",
+  "note": "License announced 17-18 May 2023, non-exclusive, for cell therapies. No later change or termination found; current on that basis."
+ },
+ {
+  "i": 7,
+  "from": "bain",
+  "to": "trinity",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://trinitylifesciences.com/partnerships/bain-and-company",
+  "how": "opened page",
+  "note": "Still current: Trinity's and Bain's alliance pages are live. Minority investment stated in the 2022 release https://www.bain.com/about/media-center/press-releases/2022/bain--company-and-trinity-life-sciences-announce-strategic-partnership"
+ },
+ {
+  "i": 8,
+  "from": "dassault",
+  "to": "arisglobal",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.3ds.com/newsroom/press-releases/dassault-systemes-takes-its-life-sciences-ambition-next-level-unified-ai-platform-connecting-science-medicine-and-patients",
+  "how": "opened page",
+  "note": "3DS: 'has completed the acquisition of ArisGlobal' (28 Oct 2026)."
+ },
+ {
+  "i": 9,
+  "from": "fidelity",
+  "to": "treeline",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.biospace.com/press-releases/treeline-announces-first-clinical-trials-and-secures-200m-in-additional-funding",
+  "how": "opened page",
+  "note": "Company release (Sept 2025) lists Fidelity Management & Research Company among investors; it was a new investor in that round. One of many investors: weak."
+ },
+ {
+  "i": 10,
+  "from": "brandeis",
+  "to": "ofiwaltham",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.brandeis.edu/student-engagement/community/waltham-group/programs/brandeis-buddies.html",
+  "how": "opened page",
+  "note": "Brandeis page: meets twice a week, once at Opportunities for Inclusion. Better source than the OFI page, which says dates are to be determined. Good link."
+ },
+ {
+  "i": 11,
+  "from": "brandeis",
+  "to": "charlesrivermuseum",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.charlesrivermuseum.org/about-us",
+  "how": "opened page",
+  "note": "Listed under advisors as a Brandeis senior lecturer. Weak: one name on an advisers list."
+ },
+ {
+  "i": 12,
+  "from": "sanctamaria",
+  "to": "bunkerhill",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://sanctamaria.org/meet-the-team/",
+  "how": "opened page",
+  "note": "Weak: one board seat from a staff biography."
+ },
+ {
+  "i": 13,
+  "from": "acecwatertown",
+  "to": "hairenik",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://acecwatertown.org/acec-affiliated-organizations",
+  "how": "opened page",
+  "note": "Listed as an affiliated organization; moderate."
+ },
+ {
+  "i": 14,
+  "from": "wcacwaltham",
+  "to": "walthamcity",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.wcac.org/about",
+  "how": "opened page",
+  "note": "MAC-TV covers Waltham municipal meetings. Good link."
+ }
+]

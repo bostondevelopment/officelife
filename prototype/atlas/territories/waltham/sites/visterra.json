@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "visterra",
+  "name": "275 Second Avenue, 4th Floor",
+  "type": "lab",
+  "address": "275 Second Avenue, 4th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9089abaf"
+    ]
+  }
+}

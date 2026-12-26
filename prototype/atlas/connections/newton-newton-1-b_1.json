@@ -1,0 +1,66 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "tripadvisor",
+   "to": "cargurus",
+   "type": "people",
+   "label": "shares a co-founder with",
+   "detail": "Langley Steinert helped start Tripadvisor with Stephen Kaufer and later launched CarGurus.",
+   "since": "2006",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/Langley_Steinert",
+   "how": "opened page"
+  },
+  {
+   "from": "babson",
+   "to": "olin",
+   "type": "partner",
+   "label": "teams up with",
+   "detail": "Babson, Olin and Wellesley College work together, mixing business, engineering and liberal arts.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "http://www.babson.edu/about/babson-at-a-glance",
+   "how": "opened page"
+  },
+  {
+   "from": "nbcuboston",
+   "to": "celtics",
+   "type": "partner",
+   "label": "televises",
+   "detail": "NBC Sports Boston carries Celtics games and built a Celtics pregame set in its Needham media center.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.nbcsportsboston.com/nba/new-home-of-nbc-sports-boston/161111/",
+   "how": "opened page"
+  },
+  {
+   "from": "nbcuboston",
+   "to": "necn",
+   "type": "client",
+   "label": "leases studio space to",
+   "detail": "Spectrum News NECN leases studio and office space in the NBCU Boston Media Center.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.bostonglobe.com/2026/09/23/business/spectrum-news-necn-launch/",
+   "how": "opened page"
+  },
+  {
+   "from": "mit",
+   "to": "3dmatrix",
+   "type": "partner",
+   "label": "is where the gel technology began for",
+   "detail": "3-D Matrix says its self-assembling peptides come from the Massachusetts Institute of Technology.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://3dmatrix.com/peptide-technology",
+   "how": "opened page"
+  }
+ ]
+}

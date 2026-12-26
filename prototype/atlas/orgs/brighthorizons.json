@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "brighthorizons",
+  "name": "Bright Horizons",
+  "legalName": "Bright Horizons Family Solutions Inc.",
+  "industries": [
+    "education",
+    "services"
+  ],
+  "domain": "brighthorizons.com",
+  "founded": 1986,
+  "logo": {
+    "file": "brighthorizons.png",
+    "aspect": 2.17,
+    "source": "https://www.brighthorizons.com/-/media/images/placeholder/logos/logo-bh-stacked-v2.ashx?as=1"
+  },
+  "presences": [
+    {
+      "site": "newton:brighthorizons",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1437578/000143757826000006/bfam-20251231.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 32200,
+      "approx": true,
+      "scope": "whole company, including part-time staff",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1437578/000143757826000006/bfam-20251231.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "locations",
+      "value": 1010,
+      "approx": false,
+      "scope": "child care centers worldwide",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1437578/000143757826000006/bfam-20251231.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Stephen Kramer",
+      "title": "Chief Executive Officer and President",
+      "source": "https://www.brighthorizons.com/newsroom/archive/2026-vumc-child-care-centers-bright-horizons",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its first two child care centers opened on the same day in 1987, at Boston's Prudential Center and Cambridge's One Kendall Square.",
+      "source": "https://en.wikipedia.org/wiki/Bright_Horizons"
+    }
+  ]
+}

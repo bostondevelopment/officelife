@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "belmonthigh",
+  "name": "Belmont High School",
+  "legalName": "Belmont High School",
+  "industries": [
+    "education"
+  ],
+  "domain": "belmont.k12.ma.us",
+  "founded": 1865,
+  "logo": {
+    "file": "belmonthigh.png",
+    "aspect": 1.02,
+    "source": "https://cmsv2-assets.apptegy.net/uploads/21321/logo/24135/BPSprofile.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:belmonthigh",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=00260505&orgtypecode=6"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 1454,
+      "approx": false,
+      "scope": "Belmont High, 2024-25",
+      "scopeLevel": "site",
+      "asOf": "2025",
+      "source": "https://en.wikipedia.org/wiki/Belmont_High_School_(Massachusetts)",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Isaac Taylor",
+      "title": "Principal",
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=00260505&orgtypecode=6",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Japan's Empress Masako is among the alumni of Belmont High School.",
+      "source": "https://en.wikipedia.org/wiki/Belmont_High_School_(Massachusetts)"
+    }
+  ]
+}

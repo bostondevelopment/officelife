@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "eastcoastaero",
+  "name": "200 Hanscom Drive",
+  "type": "school",
+  "address": "200 Hanscom Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "419a5903"
+    ]
+  }
+}

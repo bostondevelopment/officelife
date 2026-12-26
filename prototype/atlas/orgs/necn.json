@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "necn",
+  "name": "Spectrum News NECN",
+  "legalName": "Spectrum News NECN",
+  "industries": [
+    "media"
+  ],
+  "domain": "spectrumnewsnecn.com",
+  "founded": 1992,
+  "presences": [
+    {
+      "site": "newton:nbcuboston",
+      "role": "Studios",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonglobe.com/2026/09/23/business/spectrum-news-necn-launch/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Teisha Parker",
+      "title": "Senior News Director",
+      "source": "https://thedesk.net/2026/09/spectrum-news-necn-brand-identity-refresh/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "New England Cable News first went on air on March 2, 1992, and relaunched in 2026 as Spectrum News NECN.",
+      "source": "https://en.wikipedia.org/wiki/NECN"
+    }
+  ]
+}

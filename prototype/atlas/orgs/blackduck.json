@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "blackduck",
+  "name": "Black Duck",
+  "legalName": "Black Duck Software, Inc.",
+  "industries": [
+    "software"
+  ],
+  "domain": "blackduck.com",
+  "founded": 2002,
+  "logo": {
+    "file": "blackduck.png",
+    "aspect": 3.0,
+    "source": "https://assets.blackduck.com/images/v1776700396/BlackDuckLogo/BlackDuckLogo.svg?_i=AA"
+  },
+  "presences": [
+    {
+      "site": "lexington:blackduck",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.blackduck.com/company.html"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Balaji Yelamanchili",
+      "title": "Chief Executive Officer",
+      "source": "https://news.blackduck.com/2026-12-03-Black-Duck-Names-Balaji-Yelamanchili-Chief-Executive-Officer",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Black Duck says Gartner named it a Leader in application security testing for the ninth year running.",
+      "source": "https://news.blackduck.com/2026-12-04-Black-Duck-Named-a-Leader-in-the-2026-Gartner-R-Magic-Quadrant-TM-for-Application-Security-Testing-for-Ninth-Consecutive-Year",
+      "date": "2026-12"
+    }
+  ]
+}

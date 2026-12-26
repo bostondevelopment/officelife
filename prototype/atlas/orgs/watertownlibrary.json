@@ -22,6 +22,20 @@
     }
   ],
   "facts": [],
-  "people": [],
-  "stories": []
+  "people": [
+    {
+      "name": "Kim Long (Hewitt)",
+      "title": "Library Director",
+      "group": "leader",
+      "source": "https://watertownlib.org/staff",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In the library's early days, one trustee argued that \"the modern story has no place in a town library.\"",
+      "source": "https://watertownlib.org/history"
+    }
+  ]
 }

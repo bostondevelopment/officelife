@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "walthammuseum",
+  "name": "25 Lexington Street",
+  "type": "museum",
+  "address": "25 Lexington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "41ee5647"
+    ]
+  }
+}

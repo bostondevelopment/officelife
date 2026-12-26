@@ -1,0 +1,126 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "mgb",
+   "to": "nwh",
+   "type": "family",
+   "label": "includes",
+   "detail": "Newton-Wellesley Hospital is a member of Mass General Brigham.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.massgeneralbrigham.org/en/about/leadership/ellen-moloney",
+   "how": "search text only"
+  },
+  {
+   "from": "massbay",
+   "to": "wentworth",
+   "type": "partner",
+   "label": "transfer partner of",
+   "detail": "MassBay engineering graduates who qualify get guaranteed admission to Wentworth under a 2025 agreement.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://wit.edu/news/wentworth-expands-transfer-pathways-massbay-roxbury-agreements",
+   "how": "opened page"
+  },
+  {
+   "from": "gilbane",
+   "to": "fessenden",
+   "type": "client",
+   "label": "builds dining hall for",
+   "detail": "Gilbane marked the topping-off of Fessenden's new dining hall in December 2025.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://www.prnewswire.com/news-releases/gilbane-building-celebrates-topping-off-of-the-fessenden-schools-new-dining-facility-302648303.html",
+   "how": "opened page"
+  },
+  {
+   "from": "commodore",
+   "to": "bu",
+   "type": "client",
+   "label": "renovated labs for",
+   "detail": "Commodore renovated biomedical engineering labs for Boston University at 44 Cummington Mall.",
+   "since": null,
+   "until": null,
+   "current": false,
+   "source": "https://commodorebuilders.com/portfolio/institutional/boston-university-biomedical-engineering-labs/",
+   "how": "opened page"
+  },
+  {
+   "from": "commodore",
+   "to": "fprime",
+   "type": "client",
+   "label": "built offices for",
+   "detail": "Commodore built out F Prime Capital's offices at One Main Street in Cambridge.",
+   "since": null,
+   "until": null,
+   "current": false,
+   "source": "https://commodorebuilders.com/portfolio/corporate-interior/f-prime-capital/",
+   "how": "opened page"
+  },
+  {
+   "from": "racapital",
+   "to": "climbbio",
+   "type": "money",
+   "label": "invested in",
+   "detail": "RA Capital was among the investors in Climb Bio's $110 million private placement in April 2026.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.biospace.com/press-releases/climb-bio-inc-announces-110-0-million-private-placement",
+   "how": "opened page"
+  },
+  {
+   "from": "wilmerhale",
+   "to": "climbbio",
+   "type": "client",
+   "label": "advised",
+   "detail": "WilmerHale advised Climb Bio on its April 2026 private placement.",
+   "since": "2026",
+   "until": "2026",
+   "current": false,
+   "source": "https://www.wilmerhale.com/en/insights/news/20260430-wilmerhale-advises-climb-bio",
+   "how": "opened page"
+  },
+  {
+   "from": "globalpartners",
+   "to": "gbfb",
+   "type": "partner",
+   "label": "fuel sponsor of",
+   "detail": "Global has been the Greater Boston Food Bank's official fuel sponsor since 2024.",
+   "since": "2024",
+   "until": null,
+   "current": true,
+   "source": "https://www.globalp.com/who-we-serve/communities",
+   "how": "opened page"
+  },
+  {
+   "from": "globalpartners",
+   "to": "childrens",
+   "type": "money",
+   "label": "donates to",
+   "detail": "Boston Children's Hospital is one of the causes Global's charitable fund supports with medical research gifts.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.globalp.com/who-we-serve/communities",
+   "how": "opened page"
+  },
+  {
+   "from": "sunlife",
+   "to": "celtics",
+   "type": "partner",
+   "label": "dunks for diabetes with",
+   "detail": "Sun Life and the Celtics run Dunk4Diabetes, raising money for a YMCA of Greater Boston health program.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.nba.com/celtics/sunlifedunk4diabetes",
+   "how": "opened page"
+  }
+ ]
+}

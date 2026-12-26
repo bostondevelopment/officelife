@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "crd",
+  "name": "Charles River Development",
+  "legalName": "Charles River Systems, Inc.",
+  "industries": [
+    "software",
+    "investing"
+  ],
+  "domain": "crd.com",
+  "founded": 1984,
+  "logo": {
+    "file": "crd.png",
+    "aspect": 2.47,
+    "source": "https://www.crd.com/wp-content/uploads/2022/04/CRD-Logo_New.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:crd",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.crd.com/company/offices/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "administered-assets",
+      "value": 59000000000000,
+      "approx": false,
+      "scope": "client assets on the platform, worldwide",
+      "scopeLevel": "world",
+      "asOf": "Q4 2025",
+      "source": "https://www.crd.com/press-releases/2026/mariner-pairs-with-charles-rivers-wealth-platform/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Matt Daly",
+      "title": "President and Head of Charles River Development",
+      "source": "https://www.crd.com/company/management/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Born in 1984, Charles River's software now has clients in about 30 countries, the company says.",
+      "source": "https://www.crd.com/press-releases/2026/mariner-pairs-with-charles-rivers-wealth-platform/"
+    }
+  ]
+}

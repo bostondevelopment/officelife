@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wsymca",
+  "name": "276 Church Street",
+  "type": "workshop",
+  "address": "276 Church Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7c938ce8"
+    ]
+  }
+}

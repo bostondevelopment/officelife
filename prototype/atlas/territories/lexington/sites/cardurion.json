@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cardurion",
+  "name": "78 Blanchard Road, Suite 200",
+  "type": "office",
+  "address": "78 Blanchard Road, Suite 200",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "12bb14d8"
+    ]
+  }
+}

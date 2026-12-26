@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "alloytx",
+  "name": "Alloy Therapeutics",
+  "legalName": "Alloy Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "alloytx.com",
+  "founded": 2017,
+  "logo": {
+    "file": "alloytx.png",
+    "aspect": 3.0,
+    "source": "https://alloytx.com/wp-content/uploads/2025/01/Alloy_Therapeutics_Logos_RGB_logo_white_registered_RGB-2.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:visterra",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1851943/000185194326000001/xslFormDX01/primary_doc.xml"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "customers",
+      "value": 200,
+      "approx": true,
+      "scope": "partners worked with since 2017, more than",
+      "scopeLevel": "world",
+      "asOf": "April 2026",
+      "source": "https://www.1stoncology.com/blog/alloy-therapeutics-announces-40m-series-e-to-scale-tech-enabled-biotech-infrastructure1234664399/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "raised",
+      "value": 40000000,
+      "approx": false,
+      "scope": "Series E round",
+      "scopeLevel": "world",
+      "asOf": "April 2026",
+      "source": "https://www.1stoncology.com/blog/alloy-therapeutics-announces-40m-series-e-to-scale-tech-enabled-biotech-infrastructure1234664399/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Errik Anderson",
+      "title": "Chief Executive Officer and Founder",
+      "source": "https://www.biospace.com/press-releases/alloy-therapeutics-enters-into-multi-target-collaboration-and-license-agreement-with-biogen-for-use-of-alloys-anticlastic-aso-platform",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

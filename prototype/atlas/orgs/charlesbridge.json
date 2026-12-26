@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "charlesbridge",
+  "name": "Charlesbridge",
+  "legalName": "Charlesbridge Publishing, Inc.",
+  "industries": [
+    "media"
+  ],
+  "domain": "charlesbridge.com",
+  "founded": 1980,
+  "logo": {
+    "file": "charlesbridge.png",
+    "aspect": 3.0,
+    "source": "https://www.charlesbridge.com/cdn/shop/files/banner-logo_550x.png?v=1614749337",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "waltham:charlesbridge",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.charlesbridge.com/pages/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Yolanda Scott",
+      "title": "Vice President and Publisher",
+      "source": "https://cbcbooks.org/2026/06/25/imprint-profile-charlesbridge-moves/",
+      "group": "executive",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Charlesbridge's trade children's list took off in 1989 with five nature alphabet books by Jerry Pallotta.",
+      "source": "https://www.publishersweekly.com/article/407722-Slow_Steady_Growth_for_Charlesbridge_at_20.php"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "remix",
+  "name": "100 Forge Road",
+  "type": "lab",
+  "address": "100 Forge Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c6c16b26"
+    ]
+  }
+}

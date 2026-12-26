@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sunlife",
+  "name": "Building 3",
+  "type": "office",
+  "address": "96 Worcester Street, Wellesley Hills",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5132d58e"
+    ]
+  }
+}

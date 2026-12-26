@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "covaris",
+  "name": "Covaris",
+  "legalName": "Covaris, LLC",
+  "industries": [
+    "manufacturing",
+    "biotech"
+  ],
+  "domain": "covaris.com",
+  "founded": 1999,
+  "logo": {
+    "file": "covaris.png",
+    "aspect": 2.37,
+    "source": "https://www.covaris.com/wp-content/themes/covaris/dist/covaris-logo-D0oHxDor.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:covaris",
+      "role": "Headquarters and main manufacturing",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.covaris.com/contact-us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Annemarie Watson",
+      "title": "Chief Executive Officer",
+      "source": "https://www.covaris.com/press-release-from-genomics-to-proteomics-covaris-expands-trucollect-solution-to-support-protein-analysis-in-remote-blood-collection",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "While working out how to break up clumps of beads in 2006, Covaris found its sound-wave method was ideal for shearing DNA.",
+      "source": "https://www.covaris.com/about-covaris/"
+    }
+  ]
+}

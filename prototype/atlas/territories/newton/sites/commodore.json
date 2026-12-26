@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "commodore",
+  "name": "1220 Washington Street",
+  "type": "office",
+  "address": "1220 Washington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "708c00b6"
+    ]
+  }
+}

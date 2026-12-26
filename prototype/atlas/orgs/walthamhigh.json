@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "walthamhigh",
+  "name": "Waltham High School",
+  "legalName": "Waltham High School",
+  "industries": [
+    "education"
+  ],
+  "domain": "walthampublicschools.org",
+  "logo": {
+    "file": "walthamhigh.png",
+    "aspect": 1.0,
+    "source": "https://files.smartsites.parentsquare.com/13149/_variants/contain-400w/header_logo_img_m507ok3iamea8aacdaf.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:walthamhigh",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Waltham_High_School"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 1816,
+      "approx": false,
+      "scope": "school, 2023-24",
+      "scopeLevel": "site",
+      "asOf": "2023",
+      "source": "https://en.wikipedia.org/wiki/Waltham_High_School",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "William Conard",
+      "title": "Principal",
+      "source": "https://en.wikipedia.org/wiki/Waltham_High_School",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The high school that opened in 2024 has 18 career programs, from nursing to auto tech, and a cosmetology lab open to the public.",
+      "date": "2024",
+      "source": "https://www.cbsnews.com/boston/news/waltham-high-school-opening"
+    }
+  ]
+}

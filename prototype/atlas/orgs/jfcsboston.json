@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "jfcsboston",
+  "name": "Jewish Family & Children's Service",
+  "legalName": "Jewish Family & Children's Service of Greater Boston",
+  "industries": [
+    "health"
+  ],
+  "domain": "jfcsboston.org",
+  "founded": 1864,
+  "logo": {
+    "file": "jfcsboston.png",
+    "aspect": 2.35,
+    "source": "https://cdn.craft.cloud/d6189932-7a21-4085-aeba-890d32a61d1a/builds/a387fca6-ee53-41c2-89b1-faa7a583484d/artifacts/images/jfcs-logo.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:jfcsboston",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.jfcsboston.org/about/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 250,
+      "approx": true,
+      "scope": "professional staff, whole agency",
+      "scopeLevel": "territory",
+      "asOf": "2026",
+      "source": "https://www.jfcsboston.org/about/",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Gail Schulman",
+      "title": "Chief Executive Officer",
+      "source": "https://www.jfcsboston.org/about/agency-leadership",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It started in 1864 as the United Hebrew Benevolent Association and has been lending neighbors a hand ever since.",
+      "source": "https://www.bostonglobe.com/metro/regionals/west/2014/04/26/jewish-children-and-family-services-turns/5DMBmSsDYg2JQcRemVaCnJ/story.html"
+    }
+  ]
+}

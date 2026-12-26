@@ -7,6 +7,7 @@
     "venue"
   ],
   "domain": "goreplace.org",
+  "founded": 1935,
   "presences": [
     {
       "site": "waltham:goreplace",
@@ -17,7 +18,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Gavin Kleespies",
+      "title": "Executive Director",
+      "group": "leader",
+      "source": "https://goreplace.org/about/staff",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

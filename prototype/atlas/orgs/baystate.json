@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "baystate",
+  "name": "Baystate Financial",
+  "legalName": "Baystate Financial",
+  "industries": [
+    "investing",
+    "insurer"
+  ],
+  "domain": "baystatefinancial.com",
+  "founded": 1901,
+  "logo": {
+    "file": "baystate.png",
+    "aspect": 3.0,
+    "source": "https://baystatefinancial.com/wp-content/themes/baystate-financial/assets/images/baystate-header-logo-white.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:baystate",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://baystatefinancial.com/baystate-opens-needham-office/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Andrew Cleary",
+      "title": "Managing Partner",
+      "source": "https://baystatefinancial.com/baystate-opens-needham-office/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Baystate Financial says it has been guiding generations of clients for 125 years.",
+      "source": "https://baystatefinancial.com/",
+      "date": "2026"
+    }
+  ]
+}

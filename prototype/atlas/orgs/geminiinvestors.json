@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "geminiinvestors",
+  "name": "Gemini Investors",
+  "legalName": "Gemini Investors",
+  "industries": [
+    "investing"
+  ],
+  "domain": "gemini-investors.com",
+  "founded": 1993,
+  "logo": {
+    "file": "geminiinvestors.png",
+    "aspect": 3.0,
+    "source": "https://www.gemini-investors.com/app/uploads/2023/07/Gemini-Investors-Logo-1.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "newton:climbbio",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.gemini-investors.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "James J. Goodman",
+      "title": "President",
+      "source": "https://www.gemini-investors.com/team",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Gemini says it has invested in more than 180 companies since 1993; one of its May 2026 picks makes tortillas.",
+      "source": "https://www.gemini-investors.com/"
+    }
+  ]
+}

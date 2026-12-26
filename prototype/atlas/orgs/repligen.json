@@ -8,6 +8,7 @@
     "manufacturing"
   ],
   "domain": "repligen.com",
+  "founded": 1981,
   "logo": {
     "file": "repligen.png",
     "aspect": 3.0,
@@ -44,5 +45,12 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Repligen was started in 1981 by two scientists, Alexander Rich and Paul Schimmel.",
+      "source": "https://en.wikipedia.org/wiki/Repligen",
+      "date": "1981"
+    }
+  ]
 }

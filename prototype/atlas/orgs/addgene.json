@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "addgene",
+  "name": "Addgene",
+  "legalName": "Addgene",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "addgene.org",
+  "founded": 2004,
+  "logo": {
+    "file": "addgene.png",
+    "aspect": 1.0,
+    "source": "https://static.addgene.org/addgene-core/7a25b50058/images/favicons/addgene-favicon.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:c4therapeutics",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.addgene.org/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Chonnettia Jones",
+      "title": "President and Executive Director",
+      "source": "https://www.addgene.org/mission/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Addgene began after co-founder Melina Fan, then a graduate student, found plasmids from other labs painfully hard to get.",
+      "source": "https://www.addgene.org/news/cofounder-transition/"
+    }
+  ]
+}

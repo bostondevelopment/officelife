@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bc",
+  "name": "Boston College",
+  "legalName": "Trustees of Boston College",
+  "industries": [
+    "education"
+  ],
+  "domain": "bc.edu",
+  "founded": 1863,
+  "logo": {
+    "file": "bc.png",
+    "aspect": 1.0,
+    "source": "https://www.bc.edu/etc/designs/bc-web/favicon-apple-touch.ico"
+  },
+  "presences": [
+    {
+      "site": "newton:bc",
+      "role": "Main campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bc.edu/bc-web/schools/lynch-school.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 14827,
+      "approx": false,
+      "scope": "whole university, undergraduate plus graduate enrollment",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.bc.edu/bc-web/about/bc-facts.html",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "endowment",
+      "value": 5190000000,
+      "approx": true,
+      "scope": "university endowment, fiscal year ended May 31, 2026",
+      "scopeLevel": "world",
+      "asOf": "May 2026",
+      "source": "https://bcheights.com/233027/news/boston-colleges-endowment-grew-20-percent-to-5-19-billion-in-fiscal-year-2026/",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "John T. Butler, S.J.",
+      "title": "President",
+      "source": "https://www.bc.edu/content/bc-web/about/john-butler.html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Boston College opened in 1864 in Boston's South End with three teachers and 22 students.",
+      "source": "https://www.bc.edu/content/bc-web/sites/inauguration/about-boston-college/history-of-boston-college.html"
+    }
+  ]
+}

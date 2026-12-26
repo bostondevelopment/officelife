@@ -1,0 +1,90 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "modex",
+   "to": "candel",
+   "type": "people",
+   "label": "shares a leader with",
+   "detail": "ModeX CEO Gary Nabel sits on the board of Candel Therapeutics.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.modextherapeutics.com/team-member/gary-nabel/",
+   "how": "opened page"
+  },
+  {
+   "from": "sanofi",
+   "to": "modex",
+   "type": "people",
+   "label": "had ModeX's CEO as science chief",
+   "detail": "Gary Nabel was Sanofi's Chief Scientific Officer from 2012 to 2020, before co-founding ModeX.",
+   "since": "2012",
+   "until": "2020",
+   "current": false,
+   "source": "https://www.modextherapeutics.com/team-member/gary-nabel/",
+   "how": "opened page"
+  },
+  {
+   "from": "modex",
+   "to": "merck",
+   "type": "partner",
+   "label": "develops a vaccine with",
+   "detail": "ModeX and Merck agreed to develop an Epstein-Barr virus vaccine.",
+   "since": "2023",
+   "until": null,
+   "current": true,
+   "source": "https://www.merck.com/bdl_item/opko-healths-modex-therapeutics-enters-into-exclusive-worldwide-license-and-collaboration-agreement-with-merck/",
+   "how": "opened page"
+  },
+  {
+   "from": "sunlife",
+   "to": "sapers",
+   "type": "people",
+   "label": "employed the founder of",
+   "detail": "Sapers & Wallack's founder, Abe Sapers, was a Sun Life agent before starting his own firm in 1932.",
+   "since": null,
+   "until": "1932",
+   "current": false,
+   "source": "https://www.sapers-wallack.com/our-story/",
+   "how": "opened page"
+  },
+  {
+   "from": "ibm",
+   "to": "paloaltonetworks",
+   "type": "partner",
+   "label": "teams up on security with",
+   "detail": "In May 2024 IBM and Palo Alto Networks announced a partnership on AI-powered security, with IBM Consulting delivering services.",
+   "since": "2024",
+   "until": null,
+   "current": true,
+   "source": "https://newsroom.ibm.com/2024-05-15-Palo-Alto-Networks-and-IBM-to-Jointly-Provide-AI-powered-Security-Offerings-IBM-to-Deliver-Security-Consulting-Services-Across-Palo-Alto-Networks-Security-Platforms",
+   "how": "opened page"
+  },
+  {
+   "from": "philips",
+   "to": "siemensevr",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Philips bought preferred shares in Corindus, the robot maker now in Siemens Healthineers, in 2011 and 2012.",
+   "since": "2011",
+   "until": "2019",
+   "current": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/0001528557/000119312515112118/d880842d10k.htm",
+   "how": "opened page"
+  },
+  {
+   "from": "xenon",
+   "to": "merck",
+   "type": "partner",
+   "label": "ran heart research with",
+   "detail": "In 2009 Xenon and Merck announced a research collaboration on cardiovascular disease.",
+   "since": "2009",
+   "until": null,
+   "current": false,
+   "source": "https://www.technologynetworks.com/genomics/news/xenon-enters-cardiovascular-disease-collaboration-with-merck-214273",
+   "how": "opened page"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wbgamesboston",
+  "name": "Warner Bros. Games Boston",
+  "legalName": "Warner Bros. Games Boston",
+  "industries": [
+    "software"
+  ],
+  "domain": "wbgames.com",
+  "founded": 1994,
+  "logo": {
+    "file": "wbgamesboston.png",
+    "aspect": 3.0,
+    "source": "https://cdn.wbgames.com/static/wb-games-logo-h.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:candel",
+      "role": "Studio",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bulfinch.com/blog/office-lab-space-for-lease-needham-117-kendrick-street/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Matt Read",
+      "title": "Vice President and Studio Head",
+      "source": "https://www.webwire.com/ViewPressRel.asp?aId=355667",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The studio began in 1994 as CyberSpace; its first game, the online fantasy world Asheron's Call, arrived in 1999.",
+      "source": "https://en.wikipedia.org/wiki/WB_Games_Boston"
+    }
+  ]
+}

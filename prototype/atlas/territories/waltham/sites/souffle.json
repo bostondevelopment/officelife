@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "souffle",
+  "name": "250 Arsenal Street",
+  "type": "lab",
+  "address": "250 Arsenal Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "69d2d88c"
+    ]
+  }
+}

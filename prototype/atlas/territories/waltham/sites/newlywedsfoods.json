@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newlywedsfoods",
+  "name": "70-80 Grove Street",
+  "type": "factory",
+  "address": "70-80 Grove Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "03fa01f4"
+    ]
+  }
+}

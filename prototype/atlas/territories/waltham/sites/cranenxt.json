@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cranenxt",
+  "name": "950 Winter Street",
+  "type": "office",
+  "address": "950 Winter Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "938d9dd2"
+    ]
+  }
+}

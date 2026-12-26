@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "werfen",
+  "name": "Werfen Technology Center",
+  "type": "factory",
+  "address": "180 Hartwell Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b4e7f93c"
+    ]
+  }
+}

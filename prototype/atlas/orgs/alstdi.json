@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "alstdi",
+  "name": "ALS Therapy Development Institute",
+  "legalName": "ALS Therapy Development Institute",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "als.net",
+  "founded": 1999,
+  "logo": {
+    "file": "alstdi.png",
+    "aspect": 1.23,
+    "source": "https://www.als.net/images/logos-shared/als-tdi-logo-stacked-mobile.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:nesn",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.als.net/news/a-turning-point-for-als-research-our-next-step-forward/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Fernando Vieira",
+      "title": "CEO",
+      "source": "https://www.als.net/About-ALS-TDI/ALS-TDI-History/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Says it was the first nonprofit biotech in any disease to take its own potential treatment through FDA review into a trial (2018).",
+      "source": "https://www.als.net/About-ALS-TDI/ALS-TDI-History/"
+    }
+  ]
+}

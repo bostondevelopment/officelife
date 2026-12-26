@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "life-time-center-former-atrium-mall",
+  "name": "Life Time Center (former Atrium Mall)",
+  "type": "office",
+  "address": "300 Boylston Street, Newton, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "288128a7"
+    ]
+  }
+}

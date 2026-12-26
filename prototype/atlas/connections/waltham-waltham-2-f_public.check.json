@@ -1,0 +1,13 @@
+[
+ {
+  "i": 0,
+  "from": "csw",
+  "to": "harvard",
+  "verdict": "confirmed",
+  "source": "https://en.wikipedia.org/wiki/Arthur_Gilman_(educator)",
+  "how": "opened page",
+  "new": {
+   "current": false
+  }
+ }
+]

@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "unitedelectric",
+  "name": "United Electric Controls",
+  "legalName": "United Electric Controls Co.",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "ueonline.com",
+  "founded": 1931,
+  "logo": {
+    "file": "unitedelectric.png",
+    "aspect": 1.43,
+    "source": "https://eadn-wc01-4348510.nxedge.io/wp-content/uploads/icon-ue-300x300.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:unitedelectric",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.ueonline.com/about-ue/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 1931 its founders paired the newly invented microswitch with a bellows to make the first snap-action pressure switch, it says.",
+      "source": "https://www.ueonline.com/about-ue/"
+    }
+  ]
+}

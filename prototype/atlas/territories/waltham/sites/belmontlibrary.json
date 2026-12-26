@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "belmontlibrary",
+  "name": "336 Concord Avenue, Belmont",
+  "type": "library",
+  "address": "336 Concord Avenue, Belmont",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "15b6028e"
+    ]
+  }
+}

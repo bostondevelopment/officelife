@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newtoncity",
+  "name": "Newton City Hall and War Memorial",
+  "type": "civic",
+  "address": "1000 Commonwealth Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e581f0b7"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "allnewton",
+  "name": "All Newton Music School",
+  "legalName": "All Newton Music School",
+  "industries": [
+    "education",
+    "venue"
+  ],
+  "domain": "allnewton.org",
+  "founded": 1911,
+  "logo": {
+    "file": "allnewton.png",
+    "aspect": 1.0,
+    "source": "https://images.squarespace-cdn.com/content/v1/686d287dbc5b47700eb53d57/2ce26d0f-53cd-4a65-859e-c65986943896/ANMS-Logo-White-Background-46.png?format=1500w"
+  },
+  "presences": [
+    {
+      "site": "newton:allnewton",
+      "role": "Music school",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.allnewton.org/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 1100,
+      "approx": true,
+      "scope": "learners of all ages",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.allnewton.org/",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Evan M. Haas",
+      "title": "Executive Director",
+      "source": "https://www.allnewton.org/administration",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "This community music school has been going since 1911, and it started with five immigrant violin students.",
+      "source": "https://www.allnewton.org/"
+    }
+  ]
+}

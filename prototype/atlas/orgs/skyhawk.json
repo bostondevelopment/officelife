@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "skyhawk",
+  "name": "Skyhawk Therapeutics",
+  "legalName": "Skyhawk Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "skyhawktx.com",
+  "founded": 2018,
+  "logo": {
+    "file": "skyhawk.png",
+    "aspect": 3.0,
+    "source": "https://cdn.prod.website-files.com/6a79db26db17270ba01110b3/6a95d71e25e4b3ce9a9df04f_logo-footer.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:cogent",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.skyhawktx.com/contact"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 100,
+      "approx": true,
+      "scope": "whole company, about",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.skyhawktx.com/about-us/leadership",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Bill Haney",
+      "title": "Co-founder, Chief Executive Officer and Chairman",
+      "source": "https://www.skyhawktx.com/about-us/leadership",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Skyhawk chief Bill Haney started his first company as a college freshman, building air pollution control systems for power plants.",
+      "source": "https://www.skyhawktx.com/about-us/leadership"
+    }
+  ]
+}

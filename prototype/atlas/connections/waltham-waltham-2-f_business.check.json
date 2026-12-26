@@ -1,0 +1,24 @@
+[
+ {
+  "i": 0,
+  "from": "athenahealth",
+  "to": "devoted",
+  "verdict": "confirmed",
+  "source": "https://medcitynews.com/2017/10/athenahealth-cofounders-launch-insurance-startup-aimed-medicare-advantage-members/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "callminer",
+  "to": "microsoft",
+  "verdict": "corrected",
+  "new": {
+   "source": "https://callminer.com/news/press-releases/callminer-collaborates-with-microsoft-to-enhance-advanced-conversation-analytics-capabilities",
+   "how": "opened page",
+   "detail": "CallMiner announced a collaboration and integration with Microsoft Dynamics 365 Contact Center in June 2025."
+  },
+  "source": "https://callminer.com/news/press-releases/callminer-collaborates-with-microsoft-to-enhance-advanced-conversation-analytics-capabilities",
+  "how": "opened CallMiner's own release dated 2025-06-09"
+ }
+]

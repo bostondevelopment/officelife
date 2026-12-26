@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "from": "harvard",
+  "to": "addgene",
+  "verdict": "confirmed",
+  "source": "https://www.addgene.org/news/cofounder-transition/",
+  "how": "opened page: graduate student in Bruce Spiegelman's Harvard lab",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "hms",
+  "to": "tectonic",
+  "verdict": "confirmed",
+  "source": "https://www.biospace.com/tectonic-therapeutic-launches-with-80-million-series-a-financing-to-transform-the-discovery-of-novel-g-protein-coupled-receptor-gpcr-targeted-therapies",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "mgb",
+  "to": "mclean",
+  "verdict": "confirmed",
+  "source": "https://www.massgeneralbrigham.org/en/about/mclean-hospital",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "mclean",
+  "to": "hms",
+  "verdict": "confirmed",
+  "source": "https://www.massgeneralbrigham.org/en/about/mclean-hospital",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "lilly",
+  "to": "affinia",
+  "verdict": "corrected",
+  "source": "https://www.pharmaceutical-technology.com/news/affinia-gene-therapy",
+  "how": "opened page: Lilly joined as a new investor, 8 Oct 2025",
+  "new": {
+   "source": "https://www.pharmaceutical-technology.com/news/affinia-gene-therapy",
+   "how": "opened page"
+  }
+ }
+]

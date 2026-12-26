@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wcvb",
+  "name": "WCVB Channel 5 Building",
+  "type": "studio",
+  "address": "5 TV Place",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f65bfc07"
+    ]
+  }
+}

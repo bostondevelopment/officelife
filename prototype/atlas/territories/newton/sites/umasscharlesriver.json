@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "umasscharlesriver",
+  "name": "UMass Amherst Charles River Campus",
+  "type": "university",
+  "address": "100 Carlson Avenue, Newton",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "a1a6297d"
+    ],
+    "landmark": "e866c182"
+  }
+}

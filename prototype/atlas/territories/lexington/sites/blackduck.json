@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "blackduck",
+  "name": "800 District Avenue",
+  "type": "office",
+  "address": "800 District Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "be3921b2"
+    ]
+  }
+}

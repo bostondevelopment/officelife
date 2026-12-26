@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "arlingtonhigh",
+  "name": "Arlington High School (New Building)",
+  "type": "school",
+  "address": "869 Massachusetts Avenue, Arlington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "286d72b1"
+    ]
+  }
+}

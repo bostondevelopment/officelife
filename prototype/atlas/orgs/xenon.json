@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "xenon",
+  "name": "Xenon Pharmaceuticals",
+  "legalName": "Xenon Pharmaceuticals Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "xenon-pharma.com",
+  "founded": 1996,
+  "logo": {
+    "file": "xenon.png",
+    "aspect": 3.0,
+    "source": "https://xenon-pharma.com/_next/image?url=%2Fimages%2Fglobal%2Fxenon-logo-dark.webp&w=1080&q=75",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "newton:candel",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.xenon-pharma.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 370,
+      "approx": false,
+      "scope": "whole company, December 31, 2025",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526076650/xene-20251231.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ian Mortimer",
+      "title": "President and Chief Executive Officer",
+      "source": "https://www.biospace.com/press-releases/ian-mortimer-receives-the-2026-bloom-burton-award",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Xenon's CEO Ian Mortimer was named the 2026 Bloom Burton Award winner for contributions to Canada's innovative health care industry.",
+      "source": "https://www.biospace.com/press-releases/ian-mortimer-receives-the-2026-bloom-burton-award",
+      "date": "2026-09"
+    }
+  ]
+}

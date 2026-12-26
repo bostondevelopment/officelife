@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hbre",
+  "name": "404 Wyman Street",
+  "type": "office",
+  "address": "404 Wyman Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0c9b96a7"
+    ]
+  }
+}

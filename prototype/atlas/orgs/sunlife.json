@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sunlife",
+  "name": "Sun Life U.S.",
+  "legalName": "Sun Life Assurance Company of Canada",
+  "industries": [
+    "insurer"
+  ],
+  "domain": "sunlife.com",
+  "founded": 1895,
+  "presences": [
+    {
+      "site": "newton:sunlife",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://reports.adviserinfo.sec.gov/reports/ADV/109684/PDF/109684.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1300,
+      "approx": true,
+      "scope": "Wellesley office",
+      "scopeLevel": "site",
+      "asOf": "December 2025",
+      "source": "https://finviz.com/news/246025/sun-life-us-named-a-top-place-to-work-by-the-boston-globe-for-eighth-consecutive-year",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "David Healy",
+      "title": "President, Sun Life U.S.",
+      "source": "https://finviz.com/news/425245/sunlife-us-names-stephanie-shields-as-new-head-of-group-benefits",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Every Celtics dunk in November sends $1,000 from Sun Life to a YMCA of Greater Boston health program.",
+      "source": "https://www.nba.com/celtics/sunlifedunk4diabetes",
+      "date": "2026-11"
+    }
+  ]
+}

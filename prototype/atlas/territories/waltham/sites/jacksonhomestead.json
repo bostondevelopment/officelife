@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "jacksonhomestead",
+  "name": "527 Washington Street, Newton",
+  "type": "museum",
+  "address": "527 Washington Street, Newton",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b4e1cf2c"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "needhamhigh",
+  "name": "Needham High School",
+  "legalName": "Needham High School",
+  "industries": [
+    "education"
+  ],
+  "domain": "needham.k12.ma.us",
+  "logo": {
+    "file": "needhamhigh.png",
+    "aspect": 1.0,
+    "source": "https://cdnsm5-ss13.sharpschool.com/UserFiles/Servers/Server_64429/Image/School-Logo/NPSLogo-WhiteNoText.png"
+  },
+  "presences": [
+    {
+      "site": "newton:needhamhigh",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://needham.k12.ma.us/contact_us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Aaron Sicotte",
+      "title": "Principal",
+      "source": "https://needham.k12.ma.us/contact_us",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Astronaut Suni Williams graduated from Needham High in 1983 and went on to fly to space.",
+      "source": "https://www.usna.edu/Notables/Bios/1987williams.php"
+    }
+  ]
+}

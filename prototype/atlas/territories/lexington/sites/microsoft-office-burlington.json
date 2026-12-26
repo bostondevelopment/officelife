@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "microsoft-office-burlington",
+  "name": "Microsoft Office Burlington",
+  "type": "office",
+  "address": "5 Wayside Road, Burlington, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "906a4d8e"
+    ]
+  }
+}

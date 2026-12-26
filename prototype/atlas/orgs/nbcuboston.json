@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "nbcuboston",
+  "name": "NBC10 Boston",
+  "legalName": "NBC10 Boston",
+  "industries": [
+    "media"
+  ],
+  "domain": "nbcboston.com",
+  "founded": 2017,
+  "logo": {
+    "file": "nbcuboston.png",
+    "aspect": 3.0,
+    "source": "https://media.nbcboston.com/2024/08/WBTS_station_logo_light.png?fit=272%2C58&#038;quality=85&#038;strip=all",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "newton:nbcuboston",
+      "role": "Studios",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.nbcboston.com/news/local/nbc10-boston-about-us/2834500/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "NBC10 Boston, Telemundo Boston and NBC Sports Boston share a Needham media center with six production studios.",
+      "source": "https://www.nbcboston.com/news/local/nbcu-boston-media-center-opens-today-what-it-means-for-you/2062035/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cogent",
+  "name": "180 Third Avenue",
+  "type": "office",
+  "address": "180 Third Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "98e8240e"
+    ]
+  }
+}

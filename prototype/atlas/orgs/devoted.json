@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "devoted",
+  "name": "Devoted Health",
+  "legalName": "Devoted Health, Inc.",
+  "industries": [
+    "insurer",
+    "health"
+  ],
+  "domain": "devoted.com",
+  "founded": 2017,
+  "logo": {
+    "file": "devoted.png",
+    "aspect": 1.0,
+    "source": "https://devoted-health-2020.cdn.prismic.io/devoted-health-2020/d8_Jer9nBs5YYBs7_logo-farm-test-3.svg?fit=max"
+  },
+  "presences": [
+    {
+      "site": "waltham:devoted",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=Devoted*&state=MA"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "members",
+      "value": 466000,
+      "approx": true,
+      "scope": "members, whole company, 29 states",
+      "scopeLevel": "country",
+      "asOf": "January 2026",
+      "source": "https://www.devoted.com/resources/2026-growth",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 2000,
+      "approx": true,
+      "scope": "2,000+, whole company",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://devoted.com/careers/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ed Park",
+      "title": "Co-founder and CEO",
+      "source": "https://www.devoted.com/resources/2026-growth",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Co-founders Todd and Ed Park, also athenahealth co-founders, gave Devoted an aim: treat members as they would their own moms and dads.",
+      "source": "https://medcitynews.com/2017/10/athenahealth-cofounders-launch-insurance-startup-aimed-medicare-advantage-members/"
+    }
+  ]
+}

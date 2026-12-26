@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "belmontlibrary",
+  "name": "Belmont Public Library",
+  "legalName": "Belmont Public Library",
+  "industries": [
+    "government"
+  ],
+  "domain": "belmontpubliclibrary.net",
+  "founded": 1868,
+  "logo": {
+    "file": "belmontlibrary.png",
+    "aspect": 1.0,
+    "source": "https://belmontpubliclibrary.net/wp-content/uploads/2025/09/Belmont-LogoMark-Large.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:belmontlibrary",
+      "role": "Library",
+      "status": "open",
+      "rank": 60,
+      "source": "https://belmontvoice.org/library-opens-to-joyous-community-celebration/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Peter Struzziero",
+      "title": "Library Director",
+      "source": "https://belmontvoice.org/library-opens-to-joyous-community-celebration/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "About 5,200 people turned out for the new library's opening weekend in January 2026.",
+      "source": "https://belmontvoice.org/library-opens-to-joyous-community-celebration/"
+    }
+  ]
+}

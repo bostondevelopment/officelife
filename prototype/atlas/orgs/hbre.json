@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hbre",
+  "name": "Hobbs Brook Real Estate",
+  "legalName": "Hobbs Brook Real Estate, LLC",
+  "industries": [
+    "investing"
+  ],
+  "domain": "hobbsbrook.com",
+  "logo": {
+    "file": "hbre.png",
+    "aspect": 1.0,
+    "source": "https://hobbsbrook.com/wp-content/themes/hobbsbrook/assets/images/hb-fav-icon.jpg"
+  },
+  "presences": [
+    {
+      "site": "waltham:hbre",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://hobbsbrook.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Peter Gottlieb",
+      "title": "President and Chief Executive Officer",
+      "source": "https://nerej.com/gottlieb-named-president-and-ceo-at-hobbs-brook-real-estate-llc",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "One of Route 128's early office park builders, it put up its first office building in Waltham in 1954, at 225 Wyman Street.",
+      "date": "1954",
+      "source": "https://bankerandtradesman.com/a-buy-and-hold-forever-strategy-in-the-suburbs/"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newtoncountryday",
+  "name": "Newton Country Day School",
+  "legalName": "Newton Country Day School of the Sacred Heart",
+  "industries": [
+    "education"
+  ],
+  "domain": "newtoncountryday.org",
+  "founded": 1880,
+  "presences": [
+    {
+      "site": "newton:newtoncountryday",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgtypecode=11&orgcode=02070845"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 372,
+      "approx": false,
+      "scope": "this school, grades 5-12",
+      "scopeLevel": "site",
+      "asOf": "2024-25",
+      "source": "https://resources.finalsite.net/images/v1730993247/newtoncountrydayorg/fd8lkar27owqaurfpxhu/NewtonCountryDaySchoolProfile2024-25.pdf",
+      "status": "corrected",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jessica Hooper",
+      "title": "Head of School",
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgtypecode=11&orgcode=02070845",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It began in 1880 in Boston's South End and moved to Newton's Loren Towle estate in December 1925.",
+      "source": "https://en.wikipedia.org/wiki/Newton_Country_Day_School"
+    }
+  ]
+}

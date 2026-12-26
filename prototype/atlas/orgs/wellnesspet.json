@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wellnesspet",
+  "name": "Wellness Pet Company",
+  "legalName": "Wellness Pet, LLC",
+  "industries": [
+    "brand"
+  ],
+  "domain": "wellnesspet.com",
+  "founded": 1926,
+  "logo": {
+    "file": "wellnesspet.png",
+    "aspect": 3.0,
+    "source": "https://www.wellnesspet.com/wp-content/uploads/2021/12/logo-new.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:wellnesspet",
+      "role": "Headquarters (home office)",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.wellnesspetfood.com/contact-us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Reed Howlett",
+      "title": "Chief Executive Officer",
+      "source": "https://www.prnewswire.com/news-releases/wellness-pet-company-names-allyson-borozan-chief-marketing-officer-302768896.html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Old Mother Hubbard dog treats trace back to an 1873 Gloucester bakery that made hardtack sea biscuits, the company says.",
+      "source": "https://www.wellnesspet.com/our-story"
+    }
+  ]
+}

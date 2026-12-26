@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "fbra",
+  "name": "2227 Washington Street",
+  "type": "office",
+  "address": "2227 Washington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d9956acb"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "watertownhigh",
+  "name": "Watertown High School",
+  "type": "school",
+  "address": "50 Columbia Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "12929193"
+    ]
+  }
+}

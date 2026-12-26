@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newlywedsfoods",
+  "name": "Newly Weds Foods",
+  "legalName": "Newly Weds Foods",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "newlywedsfoods.com",
+  "founded": 1932,
+  "logo": {
+    "file": "newlywedsfoods.png",
+    "aspect": 1.0,
+    "source": "https://www.newlywedsfoods.com/wp-content/uploads/2023/01/Newly-Weds_Logo-favicon.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:newlywedsfoods",
+      "role": "Factory",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.linkedin.com/company/newlywedsfoods"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The company takes its name from the founder's 1932 'Newly Weds' dessert, a roll of sheet cake and ice cream.",
+      "source": "https://www.referenceforbusiness.com/history/Mi-Nu/Newly-Weds-Foods-Inc.html"
+    }
+  ]
+}

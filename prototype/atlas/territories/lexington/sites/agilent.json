@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "agilent",
+  "name": "Agilent Lexington",
+  "type": "factory",
+  "address": "121 Hartwell Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "dfdf33b0"
+    ]
+  }
+}

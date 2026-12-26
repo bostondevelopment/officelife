@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cogent",
+  "name": "Cogent Biosciences",
+  "legalName": "Cogent Biosciences, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "cogentbio.com",
+  "founded": 2014,
+  "logo": {
+    "file": "cogent.png",
+    "aspect": 2.06,
+    "source": "https://www.cogentbio.com/wp-content/uploads/logo-footer-cogent.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:cogent",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.cogentbio.com/about/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 258,
+      "approx": false,
+      "scope": "whole company, 31 December 2025",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526053334/cogt-20251231.htm",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Andrew Robbins",
+      "title": "Chief Executive Officer and President",
+      "source": "https://www.cogentbio.com/about/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Cogent's first medicine, EKITNA, was approved in November 2026, the first new treatment for its GIST setting in over 20 years.",
+      "source": "https://finviz.com/news/426900/cogent-biosciences-announces-fda-approval-and-launch-of-ekitna-bezuclastinib-for-the-treatment-of-patients-with-gastrointestinal-stromal-tumors-gist-who-have-received-prior-treatment-with-imatinib",
+      "date": "2026-11"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wellnesspet",
+  "name": "77 South Bedford Street, Suite 500",
+  "type": "office",
+  "address": "77 South Bedford Street, Suite 500",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "799a73ee"
+    ]
+  }
+}

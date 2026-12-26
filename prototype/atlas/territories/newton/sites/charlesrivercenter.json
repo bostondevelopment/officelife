@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "charlesrivercenter",
+  "name": "59 East Militia Heights Drive",
+  "type": "office",
+  "address": "59 East Militia Heights Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "87b87edf"
+    ]
+  }
+}

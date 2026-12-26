@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "reagle",
+  "name": "Former Waltham High School",
+  "type": "hall",
+  "address": "617 Lexington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "47a281c1"
+    ]
+  }
+}

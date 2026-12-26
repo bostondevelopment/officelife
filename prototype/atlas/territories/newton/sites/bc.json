@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bc",
+  "name": "Boston College",
+  "type": "university",
+  "address": "140 Commonwealth Avenue, Chestnut Hill",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "ed883a8d"
+    ],
+    "landmark": "4ff6745b"
+  }
+}

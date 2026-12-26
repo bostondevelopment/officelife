@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wcvb",
+  "name": "WCVB Channel 5",
+  "legalName": "WCVB Channel 5",
+  "industries": [
+    "media"
+  ],
+  "domain": "wcvb.com",
+  "founded": 1972,
+  "logo": {
+    "file": "wcvb.png",
+    "aspect": 1.0,
+    "source": "https://htv-prod-media.s3.amazonaws.com/htv_default_image/wcvb/favicon.png?resize=16:16"
+  },
+  "presences": [
+    {
+      "site": "newton:wcvb",
+      "role": "Studios",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.wcvb.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Andrew Vrees",
+      "title": "President and General Manager",
+      "source": "https://www.wcvb.com/contact",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "WCVB's studios are in a former International Harvester sales and service building beside Route 128.",
+      "source": "https://en.wikipedia.org/wiki/WCVB-TV"
+    }
+  ]
+}

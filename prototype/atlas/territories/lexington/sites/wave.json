@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wave",
+  "name": "115 Hartwell Avenue",
+  "type": "lab",
+  "address": "115 Hartwell Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "16b65d92"
+    ]
+  }
+}

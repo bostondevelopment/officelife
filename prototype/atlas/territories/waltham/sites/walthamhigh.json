@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "walthamhigh",
+  "name": "554 Lexington Street",
+  "type": "school",
+  "address": "554 Lexington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "de16f314"
+    ]
+  }
+}

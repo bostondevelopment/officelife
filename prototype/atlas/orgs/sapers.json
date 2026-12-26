@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sapers",
+  "name": "Sapers & Wallack",
+  "legalName": "Sapers & Wallack, Inc.",
+  "industries": [
+    "insurer"
+  ],
+  "domain": "sapers-wallack.com",
+  "founded": 1932,
+  "presences": [
+    {
+      "site": "newton:sapers",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sapers-wallack.com/our-story/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Aviva Sapers",
+      "title": "Chief Executive Officer",
+      "source": "https://www.sapers-wallack.com/our-story/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Abe Sapers, a Sun Life agent, struck out on his own in 1932; his granddaughter Aviva now runs the firm.",
+      "source": "https://www.sapers-wallack.com/our-story/"
+    }
+  ]
+}

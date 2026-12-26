@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wcacwaltham",
+  "name": "400 Main Street",
+  "type": "studio",
+  "address": "400 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "eff095f5"
+    ]
+  }
+}

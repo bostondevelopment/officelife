@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "villagebank",
+  "name": "320 Needham Street, Suite 200",
+  "type": "office",
+  "address": "320 Needham Street, Suite 200",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a215f4d5"
+    ]
+  }
+}

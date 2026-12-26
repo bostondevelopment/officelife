@@ -1,0 +1,71 @@
+[
+ {
+  "i": 0,
+  "from": "bc",
+  "to": "stjohnsseminary",
+  "verdict": "confirmed",
+  "source": "https://www.sjs.edu/history",
+  "how": "opened page",
+  "new": {
+   "current": false
+  }
+ },
+ {
+  "i": 1,
+  "from": "newtonnorth",
+  "to": "newtonsouth",
+  "verdict": "confirmed",
+  "source": "https://ligerbots.org/about/",
+  "how": "opened page",
+  "note": "Team 2877 had a 2026 season (thebluealliance.com).",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "newtoncity",
+  "to": "newtonlibrary",
+  "verdict": "corrected",
+  "source": "https://en.wikipedia.org/wiki/Newton_Free_Library",
+  "how": "opened page",
+  "new": {
+   "since": null,
+   "detail": "The Newton Free Library is a city department, with a board of trustees appointed by the mayor.",
+   "source": "https://en.wikipedia.org/wiki/Newton_Free_Library",
+   "how": "opened page"
+  },
+  "note": "'Since 1875' is unproven (a search lead points to an 1876 transfer act); newtonma.gov refuses automated reading."
+ },
+ {
+  "i": 3,
+  "from": "newtoncity",
+  "to": "newtonnorth",
+  "verdict": "confirmed",
+  "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgtypecode=6&orgcode=02070505",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "rmr",
+  "to": "royalsonesta",
+  "verdict": "corrected",
+  "source": "https://www.sec.gov/Archives/edgar/data/945394/000094539426000036/svcinvestorpresentation_.htm",
+  "how": "opened page",
+  "new": {
+   "label": "manages the owner of",
+   "detail": "RMR manages Service Properties Trust, which counts the Royal Sonesta Cambridge among its hotels.",
+   "source": "https://www.sec.gov/Archives/edgar/data/945394/000094539426000036/svcinvestorpresentation_.htm",
+   "how": "opened page"
+  },
+  "note": "Fair link, and stronger than drafted. SVC's 2026 presentation lists 'Royal Sonesta Cambridge, MA (400 Keys)' as retained and RMR as SVC's external manager. sonesta.com shows the hotel is still a Sonesta (parent: Sonesta International Hotels Corporation), and the RMR 10-K says RMR also serves Sonesta. The SVC filing covers asset sales and finances; it is the plain filing, not a news story."
+ },
+ {
+  "i": 5,
+  "from": "stjohnsseminary",
+  "to": "catholictv",
+  "verdict": "confirmed",
+  "source": "https://www.sjs.edu/news/archbishop-richard-henning-appoints-bishop-robert-p-reed-as-23rd-rector-of-saint-johns-seminary",
+  "how": "opened page",
+  "new": {}
+ }
+]

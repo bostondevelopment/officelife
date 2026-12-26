@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "paytronix",
+  "name": "Cityside One",
+  "type": "office",
+  "address": "1075 Main Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2f9dd4ac"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "anika",
+  "name": "Anika",
+  "legalName": "Anika Therapeutics, Inc.",
+  "industries": [
+    "biotech",
+    "health",
+    "manufacturing"
+  ],
+  "domain": "anika.com",
+  "founded": 1992,
+  "logo": {
+    "file": "anika.png",
+    "aspect": 3.0,
+    "source": "https://anika.com/wp-content/uploads/2025/12/anika-logo-white.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:anika",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/898437/000117184326007649/f8k_112326.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 235,
+      "approx": false,
+      "scope": "full-time, United States and Europe",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/898437/000117184326001275/anik20251231_10k.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Steve Griffin",
+      "title": "President and CEO",
+      "source": "https://biospace.com/press-releases/anika-reports-third-quarter-2026-financial-results",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Anika's Hyvisc, a joint treatment for horses, has been distributed with Boehringer Ingelheim's animal health business since 1995.",
+      "source": "https://anika.com/about/our-story/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sharkninja",
+  "name": "89 A Street",
+  "type": "office",
+  "address": "89 A Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "dfaa8aea"
+    ]
+  }
+}

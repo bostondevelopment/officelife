@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "beaver",
+  "name": "Beaver Country Day School",
+  "legalName": "Beaver Country Day School, Inc.",
+  "industries": [
+    "education"
+  ],
+  "domain": "bcdschool.org",
+  "founded": 1920,
+  "logo": {
+    "file": "beaver.png",
+    "aspect": 1.0,
+    "source": "https://bcdschool.org/wp-content/uploads/2024/08/B-in-Circle.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:beaver",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://bcdschool.org/who-we-are/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 455,
+      "approx": true,
+      "scope": "grades 6 to 12",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://bcdschool.org/who-we-are/",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sarah Pelmas",
+      "title": "Interim Head of School",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Beaver is named for Beaver Place in Boston, where it began, a street name with a link back to a Boston Tea Party ship.",
+      "source": "https://en.wikipedia.org/wiki/Beaver_Country_Day_School"
+    }
+  ]
+}

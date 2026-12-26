@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "abinitio",
+  "name": "201 Spring Street, Lexington",
+  "type": "office",
+  "address": "201 Spring Street, Lexington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3d65e28e"
+    ]
+  }
+}

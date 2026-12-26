@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cardurion",
+  "name": "Cardurion Pharmaceuticals",
+  "legalName": "Cardurion Pharmaceuticals, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "cardurion.com",
+  "founded": 2017,
+  "logo": {
+    "file": "cardurion.png",
+    "aspect": 3.0,
+    "source": "https://cardurion.com/wp-content/themes/Cardu25/images/cardurion_logo.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:cardurion",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.cardurion.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 500000000,
+      "approx": true,
+      "scope": "total raised since 2017 ('over $500 million')",
+      "scopeLevel": "world",
+      "asOf": "July 2024",
+      "source": "https://www.genengnews.com/topics/drug-discovery/cardurion-builds-cardiovascular-pipeline-with-260m-series-b-financing/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Charlotte Newman",
+      "title": "Chief Executive Officer",
+      "source": "https://www.cardurion.com/about/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Cardurion began in 2017 in a deal with Takeda, and still runs research in Shonan, Japan, from that founding.",
+      "source": "https://www.genengnews.com/topics/drug-discovery/cardurion-builds-cardiovascular-pipeline-with-260m-series-b-financing/"
+    }
+  ]
+}

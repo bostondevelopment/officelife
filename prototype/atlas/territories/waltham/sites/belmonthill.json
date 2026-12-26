@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "belmonthill",
+  "name": "Jordan Athletic Center",
+  "type": "school",
+  "address": "350 Prospect Street, Belmont",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a373fe4c"
+    ]
+  }
+}

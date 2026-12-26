@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "globalpartners",
+  "name": "275 Grove Street",
+  "type": "office",
+  "address": "275 Grove Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7f5f1b26"
+    ]
+  }
+}

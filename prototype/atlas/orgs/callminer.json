@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "callminer",
+  "name": "CallMiner",
+  "legalName": "CallMiner, Inc.",
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "domain": "callminer.com",
+  "founded": 2002,
+  "logo": {
+    "file": "callminer.png",
+    "aspect": 1.11,
+    "source": "https://callminer.com/images/favicons/apple-touch-icon.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:lionbridge",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://callminer.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jeff Gallino",
+      "title": "Founder and CEO",
+      "source": "https://callminer.com/ccw",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "CallMiner began in 2002 by analyzing customer service calls, and co-founder Jeff Gallino pushed early to capture every single one.",
+      "source": "https://www.techtarget.com/enterprise-software/news/366615601/CallMiner-CEO-talks-generative-AI-conversational-intelligence"
+    }
+  ]
+}

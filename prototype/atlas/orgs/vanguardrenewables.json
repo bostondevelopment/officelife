@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "vanguardrenewables",
+  "name": "Vanguard Renewables",
+  "legalName": "Vanguard Renewables",
+  "industries": [
+    "energy"
+  ],
+  "domain": "vanguardrenewables.com",
+  "founded": 2014,
+  "logo": {
+    "file": "vanguardrenewables.png",
+    "aspect": 1.0,
+    "source": "https://www.datocms-assets.com/97698/1689285642-vanguard-renewables-favicon.png?auto=format&h=192&w=192"
+  },
+  "presences": [
+    {
+      "site": "waltham:vanguardrenewables",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.vanguardrenewables.com/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Michael O'Laughlin",
+      "title": "CEO",
+      "source": "https://www.utilitydive.com/news/vanguard-renewables-michael-olaughlin-ceo-change/735795/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "At a Haverhill farm, its digester turns food waste and manure into power for city schools and fertilizer for the fields.",
+      "source": "https://www.vanguardrenewables.com/projects/crescent-farm"
+    }
+  ]
+}

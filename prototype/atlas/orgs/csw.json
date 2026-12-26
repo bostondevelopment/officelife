@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "csw",
+  "name": "The Cambridge School of Weston",
+  "legalName": "The Cambridge School of Weston",
+  "industries": [
+    "education"
+  ],
+  "domain": "csw.org",
+  "founded": 1886,
+  "logo": {
+    "file": "csw.png",
+    "aspect": 1.08,
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/424/site/1792/favicon/CSWfav.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "waltham:csw",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.csw.org/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 315,
+      "approx": false,
+      "scope": "the school",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.csw.org/about",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Lise Charlier",
+      "title": "Head of School",
+      "source": "https://www.csw.org/about/leadership",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Helen Keller came to this school in 1896, and founder Arthur Gilman learned the manual alphabet to teach her literature himself.",
+      "source": "https://www.csw.org/news-detail?pk=1129491"
+    }
+  ]
+}

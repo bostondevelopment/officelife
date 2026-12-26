@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "climbbio",
+  "name": "Climb Bio",
+  "legalName": "Climb Bio, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "climbbio.com",
+  "founded": 2018,
+  "logo": {
+    "file": "climbbio.png",
+    "aspect": 3.0,
+    "source": "https://climbbio.com/wp-content/themes/climb_custom_theme2024/public/images/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:climbbio",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://climbbio.com/about-us/contact-us/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 110000000,
+      "approx": true,
+      "scope": "April 2026 private placement, gross",
+      "scopeLevel": "world",
+      "asOf": "April 2026",
+      "source": "https://www.biospace.com/press-releases/climb-bio-inc-announces-110-0-million-private-placement",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Aoife Brennan",
+      "title": "President and CEO",
+      "source": "https://biospace.com/press-releases/climb-bio-reports-third-quarter-2026-financial-results-and-provides-business-updates",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

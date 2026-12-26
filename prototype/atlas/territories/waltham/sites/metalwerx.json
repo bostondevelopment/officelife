@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "metalwerx",
+  "name": "50 Guinan Street",
+  "type": "workshop",
+  "address": "50 Guinan Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ef209b94"
+    ]
+  }
+}

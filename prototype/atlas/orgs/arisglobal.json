@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "arisglobal",
+  "name": "ArisGlobal",
+  "legalName": "ArisGlobal",
+  "industries": [
+    "software"
+  ],
+  "domain": "arisglobal.com",
+  "founded": 1987,
+  "logo": {
+    "file": "arisglobal.png",
+    "aspect": 1.0,
+    "source": "https://www.arisglobal.com/apple-touch-icon.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:arisglobal",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.arisglobal.com/contact-us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Glenn Renzulli",
+      "title": "President and Chief Financial Officer",
+      "source": "https://www.arisglobal.com/about-us/leadership/",
+      "group": "executive",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Aman Wasan",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.3ds.com/newsroom/press-releases/dassault-systemes-takes-its-life-sciences-ambition-next-level-unified-ai-platform-connecting-science-medicine-and-patients",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "ArisGlobal, founded in 1987, says it introduced the first drug safety system sold commercially.",
+      "source": "https://www.arisglobal.com/about-us/"
+    }
+  ]
+}

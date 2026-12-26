@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "rmr",
+  "name": "Two Newton Place",
+  "type": "office",
+  "address": "255 Washington Street, Suite 300",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0f69c8f1"
+    ]
+  }
+}

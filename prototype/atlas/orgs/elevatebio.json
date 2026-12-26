@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "elevatebio",
+  "name": "ElevateBio",
+  "legalName": "ElevateBio",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "elevate.bio",
+  "founded": 2017,
+  "logo": {
+    "file": "elevatebio.png",
+    "aspect": 1.14,
+    "source": "https://elevate.bio/wp-content/uploads/2023/02/cropped-favicon-192x192.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:bostondynamics",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://elevate.bio/facilities/"
+    },
+    {
+      "site": "waltham:pega",
+      "role": "Lab and offices",
+      "status": "open",
+      "rank": 71,
+      "source": "https://elevate.bio/facilities/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Christopher Murphy",
+      "title": "Chief Executive Officer",
+      "source": "https://www.biospace.com/press-releases/elevatebio-appoints-christopher-murphy-as-chief-executive-officer-and-member-of-the-board-of-directors",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Waltham BaseCamp is a plant of about 140,000 square feet built to make cell and gene therapies.",
+      "date": "2026",
+      "source": "https://elevate.bio/facilities/"
+    }
+  ]
+}

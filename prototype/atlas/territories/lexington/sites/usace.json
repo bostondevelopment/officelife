@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "usace",
+  "name": "Concord Park",
+  "type": "civic",
+  "address": "696 Virginia Road, Concord",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "45f62b74"
+    ]
+  }
+}

@@ -22,6 +22,20 @@
       "status": "open",
       "rank": 60,
       "source": "https://www.massgeneralbrigham.org/en/locations/waltham-ma/mass-general-brigham-healthcare-center-waltham-loc0000280722"
+    },
+    {
+      "site": "newton:life-time-center-former-atrium-mall",
+      "role": "Heart and vascular care",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.massgeneralbrigham.org/en/locations/chestnut-hill-ma/mass-general-brigham-heart-and-vascular-institute-at-300-boylston-st-loc0000282067"
+    },
+    {
+      "site": "newton:mass-general-brigham-healthcare-center",
+      "role": "Outpatient health center",
+      "status": "open",
+      "rank": 73,
+      "source": "https://www.massgeneralbrigham.org/en/locations/newton-ma/mass-general-brigham-healthcare-center-newton-159-wells-ave-loc0000280796"
     }
   ],
   "facts": [

@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "massbay",
+  "name": "MassBay Community College",
+  "legalName": "Massachusetts Bay Community College",
+  "industries": [
+    "education"
+  ],
+  "domain": "massbay.edu",
+  "founded": 1961,
+  "presences": [
+    {
+      "site": "newton:massbay",
+      "role": "Campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.massbay.edu/press/robert-stephanian-named-massbay-chief-of-police-2026-08-11"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 6000,
+      "approx": true,
+      "scope": "full-time and part-time, all campuses",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.massbay.edu/about",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "David Podell",
+      "title": "President",
+      "source": "https://www.massbay.edu/about-us/president",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Wellesley Hills campus, picked in 1973 as a permanent home, was once Elizabeth Seton High School.",
+      "source": "https://www.massbay.edu/about/history"
+    }
+  ]
+}

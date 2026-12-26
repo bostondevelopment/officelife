@@ -17,6 +17,14 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Lisa Wieland",
+      "title": "President, New England",
+      "group": "leader",
+      "source": "https://www.nationalgridus.com/Our-Company/US-Leadership",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": []
 }

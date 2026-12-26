@@ -1,0 +1,1702 @@
+[
+{
+"building": "ca0f2e98",
+"address": "865 Central Ave, Needham",
+"reason": "multi",
+"why": "The main building of North Hill, a retirement community on 59 acres of former farmland.",
+"tenants": [
+"northhill"
+],
+"source": "https://www.northhill.org/contact-us/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "5d97cabe",
+"name": "Coca-Cola",
+"address": "9 B St, Needham",
+"reason": "multi",
+"why": "Boston Coca-Cola, the Needham home of the region's Coke bottler.",
+"tenants": [
+"cokenortheast"
+],
+"source": "https://www.cokenortheast.com/connect",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "1c33875a",
+"name": "The Kendrick",
+"address": "275 Second Ave, Needham",
+"reason": "homes",
+"why": "The Kendrick apartments.",
+"source": "https://www.apartments.com/the-kendrick-needham-ma/p85wqmv",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "1c60430a",
+"name": "Wellesley High School",
+"address": "50 Rice St, Wellesley",
+"reason": "public",
+"why": "Wellesley's public high school.",
+"tenants": [
+"wellesleyhigh"
+],
+"source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=03170505&orgtypecode=6",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "4361451d",
+"name": "140 Kendrick",
+"address": "140 Kendrick St, Needham",
+"reason": "multi",
+"why": "A three-building office campus, one wing of it refitted to run net zero.",
+"tenants": [
+"wellington",
+"baystate",
+"focuspartners",
+"clarks"
+],
+"source": "https://rebusinessonline.com/newmark-negotiates-132m-sale-of-office-property-in-needham-massachusetts/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "99886324",
+"address": "128 First Ave, Needham (tax record: 72 A St)",
+"reason": "industrial",
+"why": "A data center run by Digital Realty, filled mostly with computers.",
+"source": "https://www.digitalrealty.com/data-centers/americas/boston",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "4a44fa70",
+"name": "Needham High School",
+"address": "609 Webster St, Needham",
+"reason": "public",
+"why": "Needham's public high school, where astronaut Suni Williams graduated.",
+"tenants": [
+"needhamhigh"
+],
+"source": "https://needham.k12.ma.us/contact_us",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "4dba19fc",
+"address": "114 First Ave, Needham",
+"reason": "shops",
+"why": "A members-only wholesale store that supplies restaurants.",
+"source": "https://phoenix.aws.mapquest.com/us/massachusetts/restaurant-depot-264705",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "54b9185a",
+"address": "183 Oak St, Newton",
+"reason": "homes",
+"why": "Condominium homes.",
+"built": 1988,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "dfaa8aea",
+"address": "89 A St, Needham",
+"reason": "multi",
+"why": "SharkNinja's global headquarters, home of Shark vacuums and Ninja blenders.",
+"tenants": [
+"sharkninja"
+],
+"source": "https://careers.sharkninja.com/needhamma",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "d9b794eb",
+"address": "160 Gould St, Needham",
+"reason": "multi",
+"why": "An office building shared by law firms and other small businesses.",
+"source": "https://nerej.com/riverside-properties-inc-announces-strong-leasing-momentum-at-160-gould-street",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "9766ebc1",
+"name": "NBCUniversal Boston Media Center",
+"address": "189 B St, Needham",
+"reason": "multi",
+"why": "A newsroom and sports studios behind NBC10 Boston, in a 160,000-square-foot media center.",
+"tenants": [
+"nbcuboston",
+"necn"
+],
+"source": "https://www.nbcboston.com/news/local/nbc10-boston-about-us/2834500/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "d42ee293",
+"address": "100 Rosemary Way, Needham",
+"reason": "homes",
+"why": "Condominium homes.",
+"built": 1986,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "cb64c826",
+"address": "151 Third Ave, Needham",
+"reason": "industrial",
+"why": "A parcel depot, with a counter for drop-offs.",
+"source": "https://local.fedex.com/en-us/ma/needham",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ffa6f707",
+"address": "300 Needham St, Newton",
+"reason": "industrial",
+"why": "A self-storage building, with shopfronts nearby.",
+"built": 2006,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "205ba5ab",
+"name": "Elizabeth Seton Residence",
+"address": "125 Oakland St, Wellesley",
+"reason": "homes",
+"why": "A residence of the Sisters of Charity.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "b96896f9",
+"address": "150 Great Plain Ave, Wellesley",
+"reason": "public",
+"why": "A tennis and health club building on Babson College land, near the skating center.",
+"source": "https://theswellesleyreport.com/2025/01/wellesley-business-buzz-longfellow-holds-grand-opening-trulys-renovating/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "6fe36e00",
+"address": "105 Cabot St, Needham",
+"reason": "industrial",
+"why": "A purpose-built data center: a building for computers more than people.",
+"built": 2013,
+"source": "https://prnewswire.com/news-releases/digital-realty-announces-grand-opening-of-world-class-data-center-at-105-cabot-street-in-needham-massachusetts-209898351.html",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "fc1f6051",
+"name": "Residence Inn Boston Needham",
+"address": "80 B St, Needham",
+"reason": "hotel",
+"why": "A Residence Inn hotel.",
+"source": "https://www.bostonsight.org/patients/needham-clinic/lodging/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "22b2cec3",
+"address": "187 Brookline St, Needham",
+"reason": "public",
+"why": "Mitchell Elementary School, one of Needham's public schools.",
+"source": "https://needham.k12.ma.us/contact_us",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "9232b6cb",
+"address": "55 Tower Rd, Newton",
+"reason": "homes",
+"why": "New apartments, built in 2025.",
+"built": 2025,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "72503f3c",
+"address": "135 Wellesley Ave, Needham",
+"reason": "public",
+"why": "The Eliot elementary school.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f17389f9",
+"address": "225 Needham St, Newton",
+"reason": "shops",
+"why": "Part of a row of stores on Needham Street.",
+"built": 1940,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "54d0929c",
+"address": "100 West St, Needham",
+"reason": "changing",
+"why": "189 new apartments are being built here, due in fall 2027.",
+"source": "https://www.greystar.com/business/about-greystar/newsroom/greystar-and-haseko-announce-closing-and-start-of-construction-on-needham-multifamily-development",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "3d35f13c",
+"name": "Upper Deck Parking Lot",
+"address": "231 Forest St, Wellesley",
+"reason": "garage",
+"why": "A parking deck for Babson College.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "8dd23d14",
+"address": "865 Central Ave, Needham",
+"reason": "multi",
+"why": "Part of the North Hill retirement community.",
+"tenants": [
+"northhill"
+],
+"source": "https://www.northhill.org/contact-us/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e34c0eb4",
+"name": "Horn Library",
+"address": "231 Forest St (11 Babson College Dr), Wellesley",
+"reason": "multi",
+"why": "Babson College's Horn Library.",
+"tenants": [
+"babson"
+],
+"source": "https://www.babson.edu/undergraduate/visit-and-engage/self-guided-walking-tour/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "9e5149ca",
+"name": "Sheraton",
+"address": "100 Cabot St, Needham",
+"reason": "hotel",
+"why": "A Sheraton hotel.",
+"source": "https://stay.meetboston.com/property/12972/sheraton-needham-hotel",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "91c60ed3",
+"name": "Milas Hall",
+"address": "1000 Olin Way, Needham",
+"reason": "multi",
+"why": "Milas Hall, on the Olin College campus.",
+"tenants": [
+"olin"
+],
+"source": "https://olin.edu/blogs/couch-campus-finding-heart-olin-geometric-center-o",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "2e13b037",
+"name": "Sunita L. Williams Elementary School",
+"address": "585 Central Ave, Needham",
+"reason": "public",
+"why": "An elementary school named for astronaut Suni Williams, who grew up in Needham.",
+"source": "https://www.nbcnews.com/news/asian-america/massachusetts-school-be-named-after-nasa-astronaut-sunita-williams-n776821",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "a69063cb",
+"name": "Mary Immaculate of Lourdes Church",
+"address": "270-280 Elliot St, Newton",
+"reason": "public",
+"why": "Mary Immaculate of Lourdes, a Catholic church whose tower rises over Upper Falls.",
+"built": 1909,
+"source": "https://sah-archipedia.org/buildings/MA-01-NW28",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "75123dda",
+"address": "145 Rosemary St, Needham",
+"reason": "multi",
+"why": "A medical and office building shared by several practices and businesses.",
+"source": "https://needhamma.gov/ArchiveCenter/ViewFile/Item/11395",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f65bfc07",
+"name": "WCVB Channel 5 Building",
+"address": "5 TV Place, Needham",
+"reason": "multi",
+"why": "WCVB Channel 5's studios, in a former International Harvester sales and service building.",
+"tenants": [
+"wcvb"
+],
+"source": "https://www.wcvb.com/contact",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "26888d07",
+"name": "400 First Avenue",
+"address": "400 First Ave, Needham (tax record: 80 B St)",
+"reason": "multi",
+"why": "Built as Tripadvisor's headquarters, now shared with two financial technology firms.",
+"built": 2015,
+"tenants": [
+"tripadvisor",
+"advisor360",
+"hpr"
+],
+"source": "https://www.advisor360.com/press-release-advisor360-moves-headquarters-to-needham-massachusetts",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "6dc7a41c",
+"address": "1234 Chestnut St, Newton",
+"reason": "multi",
+"why": "An office and research building shared by engineers, a medical materials firm and others.",
+"built": 1887,
+"tenants": [
+"3dmatrix"
+],
+"source": "https://3dmatrix.com/offices",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "3ddecad7",
+"address": "32 Fremont St, Needham",
+"reason": "industrial",
+"why": "An electric utility building.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "b98e1c1e",
+"name": "The Nines",
+"address": "40 William Street, Wellesley",
+"reason": "homes",
+"why": "Apartments at Wellesley Office Park.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "7f5f1b26",
+"address": "275 Grove Street, Newton",
+"reason": "multi",
+"why": "A Riverside office building beside the Green Line, home to an energy supplier and a tech media company.",
+"built": 2000,
+"tenants": [
+"globalpartners",
+"techtarget"
+],
+"source": "https://www.cstoredive.com/news/global-partners-debuts-new-125k-square-foot-corporate-headquarters/830728/",
+"basis": "researched",
+"asOf": "2026-09",
+"checked": "2026-12-26"
+},
+{
+"building": "9420dfc9",
+"address": "Seminary Avenue (Lasell Village), Newton",
+"reason": "homes",
+"why": "Homes at Lasell Village, a retirement community.",
+"built": 2000,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "11e70d6e",
+"name": "Employee Parking",
+"address": "2 Kenney Place, Newton",
+"reason": "garage",
+"why": "Newton-Wellesley Hospital's employee parking garage.",
+"built": 2008,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "a159224b",
+"address": "2000 Washington Street, Newton",
+"reason": "multi",
+"why": "One of the main buildings of Newton-Wellesley Hospital's campus.",
+"built": 1960,
+"tenants": [
+"nwh"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "5132d58e",
+"name": "Building 3",
+"address": "96 Worcester Street, Wellesley",
+"reason": "multi",
+"why": "Sun Life's U.S. headquarters, known as One Sun Life Executive Park.",
+"tenants": [
+"sunlife"
+],
+"source": "https://www.sunlife.com/content/dam/sunlife/regional/global-marketing/documents/com/major-offices-2025-e.pdf",
+"basis": "researched",
+"asOf": "2025",
+"checked": "2026-12-26"
+},
+{
+"building": "6b45a19c",
+"address": "45 William Street, Wellesley",
+"reason": "multi",
+"why": "A four-story office building at Wellesley Office Park.",
+"source": "https://www.commercialcafe.com/commercial-property/us/ma/wellesley/wellesley-office-park-45-william-street/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f06399bd",
+"address": "399 Grove Street, Newton",
+"reason": "hotel",
+"why": "A hotel near the Riverside Green Line station.",
+"built": 1963,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "15fc6cf8",
+"name": "Building 1",
+"address": "Wellesley Gateway, Worcester Street, Wellesley",
+"reason": "garage",
+"why": "A parking garage serving the Wellesley Gateway office buildings.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "708c00b6",
+"address": "1210-1230 Washington Street, Newton",
+"reason": "multi",
+"why": "A West Newton office building where a construction firm has its headquarters.",
+"built": 1983,
+"tenants": [
+"commodore"
+],
+"source": "https://bostonrealestatetimes.com/commodore-builders-relocates-headquarters-to-new-newton-office-building-as-part-of-strategic-purchase/",
+"basis": "researched",
+"asOf": "2025-04",
+"checked": "2026-12-26"
+},
+{
+"building": "dbe2ce60",
+"name": "Boston Marriott Newton",
+"address": "2345 Commonwealth Avenue, Newton",
+"reason": "hotel",
+"why": "The Boston Marriott Newton hotel.",
+"built": 1969,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "b2e0ff0c",
+"address": "99 Norumbega Road, Weston",
+"reason": "homes",
+"why": "An assisted living residence.",
+"built": 1994,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ad927a1d",
+"name": "Riverside Carhouse",
+"address": "355 Grove Street, Newton",
+"reason": "multi",
+"why": "The Riverside carhouse, where Green Line trains are kept and new cars have been arriving for testing.",
+"built": 1976,
+"tenants": [
+"mbta"
+],
+"source": "https://www.boston25news.com/news/local/new-green-line-cars-arrive-newton-testing-part-mbtas-816m-fleet-overhaul/S4XLTO6DFJDRFIYW6L7OHT5XPU/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "85c7bf7a",
+"address": "40 William Street, Wellesley",
+"reason": "garage",
+"why": "A parking garage for the apartments at 40 William Street.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "694d433f",
+"name": "Building 4",
+"address": "112 Worcester Street, Wellesley",
+"reason": "multi",
+"why": "An office building at Wellesley Gateway with medical practices among its tenants.",
+"source": "https://bilh.org/locations/bilh-pc-gateway",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ea97fa74",
+"address": "93 Worcester Street, Wellesley",
+"reason": "multi",
+"why": "A large office building now called Wellesley Crossing, with several tenants.",
+"built": 2000,
+"source": "https://natdev.com/national-development-separate-account-acquires-93-worcester-street-in-wellesley-ma/",
+"basis": "researched",
+"asOf": "2026-05",
+"checked": "2026-12-26"
+},
+{
+"building": "1d1ea33c",
+"address": "25 Washington Street, Wellesley",
+"reason": "homes",
+"why": "Apartments, with some medical condominium space.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "66ed49ae",
+"address": "1697 Beacon Street, Newton",
+"reason": "public",
+"why": "Angier Elementary School, a Newton public school.",
+"built": 2015,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e671caea",
+"name": "Woodland Garage",
+"address": "1940 Washington Street, Newton",
+"reason": "garage",
+"why": "The Woodland station parking garage for Green Line riders.",
+"built": 2005,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ae93ee44",
+"address": "84-94 Rowe Street, Newton",
+"reason": "industrial",
+"why": "A 1920 light industrial and warehouse building.",
+"built": 1920,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "83c99a0e",
+"address": "20 William Street, Wellesley",
+"reason": "multi",
+"why": "A Wellesley Office Park building with a biotech and an investment firm among its tenants.",
+"tenants": [
+"climbbio",
+"arctaris"
+],
+"source": "https://climbbio.com/about-us/contact-us/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "aed2a921",
+"name": "MassBay Community College",
+"address": "50 Oakland Street, Wellesley",
+"reason": "multi",
+"why": "MassBay Community College's Wellesley Hills campus.",
+"tenants": [
+"massbay"
+],
+"source": "https://www.massbay.edu/press/robert-stephanian-named-massbay-chief-of-police-2026-08-11",
+"basis": "researched",
+"asOf": "2026-08",
+"checked": "2026-12-26"
+},
+{
+"building": "95e97612",
+"address": "13 Riverside Road, Weston",
+"reason": "empty",
+"why": "A lab building at the Riverside Labs campus, ready for a life science tenant.",
+"built": 2021,
+"source": "https://bankerandtradesman.com/weston-lab-conversion-gets-second-tenant/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "3efdbee6",
+"address": "60 Highland Street, Newton",
+"reason": "public",
+"why": "Buildings of the Second Church in Newton, used for worship and community life.",
+"built": 1993,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "50c482cb",
+"address": "30 Beethoven Avenue, Newton",
+"reason": "public",
+"why": "Zervas Elementary School, a Newton public school.",
+"built": 2017,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "dc1e53a4",
+"address": "160 Stanton Avenue, Newton",
+"reason": "homes",
+"why": "Condominium and apartment homes.",
+"built": 2021,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "0619fd07",
+"address": "131-181 Needham Street, Newton",
+"reason": "shops",
+"why": "A row of shops on Needham Street.",
+"built": 1955,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "de67feb9",
+"name": "First Unitarian Society in Newton",
+"address": "1326 Washington Street, Newton",
+"reason": "public",
+"why": "The church buildings of the First Unitarian Society in Newton.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "6d28015a",
+"address": "42 Newton Street, Weston",
+"reason": "multi",
+"why": "A building of Pine Brook Country Club.",
+"built": 1892,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "7b6f2014",
+"address": "100 William Street, Wellesley",
+"reason": "multi",
+"why": "A Wellesley Office Park building with several tenants, a wealth advisory firm among them.",
+"source": "https://www.sfpwealth.com/contact",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "5a56c20d",
+"address": "42 Newton Street, Weston",
+"reason": "multi",
+"why": "A building of Pine Brook Country Club.",
+"built": 1892,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "cfbf62fa",
+"name": "Bernon Hall",
+"address": "250 Waltham Street, Newton",
+"reason": "multi",
+"why": "Bernon Hall, on The Fessenden School's campus.",
+"tenants": [
+"fessenden"
+],
+"source": "https://www.fessenden.org/about/history",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "812b94c1",
+"address": "1239-1247 Washington Street, Newton",
+"reason": "shops",
+"why": "Storefronts on Washington Street in West Newton.",
+"built": 1925,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "35237c31",
+"address": "47 Crescent Street, Newton",
+"reason": "industrial",
+"why": "A light industrial building in Auburndale.",
+"built": 1980,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "12622d31",
+"address": "55 Rumford Avenue, Waltham",
+"reason": "industrial",
+"why": "A one-story industrial building near the Newton line.",
+"built": 1970,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "2c2d49b8",
+"name": "The Mall at Chestnut Hill",
+"address": "199 Boylston Street, Newton, MA",
+"reason": "shops",
+"why": "An indoor shopping mall on Route 9, open since the 1970s.",
+"built": 1974,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "58a4fb7d",
+"name": "Newton South High School",
+"address": "140 Brandeis Road, Newton, MA",
+"reason": "multi",
+"why": "One of Newton's two public high schools.",
+"built": 1959,
+"tenants": [
+"newtonsouth"
+],
+"source": "https://patch.com/massachusetts/newton/newton-south-high-school-selects-interim-leader-next-school-year",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "fe73522b",
+"name": "117 Kendrick Street",
+"address": "117 Kendrick Street, Needham, MA",
+"reason": "multi",
+"why": "A big Needham Crossing building shared by cancer drug developers and a coworking space.",
+"tenants": [
+"candel",
+"verastem",
+"workbar"
+],
+"source": "https://www.bulfinch.com/blog/workbar-needham-expansion-bulfinch/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "615de8f0",
+"name": "Hammond Pond Parkway tower",
+"address": "250 Hammond Pond Parkway, Newton, MA",
+"reason": "homes",
+"why": "A condominium tower.",
+"built": 1978,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "3310d3c6",
+"name": "Hammond Pond Parkway tower",
+"address": "250 Hammond Pond Parkway, Newton, MA",
+"reason": "homes",
+"why": "A condominium tower.",
+"built": 1978,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "534d57b3",
+"name": "300 Second Avenue",
+"address": "300 Second Avenue, Needham, MA",
+"reason": "homes",
+"why": "Apartments at Needham Crossing.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e3191ac4",
+"name": "Charles E. Brown Middle School",
+"address": "125 Meadowbrook Road, Newton, MA",
+"reason": "public",
+"why": "A Newton public middle school.",
+"built": 1955,
+"source": "https://www.greatschools.org/massachusetts/newton/1206-Charles-E-Brown-Middle-School/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "56292a50",
+"name": "Opus Newton",
+"address": "777 Winchester Street, Newton, MA",
+"reason": "homes",
+"why": "A senior living residence that opened in the 2020s.",
+"built": 2023,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "dc4f0cf2",
+"name": "Chestnut Hill parking garage",
+"address": "175R Boylston Street, Newton, MA",
+"reason": "garage",
+"why": "A multi-level parking garage for the shops next door.",
+"built": 1979,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "549fe6db",
+"name": "Imperial Towers",
+"address": "280 Boylston Street, Newton, MA",
+"reason": "homes",
+"why": "A condominium building.",
+"built": 1970,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "394118bd",
+"name": "200 Estate Drive",
+"address": "200 Estate Drive, Newton, MA",
+"reason": "homes",
+"why": "An apartment building finished in the 2010s.",
+"built": 2016,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "263e1b06",
+"name": "Avalon apartments",
+"address": "99 Needham Street, Newton, MA",
+"reason": "homes",
+"why": "An apartment community.",
+"built": 2003,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "395afd16",
+"name": "Two Wells Avenue",
+"address": "2 Wells Avenue, Newton, MA",
+"reason": "multi",
+"why": "The world headquarters of child care company Bright Horizons.",
+"built": 1970,
+"tenants": [
+"brighthorizons"
+],
+"source": "https://www.sec.gov/Archives/edgar/data/1437578/000143757826000006/bfam-20251231.htm",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "49c0dad3",
+"name": "Oak Hill Middle School",
+"address": "130 Wheeler Road, Newton, MA",
+"reason": "public",
+"why": "A Newton public middle school.",
+"built": 1935,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "7d66e495",
+"name": "Modera Needham",
+"address": "700 Greendale Avenue, Needham, MA",
+"reason": "homes",
+"why": "An apartment community.",
+"built": 2017,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ade9c97e",
+"name": "160 Charlemont Street",
+"address": "160 Charlemont Street, Newton, MA",
+"reason": "changing",
+"why": "A one-story industrial building on a site approved in 2023 for about 370 apartments.",
+"built": 1950,
+"source": "https://www.newtonforeveryone.com/blog/whats-up-with-that-hole-in-the-groundupdates-on-building-projects-across-newton",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "36fd61dc",
+"name": "Chestnut Hill Square",
+"address": "1-27 Boylston Street, Newton, MA",
+"reason": "shops",
+"why": "Part of a shopping center on Route 9.",
+"built": 2009,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "4f7447cd",
+"name": "Materion Newton",
+"address": "50 Industrial Place, Newton, MA",
+"reason": "industrial",
+"why": "A Materion plant making tantalum and other metal materials, some for computer chips.",
+"built": 1964,
+"tenants": [
+"materion"
+],
+"source": "https://hkvxni.files.cmp.optimizely.com/download/assets/ISO+Certificate+2025-+Materion+Newton+Inc.pdf/32a5891c989311f0be6f8ed5345f2dea",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "d8035fad",
+"name": "Materion Newton",
+"address": "45 Industrial Place, Newton, MA",
+"reason": "industrial",
+"why": "Part of Materion's metal materials plant in Newton.",
+"built": 1953,
+"tenants": [
+"materion"
+],
+"source": "https://hkvxni.files.cmp.optimizely.com/download/assets/ISO+Certificate+2025-+Materion+Newton+Inc.pdf/32a5891c989311f0be6f8ed5345f2dea",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "288128a7",
+"name": "Life Time Center (former Atrium Mall)",
+"address": "300 Boylston Street, Newton, MA",
+"reason": "multi",
+"why": "A former mall turned health hub, with a cancer center, medical offices and a gym.",
+"built": 1986,
+"tenants": [
+"danafarber",
+"mgb"
+],
+"source": "https://www.dana-farber.org/locations/chestnut-hill",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "54a9796e",
+"name": "Chestnut Hill Square",
+"address": "33-55 Boylston Street, Newton, MA",
+"reason": "shops",
+"why": "Part of a shopping center on Route 9.",
+"built": 2013,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "880d7aa2",
+"name": "Leventhal-Sidman JCC",
+"address": "333 Nahanton Street, Newton, MA",
+"reason": "multi",
+"why": "JCC Greater Boston's Newton community center.",
+"tenants": [
+"jcc"
+],
+"source": "https://www.bostonjcc.org/who-we-are/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "efdeb152",
+"name": "Schechter Boston",
+"address": "125 Wells Avenue, Newton, MA",
+"reason": "multi",
+"why": "The grades 3 to 8 campus of a Jewish day school.",
+"built": 1970,
+"tenants": [
+"schechter"
+],
+"source": "https://www.ssdsboston.org/about",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e0fa4b34",
+"name": "Chestnut Hill Square",
+"address": "1-27 Boylston Street, Newton, MA",
+"reason": "shops",
+"why": "A supermarket and neighbouring shops on Route 9.",
+"built": 2009,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "374fd242",
+"name": "Needham Street shops",
+"address": "131-181 Needham Street, Newton, MA",
+"reason": "shops",
+"why": "A row of shops on Needham Street.",
+"built": 1955,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "a28dd963",
+"name": "The Franklin at Hancock Village",
+"address": "201 Sherman Road, Brookline, MA",
+"reason": "homes",
+"why": "A newer apartment building at Hancock Village.",
+"built": 2023,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "c5f42dd7",
+"name": "528 Boylston Street",
+"address": "502-504 Boylston Street, Newton, MA",
+"reason": "changing",
+"why": "A Route 9 site approved for a 184-apartment building.",
+"source": "https://ingvildbrown.com/blog/newton-affordable-housing-development-approved",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "b2c73994",
+"name": "Memorial-Spaulding Elementary School",
+"address": "250 Brookline Street, Newton, MA",
+"reason": "public",
+"why": "A Newton public elementary school.",
+"built": 1950,
+"source": "https://www.greatschools.org/massachusetts/newton/1219-Memorial-Spaulding-Elementary-School/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ff568d7f",
+"name": "Avalon apartments",
+"address": "99 Needham Street, Newton, MA",
+"reason": "homes",
+"why": "An apartment community.",
+"built": 2003,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "eeeada13",
+"name": "Edith C. Baker School",
+"address": "205 Beverly Road, Brookline, MA",
+"reason": "public",
+"why": "A Brookline public school.",
+"built": 1936,
+"source": "https://www.brookline.k12.ma.us/baker",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "9a5376b5",
+"name": "Beaver Country Day School",
+"address": "791 Hammond Street, Chestnut Hill, MA",
+"reason": "multi",
+"why": "An independent school for grades 6 to 12.",
+"built": 1929,
+"tenants": [
+"beaver"
+],
+"source": "https://bcdschool.org/who-we-are/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "7dbe0340",
+"name": "Wells Avenue YMCA",
+"address": "135 Wells Avenue, Newton, MA",
+"reason": "multi",
+"why": "The West Suburban YMCA's second Newton home, in a former gym.",
+"built": 1973,
+"tenants": [
+"wsymca"
+],
+"source": "https://communityrecmag.com/west-suburban-ymca-purchases-former-boston-sports-clubs-property/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "472e0c91",
+"name": "John W. Weeks House",
+"address": "7 Hereward Road, Newton, MA",
+"reason": "homes",
+"why": "City-owned apartments in a 1930 building.",
+"built": 1930,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "88b60d48",
+"name": "Countryside Elementary School",
+"address": "191 Dedham Street, Newton, MA",
+"reason": "public",
+"why": "A Newton elementary school, with its new building going up alongside.",
+"built": 1950,
+"source": "https://figcitynews.com/2025/05/newton-breaks-ground-for-new-countryside-school/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "52fe073e",
+"name": "Mass General Brigham Healthcare Center",
+"address": "159 Wells Avenue, Newton, MA",
+"reason": "multi",
+"why": "An outpatient health center for imaging, spine care and rehabilitation.",
+"built": 1970,
+"tenants": [
+"mgb"
+],
+"source": "https://www.massgeneralbrigham.org/en/locations/newton-ma/mass-general-brigham-healthcare-center-newton-159-wells-ave-loc0000280796",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "efb3b6c2",
+"name": "1244 Boylston Street",
+"address": "1244 Boylston Street, Chestnut Hill (Brookline), MA",
+"reason": "multi",
+"why": "A small Route 9 office building with medical offices.",
+"built": 1980,
+"source": "https://www.skincarephysicians.net/visit/directions/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "2e2ded98",
+"name": "VFW Parkway shops",
+"address": "631 VFW Parkway, Boston, MA",
+"reason": "shops",
+"why": "A neighbourhood shopping strip.",
+"built": 1948,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "6a9aab5c",
+"name": "Newton North High School",
+"address": "457 Walnut Street, Newton, MA",
+"reason": "multi",
+"why": "Newton's public high school in Newtonville, in a building opened in 2010.",
+"built": 2010,
+"tenants": [
+"newtonnorth"
+],
+"source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=02070505&orgtypecode=6",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "c5d97ec9",
+"name": "Newton Country Day School",
+"address": "785 Centre Street, Newton, MA",
+"reason": "multi",
+"why": "A Sacred Heart school for girls on the old Loren Towle estate.",
+"built": 1928,
+"tenants": [
+"newtoncountryday"
+],
+"source": "https://en.wikipedia.org/wiki/Newton_Country_Day_School",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "188901f8",
+"name": "Former Flynn Recreation Complex site",
+"address": "Lower Campus, Boston College, Boston, MA",
+"reason": "empty",
+"why": "Boston College's Flynn Recreation Complex stood here; the ground is now open space with courts and parking.",
+"tenants": [
+"bc"
+],
+"source": "https://www.bc.edu/bc-web/offices/facilities/news-updates/goodbye-flynn-plex.html",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "7f0e7dce",
+"name": "Saint John's Hall",
+"address": "127 Lake Street, Boston, MA",
+"reason": "multi",
+"why": "The original 1884 building of Saint John's Seminary, where Catholic priests are trained.",
+"built": 1884,
+"tenants": [
+"stjohnsseminary"
+],
+"source": "https://www.sjs.edu/history",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "16f67335",
+"name": "Thomas A. Edison School",
+"address": "60 Glenmont Road, Boston, MA",
+"reason": "public",
+"why": "A Boston public school in Brighton.",
+"source": "https://curriculumdashboard.mass.gov/schools/350375",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "eeb8699d",
+"name": "Cabot Park Village",
+"address": "280 Newtonville Avenue, Newton, MA",
+"reason": "homes",
+"why": "Independent-living apartments for older adults, run by Benchmark Senior Living.",
+"built": 1996,
+"source": "https://patch.com/massachusetts/newton/amp/34089116/cabot-park-village-celebrates-30-years-in-business-with-22m-renovation-expansion-project",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "7e94f000",
+"name": "Newton Free Library",
+"address": "330 Homer Street, Newton, MA",
+"reason": "multi",
+"why": "The city's main public library, opened here in 1991.",
+"built": 1991,
+"tenants": [
+"newtonlibrary"
+],
+"source": "https://en.wikipedia.org/wiki/Newton_Free_Library",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "66bfa381",
+"name": "Former Trinity Catholic High School building",
+"address": "575 Washington Street, Newton, MA",
+"reason": "multi",
+"why": "A 1920s school building on a parish campus, now home to Dearborn Academy, a private day school.",
+"built": 1928,
+"source": "https://dearbornacademy.org/wp-content/uploads/2025/09/Dearborn-Handbook-2025-2026-FINAL-.pdf",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "0f69c8f1",
+"name": "Two Newton Place",
+"address": "255 Washington Street, Newton, MA",
+"reason": "multi",
+"why": "An office building at Newton Corner, headquarters of the real estate manager The RMR Group.",
+"built": 1988,
+"tenants": [
+"rmr"
+],
+"source": "https://www.sec.gov/Archives/edgar/data/1644378/000164437826000026/rmr-20260930.htm",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "521bf505",
+"name": "Cabot Elementary School",
+"address": "229 Cabot Street, Newton, MA",
+"reason": "public",
+"why": "A Newton public elementary school.",
+"source": "https://www.newtonma.gov/government/planning/community-preservation-program/proposals-projects/cabot-school",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "e21cd553",
+"name": "Temple Emanuel",
+"address": "385 Ward Street, Newton, MA",
+"reason": "public",
+"why": "A Conservative Jewish synagogue; the congregation dates to 1935.",
+"source": "https://jewishheritagecenter.libraryhost.com/repositories/2/resources/156",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "0216f0ff",
+"name": "Bigelow Middle School",
+"address": "42 Vernon Street, Newton, MA",
+"reason": "public",
+"why": "A Newton public middle school.",
+"built": 1969,
+"source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=02070305&orgtypecode=6",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "9641d5ea",
+"name": "Star Market",
+"address": "33 Austin Street, Newton, MA",
+"reason": "shops",
+"why": "A supermarket in Newtonville.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "3a458a8b",
+"name": "Lincoln-Eliot Elementary School",
+"address": "150 Jackson Road, Newton, MA",
+"reason": "public",
+"why": "A former college building renovated as a Newton elementary school, opened there in 2025.",
+"built": 1965,
+"source": "https://newtonma.gov/government/public-buildings/capital-projects-investing-now-for-newton-s-future/school-projects/lincoln-eliot",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "26828b39",
+"name": "Chatham Center",
+"address": "29 Crafts Street, Newton, MA",
+"reason": "multi",
+"why": "Chatham Center, a five-story office building shared by several firms.",
+"built": 1986,
+"source": "https://www.kobelaw.com/contact-us/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "e581f0b7",
+"name": "Newton City Hall and War Memorial",
+"address": "1000 Commonwealth Avenue, Newton, MA",
+"reason": "multi",
+"why": "Newton's city hall, a Colonial Revival building that doubles as a war memorial.",
+"built": 1931,
+"tenants": [
+"newtoncity"
+],
+"source": "https://en.wikipedia.org/wiki/Newton_City_Hall_and_War_Memorial",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "3f468b27",
+"address": "200-220 Boylston Street",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 2013,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "a860e4ef",
+"address": "296-334 Washington Street",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "34acadbf",
+"address": "160 Boylston Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 2007,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "f606e881",
+"address": "2000 Washington Street",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 1960,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "76eea6f1",
+"address": "160 Boylston Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 2007,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "f59bac78",
+"address": "1600 Washington Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 1962,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "54c81231",
+"address": "615 Heath Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 2000,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "c1140d7b",
+"address": "51 Pettee St 35",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 1984,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "dc5aa192",
+"address": "210 Nahanton St 418",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 1980,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "f7dad7fd",
+"address": "269-287 Grove Street",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 2000,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "87da1df7",
+"address": "55 Broadlawn Pk 17A",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 1964,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "f5e0c3ca",
+"address": "235 Gould Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "82dc9dea",
+"address": "50 56 Broadlawn Pk 522",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 1974,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "c593d1d0",
+"address": "93-105 Union Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "1cc8756c",
+"address": "800 South Street",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 1984,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "d96462ab",
+"address": "1940 R Washington Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 2005,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "94085fd8",
+"address": "164 Galen St 13",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 1973,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "d6efde96",
+"address": "28 Austin Street",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+}
+]

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "umasscharlesriver",
+  "name": "UMass Amherst Charles River Campus",
+  "legalName": "UMass Amherst Charles River Campus",
+  "industries": [
+    "education"
+  ],
+  "domain": "umass.edu",
+  "founded": 2018,
+  "logo": {
+    "file": "umasscharlesriver.png",
+    "aspect": 1.13,
+    "source": "https://www.umass.edu/favicons/apple-touch-icon.png"
+  },
+  "presences": [
+    {
+      "site": "newton:umasscharlesriver",
+      "role": "Campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.umass.edu/charles-river/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 44,
+      "approx": false,
+      "scope": "first Career Launch first-year cohort at this campus only",
+      "scopeLevel": "site",
+      "asOf": "2025",
+      "source": "https://www.umass.edu/news/article/umass-amherst-celebrates-first-cohort-career-launch-program-newly-renamed-charles",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jeff Cournoyer",
+      "title": "Managing Director",
+      "source": "https://www.umass.edu/news/article/umass-amherst-celebrates-first-cohort-career-launch-program-newly-renamed-charles",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A mustang statue from Mount Ida College stays on this campus for good, UMass says, with a new plaque honoring the college's community.",
+      "source": "https://www.umass.edu/news/article/umass-amhersts-mount-ida-campus-be-renamed-charles-river-campus"
+    }
+  ]
+}

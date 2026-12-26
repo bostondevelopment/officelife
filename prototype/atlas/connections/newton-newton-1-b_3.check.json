@@ -1,0 +1,43 @@
+[
+ {
+  "i": 0,
+  "from": "bc",
+  "to": "brightonhigh",
+  "verdict": "confirmed",
+  "source": "https://ccc.bc.edu/content/dam/bc1/offices/govt-comm-aff/BC%20Cooperation%20Agreement-Community%20Benefits%20Report%20(2024-2025).pdf",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "brighthorizons",
+  "to": "mit",
+  "verdict": "confirmed",
+  "source": "https://hr.mit.edu/node/12711",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "brigham",
+  "to": "candel",
+  "verdict": "confirmed",
+  "source": "https://www.eurekalert.org/news-releases/1004800",
+  "how": "opened page",
+  "note": "10-K: license from Mass General Brigham signed September 2020.",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "mit",
+  "to": "verastem",
+  "verdict": "corrected",
+  "source": "https://en.wikipedia.org/wiki/Verastem_Oncology",
+  "how": "opened page",
+  "new": {
+   "type": "people",
+   "label": "biologists co-founded"
+  },
+  "note": "The co-founders are MIT biologists, not MIT as an institution."
+ }
+]

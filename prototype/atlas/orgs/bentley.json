@@ -19,6 +19,20 @@
       "status": "open",
       "rank": 60,
       "source": "https://www.bentley.edu/about/president/news-and-updates"
+    },
+    {
+      "site": "waltham:dana-athletic-center",
+      "role": "Athletic center",
+      "status": "open",
+      "rank": 71,
+      "source": "https://events.bentley.edu/dana_center_331"
+    },
+    {
+      "site": "waltham:bentley-arena",
+      "role": "Ice arena",
+      "status": "open",
+      "rank": 72,
+      "source": "https://en.wikipedia.org/wiki/Bentley_Arena"
     }
   ],
   "facts": [],

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "55-chapel-street",
+  "name": "55 Chapel Street",
+  "type": "lab",
+  "address": "55 Chapel Street, Newton, MA 02458",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "eb449871"
+    ]
+  }
+}

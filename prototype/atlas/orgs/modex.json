@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "modex",
+  "name": "ModeX Therapeutics",
+  "legalName": "ModeX Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "modextherapeutics.com",
+  "founded": 2020,
+  "logo": {
+    "file": "modex.png",
+    "aspect": 2.0,
+    "source": "https://www.modextherapeutics.com/wp-content/uploads/2023/02/ModeX-logo-2022-navy-background-RGB.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:modex",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.modextherapeutics.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Gary Nabel",
+      "title": "Co-founder, President and Chief Executive Officer",
+      "source": "https://www.modextherapeutics.com/team-member/gary-nabel/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Before co-founding ModeX, Gary Nabel was the founding director of the Vaccine Research Center at the National Institutes of Health.",
+      "source": "https://www.modextherapeutics.com/team-member/gary-nabel/"
+    }
+  ]
+}

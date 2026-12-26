@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "welchs",
+  "name": "1601 Trapelo Road",
+  "type": "office",
+  "address": "1601 Trapelo Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9a2b0d23"
+    ]
+  }
+}

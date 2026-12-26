@@ -1,0 +1,49 @@
+[
+ {
+  "i": 0,
+  "from": "ginkgo",
+  "to": "novonordisk",
+  "verdict": "confirmed",
+  "source": "https://s28.q4cdn.com/823357996/files/doc_news/2026/Sep/15/Ginkgo-Novo-Announcement.pdf",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "mit",
+  "to": "visterra",
+  "verdict": "confirmed",
+  "source": "https://ki.mit.edu/news/2025/accelerated-fda-approval-for-kidney-drug",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "baincapital",
+  "to": "rocket",
+  "verdict": "confirmed",
+  "source": "https://en.wikipedia.org/wiki/Rocket_Software",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "flagship",
+  "to": "visterra",
+  "verdict": "confirmed",
+  "source": "https://flagshippioneering.com/companies/visterra",
+  "how": "opened page",
+  "new": {
+   "current": false
+  }
+ },
+ {
+  "i": 4,
+  "from": "biocytogen",
+  "to": "sanofi",
+  "verdict": "confirmed",
+  "source": "https://www.pharmexec.com/view/sanofi-biocytogen-enter-multi-antibody-binder-license-agreement",
+  "how": "opened page",
+  "new": {}
+ }
+]

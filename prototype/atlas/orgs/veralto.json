@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "veralto",
+  "name": "Veralto",
+  "legalName": "Veralto Corporation",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "veralto.com",
+  "founded": 2023,
+  "logo": {
+    "file": "veralto.png",
+    "aspect": 1.0,
+    "source": "https://www.veralto.com/wp-content/uploads/2023/07/cropped-veralto_favicon_300x300-192x192.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:pega",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.veralto.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 17000,
+      "approx": true,
+      "scope": "whole company, December 2025",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000011/vlto-20251231.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jennifer L. Honeycutt",
+      "title": "President and Chief Executive Officer",
+      "source": "https://www.veralto.com/leadership/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its family of companies includes X-Rite, the parent of the color company Pantone.",
+      "date": "2023",
+      "source": "https://en.wikipedia.org/wiki/Veralto"
+    }
+  ]
+}

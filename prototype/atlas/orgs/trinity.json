@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "trinity",
+  "name": "Trinity Life Sciences",
+  "legalName": "Trinity Life Sciences",
+  "industries": [
+    "services"
+  ],
+  "domain": "trinitylifesciences.com",
+  "founded": 1996,
+  "logo": {
+    "file": "trinity.png",
+    "aspect": 3.0,
+    "source": "https://trinitylifesciences.com/wp-content/uploads/2025/09/trinity-logo.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:trinity",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://trinitylifesciences.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1300,
+      "approx": true,
+      "scope": "whole company, 14 offices",
+      "scopeLevel": "world",
+      "asOf": "November 2025",
+      "source": "https://trinitylifesciences.com/company/press-releases/scott-evangelista-ceo-to-lead-next-chapter/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Scott Evangelista",
+      "title": "CEO",
+      "source": "https://trinitylifesciences.com/company/press-releases/scott-evangelista-ceo-to-lead-next-chapter/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

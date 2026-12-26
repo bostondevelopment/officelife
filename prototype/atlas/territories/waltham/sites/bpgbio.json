@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bpgbio",
+  "name": "300 Third Avenue",
+  "type": "lab",
+  "address": "300 Third Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "adc9af37"
+    ]
+  }
+}

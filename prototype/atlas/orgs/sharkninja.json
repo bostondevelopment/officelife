@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sharkninja",
+  "name": "SharkNinja",
+  "legalName": "SharkNinja, Inc.",
+  "industries": [
+    "brand",
+    "manufacturing"
+  ],
+  "domain": "sharkninja.com",
+  "founded": 1994,
+  "logo": {
+    "file": "sharkninja.png",
+    "aspect": 3.0,
+    "source": "https://www.sharkninja.com/on/demandware.static/Sites-US-SharkNinja-Site/-/default/dw104811a1/images/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:sharkninja",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://careers.sharkninja.com/needhamma"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 4100,
+      "approx": true,
+      "scope": "whole company, more than",
+      "scopeLevel": "world",
+      "asOf": "31 December 2025",
+      "source": "https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2025-results/",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 6399200000,
+      "approx": false,
+      "scope": "whole company, 2025 net sales",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2025-results/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mark Barrocas",
+      "title": "Chief Executive Officer",
+      "source": "https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2025-results/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "SharkNinja began as Euro-Pro, from Montreal's Mark Rosenzweig, and took its two-brand name in 2015.",
+      "source": "https://en.wikipedia.org/wiki/SharkNinja"
+    }
+  ]
+}

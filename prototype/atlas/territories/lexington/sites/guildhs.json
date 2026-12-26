@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "guildhs",
+  "name": "The Guild for Human Services",
+  "type": "school",
+  "address": "521 Virginia Road, Concord",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ca33dc10"
+    ]
+  }
+}

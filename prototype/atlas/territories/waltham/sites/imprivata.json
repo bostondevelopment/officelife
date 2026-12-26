@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "imprivata",
+  "name": "480 Totten Pond Road",
+  "type": "office",
+  "address": "480 Totten Pond Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "97798bf2"
+    ]
+  }
+}

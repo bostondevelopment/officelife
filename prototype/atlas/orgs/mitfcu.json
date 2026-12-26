@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mitfcu",
+  "name": "MIT Federal Credit Union",
+  "legalName": "MIT Federal Credit Union",
+  "industries": [
+    "bank"
+  ],
+  "domain": "mitfcu.org",
+  "founded": 1940,
+  "logo": {
+    "file": "mitfcu.png",
+    "aspect": 1.1,
+    "source": "https://www.mitfcu.org/templates/mit_2024/images/icons/apple-touch-icon.png"
+  },
+  "presences": [
+    {
+      "site": "lexington:mitfcu",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://mitfcu.org/learn/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "members",
+      "value": 35000,
+      "approx": true,
+      "scope": "credit union members ('over 35,000')",
+      "scopeLevel": "territory",
+      "asOf": "2026",
+      "source": "https://mitfcu.org/learn/about",
+      "status": "confirmed",
+      "place": "lexington",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rui F. Domingos",
+      "title": "President and CEO",
+      "source": "https://www.mitfcu.org/files/mitfcu24/1/file/annual-meeting/2026/2025-Annual-Report.pdf",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Frank Conant and 11 other MIT employees started it in 1940 in the basement of MIT's Building 3; Conant was Member No. 1.",
+      "source": "https://mitfcu.org/learn/about"
+    }
+  ]
+}

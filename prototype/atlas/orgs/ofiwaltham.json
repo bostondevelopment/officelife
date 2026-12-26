@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ofiwaltham",
+  "name": "Opportunities for Inclusion",
+  "legalName": "Opportunities for Inclusion",
+  "industries": [
+    "health"
+  ],
+  "domain": "oppsforinclusion.org",
+  "founded": 1956,
+  "presences": [
+    {
+      "site": "waltham:ofiwaltham",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://walthamtimes.org/2026/12/15/opportunities-for-inclusion-celebrates-70-years-of-service-to-the-waltham-community/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Roberto Moran",
+      "title": "CEO",
+      "source": "https://walthamtimes.org/2026/12/15/opportunities-for-inclusion-celebrates-70-years-of-service-to-the-waltham-community/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A group of parents started it in 1956 to support people with developmental disabilities, and 2026 marks its 70th year.",
+      "source": "https://walthamtimes.org/2026/12/15/opportunities-for-inclusion-celebrates-70-years-of-service-to-the-waltham-community/"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mclean",
+  "name": "McLean Hospital",
+  "legalName": "McLean Hospital",
+  "industries": [
+    "health"
+  ],
+  "domain": "mcleanhospital.org",
+  "founded": 1811,
+  "presences": [
+    {
+      "site": "waltham:mclean",
+      "role": "Hospital",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.massgeneralbrigham.org/en/locations/belmont-ma/mclean-hospital-loc0000280582"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "research",
+      "value": 78000000,
+      "approx": false,
+      "scope": "McLean Hospital research funding",
+      "scopeLevel": "site",
+      "asOf": "December 2026",
+      "source": "https://www.massgeneralbrigham.org/en/about/mclean-hospital",
+      "status": "corrected",
+      "place": "waltham",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Susan M. Szulewski",
+      "title": "President and Chief Operating Officer",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership/susan-szulewski",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "McLean says Mary Had a Little Lamb is about Mary Sawyer, whose lamb followed her to school. She later joined McLean's staff.",
+      "source": "https://www.massgeneralbrigham.org/en/about/mclean-hospital/history"
+    }
+  ]
+}

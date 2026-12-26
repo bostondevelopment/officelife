@@ -1,0 +1,18 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "csw",
+   "to": "harvard",
+   "type": "people",
+   "label": "shares a founder with",
+   "detail": "Arthur Gilman, who started this school in 1886, had co-founded the Harvard Annex for women in 1879; it became Radcliffe College.",
+   "since": "1879",
+   "until": "1895",
+   "current": false,
+   "source": "https://en.wikipedia.org/wiki/Arthur_Gilman_(educator)",
+   "how": "opened page"
+  }
+ ]
+}

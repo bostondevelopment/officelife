@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lasellvillage",
+  "name": "Lasell Village",
+  "legalName": "Lasell Village",
+  "industries": [
+    "health",
+    "education"
+  ],
+  "domain": "lasellvillage.com",
+  "founded": 2000,
+  "logo": {
+    "file": "lasellvillage.png",
+    "aspect": 3.0,
+    "source": "https://lasellvillage.com/wp-content/uploads/2019/08/logo_v2.jpg"
+  },
+  "presences": [
+    {
+      "site": "newton:lasellvillage",
+      "role": "Retirement community",
+      "status": "open",
+      "rank": 60,
+      "source": "https://lasellvillage.com/about/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "customers",
+      "value": 225,
+      "approx": true,
+      "scope": "average residents in independent living at this site",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://lasellvillage.com/about/",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Zehra Abid-Wood",
+      "title": "President",
+      "source": "https://www.lasell.edu/alumni-and-friends/alumni-stories/leaves-magazine-fall-2025/community--connections/community-letter.html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It says it was the first college-linked retirement community to ask every resident to follow their own learning program.",
+      "source": "https://lasellvillage.com/about/"
+    }
+  ]
+}

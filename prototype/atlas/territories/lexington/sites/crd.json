@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "crd",
+  "name": "700 District Avenue",
+  "type": "office",
+  "address": "700 District Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "24f3e84b"
+    ]
+  }
+}

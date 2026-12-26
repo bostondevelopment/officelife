@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hebrewcollege",
+  "name": "Hebrew College",
+  "legalName": "Hebrew College",
+  "industries": [
+    "education"
+  ],
+  "domain": "hebrewcollege.edu",
+  "founded": 1921,
+  "logo": {
+    "file": "hebrewcollege.png",
+    "aspect": 2.58,
+    "source": "https://s3.amazonaws.com/cdn.hebrewcollege.edu/wp-content/uploads/2018/07/07161611/hc-logo-vert.png"
+  },
+  "presences": [
+    {
+      "site": "newton:hebrewcollege",
+      "role": "Campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://hebrewcollege.edu/about/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "people-engaged",
+      "value": 2500,
+      "approx": true,
+      "scope": "adult learners in classes in one year, as the college's About page states (page undated)",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://hebrewcollege.edu/about/",
+      "status": "corrected",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rabbi Sharon Cohen Anisfeld",
+      "title": "President",
+      "source": "https://hebrewcollege.edu/about/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "When the college moved to its shared campus with Temple Reyim, its Torah scrolls were carried from the old home to the new.",
+      "source": "http://hebrewcollege.edu/hebrew-colleges-new-home-a-shared-campus-in-newton"
+    }
+  ]
+}

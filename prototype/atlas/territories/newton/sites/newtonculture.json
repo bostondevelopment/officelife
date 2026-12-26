@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newtonculture",
+  "name": "35 Webster Street",
+  "type": "hall",
+  "address": "35 Webster Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4a49161b"
+    ]
+  }
+}

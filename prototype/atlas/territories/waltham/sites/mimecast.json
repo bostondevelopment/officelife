@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mimecast",
+  "name": "191 Spring Street, Lexington",
+  "type": "office",
+  "address": "191 Spring Street, Lexington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3ec7c5c6"
+    ]
+  }
+}

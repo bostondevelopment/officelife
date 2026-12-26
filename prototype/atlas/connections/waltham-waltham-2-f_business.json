@@ -1,0 +1,30 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "athenahealth",
+   "to": "devoted",
+   "type": "people",
+   "label": "shared founders",
+   "detail": "Devoted co-founders Todd and Ed Park also co-founded athenahealth.",
+   "since": "2017",
+   "until": null,
+   "current": true,
+   "source": "https://medcitynews.com/2017/10/athenahealth-cofounders-launch-insurance-startup-aimed-medicare-advantage-members/",
+   "how": "opened page"
+  },
+  {
+   "from": "callminer",
+   "to": "microsoft",
+   "type": "partner",
+   "label": "works with",
+   "detail": "CallMiner announced a collaboration with Microsoft on conversation analytics in 2025.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://www.businesswire.com/news/home/20250609276485/en/CallMiner-Collaborates-with-Microsoft-to-Enhance-Advanced-Conversation-Analytics-Capabilities/",
+   "how": "search text only"
+  }
+ ]
+}

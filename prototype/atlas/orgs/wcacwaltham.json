@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wcacwaltham",
+  "name": "Waltham Community Access (WCAC-TV)",
+  "legalName": "Waltham Community Access Corporation",
+  "industries": [
+    "media"
+  ],
+  "domain": "wcac.org",
+  "founded": 1985,
+  "presences": [
+    {
+      "site": "waltham:wcacwaltham",
+      "role": "Studio",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.wcac.org/about"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Maria Sheehan",
+      "title": "Executive Director",
+      "source": "https://www.wcac.org/about/team/maria-sheehan",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Since 1985 this nonprofit has put Waltham on TV, from city meetings to its own weekly news show, The Waltham Newswatch.",
+      "source": "https://www.wcac.org/about"
+    }
+  ]
+}

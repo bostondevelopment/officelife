@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "acronis",
+  "name": "Acronis",
+  "legalName": "Acronis, Inc.",
+  "industries": [
+    "software"
+  ],
+  "domain": "acronis.com",
+  "founded": 2003,
+  "logo": {
+    "file": "acronis.png",
+    "aspect": 1.0,
+    "source": "https://www.acronis.com/public/favicon/favicon.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:acronis",
+      "role": "Burlington office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.acronis.com/en/company/contacts/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "customers",
+      "value": 750000,
+      "approx": true,
+      "scope": "businesses, whole company ('over 750,000')",
+      "scopeLevel": "world",
+      "asOf": "October 2026",
+      "source": "https://www.acronis.com/en/pr/2026/acronis-appoints-prakash-panjwani-as-chief-executive-officer/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Prakash Panjwani",
+      "title": "Chief Executive Officer",
+      "source": "https://www.acronis.com/en/pr/2026/acronis-appoints-prakash-panjwani-as-chief-executive-officer/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Acronis signed on in 2019 as the official cyber protection partner of the Boston Red Sox, then the reigning World Series champions.",
+      "source": "https://www.acronis.com/en/pr/2019/acronis-chosen-as-official-cyber-protection-partner-of-the-world-champion-boston-red-sox/"
+    }
+  ]
+}

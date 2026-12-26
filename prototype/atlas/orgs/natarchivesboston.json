@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "natarchivesboston",
+  "name": "National Archives at Boston",
+  "legalName": "National Archives at Boston",
+  "industries": [
+    "government"
+  ],
+  "domain": "archives.gov",
+  "presences": [
+    {
+      "site": "waltham:natarchivesboston",
+      "role": "Archive",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.archives.gov/boston"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Among the highlights of its holdings is an 1841 whaling crew list that names a sailor called Herman Melville.",
+      "source": "https://www.archives.gov/boston"
+    }
+  ]
+}

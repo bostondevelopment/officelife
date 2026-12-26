@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kymera",
+  "name": "500 North Beacon Street",
+  "type": "lab",
+  "address": "500 North Beacon Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5bc236ab"
+    ]
+  }
+}

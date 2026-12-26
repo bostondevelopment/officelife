@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "paloaltonetworks",
+  "name": "Palo Alto Networks",
+  "legalName": "Palo Alto Networks, Inc.",
+  "industries": [
+    "software"
+  ],
+  "domain": "paloaltonetworks.com",
+  "founded": 2005,
+  "logo": {
+    "file": "paloaltonetworks.png",
+    "aspect": 3.0,
+    "source": "https://www.paloaltonetworks.com/etc/clientlibs/clean/imgs/pan-logo-dark.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:baystate",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.paloaltonetworks.com/company/locations"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 11480000000,
+      "approx": false,
+      "scope": "whole company, fiscal year ended July 2026",
+      "scopeLevel": "world",
+      "asOf": "July 2026",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327567.json",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Nikesh Arora",
+      "title": "Chairman and CEO (whole company)",
+      "source": "https://www.paloaltonetworks.com/about-us",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Palo Alto Networks welcomed CyberArk, a specialist in identity security, in February 2026.",
+      "source": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era",
+      "date": "2026-02"
+    }
+  ]
+}

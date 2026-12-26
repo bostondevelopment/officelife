@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "schechter",
+  "name": "Schechter Boston",
+  "type": "school",
+  "address": "125 Wells Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "efdeb152"
+    ]
+  }
+}

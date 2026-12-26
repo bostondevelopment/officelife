@@ -1,0 +1,105 @@
+[
+ {
+  "i": 0,
+  "from": "mgb",
+  "to": "nwh",
+  "verdict": "corrected",
+  "source": "https://www.massgeneralbrigham.org/en/about/newton-wellesley-hospital/history",
+  "how": "opened page",
+  "new": {
+   "since": "1999",
+   "source": "https://www.massgeneralbrigham.org/en/about/newton-wellesley-hospital/history"
+  }
+ },
+ {
+  "i": 1,
+  "from": "massbay",
+  "to": "wentworth",
+  "verdict": "confirmed",
+  "source": "https://wit.edu/news/wentworth-expands-transfer-pathways-massbay-roxbury-agreements",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "gilbane",
+  "to": "fessenden",
+  "verdict": "ended",
+  "source": "https://www.utiledesign.com/project/fessenden-school-dining-commons/",
+  "how": "opened page",
+  "new": {
+   "label": "built dining hall for",
+   "detail": "Gilbane built The Fessenden School's new dining hall, topped off in December 2025.",
+   "current": false,
+   "until": "2026"
+  },
+  "note": "Architect's page says Completed (no year); summer 2026 was the target and the parcel shows a 2025 building."
+ },
+ {
+  "i": 3,
+  "from": "commodore",
+  "to": "bu",
+  "verdict": "confirmed",
+  "source": "https://commodorebuilders.com/portfolio/institutional/boston-university-biomedical-engineering-labs/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "commodore",
+  "to": "fprime",
+  "verdict": "confirmed",
+  "source": "https://commodorebuilders.com/portfolio/corporate-interior/f-prime-capital/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 5,
+  "from": "racapital",
+  "to": "climbbio",
+  "verdict": "confirmed",
+  "source": "https://www.biospace.com/press-releases/climb-bio-inc-announces-110-0-million-private-placement",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 6,
+  "from": "wilmerhale",
+  "to": "climbbio",
+  "verdict": "confirmed",
+  "source": "https://www.wilmerhale.com/en/insights/news/20260430-wilmerhale-advises-climb-bio",
+  "how": "opened page",
+  "new": {
+   "current": false
+  }
+ },
+ {
+  "i": 7,
+  "from": "globalpartners",
+  "to": "gbfb",
+  "verdict": "confirmed",
+  "source": "https://www.globalp.com/who-we-serve/communities",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 8,
+  "from": "globalpartners",
+  "to": "childrens",
+  "verdict": "corrected",
+  "source": "https://www.globalp.com/who-we-serve/communities",
+  "how": "opened page",
+  "new": {
+   "detail": "Global's Global for Good Fund supports medical research at Boston Children's Hospital, among other causes."
+  }
+ },
+ {
+  "i": 9,
+  "from": "sunlife",
+  "to": "celtics",
+  "verdict": "confirmed",
+  "source": "https://www.nba.com/celtics/sunlifedunk4diabetes",
+  "how": "opened page",
+  "new": {}
+ }
+]

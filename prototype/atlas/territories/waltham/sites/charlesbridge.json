@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "charlesbridge",
+  "name": "9 Galen Street",
+  "type": "office",
+  "address": "9 Galen Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "145ef61f"
+    ]
+  }
+}

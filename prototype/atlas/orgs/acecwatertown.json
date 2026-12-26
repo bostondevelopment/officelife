@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "acecwatertown",
+  "name": "Armenian Cultural and Educational Center",
+  "legalName": "Armenian Cultural and Educational Center",
+  "industries": [
+    "venue"
+  ],
+  "domain": "acecwatertown.org",
+  "founded": 1980,
+  "presences": [
+    {
+      "site": "waltham:acecwatertown",
+      "role": "Cultural center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.acecwatertown.org/news-and-programs"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Vatche Seraderian",
+      "title": "Board President",
+      "source": "https://acecwatertown.org/about-us",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A steering committee started dreaming up this community center in 1972, and its doors opened on June 29, 1980.",
+      "source": "https://acecwatertown.org/about-us"
+    }
+  ]
+}

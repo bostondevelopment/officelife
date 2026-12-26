@@ -16,6 +16,13 @@
       "status": "open",
       "source": "https://www.bostonglobe.com/business/2016/01/20/microsoft-sending-workers-burlington/oFzKZHjfPVBrEiIvmws0nK/story.html",
       "rank": 96
+    },
+    {
+      "site": "lexington:microsoft-office-burlington",
+      "role": "Burlington office and Microsoft Technology Center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.communitydays.org/event/2026-10-16/collabdays-new-england-2026"
     }
   ],
   "domain": "microsoft.com",

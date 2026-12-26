@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "longyear",
+  "name": "1125 Boylston Street, Chestnut Hill",
+  "type": "museum",
+  "address": "1125 Boylston Street, Chestnut Hill",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4f61ef48"
+    ]
+  }
+}

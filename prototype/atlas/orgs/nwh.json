@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "nwh",
+  "name": "Newton-Wellesley Hospital",
+  "legalName": "Newton-Wellesley Hospital",
+  "industries": [
+    "health"
+  ],
+  "domain": "nwh.org",
+  "founded": 1881,
+  "presences": [
+    {
+      "site": "newton:nwh",
+      "role": "Hospital",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.massgeneralbrigham.org/en/locations/newton-ma/newtonwellesley-hospital-loc0000246998"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "beds",
+      "value": 273,
+      "approx": false,
+      "scope": "this hospital",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership/ellen-moloney",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 3900,
+      "approx": true,
+      "scope": "this hospital",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership/ellen-moloney",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ellen Moloney",
+      "title": "President and Chief Operating Officer",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership/ellen-moloney",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its first baby was born in 1890, four years after it opened as a nine-bed cottage hospital.",
+      "source": "https://www.massgeneralbrigham.org/en/about/newton-wellesley-hospital/history"
+    }
+  ]
+}

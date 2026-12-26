@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "chch",
+  "name": "Chapel Hill-Chauncy Hall School",
+  "legalName": "Chapel Hill-Chauncy Hall School",
+  "industries": [
+    "education"
+  ],
+  "domain": "chch.org",
+  "founded": 1828,
+  "logo": {
+    "file": "chch.png",
+    "aspect": 1.0,
+    "source": "https://bbk12e1-cdn.myschoolcdn.com/39/site/1276/homescreen/homescreen.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:chch",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.chch.org/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 180,
+      "approx": true,
+      "scope": "boarding and day students",
+      "scopeLevel": "site",
+      "asOf": "2025",
+      "source": "https://blog.chch.org/chapel-hill-chauncy-hall-school-opens-the-landry-center",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Josh Bubar",
+      "title": "Head of School",
+      "source": "https://www.chch.org/about/history",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Chapel Hill half opened in a Waltham chapel in 1860 with 18 boys and girls, coed from day one.",
+      "source": "https://www.chch.org/about/history"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kdp",
+  "name": "Keurig Dr Pepper",
+  "legalName": "Keurig Dr Pepper Inc.",
+  "industries": [
+    "brand",
+    "manufacturing"
+  ],
+  "domain": "keurigdrpepper.com",
+  "founded": 2018,
+  "logo": {
+    "file": "kdp.png",
+    "aspect": 2.83,
+    "source": "https://www.keurigdrpepper.com/wp-content/themes/keurigdrpepper/img/logo.png?1",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "lexington:kdp",
+      "role": "Co-headquarters and coffee business base",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.keurigdrpepper.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 50000,
+      "approx": true,
+      "scope": "whole company ('more than 50,000')",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://www.keurigdrpepper.com/keurig-dr-pepper-announces-leadership-updates/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Tim Cofer",
+      "title": "Chief Executive Officer",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001418135/000119312526409799/d87955dex991.htm",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Co-founder John Sylvan has said he named Keurig after looking up the word 'excellence' in Dutch.",
+      "source": "https://en.wikipedia.org/wiki/Keurig"
+    }
+  ]
+}

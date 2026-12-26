@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wellesleyhigh",
+  "name": "Wellesley High School",
+  "type": "school",
+  "address": "50 Rice Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1c60430a"
+    ]
+  }
+}

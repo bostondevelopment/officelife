@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "stjohnsseminary",
+  "name": "Saint John's Hall",
+  "type": "office",
+  "address": "127 Lake Street, Brighton",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7f0e7dce"
+    ]
+  }
+}

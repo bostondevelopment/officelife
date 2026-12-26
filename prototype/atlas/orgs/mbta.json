@@ -49,6 +49,13 @@
       "status": "open",
       "rank": 74,
       "source": "https://www.mbta.com/projects/bus-facility-modernization"
+    },
+    {
+      "site": "newton:riverside-carhouse",
+      "role": "Riverside carhouse and yard",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.boston25news.com/news/local/new-green-line-cars-arrive-newton-testing-part-mbtas-816m-fleet-overhaul/S4XLTO6DFJDRFIYW6L7OHT5XPU/"
     }
   ],
   "facts": [

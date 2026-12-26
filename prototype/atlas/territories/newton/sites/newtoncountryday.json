@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newtoncountryday",
+  "name": "Newton Country Day School",
+  "type": "school",
+  "address": "785 Centre Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c5d97ec9"
+    ]
+  }
+}

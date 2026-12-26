@@ -7,6 +7,7 @@
     "manufacturing"
   ],
   "domain": "mightysquirrel.com",
+  "founded": 2015,
   "logo": {
     "file": "mightysquirrel.png",
     "aspect": 1.0,
@@ -23,5 +24,11 @@
   ],
   "facts": [],
   "people": [],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A co-founder says a California squirrel once stole his taco on the beach, one inspiration behind the brewery's name.",
+      "source": "https://www.andover.edu/news/2023/brewing-up-fun"
+    }
+  ]
 }

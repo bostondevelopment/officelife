@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "3dmatrix",
+  "name": "1234 Chestnut Street",
+  "type": "office",
+  "address": "1234 Chestnut Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6dc7a41c"
+    ]
+  }
+}

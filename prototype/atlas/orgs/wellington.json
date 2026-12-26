@@ -17,6 +17,13 @@
       "status": "open",
       "source": "https://www.wellington.com/en/about-us/office-locations/boston",
       "rank": 85
+    },
+    {
+      "site": "newton:baystate",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://rebusinessonline.com/newmark-negotiates-132m-sale-of-office-property-in-needham-massachusetts/"
     }
   ],
   "domain": "wellington.com",

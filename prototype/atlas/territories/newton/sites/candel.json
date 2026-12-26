@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "candel",
+  "name": "117 Kendrick Street",
+  "type": "lab",
+  "address": "117 Kendrick Street, Suite 450",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "fe73522b"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "villagebank",
+  "name": "The Village Bank",
+  "legalName": "The Village Bank",
+  "industries": [
+    "bank"
+  ],
+  "domain": "village-bank.com",
+  "founded": 1910,
+  "logo": {
+    "file": "villagebank.png",
+    "aspect": 1.0,
+    "source": "https://www.village-bank.com/wp-content/uploads/2025/05/TSB-Favicon-1-300x300.jpg"
+  },
+  "presences": [
+    {
+      "site": "newton:villagebank",
+      "role": "Corporate office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.village-bank.com/locations/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "assets",
+      "value": 2095658000,
+      "approx": false,
+      "scope": "the bank, September 30, 2026",
+      "scopeLevel": "region",
+      "asOf": "September 2026",
+      "source": "https://api.fdic.gov/banks/institutions?filters=CERT%3A26336&fields=NAME,ESTYMD,ASSET,REPDTE,ADDRESS",
+      "status": "corrected",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Joseph A. De Vito",
+      "title": "President and Chief Executive Officer",
+      "source": "https://www.village-bank.com/leadership-team/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Village Bank, more than a century old, says it is the only remaining mutual community bank headquartered in the City of Newton.",
+      "source": "https://www.village-bank.com/about/"
+    }
+  ]
+}

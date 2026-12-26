@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "jcc",
+  "name": "Leventhal-Sidman JCC",
+  "type": "workshop",
+  "address": "333 Nahanton Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "880d7aa2"
+    ]
+  }
+}

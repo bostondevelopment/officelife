@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "northhill",
+  "name": "865 Central Avenue",
+  "type": "office",
+  "address": "865 Central Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ca0f2e98"
+    ]
+  }
+}

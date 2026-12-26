@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "fessenden",
+  "name": "The Fessenden School",
+  "type": "school",
+  "address": "250 Waltham Street, West Newton",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "4b3aef7c"
+    ],
+    "landmark": "cfbf62fa"
+  }
+}

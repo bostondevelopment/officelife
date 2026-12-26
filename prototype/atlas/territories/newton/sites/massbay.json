@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "massbay",
+  "name": "MassBay Community College",
+  "type": "university",
+  "address": "50 Oakland Street, Wellesley Hills",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "4c98c260"
+    ],
+    "landmark": "aed2a921"
+  }
+}

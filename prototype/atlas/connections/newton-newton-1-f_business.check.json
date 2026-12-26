@@ -1,0 +1,79 @@
+[
+ {
+  "i": 0,
+  "from": "modex",
+  "to": "candel",
+  "verdict": "confirmed",
+  "source": "https://www.modextherapeutics.com/team-member/gary-nabel/",
+  "how": "opened page",
+  "note": "Candel id exists only in the b_3 draft.",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "sanofi",
+  "to": "modex",
+  "verdict": "confirmed",
+  "source": "https://www.modextherapeutics.com/team-member/gary-nabel/",
+  "how": "opened page",
+  "new": {
+   "current": false
+  }
+ },
+ {
+  "i": 2,
+  "from": "modex",
+  "to": "merck",
+  "verdict": "confirmed",
+  "source": "https://www.merck.com/bdl_item/opko-healths-modex-therapeutics-enters-into-exclusive-worldwide-license-and-collaboration-agreement-with-merck/",
+  "how": "opened page",
+  "note": "March 2023 date: multiplesclerosisnewstoday.com/news-posts/2023/03/15/modex-merck-partner-develop-mdx-2201-vaccine-ebv-known-ms-risk/",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "sunlife",
+  "to": "sapers",
+  "verdict": "confirmed",
+  "source": "https://www.sapers-wallack.com/our-story/",
+  "how": "opened page",
+  "note": "Read by fetch tool. Sun Life id exists only in the b_2 draft.",
+  "new": {
+   "current": false
+  }
+ },
+ {
+  "i": 4,
+  "from": "ibm",
+  "to": "paloaltonetworks",
+  "verdict": "confirmed",
+  "source": "https://newsroom.ibm.com/2024-05-15-Palo-Alto-Networks-and-IBM-to-Jointly-Provide-AI-powered-Security-Offerings-IBM-to-Deliver-Security-Consulting-Services-Across-Palo-Alto-Networks-Security-Platforms",
+  "how": "opened page",
+  "note": "IBM and Palo Alto announced a further joint project with Red Hat in June 2026 (search text).",
+  "new": {}
+ },
+ {
+  "i": 5,
+  "from": "philips",
+  "to": "siemensevr",
+  "verdict": "corrected",
+  "new": {
+   "detail": "In 2011 Philips took a minority stake in Corindus, the robot maker now part of Siemens Healthineers.",
+   "source": "https://healthmanagement.org/c/imaging/news/philips-corindus-ink-interventional-cardiology-deal",
+   "current": false
+  },
+  "source": "https://healthmanagement.org/c/imaging/news/philips-corindus-ink-interventional-cardiology-deal",
+  "how": "opened page",
+  "note": "SEC filing unreadable. 2019 end follows Siemens' purchase (en.wikipedia.org/wiki/Corindus_Vascular_Robotics). The 2012 purchases are search text only."
+ },
+ {
+  "i": 6,
+  "from": "xenon",
+  "to": "merck",
+  "verdict": "confirmed",
+  "source": "https://www.technologynetworks.com/genomics/news/xenon-enters-cardiovascular-disease-collaboration-with-merck-214273",
+  "how": "opened page",
+  "note": "Start confirmed (June 2009). No end date found; 'current': false is an inference from age.",
+  "new": {}
+ }
+]

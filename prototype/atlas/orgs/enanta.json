@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "enanta",
+  "name": "Enanta Pharmaceuticals",
+  "legalName": "Enanta Pharmaceuticals, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "enanta.com",
+  "founded": 1995,
+  "logo": {
+    "file": "enanta.png",
+    "aspect": 2.29,
+    "source": "https://www.enanta.com/wp-content/uploads/2024/08/enanta-logo-tagline-wht.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:enanta",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.enanta.com/about/about-enanta/default.aspx"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jay R. Luly",
+      "title": "President and Chief Executive Officer",
+      "source": "https://www.enanta.com/about/about-enanta/default.aspx",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Glecaprevir, discovered through Enanta's work with AbbVie, is part of MAVYRET, a leading cure for hepatitis C.",
+      "source": "https://www.enanta.com/about/about-enanta/default.aspx"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "statestreet",
+   "to": "crd",
+   "type": "family",
+   "label": "owns",
+   "detail": "State Street is the parent company of Charles River Development.",
+   "since": "2018",
+   "until": null,
+   "current": true,
+   "source": "https://www.crd.com/company/about-us/",
+   "how": "opened page"
+  },
+  {
+   "from": "mit",
+   "to": "baesystems",
+   "type": "family",
+   "label": "faculty founded Alphatech, now part of",
+   "detail": "MIT faculty founded Alphatech in Burlington in 1979; it is now part of BAE Systems.",
+   "since": "1979",
+   "until": null,
+   "current": true,
+   "source": "https://washingtontechnology.com/2004/09/bae-systems-makes-another-acquisition/342106",
+   "how": "opened page"
+  },
+  {
+   "from": "mit",
+   "to": "haleyaldrich",
+   "type": "people",
+   "label": "professor co-founded",
+   "detail": "MIT professor Harl Aldrich co-founded the firm with Jim Haley.",
+   "since": "1957",
+   "until": null,
+   "current": false,
+   "source": "https://www.haleyaldrich.com/about-us/",
+   "how": "opened page"
+  },
+  {
+   "from": "broad",
+   "to": "covaris",
+   "type": "partner",
+   "label": "worked on DNA shearing with",
+   "detail": "Covaris says the Broad Institute worked with it on high-throughput DNA fragmentation.",
+   "since": null,
+   "until": null,
+   "current": false,
+   "source": "https://www.covaris.com/about-covaris/",
+   "how": "opened page"
+  },
+  {
+   "from": "lahey",
+   "to": "bidmc",
+   "type": "partner",
+   "label": "shares a health system with",
+   "detail": "Lahey and Beth Israel Deaconess came together in Beth Israel Lahey Health in 2019.",
+   "since": "2019",
+   "until": null,
+   "current": true,
+   "source": "https://lahey.org/about/history",
+   "how": "opened page"
+  },
+  {
+   "from": "general-catalyst",
+   "to": "fractyl",
+   "type": "money",
+   "label": "invested in",
+   "detail": "General Catalyst was among investors in Fractyl's $44 million Series D.",
+   "since": "2017",
+   "until": null,
+   "current": true,
+   "source": "https://techcrunch.com/2017/11/30/fractyl-labs-raises-44-million-in-series-d-to-develop-a-treatment-for-type-2-diabetes/",
+   "how": "opened page"
+  },
+  {
+   "from": "flagship",
+   "to": "blackduck",
+   "type": "money",
+   "label": "co-led first funding of",
+   "detail": "Flagship co-led Black Duck's $5 million Series A in 2004.",
+   "since": "2004",
+   "until": "2017",
+   "current": false,
+   "source": "https://www.flagshippioneering.com/news/press-release/black-duck-software-secures-5-million-series-financing",
+   "how": "opened page"
+  },
+  {
+   "from": "general-catalyst",
+   "to": "blackduck",
+   "type": "money",
+   "label": "co-led first funding of",
+   "detail": "General Catalyst co-led Black Duck's $5 million Series A in 2004.",
+   "since": "2004",
+   "until": "2017",
+   "current": false,
+   "source": "https://www.flagshippioneering.com/news/press-release/black-duck-software-secures-5-million-series-financing",
+   "how": "opened page"
+  },
+  {
+   "from": "baincapital",
+   "to": "cardurion",
+   "type": "money",
+   "label": "invests in",
+   "detail": "Bain Capital's life sciences and private equity funds are investors in Cardurion.",
+   "since": "2021",
+   "until": null,
+   "current": true,
+   "source": "https://www.genengnews.com/topics/drug-discovery/cardurion-builds-cardiovascular-pipeline-with-260m-series-b-financing/",
+   "how": "opened page"
+  },
+  {
+   "from": "takeda",
+   "to": "cardurion",
+   "type": "partner",
+   "label": "helped launch",
+   "detail": "Cardurion was founded in 2017 in a transaction with Takeda, which provided financing.",
+   "since": "2017",
+   "until": null,
+   "current": false,
+   "source": "https://www.genengnews.com/topics/drug-discovery/cardurion-builds-cardiovascular-pipeline-with-260m-series-b-financing/",
+   "how": "opened page"
+  },
+  {
+   "from": "acronis",
+   "to": "redsox",
+   "type": "partner",
+   "label": "official cyber protection partner of",
+   "detail": "Acronis became the Red Sox's official cyber protection partner in 2019; the two renewed in 2022.",
+   "since": "2019",
+   "until": null,
+   "current": true,
+   "source": "https://www.acronis.com/en/sports/red-sox/",
+   "how": "opened page"
+  }
+ ]
+}

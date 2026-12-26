@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hightechturning",
+  "name": "High Tech Turning",
+  "legalName": "High Tech Turning",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "hightechturning.com",
+  "logo": {
+    "file": "hightechturning.png",
+    "aspect": 1.67,
+    "source": "https://hightechturning.com/wp-content/uploads/2025/09/cropped-high_tech_turning_co_logo.jpg"
+  },
+  "presences": [
+    {
+      "site": "waltham:hightechturning",
+      "role": "Factory",
+      "status": "open",
+      "rank": 60,
+      "source": "https://hightechturning.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Paul Heanue",
+      "title": "Founder, President and CEO",
+      "source": "https://hightechturning.com/about/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The company says this Watertown machine shop, making precision parts for over 40 years, shipped 12 million-plus in 2026.",
+      "source": "https://hightechturning.com/"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "novonordisk",
+  "name": "Novo Nordisk",
+  "legalName": "Novo Nordisk",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "novonordisk.com",
+  "founded": 1923,
+  "logo": {
+    "file": "novonordisk.png",
+    "aspect": 1.0,
+    "source": "https://www.novonordisk.com/etc.clientlibs/nncorp/components/structure/page/clientlib/resources/favicon-v2.ico"
+  },
+  "presences": [
+    {
+      "site": "waltham:novonordisk",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://walthamtimes.org/2026/12/15/novo-announces-250m-plan-for-lab-of-the-future-in-waltham/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 69505,
+      "approx": false,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://en.wikipedia.org/wiki/Novo_Nordisk",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mike Doustdar",
+      "title": "President and CEO",
+      "source": "https://en.wikipedia.org/wiki/Novo_Nordisk",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Novo opened a $250 million research site in Waltham with a 'Lab of the Future' that can run experiments around the clock.",
+      "source": "https://www.bionity.com/en/news/1190558/novo-opens-state-of-the-art-ai-lab-and-launches-global-incubator-program.html",
+      "date": "2026-12"
+    }
+  ]
+}

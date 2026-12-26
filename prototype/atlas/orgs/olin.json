@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "olin",
+  "name": "Olin College of Engineering",
+  "legalName": "Olin College of Engineering",
+  "industries": [
+    "education"
+  ],
+  "domain": "olin.edu",
+  "founded": 1997,
+  "presences": [
+    {
+      "site": "newton:olin",
+      "role": "Campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.olin.edu/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 400,
+      "approx": true,
+      "scope": "undergraduates, about",
+      "scopeLevel": "site",
+      "asOf": "2025",
+      "source": "https://www.olin.edu/sites/default/files/2025-02/Olin%20College%20of%20Engineering-%20Presidential%20Search%20Position%20Specification_0.pdf",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "R. May Lee",
+      "title": "President",
+      "source": "https://olin.edu/bios/r-may-lee",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Before its first classes, Olin recruited 30 student 'partners' to help invent the curriculum and campus life.",
+      "source": "https://www.olin.edu/about"
+    }
+  ]
+}

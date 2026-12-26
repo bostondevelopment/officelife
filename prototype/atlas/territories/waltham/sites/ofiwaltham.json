@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ofiwaltham",
+  "name": "56 Chestnut Street",
+  "type": "office",
+  "address": "56 Chestnut Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "bd8981ee"
+    ]
+  }
+}

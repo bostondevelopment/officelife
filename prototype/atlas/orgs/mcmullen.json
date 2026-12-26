@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mcmullen",
+  "name": "McMullen Museum of Art",
+  "legalName": "McMullen Museum of Art",
+  "industries": [
+    "venue",
+    "education"
+  ],
+  "domain": "mcmullenmuseum.bc.edu",
+  "founded": 1993,
+  "logo": {
+    "file": "mcmullen.png",
+    "aspect": 1.0,
+    "source": "https://mcmullenmuseum.bc.edu/wp-content/uploads/sites/240/2025/09/museum-favicon-1.jpg"
+  },
+  "presences": [
+    {
+      "site": "newton:mcmullen",
+      "role": "Museum",
+      "status": "open",
+      "rank": 60,
+      "source": "https://mcmullenmuseum.bc.edu/about"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Nancy Netzer",
+      "title": "Director",
+      "source": "https://mcmullenmuseum.bc.edu/about",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The museum's 1927 palazzo-style building was once home to Boston's cardinal archbishops. Admission is free.",
+      "source": "https://mcmullenmuseum.bc.edu/about"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "vaisala",
+  "name": "Vaisala",
+  "legalName": "Vaisala Inc.",
+  "industries": [
+    "manufacturing",
+    "energy"
+  ],
+  "domain": "vaisala.com",
+  "founded": 1936,
+  "logo": {
+    "file": "vaisala.png",
+    "aspect": 1.0,
+    "source": "https://www.vaisala.com/themes/custom/vaisala/favicons/apple-touch-icon.png?v=4"
+  },
+  "presences": [
+    {
+      "site": "lexington:covaris",
+      "role": "US office (Boston Office)",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.vaisala.com/en/contact-us/office-locations"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2500,
+      "approx": true,
+      "scope": "whole group, worldwide ('close to 2,500')",
+      "scopeLevel": "world",
+      "asOf": "December 2026",
+      "source": "https://www.inderes.dk/en/releases/vaisala-welcomes-johannes-rastas-as-chief-technology-officer",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kai Öistämö",
+      "title": "President and CEO",
+      "source": "https://www.inderes.dk/en/releases/vaisala-welcomes-johannes-rastas-as-chief-technology-officer",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Vaisala technology helps measure air pressure and humidity on Mars aboard NASA's Curiosity and Perseverance rovers.",
+      "source": "https://vaisala.com/en/press-releases/2022-11/vaisala-celebrates-10-years-martian-measurements"
+    }
+  ]
+}

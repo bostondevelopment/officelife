@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "siemensevr",
+  "name": "Siemens Healthineers Endovascular Robotics",
+  "legalName": "Siemens Healthineers Endovascular Robotics, Inc.",
+  "industries": [
+    "robotics"
+  ],
+  "domain": "siemens-healthineers.com",
+  "founded": 2002,
+  "logo": {
+    "file": "siemensevr.png",
+    "aspect": 1.04,
+    "source": "https://www.siemens-healthineers.com/assets-corporate/favicon-96x96.e194f92070e12a3960e7593aa0b13ac3.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "newton:globalpartners",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.siemens-healthineers.com/fr-lu/endovascular-robotics/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "research",
+      "value": 31100000,
+      "approx": false,
+      "scope": "ARPA-H award of up to $31.1M for this unit's stroke robot program, starting August 2026",
+      "scopeLevel": "site",
+      "asOf": "August 2026",
+      "source": "https://arpa-h.gov/explore-funding/awards/4652",
+      "status": "corrected",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kerstin Mueller",
+      "title": "Principal Investigator, ARPA-H stroke robot program",
+      "source": "https://arpa-h.gov/explore-funding/awards/4652",
+      "group": "executive",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "This robotics team's story began in Israel in 2002, when a cardiologist and a student set out to steer heart catheters by remote control.",
+      "source": "https://en.wikipedia.org/wiki/Corindus_Vascular_Robotics"
+    }
+  ]
+}

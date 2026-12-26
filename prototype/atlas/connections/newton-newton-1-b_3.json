@@ -1,0 +1,54 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "bc",
+   "to": "brightonhigh",
+   "type": "partner",
+   "label": "works with",
+   "detail": "Boston College counts Brighton High among its partner schools and backs projects there.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://ccc.bc.edu/content/dam/bc1/offices/govt-comm-aff/BC%20Cooperation%20Agreement-Community%20Benefits%20Report%20(2024-2025).pdf",
+   "how": "opened page"
+  },
+  {
+   "from": "brighthorizons",
+   "to": "mit",
+   "type": "client",
+   "label": "provides backup child care to",
+   "detail": "Bright Horizons is MIT's provider of backup child care for staff, faculty and postdocs.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://hr.mit.edu/node/12711",
+   "how": "opened page"
+  },
+  {
+   "from": "brigham",
+   "to": "candel",
+   "type": "partner",
+   "label": "licensed a tumor-fighting virus to",
+   "detail": "Brigham designed CAN-3110, licensed it to Candel and ran a brain tumor trial with its support.",
+   "since": "2020",
+   "until": null,
+   "current": true,
+   "source": "https://www.eurekalert.org/news-releases/1004800",
+   "how": "opened page"
+  },
+  {
+   "from": "mit",
+   "to": "verastem",
+   "type": "family",
+   "label": "scientists co-founded",
+   "detail": "Verastem was formed in 2010 to build on the cancer stem cell work of MIT biologists including Robert Weinberg.",
+   "since": "2010",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/Verastem_Oncology",
+   "how": "opened page"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "guildhs",
+  "name": "The Guild for Human Services",
+  "legalName": "The Guild for Human Services, Inc.",
+  "industries": [
+    "education",
+    "health"
+  ],
+  "domain": "guildhumanservices.org",
+  "founded": 1945,
+  "logo": {
+    "file": "guildhs.png",
+    "aspect": 3.0,
+    "source": "https://www.guildhumanservices.org/themes/custom/guild/images/logo.png"
+  },
+  "presences": [
+    {
+      "site": "lexington:guildhs",
+      "role": "Headquarters and school",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.guildhumanservices.org/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "locations",
+      "value": 15,
+      "approx": false,
+      "scope": "residential homes for adults in Eastern Massachusetts",
+      "scopeLevel": "territory",
+      "asOf": "2026",
+      "source": "http://providers.org/assets/2026/04/Membership-Monday-The-Guild-for-Human-Services-1.pdf",
+      "status": "confirmed",
+      "place": "lexington",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Amy Sousa",
+      "title": "CEO",
+      "source": "http://providers.org/assets/2026/04/Membership-Monday-The-Guild-for-Human-Services-1.pdf",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It began in 1945 offering reading services to young people with low vision; today its school serves students ages 6 to 22.",
+      "source": "http://providers.org/assets/2026/04/Membership-Monday-The-Guild-for-Human-Services-1.pdf"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hpr",
+  "name": "HPR",
+  "legalName": "Hyannis Port Research, Inc.",
+  "industries": [
+    "software"
+  ],
+  "domain": "hpr.tech",
+  "logo": {
+    "file": "hpr.png",
+    "aspect": 3.0,
+    "source": "https://hpr.tech/"
+  },
+  "presences": [
+    {
+      "site": "newton:tripadvisor",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://hpr.tech/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Anthony Amicangioli",
+      "title": "Founder and Chief Executive Officer",
+      "source": "https://www.prnewswire.com/news-releases/hpr-establishes-new-global-headquarters-in-greater-bostons-innovation-corridor-302618527.html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "HPR gives its trading technology robot names, such as Riskbot, Softbot and Omnibot.",
+      "source": "https://hpr.tech/"
+    }
+  ]
+}

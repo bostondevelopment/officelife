@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "materion",
+  "name": "Materion Newton",
+  "type": "factory",
+  "address": "45 Industrial Place",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d8035fad"
+    ]
+  }
+}

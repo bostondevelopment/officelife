@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "hemanext",
+  "name": "Hemanext",
+  "legalName": "Hemanext",
+  "industries": [
+    "health",
+    "biotech"
+  ],
+  "domain": "hemanext.com",
+  "presences": [
+    {
+      "site": "waltham:hemanext",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://hemanext.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Shane Ray",
+      "title": "President and Chief Executive Officer",
+      "source": "https://www.pr.com/press-release/961653",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Hemanext makes a system that stores donated red blood cells with less oxygen, to keep them closer to fresh.",
+      "date": "2023",
+      "source": "https://hemanext.com/about/"
+    }
+  ]
+}

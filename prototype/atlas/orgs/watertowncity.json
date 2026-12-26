@@ -7,6 +7,7 @@
     "government"
   ],
   "domain": "watertown-ma.gov",
+  "founded": 1630,
   "presences": [
     {
       "site": "waltham:watertowncity",
@@ -26,5 +27,12 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 1632 Watertown voters refused a tax to help fortify Cambridge because they had no say in it, sowing seeds of a Revolutionary rallying cry.",
+      "source": "https://www.watertown-ma.gov/406/History-of-Economic-Development-in-Water",
+      "date": "1632"
+    }
+  ]
 }

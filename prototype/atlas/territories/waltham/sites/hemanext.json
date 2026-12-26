@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "hemanext",
+  "name": "99 Hayden Avenue, Lexington",
+  "type": "office",
+  "address": "99 Hayden Avenue, Lexington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3344e3df"
+    ]
+  }
+}

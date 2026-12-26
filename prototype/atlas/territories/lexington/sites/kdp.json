@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kdp",
+  "name": "53 South Avenue",
+  "type": "office",
+  "address": "53 South Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "061ae6fe"
+    ]
+  }
+}

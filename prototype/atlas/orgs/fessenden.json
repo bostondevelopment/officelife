@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "fessenden",
+  "name": "The Fessenden School",
+  "legalName": "The Fessenden School",
+  "industries": [
+    "education"
+  ],
+  "domain": "fessenden.org",
+  "founded": 1903,
+  "logo": {
+    "file": "fessenden.png",
+    "aspect": 1.06,
+    "source": "https://www.fessenden.org/hubfs/images/logo_Fessenden_Stacked_shield.png"
+  },
+  "presences": [
+    {
+      "site": "newton:fessenden",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.fessenden.org/about/history"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 544,
+      "approx": false,
+      "scope": "Pre-K to Grade 9",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.fessenden.org/about/history",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Steve Armstrong",
+      "title": "Head of School",
+      "source": "https://www.fessenden.org/about/history",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It opened in 1903 with 11 students and says it was the first junior boarding school for boys in the country.",
+      "source": "https://www.fessenden.org/about/history"
+    }
+  ]
+}

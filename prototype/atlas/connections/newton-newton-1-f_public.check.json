@@ -1,0 +1,55 @@
+[
+ {
+  "i": 0,
+  "from": "lasell",
+  "to": "lasellvillage",
+  "verdict": "confirmed",
+  "source": "https://www.lasell.edu/discover-lasell/facts-figures-and-faces/lasells-history.html",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "bc",
+  "to": "mcmullen",
+  "verdict": "confirmed",
+  "source": "https://mcmullenmuseum.bc.edu/about",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "newtoncountryday",
+  "to": "williamjames",
+  "verdict": "unsupported",
+  "source": "https://williamjames.edu/news/fifty-years-ago.html",
+  "how": "opened page",
+  "note": "Source only says MSPP was housed in a former NCDS dormitory; it does not say the school gave or rented it. The story already covers this.",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "brandeis",
+  "to": "newtonculture",
+  "verdict": "corrected",
+  "new": {
+   "label": "longtime quartet now plays at",
+   "detail": "The Lydian String Quartet, 44 years in residence at Brandeis, is now ensemble in residence at the Allen Center."
+  },
+  "source": "https://new.patch.com/massachusetts/newton/allen-center-announces-2025-26-season-exciting-new-partnerships-diverse-lineup",
+  "how": "opened page",
+  "note": "Brandeis did not 'send' it. Residency still described as new in a Jan 2026 Fig City notice."
+ },
+ {
+  "i": 4,
+  "from": "newtoncity",
+  "to": "newtonfarm",
+  "verdict": "confirmed",
+  "new": {
+   "label": "partnered to found"
+  },
+  "source": "https://www.newtoncommunityfarm.org/about-the-farm",
+  "how": "opened page",
+  "note": "Label tweak only."
+ }
+]

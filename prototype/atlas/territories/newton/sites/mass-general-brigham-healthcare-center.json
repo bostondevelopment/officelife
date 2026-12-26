@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mass-general-brigham-healthcare-center",
+  "name": "Mass General Brigham Healthcare Center",
+  "type": "hospital",
+  "address": "159 Wells Avenue, Newton, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "52fe073e"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "csw",
+  "name": "45 Georgian Road, Weston",
+  "type": "school",
+  "address": "45 Georgian Road, Weston",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cb5e6ff0"
+    ]
+  }
+}

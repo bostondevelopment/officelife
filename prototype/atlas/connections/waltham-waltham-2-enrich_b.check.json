@@ -1,0 +1,252 @@
+[
+ {
+  "i": 0,
+  "from": "lilly",
+  "to": "acrivon",
+  "verdict": "corrected",
+  "new": {},
+  "source": "https://acrivon.com/?p=707",
+  "how": "opened page",
+  "note": "Neutral source: Acrivon's June 2021 launch release (exclusive worldwide licence from Lilly for prexasertib). Replaces the BioSpace 'cast-off' headline. Good link."
+ },
+ {
+  "i": 1,
+  "from": "atlas",
+  "to": "remix",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.biospace.com/remix-therapeutics-launches-with-81-million-financing-to-develop-small-molecule-therapies-designed-to-reprogram-rna-processing",
+  "how": "opened page",
+  "note": "Seed investor that joined the Series A. Good link."
+ },
+ {
+  "i": 2,
+  "from": "sanofi",
+  "to": "sobi",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.sanofi.com/en/media-room/press-releases/2023/2023-02-23-21-00-00-2614759",
+  "how": "opened page",
+  "note": "Collaboration stated in Sanofi's 2023 release. Good link."
+ },
+ {
+  "i": 3,
+  "from": "vanguardrenewables",
+  "to": "astrazeneca",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://patch.com/massachusetts/waltham/astrazeneca-partners-waltham-company-renewable-natural-gas",
+  "how": "opened page",
+  "note": "Announced June 2023, target all US sites by end of 2026. Good link."
+ },
+ {
+  "i": 4,
+  "from": "biogen",
+  "to": "alkermes",
+  "verdict": "corrected",
+  "new": {},
+  "source": "https://prnewswire.com/news-releases/biogen-and-alkermes-announce-fda-approval-of-vumerity-diroximel-fumarate-for-multiple-sclerosis-300947775.html",
+  "how": "opened page",
+  "note": "SEC refused automated reading, so the input PDF was not opened. Joint 2019 release states the licence and royalty. Good link."
+ },
+ {
+  "i": 5,
+  "from": "mit",
+  "to": "repligen",
+  "verdict": "ended",
+  "new": {
+   "current": false
+  },
+  "source": "https://en.wikipedia.org/wiki/Alexander_Rich",
+  "how": "opened page",
+  "note": "Page: MIT biophysics professor, co-chairman of Repligen's board; co-founding is on the Repligen page. Past (current false) is right. Type people correct."
+ },
+ {
+  "i": 6,
+  "from": "mit",
+  "to": "thermofisher",
+  "verdict": "ended",
+  "new": {
+   "current": false
+  },
+  "source": "https://news.mit.edu/2005/hatsopoulos",
+  "how": "opened page",
+  "note": "Obituary source replaced. Page says the 1956 MIT thesis became the company's cornerstone. Type people, past: correct."
+ },
+ {
+  "i": 7,
+  "from": "thermofisher",
+  "to": "labshares",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://labshares.com/",
+  "how": "opened page",
+  "note": "Logo under 'Sponsors & Partners'. Weak: only a name on a list. The same page carries a news teaser about another firm closing incubators."
+ },
+ {
+  "i": 8,
+  "from": "massport",
+  "to": "nationalgrid",
+  "verdict": "ended",
+  "new": {
+   "current": false
+  },
+  "source": "https://www.nationalgridus.com/News/National-Grid-Announces-Lisa-Wieland-to-Lead-New-England-Business/",
+  "how": "opened page",
+  "note": "Wieland joined from Massport (CEO from 2019) in 2023. A past job: moderate-to-weak."
+ },
+ {
+  "i": 9,
+  "from": "historicnewengland",
+  "to": "lymanestate",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://en.wikipedia.org/wiki/Lyman_Estate",
+  "how": "opened page",
+  "note": "Owned by Historic New England. family, owner -> property: correct."
+ },
+ {
+  "i": 10,
+  "from": "lymanestate",
+  "to": "walthamlibrary",
+  "verdict": "corrected",
+  "new": {
+   "current": false,
+   "label": "lent a family name to a gallery at"
+  },
+  "source": "https://waltham.lib.ma.us/history/",
+  "how": "opened page",
+  "note": "1933 naming confirmed. The library's history page gives it only as history and I found no current Sears gallery or room, so do not call it current. Weak."
+ },
+ {
+  "i": 11,
+  "from": "belmonthigh",
+  "to": "belmontlibrary",
+  "verdict": "ended",
+  "new": {
+   "current": false
+  },
+  "source": "https://belmontpubliclibrary.net/about/library-history",
+  "how": "opened page",
+  "note": "Belmont library history: opened 1868 in the High School, then in Town Hall. partner, past: correct."
+ },
+ {
+  "i": 12,
+  "from": "watertowncity",
+  "to": "wcatv",
+  "verdict": "corrected",
+  "new": {
+   "label": "has its government meetings shown by",
+   "detail": "Watertown's city website points residents to WCA-TV for recorded meetings of its boards and committees."
+  },
+  "source": "https://www.watertown-ma.gov/27/Departments",
+  "how": "opened page",
+  "note": "The WCA-TV about page only mentions 2015 and 2021 equipment upgrades at City Hall; the city page shows present coverage. Good link."
+ },
+ {
+  "i": 13,
+  "from": "schwambmill",
+  "to": "arlingtonhigh",
+  "verdict": "unsupported",
+  "new": {},
+  "source": "https://oldschwambmill.org/wp-content/uploads/2025/12/osm_news_2025fallc2ad_web.pdf",
+  "how": "opened page",
+  "note": "Exhibit ran 28 Mar-16 May 2026; newsletter only says visits were being coordinated. Weak: recommend dropping."
+ },
+ {
+  "i": 14,
+  "from": "charlesbridge",
+  "to": "aquarium",
+  "verdict": "ended",
+  "new": {
+   "current": false,
+   "until": "2025"
+  },
+  "source": "https://thereadingpost.com/2025/07/28/new-england-aquarium-to-host-turtles-heading-home-book-signing-event/",
+  "how": "opened page",
+  "note": "Book published 2025: a finished work. Good small link."
+ },
+ {
+  "i": 15,
+  "from": "armenianmuseum",
+  "to": "mosesian",
+  "verdict": "ended",
+  "new": {
+   "current": false
+  },
+  "source": "https://mirrorspectator.com/2025/12/22/watertowns-armenian-museum-presents-blockbuster-gorky-exhibition/",
+  "how": "opened page",
+  "note": "Both held events in Watertown's '100 Years of Arshile Gorky' programme (2025). Moderate."
+ },
+ {
+  "i": 16,
+  "from": "biogen",
+  "to": "alstdi",
+  "verdict": "ended",
+  "new": {
+   "current": false
+  },
+  "source": "https://www.als.net/About-ALS-TDI/ALS-TDI-History/",
+  "how": "opened page",
+  "note": "2011 agreement confirmed on ALS TDI's history page. Old: weak."
+ },
+ {
+  "i": 17,
+  "from": "bxp",
+  "to": "welchs",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.preparedfoods.com/articles/130679-welchs-opens-new-corporate-headquarters-in-massachusetts-marking-a-bold-step-forward",
+  "how": "opened page",
+  "note": "Opening release says Reservoir Place is owned by BXP (July 2025). Landlord-tenant; moderate."
+ },
+ {
+  "i": 18,
+  "from": "mclean",
+  "to": "jfcsboston",
+  "verdict": "corrected",
+  "new": {
+   "current": false,
+   "label": "launched an online therapy program with",
+   "detail": "In 2021 JF&CS launched Path to Well-being, online therapy coached by McLean Hospital, with Combined Jewish Philanthropies."
+  },
+  "source": "https://www.jfcsboston.org/blog/taking-steps-to-address-the-mental-health-crisis",
+  "how": "opened page",
+  "note": "Only the 2021 launch is proven. The current JF&CS service URL and CJP page I opened no longer mention McLean, so current is unsupported."
+ },
+ {
+  "i": 19,
+  "from": "vhb",
+  "to": "massport",
+  "verdict": "ended",
+  "new": {
+   "current": false
+  },
+  "source": "https://vhb.com/transportation-agencies/aviation/massport-sustainability",
+  "how": "opened page",
+  "note": "VHB page: client Massachusetts Port Authority; permitting and environmental assessment for Logan terminals. Past."
+ },
+ {
+  "i": 20,
+  "from": "imprivata",
+  "to": "microsoft",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.imprivata.com/node/29156",
+  "how": "opened page",
+  "note": "Imprivata page is live; the 2019 start checked at https://hitconsultant.net/2019/04/30/imprivata-microsoft-partnership/. Good link."
+ },
+ {
+  "i": 21,
+  "from": "perkins",
+  "to": "mos",
+  "verdict": "unsupported",
+  "new": {
+   "since": "2025",
+   "until": "2025"
+  },
+  "source": "https://www.mos.org/events/subspace/disabilitytech-innovation-accessible-future",
+  "how": "opened page",
+  "note": "One evening, 12 Aug 2025 (date from https://www.meetup.com/accessible-gaming/events/310396438). Weak."
+ }
+]

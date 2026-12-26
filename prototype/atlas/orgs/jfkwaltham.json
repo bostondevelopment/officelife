@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "jfkwaltham",
+  "name": "John F. Kennedy Middle School",
+  "legalName": "John F. Kennedy Middle School",
+  "industries": [
+    "education"
+  ],
+  "domain": "walthampublicschools.org",
+  "presences": [
+    {
+      "site": "waltham:jfkwaltham",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://kennedy.walthampublicschools.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=82690437"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

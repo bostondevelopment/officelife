@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newtonresearch",
+  "name": "Newton Research",
+  "legalName": "Newton Research",
+  "industries": [
+    "ai"
+  ],
+  "domain": "newton.ai",
+  "founded": 2023,
+  "logo": {
+    "file": "newtonresearch.png",
+    "aspect": 2.76,
+    "source": "https://cdn.prod.website-files.com/675abf0afaec64b833d93565/675ede0f321ce7c467a85554_Logo.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:candel",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.newton.ai/privacy-policy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 14000000,
+      "approx": true,
+      "scope": "total since 2023, as of August 2025 ('just over $14 million')",
+      "scopeLevel": "world",
+      "asOf": "August 2025",
+      "source": "https://www.adexchanger.com/technology/this-ad-tech-ogs-ai-powered-analytics-startup-just-raised-9m-in-series-a-funding/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "John Hoctor",
+      "title": "Co-founder and CEO",
+      "source": "https://www.newton.ai/about",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Newton Research's founding team page lists a fourth name beside its three founders: Isaac Newton, 'Father of Calculus'.",
+      "source": "https://www.newton.ai/about"
+    }
+  ]
+}

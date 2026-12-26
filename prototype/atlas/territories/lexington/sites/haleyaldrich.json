@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "haleyaldrich",
+  "name": "70 Blanchard Road, Suite 204",
+  "type": "office",
+  "address": "70 Blanchard Road, Suite 204",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0d8d656b"
+    ]
+  }
+}

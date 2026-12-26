@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "agentcapital",
+  "name": "Agent Capital",
+  "legalName": "Agent Capital",
+  "industries": [
+    "venture"
+  ],
+  "domain": "agentcapital.com",
+  "logo": {
+    "file": "agentcapital.png",
+    "aspect": 3.0,
+    "source": "https://www.agentcapital.com/wp-content/uploads/2018/07/ac.logo_.horizontal.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:agentcapital",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.agentcapital.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Geeta Vemuri",
+      "title": "Founder and Managing Partner",
+      "source": "https://www.agentcapital.com/about/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

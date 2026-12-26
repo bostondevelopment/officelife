@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mcmullen",
+  "name": "2101 Commonwealth Avenue, Boston",
+  "type": "museum",
+  "address": "2101 Commonwealth Avenue, Boston",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "22d8a6b0"
+    ]
+  }
+}

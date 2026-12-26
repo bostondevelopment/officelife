@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "treeline",
+  "name": "500 Arsenal Street",
+  "type": "lab",
+  "address": "500 Arsenal Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "76356ade"
+    ]
+  }
+}

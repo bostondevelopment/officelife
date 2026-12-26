@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tscan",
+  "name": "TScan Therapeutics",
+  "legalName": "TScan Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "tscan.com",
+  "founded": 2018,
+  "presences": [
+    {
+      "site": "waltham:tscan",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.tscan.com/contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Gavin MacBeath",
+      "title": "Chief Executive Officer",
+      "source": "https://www.tscan.com/about/leadership/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "TScan's T cell discovery system comes from the Harvard lab of Stephen Elledge, a Lasker Prize winner.",
+      "date": "2018",
+      "source": "https://www.biospace.com/tscan-therapeutics-formed-to-overcome-challenges-of-current-immunotherapies-with-novel-tcr-discovery-platform-and-48-million-in-funding"
+    }
+  ]
+}

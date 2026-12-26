@@ -8,6 +8,7 @@
     "manufacturing"
   ],
   "domain": "thermofisher.com",
+  "founded": 1956,
   "presences": [
     {
       "site": "waltham:thermofisher",
@@ -50,5 +51,12 @@
       "checked": "2026-12-25"
     }
   ],
-  "stories": []
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Thermo Fisher traces back to Thermo Electron, a Waltham firm George Hatsopoulos built on his MIT thesis about turning heat into electricity.",
+      "source": "https://news.mit.edu/2005/hatsopoulos",
+      "date": "1956"
+    }
+  ]
 }

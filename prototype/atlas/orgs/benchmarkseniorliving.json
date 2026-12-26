@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "benchmarkseniorliving",
+  "name": "Benchmark Senior Living",
+  "legalName": "Benchmark Senior Living",
+  "industries": [
+    "health"
+  ],
+  "domain": "benchmarkseniorliving.com",
+  "founded": 1997,
+  "logo": {
+    "file": "benchmarkseniorliving.png",
+    "aspect": 3.0,
+    "source": "https://www.benchmarkseniorliving.com/wp-content/uploads/2023/06/BSL_Logo_cmyk-1200.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:arisglobal",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.benchmarkseniorliving.com/our-story/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 6300,
+      "approx": true,
+      "scope": "whole company associates",
+      "scopeLevel": "territory",
+      "asOf": "2026",
+      "source": "https://www.benchmarkseniorliving.com/management-team/",
+      "status": "confirmed",
+      "place": "waltham",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Tom Grape",
+      "title": "Founder, Chairman and CEO",
+      "source": "https://www.benchmarkseniorliving.com/management-team/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Benchmark, which runs senior living communities, began in 1997 in a two-room office in Wellesley.",
+      "source": "https://www.benchmarkseniorliving.com/tom-grape"
+    }
+  ]
+}

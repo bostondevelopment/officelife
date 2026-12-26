@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newtoncity",
+  "name": "City of Newton",
+  "legalName": "City of Newton",
+  "industries": [
+    "government"
+  ],
+  "domain": "newtonma.gov",
+  "founded": 1873,
+  "presences": [
+    {
+      "site": "newton:newtoncity",
+      "role": "City hall",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.figcitynews.com/?s=1000+Commonwealth+Avenue"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "budget",
+      "value": 668336666,
+      "approx": false,
+      "scope": "city operating budget, fiscal 2027",
+      "scopeLevel": "site",
+      "asOf": "May 2026",
+      "source": "https://patch.com/massachusetts/newton/newton-city-council-approves-fy27-budget",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Marc Laredo",
+      "title": "Mayor",
+      "source": "https://patch.com/massachusetts/newton/newton-inaugurates-its-newest-leader",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "City Hall doubles as a war memorial, dedicated on Armistice Day 1931, with grounds by the Olmsted Brothers.",
+      "source": "https://en.wikipedia.org/wiki/Newton_City_Hall_and_War_Memorial"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lifemine",
+  "name": "66 Galen",
+  "type": "lab",
+  "address": "66 Galen Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6c132cd2"
+    ]
+  }
+}

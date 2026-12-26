@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "3dmatrix",
+  "name": "3-D Matrix",
+  "legalName": "3-D Matrix, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "3dmatrix.com",
+  "founded": 2004,
+  "logo": {
+    "file": "3dmatrix.png",
+    "aspect": 3.0,
+    "source": "https://3dmatrix.com/hs-fs/hubfs/3dmatrix_May2024/images/logo-color.png?width=412&height=87&name=logo-color.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "newton:3dmatrix",
+      "role": "U.S. office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://3dmatrix.com/offices"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "3-D Matrix makes peptide liquids that form a gel when they touch blood, built on technology it traces to MIT.",
+      "source": "https://3dmatrix.com/peptide-technology"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "jacksonhomestead",
+  "name": "Jackson Homestead and Museum",
+  "legalName": "Jackson Homestead and Museum",
+  "industries": [
+    "venue"
+  ],
+  "domain": "historicnewton.org",
+  "founded": 1950,
+  "presences": [
+    {
+      "site": "waltham:jacksonhomestead",
+      "role": "Museum",
+      "status": "open",
+      "rank": 60,
+      "source": "https://bcheights.com/229267/metro/jackson-homestead-and-museum-reopens-with-sweeping-new-exhibit/"
+    },
+    {
+      "site": "newton:286-waverley-avenue",
+      "role": "Durant-Kenrick House",
+      "status": "open",
+      "rank": 60,
+      "source": "https://massachusetts250.org/listings/durant-kenrick-house-and-grounds/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Lisa Dady",
+      "title": "Executive Director, Historic Newton",
+      "source": "https://bcheights.com/229267/metro/jackson-homestead-and-museum-reopens-with-sweeping-new-exhibit/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Built in 1809, this farmhouse later sheltered people escaping slavery as a station on the Underground Railroad.",
+      "source": "https://www.nps.gov/places/massachusetts-jackson-homestead.htm"
+    }
+  ]
+}

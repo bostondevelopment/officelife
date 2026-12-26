@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "gann",
+  "name": "Gann Academy",
+  "legalName": "Gann Academy",
+  "industries": [
+    "education"
+  ],
+  "domain": "gannacademy.org",
+  "founded": 1997,
+  "logo": {
+    "file": "gann.png",
+    "aspect": 1.0,
+    "source": "https://www.gannacademy.org/wp-content/uploads/2023/02/favicon2-300x300.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:gann",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.gannacademy.org/about/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Dalia Hochman",
+      "title": "Head of School",
+      "source": "https://en.wikipedia.org/wiki/Gann_Academy",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Gann opened in 1997 with 48 students; its 2004 campus stands on land that once held the Murphy Army Hospital.",
+      "source": "https://en.wikipedia.org/wiki/Gann_Academy"
+    }
+  ]
+}

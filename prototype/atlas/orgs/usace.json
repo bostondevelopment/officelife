@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "usace",
+  "name": "US Army Corps of Engineers, New England District",
+  "legalName": "U.S. Army Corps of Engineers",
+  "industries": [
+    "government"
+  ],
+  "domain": "nae.usace.army.mil",
+  "founded": 1775,
+  "presences": [
+    {
+      "site": "lexington:usace",
+      "role": "District headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://federalcompass.com/rfp-opportunity-detail/W912WJ26RA007"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "budget",
+      "value": 400000000,
+      "approx": true,
+      "scope": "program the New England District manages each year ('more than $400 million')",
+      "scopeLevel": "territory",
+      "asOf": "July 2026",
+      "source": "https://www.dvidshub.net/news/570629/comfort-assumes-command-usace-new-england-district-historic-faneuil-hall",
+      "status": "confirmed",
+      "place": "lexington",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Col. Charles W. Comfort Jr.",
+      "title": "Commander and District Engineer",
+      "source": "https://www.dvidshub.net/news/570629/comfort-assumes-command-usace-new-england-district-historic-faneuil-hall",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "In June 2026 the district marked the Corps of Engineers' 251st birthday in Concord, cutting the cake with a ceremonial sword.",
+      "source": "https://www.army.mil/article/293361/slicing_through_history_maj_gen_quander_joins_new_england_district_to_celebrate_251_years_of_usace",
+      "date": "2026-06"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lasell",
+  "name": "Lasell University",
+  "type": "university",
+  "address": "1844 Commonwealth Avenue, Newton",
+  "geometry": {
+    "source": "campus",
+    "outlines": [
+      "bd33a911"
+    ],
+    "landmark": "86d1f0c1"
+  }
+}

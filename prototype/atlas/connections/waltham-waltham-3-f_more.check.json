@@ -1,0 +1,80 @@
+[
+ {
+  "i": 0,
+  "from": "mit",
+  "to": "lumicell",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://news.mit.edu/2024/startup-lumicell-gives-surgeons-breast-cancer-view-during-surgery-1106",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "greathill",
+  "to": "paytronix",
+  "verdict": "ended",
+  "new": {
+   "current": false
+  },
+  "source": "https://www.paytronix.com/company/news-press/press-releases/the-access-group-to-acquire-us-digital-guest-engagement-provider-paytronix",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "amgen",
+  "to": "souffle",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.souffletx.com/news/press-releases/122126/",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "souffle",
+  "to": "scholarrock",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.souffletx.com/",
+  "how": "opened page"
+ },
+ {
+  "i": 4,
+  "from": "alloytx",
+  "to": "biogen",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.biospace.com/press-releases/alloy-therapeutics-enters-into-multi-target-collaboration-and-license-agreement-with-biogen-for-use-of-alloys-anticlastic-aso-platform",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "agentcapital",
+  "to": "skyhawk",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.agentcapital.com/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "agentcapital",
+  "to": "flaretx",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.agentcapital.com/portfolio/",
+  "how": "opened page"
+ },
+ {
+  "i": 7,
+  "from": "merck",
+  "to": "skyhawk",
+  "verdict": "corrected",
+  "new": {
+   "source": "https://www.biospace.com/article/in-twin-deals-skyhawk-therapeutics-forges-collaboration-with-merck-expands-agreement-with-biogen",
+   "detail": "Merck and Skyhawk began RNA splicing research together in 2019 and expanded it in 2020."
+  },
+  "source": "https://www.biospace.com/article/in-twin-deals-skyhawk-therapeutics-forges-collaboration-with-merck-expands-agreement-with-biogen",
+  "how": "opened page",
+  "note": "Old source did not give 2019. No ending found; no 2026 statement of it either. This is Merck & Co., not Merck KGaA."
+ }
+]

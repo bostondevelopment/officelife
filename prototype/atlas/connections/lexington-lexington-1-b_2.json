@@ -1,0 +1,78 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "usace",
+   "to": "mit",
+   "type": "client",
+   "label": "builds a laboratory for",
+   "detail": "The Corps' New England District is building the Compound Semiconductor Laboratory at MIT Lincoln Laboratory.",
+   "since": "2022",
+   "until": null,
+   "current": true,
+   "source": "https://www.dvidshub.net/image/9110407/maj-gen-kimberly-colloton-tours-new-england-district-mit-lincoln-laboratory-project",
+   "how": "opened page"
+  },
+  {
+   "from": "gilbane",
+   "to": "usace",
+   "type": "client",
+   "label": "builds for",
+   "detail": "A Gilbane and Exyte joint venture holds the district's contract to build a new MIT Lincoln Laboratory lab and clean room.",
+   "since": "2022",
+   "until": null,
+   "current": true,
+   "source": "https://www.highergov.com/contract/W912WJ22C0002/",
+   "how": "opened page"
+  },
+  {
+   "from": "mit",
+   "to": "mitfcu",
+   "type": "family",
+   "label": "employees founded",
+   "detail": "Twelve MIT employees set up the credit union in 1940 in the basement of Building 3.",
+   "since": "1940",
+   "until": null,
+   "current": true,
+   "source": "https://mitfcu.org/learn/about",
+   "how": "opened page"
+  },
+  {
+   "from": "mit",
+   "to": "divtecs",
+   "type": "people",
+   "label": "graduates founded",
+   "detail": "Diversified Technologies was founded in 1987 by MIT graduates.",
+   "since": "1987",
+   "until": null,
+   "current": true,
+   "source": "https://divtecs.com/about-us",
+   "how": "opened page"
+  },
+  {
+   "from": "genezen",
+   "to": "lilly",
+   "type": "partner",
+   "label": "preferred manufacturing partner",
+   "detail": "Genezen is a preferred partner through Eli Lilly's Catalyze360 program.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.genezen.com/insights/one-year-strong-reflecting-on-growth-momentum-and-whats-ahead-at-genezen/",
+   "how": "opened page"
+  },
+  {
+   "from": "wave",
+   "to": "gsk",
+   "type": "partner",
+   "label": "develops RNA medicines with",
+   "detail": "GSK picked a candidate built on Wave's design in September 2026 under their collaboration.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://finviz.com/news/396931/wave-life-sciences-announces-gsks-selection-of-sirna-program-to-transition-to-gsk-for-further-development",
+   "how": "opened page"
+  }
+ ]
+}

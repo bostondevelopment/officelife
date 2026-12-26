@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kymera",
+  "name": "Kymera Therapeutics",
+  "legalName": "Kymera Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "kymeratx.com",
+  "founded": 2016,
+  "logo": {
+    "file": "kymera.png",
+    "aspect": 1.27,
+    "source": "https://www.kymeratx.com/wp-content/themes/kymera/img/favicon/apple-touch-icon.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "waltham:kymera",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436975/kymr-20260930.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 250,
+      "approx": true,
+      "scope": "whole company, 'more than'",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.kymeratx.com/kymera-perspective/ten-years-of-kymera-daring-to-deliver-on-a-new-class-of-medicines/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Nello Mainolfi",
+      "title": "Founder, President and CEO",
+      "source": "https://www.kymeratx.com/kymera-perspective/ten-years-of-kymera-daring-to-deliver-on-a-new-class-of-medicines/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Kymera began in 2016 with one employee, its founder Nello Mainolfi; ten years on it counts more than 250 people.",
+      "source": "https://www.kymeratx.com/kymera-perspective/ten-years-of-kymera-daring-to-deliver-on-a-new-class-of-medicines/"
+    }
+  ]
+}

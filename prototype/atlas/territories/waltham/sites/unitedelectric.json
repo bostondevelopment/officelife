@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "unitedelectric",
+  "name": "180 Dexter Avenue",
+  "type": "factory",
+  "address": "180 Dexter Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3995b9f7"
+    ]
+  }
+}

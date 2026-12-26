@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wsymca",
+  "name": "West Suburban YMCA",
+  "legalName": "West Suburban YMCA",
+  "industries": [
+    "venue"
+  ],
+  "domain": "wsymca.org",
+  "founded": 1877,
+  "logo": {
+    "file": "wsymca.png",
+    "aspect": 1.25,
+    "source": "https://wsymca.org/profiles/contrib/yusaopeny/assets/favicon/apple-touch-icon.png"
+  },
+  "presences": [
+    {
+      "site": "newton:wsymca",
+      "role": "Main building",
+      "status": "open",
+      "rank": 60,
+      "source": "https://wsymca.org/"
+    },
+    {
+      "site": "newton:wells-avenue-ymca",
+      "role": "Wells Avenue branch",
+      "status": "open",
+      "rank": 71,
+      "source": "https://wsymca.org/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "locations",
+      "value": 2,
+      "approx": false,
+      "scope": "Church Street and Wells Avenue, Newton",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://wsymca.org/blog/celebrating-community-and-excellence-147th-annual-meeting-awards-celebration",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jack Fucci",
+      "title": "President and Chief Executive Officer",
+      "source": "https://wsymca.org/blog/celebrating-community-and-excellence-147th-annual-meeting-awards-celebration",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A Newton family's $3 million gift, then the largest in the Y's history, helped turn a former sports club into its second home.",
+      "source": "https://communityrecmag.com/west-suburban-ymca-purchases-former-boston-sports-clubs-property/"
+    }
+  ]
+}

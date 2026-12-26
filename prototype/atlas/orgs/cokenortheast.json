@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cokenortheast",
+  "name": "Coca-Cola Beverages Northeast",
+  "legalName": "Coca-Cola Beverages Northeast",
+  "industries": [
+    "manufacturing",
+    "brand"
+  ],
+  "domain": "cokenortheast.com",
+  "founded": 1977,
+  "logo": {
+    "file": "cokenortheast.png",
+    "aspect": 1.05,
+    "source": "https://images.squarespace-cdn.com/content/v1/64f872ef9cee910d6bd4795e/9cfb06c4-d020-4798-84d7-95d8ae2515ee/Coke_Lockup_CMYK-red.png?format=1500w"
+  },
+  "presences": [
+    {
+      "site": "newton:cokenortheast",
+      "role": "Sales and distribution center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.cokenortheast.com/connect"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 3400,
+      "approx": true,
+      "scope": "whole company across the Northeast",
+      "scopeLevel": "region",
+      "asOf": "2026",
+      "source": "https://www.cokenortheast.com/whoweare",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mark Francoeur",
+      "title": "President",
+      "source": "https://www.cokenortheast.com/whoweare",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Coke bottler serving Needham began in 1977 as a single bottling operation in Laconia, New Hampshire.",
+      "source": "https://www.cokenortheast.com/whoweare"
+    }
+  ]
+}

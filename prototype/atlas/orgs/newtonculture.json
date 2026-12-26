@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newtonculture",
+  "name": "Newton Cultural Alliance (The Allen Center)",
+  "legalName": "Newton Cultural Alliance (The Allen Center)",
+  "industries": [
+    "venue"
+  ],
+  "domain": "newtonculture.org",
+  "founded": 2009,
+  "presences": [
+    {
+      "site": "newton:newtonculture",
+      "role": "Arts center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.newtonculture.org/about/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "people-engaged",
+      "value": 60000,
+      "approx": true,
+      "scope": "patrons reached each year by all member organizations (alliance estimate)",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.newtonculture.org/about/",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Allison Eldredge",
+      "title": "Artist in Residence, The Allen Center; Artistic Director, Cherry Street Music",
+      "source": "https://newtonculture.org/at-allen-center/cherry-street-music/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Allen Center lives in the Nathaniel Allen House, a National Register landmark the alliance bought in 2012 and restored.",
+      "source": "https://www.newtonculture.org/about/"
+    }
+  ]
+}

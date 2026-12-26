@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "springwell",
+  "name": "307 Waverley Oaks Road, Suite 205",
+  "type": "office",
+  "address": "307 Waverley Oaks Road, Suite 205",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "deb2ea33"
+    ]
+  }
+}

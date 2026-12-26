@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "trinity",
+  "name": "230 CityPoint",
+  "type": "office",
+  "address": "230 Third Avenue, 5th Floor",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "17e8d090"
+    ]
+  }
+}

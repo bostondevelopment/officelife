@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "candel",
+  "name": "Candel Therapeutics",
+  "legalName": "Candel Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "candeltx.com",
+  "founded": 2003,
+  "logo": {
+    "file": "candel.png",
+    "aspect": 1.98,
+    "source": "https://candeltx.com/hubfs/logo-main-nav-1.svg"
+  },
+  "presences": [
+    {
+      "site": "newton:candel",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1841387/000184138726000005/cadl-ars-2025.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 55,
+      "approx": false,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1841387/000184138726000005/cadl-ars-2025.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Paul Peter Tak",
+      "title": "President and Chief Executive Officer",
+      "source": "https://ir.candeltx.com/node/9971/html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Brigham researchers designed CAN-3110, a herpes-based virus built to attack brain tumors, which Candel is now developing.",
+      "source": "https://www.eurekalert.org/news-releases/1004800"
+    }
+  ]
+}

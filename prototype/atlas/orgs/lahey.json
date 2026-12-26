@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "lahey",
+  "name": "Lahey Clinic",
+  "legalName": "Lahey Clinic Hospital, Inc.",
+  "industries": [
+    "health"
+  ],
+  "domain": "lahey.org",
+  "founded": 1923,
+  "logo": {
+    "file": "lahey.png",
+    "aspect": 2.75,
+    "source": "https://lahey.org/-/media/logos/lahey-clinic-web-logo-header.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:lahey",
+      "role": "Hospital",
+      "status": "open",
+      "rank": 60,
+      "source": "https://lahey.org/about/history"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "beds",
+      "value": 334,
+      "approx": false,
+      "scope": "Burlington inpatient hospital beds",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://lahey.org/about",
+      "status": "confirmed",
+      "place": "lexington",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Susan Moffatt-Bruce",
+      "title": "President, Lahey Clinic",
+      "source": "https://lahey.org/news-stories/all-news-stories/news/2026/06/campaign-expand-access-elevate-patient-care",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Lahey says it was one of the first hospitals to get an X-ray machine, in 1925, two years after Dr. Frank Lahey founded the clinic in Boston.",
+      "source": "https://lahey.org/about/history"
+    }
+  ]
+}

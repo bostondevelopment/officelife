@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "devoted",
+  "name": "Watch Factory Lofts",
+  "type": "office",
+  "address": "221 Crescent Street, Suite 202",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e2fb2276"
+    ]
+  }
+}

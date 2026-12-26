@@ -95,6 +95,22 @@
    "why": "The user removed five restaurants and shops that earlier rounds had added, because there would be too many of them and they are not offices",
    "from": "user-2026-12-25",
    "learned": "2026-12-25"
+  },
+  {
+   "id": "here-next-year",
+   "kind": "rule",
+   "what": "Before adding a company, check its news from this year. Leave it out if it is closing, being sold, in bankruptcy, leaving its building within months or cutting most of its staff.",
+   "why": "Researchers proposed companies that checking showed were winding down, being sold or leaving.",
+   "from": "newton-1",
+   "learned": "2026-12-26"
+  },
+  {
+   "id": "numbers-at-source",
+   "kind": "rule",
+   "what": "Take headcounts, money figures and current leaders from the organization's own page or filing of the last 18 months, never from a stock site, directory or encyclopedia.",
+   "why": "Checkers corrected or rejected 20 to 30 percent of facts in four rounds, often old or second-hand figures.",
+   "from": "waltham-3",
+   "learned": "2026-12-26"
   }
  ],
  "covered": {
@@ -378,6 +394,11 @@
     "name": "WBZ-TV",
     "from": "boston-5",
     "why": "left over from research"
+   },
+   {
+    "name": "Baystate Financial",
+    "from": "newton-1",
+    "why": "also has an office here"
    }
   ],
   "waltham": [
@@ -514,6 +535,450 @@
    {
     "name": "Waltham Symphony",
     "from": "waltham-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Stoke Therapeutics (245 Fifth Avenue)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Cogent Biosciences (180 CityPoint)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Akebia Therapeutics (180 CityPoint)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Ardelyx (400 Fifth Avenue)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Voyager Therapeutics (75 Hayden Avenue, footprint unproven)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Keros Therapeutics",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Skyhawk Therapeutics",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "CD Projekt Red Boston",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Google Watertown",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Addgene (490 Arsenal Way)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Foghorn Therapeutics (99 Coolidge Avenue)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Souffle and Seismic (250 Arsenal Place)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Riverworks tenants",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Chapel Bridge Park tenants",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Abcam",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "LaVallee's Bakery Distributors",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Clematis Machine & Fixture (42 Clematis Ave)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "WOOF LLC (30 Brighton St, Belmont)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Harvard Chemistry outreach with Watertown High School (June 2026): the page refused automated reading",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Dynamo Software",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Alloy Therapeutics",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Paytronix (Newton, 80 Bridge Street)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Raytheon (870 Winter Street)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Cambridge Scientific Labs",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "BioLabs (Watertown)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Waltham Times",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Cherry Bekaert Waltham",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "BerryDunn Waltham",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Waltham Mills Artists Association",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Waltham Museum",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Cyrus Dallin Art Museum (check bbox)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Tutor Intelligence (Watertown, Riverworks)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Pascal Technology (149 Grove St, Watertown)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Belmont Day School",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Mass Audubon Habitat (Belmont)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Atrium School (Watertown)",
+    "from": "waltham-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "BioLabs Watertown",
+    "from": "waltham-3",
+    "why": "left over from research"
+   },
+   {
+    "name": "Dragonfly Therapeutics",
+    "from": "waltham-3",
+    "why": "left over from research"
+   },
+   {
+    "name": "Q32 Bio",
+    "from": "waltham-3",
+    "why": "left over from research"
+   },
+   {
+    "name": "Upstream Bio",
+    "from": "waltham-3",
+    "why": "left over from research"
+   }
+  ],
+  "newton": [
+   {
+    "name": "Invicro (119 Fourth Ave, Needham)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Candel Therapeutics (117 Kendrick)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Fulgent Genetics (63 Kendrick, lease only)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "ModeX Therapeutics (20 Riverside Road, Weston)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Gemini Investors (20 William Street)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Wellesley Investment Advisors (20 William Street)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "SFP Wealth (100 William Street)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Gulf Oil (80 William Street)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Eagle Investment Systems (45 William Street)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Lasell University",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Xenon Pharmaceuticals (117 Kendrick)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Warner Bros. Games (117 Kendrick)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Wells Avenue tenants at 7-57 and 75-95",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "60 and 63 Kendrick Street tenants",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "53-83 Fourth Avenue tenants",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Newton middle and elementary schools as records",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Dearborn Academy",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Newton Highlands and Wells Avenue professional firms",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Brae Burn Country Club (326 Fuller St; great lore, no current leader found)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Woodland Golf Club (Ouimet; site refuses automated reading)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "New Art Center (61 Washington Park; new director not found)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Boston Marriott Newton (Norumbega lore unproven)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Newton Commonwealth Golf Course",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Walker Center (status unclear)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Dearborn Academy (address unconfirmed)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Learning Prep School",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Carroll School",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Brimmer and May (edge of box)",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Needham Channel",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "New Philharmonia Orchestra",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Hotel Indigo Newton Riverside",
+    "from": "newton-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Fig City News",
+    "from": "newton-1",
+    "why": "left over from research"
+   }
+  ],
+  "lexington": [
+   {
+    "name": "MilliporeSigma (80 Ashby Road, Bedford; buildings cb5bf969, 749ff980; merge with any Burlington record)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Stoke Therapeutics (45 Wiggins Avenue, Bedford)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Aldeyra Therapeutics (131 Hartwell Avenue, Lexington)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Boston Fusion (1 Hartwell Place)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Merlin Labs (154 Hartwell Road, once the hangar is renovated)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "The Edge Sports Center",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Signature Aviation and Jet Aviation (Hanscom FBOs)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Oracle (8 Van de Graaff Drive)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Progress Software (15 Wayside Road, Burlington; global headquarters per progress.com/company/offices)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Aspen Publishing (1 Wall Street)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "EisnerAmper (1 Wall Street)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Cimpress (2400 District Avenue)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Chrysalis (60 Blanchard Road)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "COMSOL (100 District Avenue)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Entegee (70 Blanchard Road)",
+    "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "QuickPivot (2400 District Avenue)",
+    "from": "lexington-1",
     "why": "left over from research"
    }
   ]
@@ -662,6 +1127,170 @@
      33
     ],
     "facts": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "round": "waltham-2",
+   "territory": "waltham",
+   "on": "2026-12-26",
+   "organizations": 75,
+   "wrong": {
+    "domain": [
+     100,
+     1
+    ],
+    "links": [
+     38,
+     69
+    ],
+    "extra": [
+     33,
+     9
+    ],
+    "changes": [
+     33,
+     3
+    ],
+    "stories": [
+     30,
+     73
+    ],
+    "facts": [
+     29,
+     28
+    ],
+    "buildings": [
+     25,
+     189
+    ],
+    "addresses": [
+     19,
+     75
+    ],
+    "people": [
+     12,
+     67
+    ],
+    "founded": [
+     4,
+     71
+    ]
+   }
+  },
+  {
+   "round": "waltham-3",
+   "territory": "waltham",
+   "on": "2026-12-26",
+   "organizations": 12,
+   "wrong": {
+    "people": [
+     40,
+     10
+    ],
+    "facts": [
+     30,
+     10
+    ],
+    "stories": [
+     25,
+     8
+    ],
+    "links": [
+     20,
+     10
+    ],
+    "founded": [
+     14,
+     7
+    ],
+    "addresses": [
+     8,
+     12
+    ]
+   }
+  },
+  {
+   "round": "newton-1",
+   "territory": "newton",
+   "on": "2026-12-26",
+   "organizations": 71,
+   "wrong": {
+    "domain": [
+     100,
+     1
+    ],
+    "links": [
+     34,
+     38
+    ],
+    "facts": [
+     21,
+     56
+    ],
+    "buildings": [
+     21,
+     169
+    ],
+    "stories": [
+     19,
+     69
+    ],
+    "extra": [
+     14,
+     7
+    ],
+    "people": [
+     9,
+     67
+    ],
+    "addresses": [
+     8,
+     71
+    ],
+    "founded": [
+     8,
+     65
+    ]
+   }
+  },
+  {
+   "round": "lexington-1",
+   "territory": "lexington",
+   "on": "2026-12-26",
+   "organizations": 23,
+   "wrong": {
+    "buildings": [
+     21,
+     78
+    ],
+    "facts": [
+     20,
+     20
+    ],
+    "links": [
+     19,
+     16
+    ],
+    "stories": [
+     17,
+     23
+    ],
+    "founded": [
+     13,
+     23
+    ],
+    "addresses": [
+     9,
+     23
+    ],
+    "people": [
+     9,
+     23
+    ],
+    "extra": [
      0,
      2
     ]

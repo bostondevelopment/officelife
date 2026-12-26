@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "needhamlibrary",
+  "name": "1139 Highland Avenue",
+  "type": "library",
+  "address": "1139 Highland Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "2db53262"
+    ]
+  }
+}

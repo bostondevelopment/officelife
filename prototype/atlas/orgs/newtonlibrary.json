@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newtonlibrary",
+  "name": "Newton Free Library",
+  "legalName": "Newton Free Library",
+  "industries": [
+    "government"
+  ],
+  "domain": "newtonfreelibrary.net",
+  "founded": 1870,
+  "presences": [
+    {
+      "site": "newton:newtonlibrary",
+      "role": "Public library",
+      "status": "open",
+      "rank": 60,
+      "source": "https://mblc.state.ma.us/directories/libraries/library.php?record_id=1336"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "opened",
+      "value": 1991,
+      "approx": false,
+      "scope": "current main building",
+      "scopeLevel": "site",
+      "asOf": "1991",
+      "source": "https://en.wikipedia.org/wiki/Newton_Free_Library",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Michelle Buglio",
+      "title": "Acting Director",
+      "source": "https://www.figcitynews.com/2026/11/newton-free-library-names-sara-slymon-as-new-director/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "From 1905 to 1916, a horse and buggy carried books between Newton's library branches.",
+      "source": "https://en.wikipedia.org/wiki/Newton_Free_Library"
+    }
+  ]
+}

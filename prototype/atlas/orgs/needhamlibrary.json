@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "needhamlibrary",
+  "name": "Needham Free Public Library",
+  "legalName": "Needham Free Public Library",
+  "industries": [
+    "government"
+  ],
+  "domain": "needhamlibrary.org",
+  "founded": 1888,
+  "presences": [
+    {
+      "site": "newton:needhamlibrary",
+      "role": "Public library",
+      "status": "open",
+      "rank": 60,
+      "source": "https://needhamlibrary.org/about/about-us/hours-directions/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Rob MacLean",
+      "title": "Library Director",
+      "source": "https://www.needhamma.gov/Directory.aspx?did=10",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A $10,000 Carnegie grant built its 1904 home; William Carter later traded land for it, and the library stands on that land today.",
+      "source": "https://necarnegies.com/maneedham.htm"
+    }
+  ]
+}

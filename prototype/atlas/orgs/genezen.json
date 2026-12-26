@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "genezen",
+  "name": "Genezen",
+  "legalName": "Genezen",
+  "industries": [
+    "biotech",
+    "manufacturing"
+  ],
+  "domain": "genezen.com",
+  "founded": 2014,
+  "presences": [
+    {
+      "site": "lexington:genezen",
+      "role": "Viral vector plant",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1590560/000155837024010528/qure-20240630xex10d4.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 300,
+      "approx": true,
+      "scope": "Lexington and Indianapolis sites together ('almost 300')",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://www.genezen.com/insights/one-year-strong-reflecting-on-growth-momentum-and-whats-ahead-at-genezen/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Steve Favaloro",
+      "title": "Chairman and CEO",
+      "source": "https://www.genezen.com/insights/one-year-strong-reflecting-on-growth-momentum-and-whats-ahead-at-genezen/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Genezen says its Lexington and Indianapolis sites grew from 45 to almost 300 people after it took over this gene therapy plant in 2024.",
+      "source": "https://www.genezen.com/insights/one-year-strong-reflecting-on-growth-momentum-and-whats-ahead-at-genezen/"
+    }
+  ]
+}

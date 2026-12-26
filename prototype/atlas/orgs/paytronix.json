@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "paytronix",
+  "name": "Paytronix",
+  "legalName": "Paytronix Systems, Inc.",
+  "industries": [
+    "software"
+  ],
+  "domain": "paytronix.com",
+  "founded": 2001,
+  "presences": [
+    {
+      "site": "waltham:paytronix",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.paytronix.com/privacy-policy/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "customers",
+      "value": 1800,
+      "approx": true,
+      "scope": "restaurant and convenience store brands, at least",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.paytronix.com/resources/ai-info/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "locations",
+      "value": 50000,
+      "approx": true,
+      "scope": "client locations served, at least",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.paytronix.com/resources/ai-info/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Nonita Verma",
+      "title": "General Manager",
+      "source": "https://www.destinationcrm.com/Articles/CRM-News/CRM-Across-the-Wire/Paytronix-Announces-Access-Evo-with-Guest-Intelligence-176932.aspx",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Paytronix hands out its own awards, the Loyaltees, to restaurant and convenience store brands with inventive guest programs.",
+      "source": "https://www.paytronix.com/blog/paytronix-announces-winners-of-the-2026-loyaltees-awards"
+    }
+  ]
+}

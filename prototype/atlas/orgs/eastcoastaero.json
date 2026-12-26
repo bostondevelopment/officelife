@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "eastcoastaero",
+  "name": "East Coast Aero Club",
+  "legalName": "East Coast Aero Club",
+  "industries": [
+    "education",
+    "travel"
+  ],
+  "domain": "eastcoastaeroclub.com",
+  "founded": 1985,
+  "logo": {
+    "file": "eastcoastaero.png",
+    "aspect": 1.39,
+    "source": "https://eastcoastaeroclub.com/wp-content/uploads/2023/08/ECAC_Logo_1024-1.jpg"
+  },
+  "presences": [
+    {
+      "site": "lexington:eastcoastaero",
+      "role": "Flight school",
+      "status": "open",
+      "rank": 60,
+      "source": "https://eastcoastaeroclub.com/locations/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "locations",
+      "value": 3,
+      "approx": false,
+      "scope": "Bedford, Nashua and Norwood airfields",
+      "scopeLevel": "territory",
+      "asOf": "2026",
+      "source": "https://eastcoastaeroclub.com/",
+      "status": "confirmed",
+      "place": "lexington",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "An office dog named Lucy serves the East Coast Aero Club flight school as Head of the Paws Department.",
+      "source": "https://eastcoastaeroclub.com/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newtonfarm",
+  "name": "303 Nahanton Street",
+  "type": "office",
+  "address": "303 Nahanton Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c110ee27"
+    ]
+  }
+}

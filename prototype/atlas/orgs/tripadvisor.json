@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "tripadvisor",
+  "name": "Tripadvisor",
+  "legalName": "Tripadvisor, Inc.",
+  "industries": [
+    "travel",
+    "software"
+  ],
+  "domain": "tripadvisor.com",
+  "founded": 2000,
+  "presences": [
+    {
+      "site": "newton:tripadvisor",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://tripadvisor.mediaroom.com/us-contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Matt Goldberg",
+      "title": "Chief Executive Officer",
+      "source": "https://en.wikipedia.org/wiki/Tripadvisor",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Tripadvisor started above a little pizza shop in Needham before moving into its 282,000-square-foot headquarters in 2015.",
+      "source": "https://tripadvisor.mediaroom.com/2015-07-22-TripAdvisor-Opens-News-State-of-the-Art-Global-Headquarters-in-Needham-Massachusetts"
+    }
+  ]
+}

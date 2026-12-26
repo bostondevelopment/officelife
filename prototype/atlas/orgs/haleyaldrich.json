@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "haleyaldrich",
+  "name": "Haley & Aldrich",
+  "legalName": "Haley & Aldrich, Inc.",
+  "industries": [
+    "services",
+    "energy"
+  ],
+  "domain": "haleyaldrich.com",
+  "founded": 1957,
+  "logo": {
+    "file": "haleyaldrich.png",
+    "aspect": 2.99,
+    "source": "https://www.haleyaldrich.com/wp-content/themes/_ws/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:haleyaldrich",
+      "role": "Corporate headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.haleyaldrich.com/about-us/locations/burlington/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1000,
+      "approx": true,
+      "scope": "environmental and engineering consultants, whole firm ('more than 1,000')",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.haleyaldrich.com/about-us/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Shawn Fiore",
+      "title": "Chair and Chief Executive Officer",
+      "source": "https://www.haleyaldrich.com/about-us/our-people/shawn-fiore/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "An MIT professor co-founded this firm, which says it brought 'up-down' construction to Boston at Rowes Wharf.",
+      "source": "https://www.haleyaldrich.com/resources/articles/qa-with-mark-haley-building-bostons-past-and-future/"
+    }
+  ]
+}

@@ -1,0 +1,767 @@
+[
+{
+"building": "ec4d5fd4",
+"name": "Hangar 1715",
+"address": "Hanscom Field, Bedford",
+"reason": "public",
+"why": "A large aircraft hangar at Hanscom Air Force Base.",
+"source": "https://www.hanscom.af.mil/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "44493a44",
+"name": "Great Road shopping center",
+"address": "297 Great Road, Bedford",
+"reason": "shops",
+"why": "A shopping center on Bedford's Great Road.",
+"built": 1993,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "b4e7f93c",
+"name": "Werfen Technology Center",
+"address": "180 Hartwell Road, Bedford",
+"reason": "multi",
+"why": "Werfen's diagnostics headquarters and technology center for blood testing instruments.",
+"built": 1959,
+"tenants": [
+"werfen"
+],
+"source": "https://www.werfen.com/na/en/our-locations",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "a36fcfe8",
+"name": "Hanscom FBO",
+"address": "777 Virginia Road, Concord",
+"reason": "multi",
+"why": "Atlantic Aviation's private-flight terminal and hangar at Hanscom Field.",
+"source": "https://www.atlanticaviation.com/location/BED",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "29eeae39",
+"name": "Lexington Corporate Center",
+"address": "10 Maguire Road, Lexington",
+"reason": "multi",
+"why": "Part of a multi-tenant office and lab campus on Maguire Road.",
+"built": 1968,
+"source": "https://property.compstak.com/10-Maguire-Road-Lexington/p/66637",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e68c4c51",
+"name": "Building 1614",
+"address": "Hanscom Field, Bedford",
+"reason": "public",
+"why": "A single-story building at Hanscom Air Force Base.",
+"source": "https://www.hanscom.af.mil/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "cb5bf969",
+"name": "MilliporeSigma Bedford",
+"address": "80 Ashby Road, Bedford",
+"reason": "industrial",
+"why": "Part of the Bedford campus of EMD Millipore, known as MilliporeSigma.",
+"built": 2006,
+"source": "https://api.ai-analytics.org/tri-facility/01730MLLPR80ASH.md",
+"basis": "researched",
+"asOf": "2025",
+"checked": "2026-12-26"
+},
+{
+"building": "0a3e12e5",
+"name": "Hangar 5",
+"address": "154 Hartwell Road, Bedford",
+"reason": "changing",
+"why": "A 1950s Navy hangar approved in 2025 for renovation into hangar, office and research space.",
+"built": 1954,
+"source": "https://lincolnsquirrel.com/2025/09/hanscom-developers-get-approval-to-renovate-navy-hangar/",
+"basis": "researched",
+"asOf": "2025-09",
+"checked": "2026-12-26"
+},
+{
+"building": "239585a5",
+"name": "Base Shopping Center",
+"address": "Hanscom Field, Lincoln",
+"reason": "shops",
+"why": "Shops serving the Hanscom Air Force Base community.",
+"source": "https://www.hanscom.af.mil/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "b8d49269",
+"name": "Genezen Lexington",
+"address": "113 Hartwell Avenue, Lexington",
+"reason": "multi",
+"why": "Genezen makes viral vectors for gene therapies here.",
+"built": 1967,
+"tenants": [
+"genezen"
+],
+"source": "https://www.genezen.com/insights/one-year-strong-reflecting-on-growth-momentum-and-whats-ahead-at-genezen/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "16b65d92",
+"name": "115 Hartwell Avenue",
+"address": "115 Hartwell Avenue, Lexington",
+"reason": "multi",
+"why": "A lab building where Wave Life Sciences makes its RNA medicines.",
+"built": 1967,
+"tenants": [
+"wave"
+],
+"source": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "924254cf",
+"name": "Base Shopping Center",
+"address": "Hanscom Field, Lincoln",
+"reason": "shops",
+"why": "Shops serving the Hanscom Air Force Base community.",
+"source": "https://www.hanscom.af.mil/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "76c6f85b",
+"name": "Hanscom hangar",
+"address": "777 Virginia Road, Concord",
+"reason": "industrial",
+"why": "An aircraft hangar on the civil side of Hanscom Field.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "45f62b74",
+"name": "Concord Park",
+"address": "696 Virginia Road, Concord",
+"reason": "multi",
+"why": "Headquarters of the Army Corps of Engineers' New England District.",
+"built": 1966,
+"tenants": [
+"usace"
+],
+"source": "https://www.army.mil/article/293361/slicing_through_history_maj_gen_quander_joins_new_england_district_to_celebrate_251_years_of_usace",
+"basis": "researched",
+"asOf": "2026-06",
+"checked": "2026-12-26"
+},
+{
+"building": "ff185efa",
+"name": "Berkshire Grey",
+"address": "140 South Road, Bedford",
+"reason": "multi",
+"why": "Headquarters of Berkshire Grey, which builds warehouse robots.",
+"built": 1972,
+"tenants": [
+"berkshiregrey"
+],
+"source": "https://en.wikipedia.org/wiki/Berkshire_Grey",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e2081f67",
+"name": "24 Hartwell Avenue",
+"address": "24 Hartwell Avenue, Lexington",
+"reason": "multi",
+"why": "A multi-tenant office building that includes a Beth Israel Lahey Health primary care practice.",
+"built": 1975,
+"source": "https://primarycare.bilh.org/details/3190",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "0c741772",
+"name": "Hangar 1727",
+"address": "Hanscom Field, Bedford",
+"reason": "industrial",
+"why": "An aircraft hangar at Hanscom Field.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "b4c4ba2c",
+"name": "Hanscom Aero Club",
+"address": "Hanscom Field, Bedford",
+"reason": "public",
+"why": "Home of the Hanscom Aero Club, the Air Force base's flying club.",
+"source": "https://www.aflcmc.af.mil/NEWS/Article/4318417/hanscom-aero-club-acquires-new-aircraft/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "67874fa5",
+"name": "Hanscom hangar",
+"address": "Hanscom Field, Lincoln",
+"reason": "industrial",
+"why": "An aircraft hangar at Hanscom Field.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "80d18516",
+"name": "The Edge Sports Center",
+"address": "191 Hartwell Road, Bedford",
+"reason": "public",
+"why": "An ice rink where hockey teams practice and the public can skate.",
+"built": 2007,
+"source": "https://www.theedgesportscenter.com/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "749ff980",
+"name": "MilliporeSigma Bedford",
+"address": "Ashby Road, Bedford",
+"reason": "industrial",
+"why": "Part of MilliporeSigma's Bedford life science campus.",
+"built": 2006,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "a6f72d34",
+"name": "Hangar 1730",
+"address": "Hanscom Field, Bedford",
+"reason": "industrial",
+"why": "An aircraft hangar at Hanscom Field.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "7842622d",
+"name": "Werfen",
+"address": "180 Hartwell Road, Bedford",
+"reason": "multi",
+"why": "Part of Werfen's diagnostics campus on Hartwell Road.",
+"built": 1959,
+"tenants": [
+"werfen"
+],
+"source": "https://www.werfen.com/na/en/our-locations",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "dfdf33b0",
+"name": "Agilent Lexington",
+"address": "121 Hartwell Avenue, Lexington",
+"reason": "multi",
+"why": "Agilent's vacuum products division, maker of pumps and leak detectors.",
+"built": 1972,
+"tenants": [
+"agilent"
+],
+"source": "https://www.agilent.com/en/contact-us/united-states",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "b8649479",
+"name": "Anika",
+"address": "32 Wiggins Avenue, Bedford",
+"reason": "multi",
+"why": "Anika's headquarters, where it works with hyaluronic acid for joint care.",
+"built": 1978,
+"tenants": [
+"anika"
+],
+"source": "https://www.sec.gov/Archives/edgar/data/898437/000117184326007649/f8k_112326.htm",
+"basis": "researched",
+"asOf": "2026-11",
+"checked": "2026-12-26"
+},
+{
+"building": "ab4a68cd",
+"name": "66th Air Base Wing police station",
+"address": "Hanscom Field, Bedford",
+"reason": "public",
+"why": "The police station of Hanscom Air Force Base.",
+"source": "https://www.hanscom.af.mil/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "cdeddf24",
+"name": "MIT Federal Credit Union",
+"address": "70 Westview Street, Lexington",
+"reason": "multi",
+"why": "Headquarters of the credit union started by MIT employees.",
+"built": 1986,
+"tenants": [
+"mitfcu"
+],
+"source": "https://bankerandtradesman.com/?p=95217",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f9a57f6c",
+"name": "35 Wiggins Avenue",
+"address": "35 Wiggins Avenue, Bedford",
+"reason": "multi",
+"why": "Diversified Technologies builds high-voltage power equipment here.",
+"built": 1976,
+"tenants": [
+"divtecs"
+],
+"source": "https://www.prnewswire.com/news-releases/hybrid-mvdc-circuit-breaker-opens-under-full-voltage-and-current-302823265.html",
+"basis": "researched",
+"asOf": "2026-07",
+"checked": "2026-12-26"
+},
+{
+"building": "ca33dc10",
+"name": "The Guild for Human Services",
+"address": "521 Virginia Road, Concord",
+"reason": "multi",
+"why": "The Concord campus of a school for students with intellectual disabilities.",
+"built": 1987,
+"tenants": [
+"guildhs"
+],
+"source": "https://www.guildhumanservices.org/contact-us",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "906a4d8e",
+"name": "Microsoft Office Burlington",
+"address": "5 Wayside Road, Burlington, MA",
+"reason": "multi",
+"why": "Microsoft's Burlington office and technology center, host to developer gatherings.",
+"built": 1999,
+"tenants": [
+"microsoft"
+],
+"source": "https://www.communitydays.org/event/2026-10-16/collabdays-new-england-2026",
+"basis": "researched",
+"asOf": "2026-10",
+"checked": "2026-12-26"
+},
+{
+"building": "a90a441b",
+"name": "Lahey Clinic",
+"address": "41 Burlington Mall Road, Burlington, MA",
+"reason": "multi",
+"why": "The hospital of Lahey Clinic, which opened in Burlington in 1980.",
+"built": 1980,
+"tenants": [
+"lahey"
+],
+"source": "https://lahey.org/news-stories/all-news-stories/news/2026/06/campaign-expand-access-elevate-patient-care",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "4a5fe9a8",
+"name": "Wegmans",
+"address": "53 Third Avenue, Burlington, MA",
+"reason": "shops",
+"why": "A large supermarket in the Third Avenue shopping district.",
+"built": 2013,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "93a8ffb1",
+"address": "3 Van de Graaff Drive, Burlington, MA",
+"reason": "multi",
+"why": "A 1950s giant reworked as GenLabs, home to lab and instrument companies.",
+"built": 1956,
+"tenants": [
+"covaris",
+"fractyl",
+"vaisala"
+],
+"source": "https://www.vaisala.com/en/contact-us/office-locations",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "a637ac32",
+"address": "53 Third Avenue, Burlington, MA",
+"reason": "garage",
+"why": "A parking garage in the Third Avenue district.",
+"built": 2013,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "36b0db76",
+"address": "6 Wayside Road, Burlington, MA",
+"reason": "shops",
+"why": "Part of the Wayside Commons shopping center.",
+"built": 2006,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "be3921b2",
+"address": "800 District Avenue, Burlington, MA",
+"reason": "multi",
+"why": "An office building in The District, with software company Black Duck's headquarters.",
+"built": 1981,
+"tenants": [
+"blackduck"
+],
+"source": "https://www.blackduck.com/company.html",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "b73c52e4",
+"address": "150 Lexington Street, Burlington, MA",
+"reason": "shops",
+"why": "A department store building on Lexington Street.",
+"built": 1974,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "91219610",
+"address": "1 Wall Street, Burlington, MA",
+"reason": "multi",
+"why": "A six-story office building from 1986 on Wall Street, shared by several firms.",
+"built": 1986,
+"source": "https://www.delveunderground.com/locations/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "061ae6fe",
+"address": "53 South Avenue, Burlington, MA",
+"reason": "multi",
+"why": "Keurig Dr Pepper's Burlington home, the base of its coffee business.",
+"built": 2013,
+"tenants": [
+"kdp"
+],
+"source": "https://www.keurigdrpepper.com/contact/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "9671324d",
+"address": "34 Cambridge Street, Burlington, MA",
+"reason": "shops",
+"why": "Part of a shopping center on Cambridge Street.",
+"built": 1970,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "276b7a8c",
+"name": "The Tremont",
+"address": "32 Second Avenue, Burlington, MA",
+"reason": "homes",
+"why": "The Tremont apartments.",
+"built": 2015,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "1a157345",
+"name": "Burlington Mall",
+"address": "75 Middlesex Turnpike, Burlington, MA",
+"reason": "shops",
+"why": "Burlington Mall.",
+"built": 1968,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "12bb14d8",
+"address": "78 Blanchard Road, Burlington, MA",
+"reason": "multi",
+"why": "An office building by Route 128, home to heart-drug developer Cardurion.",
+"built": 2012,
+"tenants": [
+"cardurion"
+],
+"source": "https://www.cardurion.com/contact/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "c4be7b87",
+"address": "67 South Bedford Street, Burlington, MA",
+"reason": "multi",
+"why": "An office building that includes a Lahey outpatient clinic.",
+"built": 1984,
+"tenants": [
+"lahey"
+],
+"source": "https://www.burlington.org/DocumentCenter/View/823/Current-Full-DBA-Listing-PDF",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "d30388cc",
+"address": "1 Van de Graaff Drive, Burlington, MA",
+"reason": "multi",
+"why": "A six-story office building with cyber protection company Acronis inside.",
+"built": 1986,
+"tenants": [
+"acronis"
+],
+"source": "https://www.acronis.com/en/company/contacts/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "28bf1395",
+"address": "10 Van de Graaff Drive, Burlington, MA",
+"reason": "garage",
+"why": "A parking deck on the Van de Graaff Drive office campus.",
+"built": 2000,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "24f3e84b",
+"address": "700 District Avenue, Burlington, MA",
+"reason": "multi",
+"why": "Headquarters of Charles River Development, State Street's investment software company.",
+"built": 1972,
+"tenants": [
+"crd",
+"statestreet"
+],
+"source": "https://www.crd.com/company/offices/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "551fc775",
+"address": "600 District Avenue, Burlington, MA",
+"reason": "multi",
+"why": "BAE Systems offices; its Burlington research teams carry on work from Alphatech, a firm started by MIT faculty.",
+"built": 1980,
+"tenants": [
+"baesystems"
+],
+"source": "https://www.baesystems.com/en-us/who-we-are/electronic-systems/fast-labs",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "557ab940",
+"name": "The Huntington",
+"address": "20 Second Avenue, Burlington, MA",
+"reason": "homes",
+"why": "The Huntington apartments.",
+"built": 2016,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "0d8d656b",
+"address": "70 Blanchard Road, Burlington, MA",
+"reason": "multi",
+"why": "An office building that holds the headquarters of engineering firm Haley & Aldrich.",
+"built": 1986,
+"tenants": [
+"haleyaldrich"
+],
+"source": "https://www.haleyaldrich.com/about-us/locations/burlington/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "799a73ee",
+"address": "77 South Bedford Street, Burlington, MA",
+"reason": "multi",
+"why": "An office building that is headquarters to a maker of pet food and dog biscuits.",
+"built": 1986,
+"tenants": [
+"wellnesspet"
+],
+"source": "https://www.wellnesspetfood.com/contact-us/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "952c044d",
+"name": "Hyatt House Boston/Burlington",
+"address": "2 Van de Graaff Drive, Burlington, MA",
+"reason": "hotel",
+"why": "Hyatt House hotel.",
+"built": 1997,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "b61e5c89",
+"name": "Extra Space Storage",
+"address": "7 Wheeler Road, Burlington, MA",
+"reason": "industrial",
+"why": "A self-storage building.",
+"built": 2021,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "23946122",
+"address": "51 South Bedford Street, Burlington, MA",
+"reason": "industrial",
+"why": "A Verizon building that houses telephone network equipment.",
+"built": 1979,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "1676b593",
+"name": "Residence Inn",
+"address": "400 District Avenue, Burlington, MA",
+"reason": "hotel",
+"why": "The Residence Inn hotel in The District.",
+"built": 2015,
+"source": "https://natdev.com/national-development-announces-state-street-lease-renewal-and-expansion-at-the-district/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "e308ca43",
+"address": "60 Blanchard Road, Burlington, MA",
+"reason": "multi",
+"why": "Cleanroom and lab space that drug makers can rent from Chrysalis.",
+"built": 1970,
+"source": "http://chrysalisgxp.com/our-locations/burlington-ma/",
+"basis": "researched",
+"asOf": "2026-12",
+"checked": "2026-12-26"
+},
+{
+"building": "641a78b2",
+"address": "95 Hayden Avenue",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 1986,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "14f55c58",
+"address": "65 Hayden Avenue",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 1973,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "5f9ad500",
+"address": "700 District Avenue",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 1972,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "9b396139",
+"address": "1395 Mass Avenue",
+"reason": "homes",
+"why": "Homes, according to the public tax record.",
+"built": 2001,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+},
+{
+"building": "a576f0c0",
+"address": "201 Spring Street",
+"reason": "garage",
+"why": "A parking garage, according to the public tax record.",
+"built": 1970,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "tax-record",
+"checked": "2026-12-26"
+}
+]

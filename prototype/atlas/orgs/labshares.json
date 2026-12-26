@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "labshares",
+  "name": "LabShares",
+  "legalName": "LabShares",
+  "industries": [
+    "hub",
+    "biotech"
+  ],
+  "domain": "labshares.com",
+  "founded": 2018,
+  "logo": {
+    "file": "labshares.png",
+    "aspect": 1.0,
+    "source": "https://cdn.prod.website-files.com/654111ffa38b39eef1662f6a/654939380cfe9474d9e8b6d7_Fav1.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:lifemine",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://labshares.com/"
+    },
+    {
+      "site": "waltham:55-chapel-street",
+      "role": "Shared labs",
+      "status": "open",
+      "rank": 71,
+      "source": "https://labshares.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Philip Borden",
+      "title": "CEO",
+      "source": "https://labshares.com/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "argent",
+  "name": "Argent Wealth Management",
+  "legalName": "Argent Wealth Management",
+  "industries": [
+    "investing"
+  ],
+  "domain": "argentwm.com",
+  "founded": 1992,
+  "logo": {
+    "file": "argent.png",
+    "aspect": 1.15,
+    "source": "https://images.ctfassets.net/nac4rsvtoh64/3GHAqS9p2feAzfV0RxReY6/6132505adef2b739628db647e1257dec/Argent-logo-square.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:argent",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://argentwm.com/contact.html"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "David Duchesneau",
+      "title": "Founder and Managing Director",
+      "group": "leader",
+      "source": "https://argentwm.com/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

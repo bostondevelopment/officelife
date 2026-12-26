@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "berkshiregrey",
+  "name": "Berkshire Grey",
+  "type": "workshop",
+  "address": "140 South Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ff185efa"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "atlas",
+   "to": "kymera",
+   "type": "people",
+   "label": "co-founded",
+   "detail": "Nello Mainolfi and others at Atlas Venture founded Kymera in May 2016.",
+   "since": "2016",
+   "until": null,
+   "current": true,
+   "source": "https://www.kymeratx.com/kymera-perspective/ten-years-of-kymera-daring-to-deliver-on-a-new-class-of-medicines/",
+   "how": "opened page"
+  },
+  {
+   "from": "kymera",
+   "to": "sanofi",
+   "type": "partner",
+   "label": "develops a drug with",
+   "detail": "Kymera is advancing an oral IRAK4 degrader with Sanofi for inflammatory diseases.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.biospace.com/press-releases/kymera-therapeutics-outlines-key-2026-objectives-and-strategy-to-advance-industry-leading-portfolio-of-oral-immunology-programs",
+   "how": "opened page"
+  },
+  {
+   "from": "lifemine",
+   "to": "gsk",
+   "type": "partner",
+   "label": "research collaboration with",
+   "detail": "LifeMine entered a research collaboration with GSK in 2023.",
+   "since": "2023",
+   "until": null,
+   "current": true,
+   "source": "https://www.biopharmadive.com/news/lifemine-organ-transplant-rejection-drug-greg-verdine-financing/827145/",
+   "how": "opened page"
+  },
+  {
+   "from": "lifemine",
+   "to": "parabilis",
+   "type": "people",
+   "label": "shares co-founder Greg Verdine with",
+   "detail": "Greg Verdine co-founded both LifeMine and Parabilis Medicines.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.biopharmadive.com/news/lifemine-organ-transplant-rejection-drug-greg-verdine-financing/827145/",
+   "how": "opened page"
+  },
+  {
+   "from": "harvardilab",
+   "to": "kestrel",
+   "type": "partner",
+   "label": "was lab home to",
+   "detail": "Kestrel moved to Watertown from the Pagliuca Harvard Life Lab in Allston.",
+   "since": null,
+   "until": null,
+   "current": false,
+   "source": "https://watertownbio.beehiiv.com/p/what-we-re-looking-forward-to-in-2026-watertown-bio-news-roundup",
+   "how": "opened page"
+  },
+  {
+   "from": "pfizer",
+   "to": "kestrel",
+   "type": "money",
+   "label": "invests in",
+   "detail": "Pfizer Ventures is one of the investors backing Kestrel Therapeutics.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.biospace.com/press-releases/kestrel-therapeutics-announces-first-patient-dosed-in-the-phase-1-clinical-trial-of-kst-6051-a-potential-best-in-class-pan-kras-inhibitor-in-patients-with-kras-driven-malignancies",
+   "how": "opened page"
+  }
+ ]
+}

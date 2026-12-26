@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "newtonlibrary",
+  "name": "Newton Free Library",
+  "type": "library",
+  "address": "330 Homer Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7e94f000"
+    ]
+  }
+}

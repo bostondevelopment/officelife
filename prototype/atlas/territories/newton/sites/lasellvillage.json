@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "lasellvillage",
+  "name": "120 Seminary Avenue",
+  "type": "office",
+  "address": "120 Seminary Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9420dfc9"
+    ]
+  }
+}

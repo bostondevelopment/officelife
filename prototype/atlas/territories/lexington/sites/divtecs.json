@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "divtecs",
+  "name": "35 Wiggins Avenue",
+  "type": "factory",
+  "address": "35 Wiggins Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "f9a57f6c"
+    ]
+  }
+}

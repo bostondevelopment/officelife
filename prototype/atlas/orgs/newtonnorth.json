@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "newtonnorth",
+  "name": "Newton North High School",
+  "legalName": "Newton North High School",
+  "industries": [
+    "education"
+  ],
+  "domain": "newton.k12.ma.us",
+  "founded": 1859,
+  "presences": [
+    {
+      "site": "newton:newtonnorth",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgtypecode=6&orgcode=02070505"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 1980,
+      "approx": false,
+      "scope": "this school, 2026-27",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=02070505&orgtypecode=6",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Lisa Gilbert-Smith",
+      "title": "Interim Principal",
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=02070505&orgtypecode=6",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its football team has played Brookline High on Thanksgiving since 1894.",
+      "source": "https://en.wikipedia.org/wiki/Newton_North_High_School"
+    }
+  ]
+}

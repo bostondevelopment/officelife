@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "jfkwaltham",
+  "name": "655 Lexington Street",
+  "type": "school",
+  "address": "655 Lexington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ff22843b"
+    ]
+  }
+}

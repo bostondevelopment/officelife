@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "affinia",
+  "name": "Affinia Therapeutics",
+  "legalName": "Affinia Therapeutics",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "affiniatx.com",
+  "founded": 2019,
+  "logo": {
+    "file": "affinia.png",
+    "aspect": 3.0,
+    "source": "https://affiniatx.com/"
+  },
+  "presences": [
+    {
+      "site": "waltham:affinia",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://affiniatx.com/contact/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 40000000,
+      "approx": false,
+      "scope": "Series C round",
+      "scopeLevel": "world",
+      "asOf": "October 2025",
+      "source": "https://www.pharmaceutical-technology.com/news/affinia-gene-therapy",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rick Modi",
+      "title": "Chief Executive Officer",
+      "source": "https://www.pharmaceutical-technology.com/news/affinia-gene-therapy",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

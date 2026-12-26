@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wells-avenue-ymca",
+  "name": "Wells Avenue YMCA",
+  "type": "office",
+  "address": "135 Wells Avenue, Newton",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7dbe0340"
+    ]
+  }
+}

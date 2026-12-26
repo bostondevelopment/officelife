@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "suzukinewton",
+  "name": "191 Pearl Street",
+  "type": "school",
+  "address": "191 Pearl Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4a281ab4"
+    ]
+  }
+}

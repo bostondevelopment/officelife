@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "welchs",
+  "name": "Welch's",
+  "legalName": "Welch Foods Inc.",
+  "industries": [
+    "brand"
+  ],
+  "domain": "welchs.com",
+  "founded": 1869,
+  "logo": {
+    "file": "welchs.png",
+    "aspect": 1.82,
+    "source": "https://www.welchs.com/img/logo-welchs.243e73a.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:welchs",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.welchs.com/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Cees Talma",
+      "title": "Chief Executive Officer",
+      "source": "https://finance.yahoo.com/news/welch-appoints-ex-nature-way-132035061.html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Welch's began in 1869, when a New Jersey dentist, Dr. Thomas Welch, turned 40 pounds of Concord grapes into juice.",
+      "date": "1869",
+      "source": "https://welchs.com/b2b/about-us/who-we-are"
+    }
+  ]
+}

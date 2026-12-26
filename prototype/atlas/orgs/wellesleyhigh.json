@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wellesleyhigh",
+  "name": "Wellesley High School",
+  "legalName": "Wellesley High School",
+  "industries": [
+    "education"
+  ],
+  "domain": "wellesleyps.org",
+  "logo": {
+    "file": "wellesleyhigh.png",
+    "aspect": 1.0,
+    "source": "https://resources.finalsite.net/images/f_auto,q_auto/v1781700834/wellesleypsorg4/qrireg8lzzuvnnlvza94/favicon-red-512.png"
+  },
+  "presences": [
+    {
+      "site": "newton:wellesleyhigh",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=03170505&orgtypecode=6"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jamie Chisum",
+      "title": "Principal",
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgcode=03170505&orgtypecode=6",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "belmonthigh",
+  "name": "221 Concord Avenue, Belmont",
+  "type": "school",
+  "address": "221 Concord Avenue, Belmont",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "fdb7ec85"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "abcam",
+  "name": "Abcam",
+  "legalName": "Abcam",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "abcam.com",
+  "founded": 1998,
+  "presences": [
+    {
+      "site": "waltham:abcam",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://shop.lucerna-chem.ch/media/downloads/Abcam/SGS_ISO%209001_2015_GB17872707_EN.pdf"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Abcam began in 1998 after a Cambridge University lab in England had trouble finding good antibodies for its research.",
+      "source": "https://en.wikipedia.org/wiki/Abcam"
+    }
+  ]
+}

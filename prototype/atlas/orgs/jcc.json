@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "jcc",
+  "name": "JCC Greater Boston",
+  "legalName": "Jewish Community Centers of Greater Boston, Inc.",
+  "industries": [
+    "venue",
+    "education"
+  ],
+  "domain": "bostonjcc.org",
+  "founded": 1965,
+  "logo": {
+    "file": "jcc.png",
+    "aspect": 1.0,
+    "source": "https://www.bostonjcc.org/wp-content/uploads/2025/05/cropped-JCC_Badge_Full-Color-192x192.png"
+  },
+  "presences": [
+    {
+      "site": "newton:jcc",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonjcc.org/who-we-are/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "customers",
+      "value": 1400,
+      "approx": true,
+      "scope": "Camp Grossman campers each summer",
+      "scopeLevel": "site",
+      "asOf": "2026",
+      "source": "https://www.bostonjcc.org/who-we-are/",
+      "status": "confirmed",
+      "place": "newton",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Lily Rabinoff-Goldman",
+      "title": "President and CEO",
+      "source": "https://www.bostonjcc.org/who-we-are/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The JCC's Camp Grossman welcomes more than 1,400 campers every summer.",
+      "source": "https://www.bostonjcc.org/who-we-are/"
+    }
+  ]
+}
