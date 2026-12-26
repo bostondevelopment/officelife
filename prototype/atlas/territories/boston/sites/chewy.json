@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "chewy",
+  "name": "343 Congress Street",
+  "type": "office",
+  "address": "343 Congress Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d9a5b137"
+    ]
+  }
+}

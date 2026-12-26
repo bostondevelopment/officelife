@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "biolabswatertown",
+  "name": "134 Coolidge Avenue",
+  "type": "lab",
+  "address": "134 Coolidge Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "868292f1"
+    ]
+  }
+}

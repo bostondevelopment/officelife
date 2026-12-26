@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "stoke",
+  "name": "45 Wiggins Avenue, Bedford",
+  "type": "lab",
+  "address": "45 Wiggins Avenue, Bedford",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ea255aaf"
+    ]
+  }
+}

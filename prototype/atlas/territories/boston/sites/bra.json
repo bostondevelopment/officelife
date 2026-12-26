@@ -3,7 +3,7 @@
   "id": "bra",
   "name": null,
   "type": "office",
-  "address": "10 Guest Street, 4th Floor",
+  "address": "10 to 20 Guest Street",
   "geometry": {
     "source": "buildings",
     "buildings": [

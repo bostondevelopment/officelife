@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "pwc",
+  "name": "PwC",
+  "legalName": "PricewaterhouseCoopers LLP",
+  "industries": [
+    "services"
+  ],
+  "domain": "pwc.com",
+  "founded": 1998,
+  "logo": {
+    "file": "pwc.png",
+    "aspect": 1.81
+  },
+  "presences": [
+    {
+      "site": "boston:seaporttx",
+      "role": "New England headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sec.gov/Archives/edgar/data/822977/000119312526297533/d105380dex99j.htm"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 60200000000,
+      "approx": false,
+      "scope": "PwC network worldwide, year to 30 June 2026",
+      "scopeLevel": "world",
+      "asOf": "June 2026",
+      "source": "https://www.cpapracticeadvisor.com/2026/10/19/pwc-global-revenue-exceeds-60-billion-in-fy-2026/191937/",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Paul Griggs",
+      "title": "US Senior Partner and CEO",
+      "source": "https://finance.yahoo.com/small-business/articles/pwc-us-pwc-india-form-090000328.html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "PwC joined two accounting firms, Price Waterhouse and Coopers & Lybrand, whose roots go back to 1800s London.",
+      "date": "1998",
+      "source": "https://en.wikipedia.org/wiki/PricewaterhouseCoopers"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "adlittle",
+  "name": "Arthur D. Little",
+  "legalName": "Arthur D. Little",
+  "industries": [
+    "services"
+  ],
+  "domain": "adlittle.com",
+  "founded": 1886,
+  "logo": {
+    "file": "adlittle.png",
+    "aspect": 1.94,
+    "source": "https://www.adlittle.com:443/themes/custom/adl_theme/images/ADL-mobile-logo-blue.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:adlittle",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.adlittle.com"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1500,
+      "approx": true,
+      "scope": "whole firm",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://en.wikipedia.org/wiki/Arthur_D._Little",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ignacio Garcia Alves",
+      "title": "Global CEO",
+      "source": "https://en.wikipedia.org/wiki/Arthur_D._Little",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Asked to do the impossible? In 1921 Arthur D. Little really did make a silk purse out of sows’ ears.",
+      "source": "https://en.wikipedia.org/wiki/Arthur_D._Little"
+    }
+  ]
+}

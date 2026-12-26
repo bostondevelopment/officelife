@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "comsol",
+  "name": "COMSOL",
+  "legalName": "COMSOL, Inc.",
+  "industries": [
+    "software"
+  ],
+  "domain": "comsol.com",
+  "founded": 1986,
+  "logo": {
+    "file": "comsol.png",
+    "aspect": 3.0,
+    "source": "https://cdn.comsol.com/company/logo/comsol-logo_390x60.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "lexington:comsol",
+      "role": "US headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.comsol.com/press-release/system-level-modeling-and-agentic-ai-take-the-spotlight-in-comsol-multiphysics-version-2027-14722"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 650,
+      "approx": true,
+      "scope": "whole company, 'more than 650'",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.comsol.com/blogs/celebrating-40-years-of-multiphysics-simulation",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Svante Littmarck",
+      "title": "CEO, COMSOL Group",
+      "source": "https://www.comsol.com/blogs/celebrating-40-years-of-multiphysics-simulation",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "COMSOL was founded in Stockholm in 1986 and started out as the Nordic distributor of MATLAB before releasing its own simulation software.",
+      "source": "https://www.comsol.com/blogs/celebrating-40-years-of-multiphysics-simulation"
+    }
+  ]
+}

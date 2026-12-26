@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "adobe",
+  "name": "Adobe",
+  "legalName": "Adobe Inc.",
+  "industries": [
+    "software"
+  ],
+  "domain": "adobe.com",
+  "founded": 1982,
+  "logo": {
+    "file": "adobe.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "waltham:paytronix",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://usergroups.adobe.com/events/details/adobe-user-groups-multisolution-agentic-marketing-garage-presents-agentic-marketing-garage-boston/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 26640000000,
+      "approx": true,
+      "scope": "whole company, fiscal 2026",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://finviz.com/news/431945/adobe-closes-fy26-with-record-revenue-and-operating-cash-flow",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Anil Chakravarthy",
+      "title": "President and Chief Executive Officer",
+      "source": "https://finviz.com/news/431945/adobe-closes-fy26-with-record-revenue-and-operating-cash-flow",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Adobe started in John Warnock's garage and is named for Adobe Creek, which ran behind the house in Los Altos, California.",
+      "source": "https://en.wikipedia.org/wiki/Adobe_Inc."
+    }
+  ]
+}

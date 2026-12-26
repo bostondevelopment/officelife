@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "massmutual",
+  "name": "MassMutual",
+  "legalName": "Massachusetts Mutual Life Insurance Company",
+  "industries": [
+    "insurer"
+  ],
+  "domain": "massmutual.com",
+  "founded": 1851,
+  "logo": {
+    "file": "massmutual.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:fanpier10",
+      "role": "Boston office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://careers.massmutual.com/job/boston/actuarial-analyst-actuarial-leadership-development-program/724/102189215920"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Roger Crandall",
+      "title": "Chairman, President and Chief Executive Officer",
+      "source": "https://builtin.com/articles/massmutual-3b-dividend-payout-2027-20261118",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "MassMutual issued its first policy in 1851, and 2027 is set to be its 159th year in a row of paying policyowner dividends.",
+      "date": "2026-11",
+      "source": "https://builtin.com/articles/massmutual-3b-dividend-payout-2027-20261118"
+    }
+  ]
+}

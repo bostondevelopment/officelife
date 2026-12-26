@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "voyager",
+  "name": "75 Hayden Avenue, Lexington",
+  "type": "lab",
+  "address": "75 Hayden Avenue, Lexington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7f1a5ff7"
+    ]
+  }
+}

@@ -23,6 +23,13 @@
       "status": "open",
       "rank": 71,
       "source": "https://isn.mit.edu/partners"
+    },
+    {
+      "site": "lexington:mit-lincoln-laboratory",
+      "role": "MIT Lincoln Laboratory, a national research center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.ll.mit.edu/about"
     }
   ],
   "domain": "mit.edu",

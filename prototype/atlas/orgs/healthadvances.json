@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "healthadvances",
+  "name": "Health Advances",
+  "legalName": "Health Advances",
+  "industries": [
+    "services",
+    "health"
+  ],
+  "domain": "healthadvances.com",
+  "presences": [
+    {
+      "site": "newton:healthadvances",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.healthadvances.com/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 200,
+      "approx": true,
+      "scope": "whole firm, Forbes profile",
+      "scopeLevel": "world",
+      "asOf": "August 2026",
+      "source": "https://www.forbes.com/companies/health-advances/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [],
+  "stories": []
+}

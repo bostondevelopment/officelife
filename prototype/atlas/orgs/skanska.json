@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "skanska",
+  "name": "Skanska",
+  "legalName": "Skanska USA",
+  "industries": [
+    "services"
+  ],
+  "domain": "skanska.com",
+  "founded": 1887,
+  "logo": {
+    "file": "skanska.png",
+    "aspect": 3.0,
+    "source": "https://www.skanska.com/us/en?redirected=1"
+  },
+  "presences": [
+    {
+      "site": "boston:seaporttx",
+      "role": "Boston office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://data.boston.gov/api/3/action/datastore_search?resource_id=6ddcd912-32a0-43df-9908-63574f8c7e77&limit=300&q=Skanska%20101%20Seaport"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Bryan Northrop",
+      "title": "Executive Vice President, General Manager (Buildings)",
+      "source": "https://www.skanska.com/us/en/where-we-work/massachusetts",
+      "group": "executive",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "Skanska is replacing the 1930-era drawbridges at North Station and widening the Charles River crossing from four tracks to six.",
+      "date": "2026-05",
+      "source": "https://www.skanska.com/group/en/media/press-releases/2026/skanska-replaces-north-station-draw-one-bridge-in-massachusetts-usa-for-usd-1-billion-about-sek-9.3-billion"
+    }
+  ]
+}

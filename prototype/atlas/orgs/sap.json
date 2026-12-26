@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "sap",
+  "name": "SAP",
+  "legalName": "SAP",
+  "industries": [
+    "software"
+  ],
+  "domain": "sap.com",
+  "founded": 1972,
+  "logo": {
+    "file": "sap.png",
+    "aspect": 1.78
+  },
+  "presences": [
+    {
+      "site": "boston:wilmerhale",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.sap.com/about/company/office-locations/usa.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 110000,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://en.wikipedia.org/wiki/SAP",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Christian Klein",
+      "title": "CEO",
+      "source": "https://en.wikipedia.org/wiki/SAP",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "SAP was started in 1972 by five former IBM engineers in Weinheim, Germany.",
+      "source": "https://en.wikipedia.org/wiki/SAP"
+    }
+  ]
+}

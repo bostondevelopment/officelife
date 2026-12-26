@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bankofamerica",
+  "name": "Bank of America",
+  "legalName": "Bank of America Corporation",
+  "industries": [
+    "bank"
+  ],
+  "domain": "bankofamerica.com",
+  "founded": 1904,
+  "logo": {
+    "file": "bankofamerica.png",
+    "aspect": 1.62,
+    "source": "https://www.bankofamerica.com/homepage/spa-assets/images/assets-images-global-favicon-android-chrome-192x192-CSXafb7d716.png"
+  },
+  "presences": [
+    {
+      "site": "boston:fed100",
+      "role": "Corporate office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://data.boston.gov/api/3/action/datastore_search?resource_id=6ddcd912-32a0-43df-9908-63574f8c7e77&limit=300&q=Bank%20of%20America%20100%20Federal"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 213000,
+      "approx": true,
+      "scope": "whole company, 'over 213,000'",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://about.bankofamerica.com/en/local/boston",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Miceal Chamberlain",
+      "title": "President, Bank of America Greater Boston",
+      "source": "https://about.bankofamerica.com/en/local/boston",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its tower at 100 Federal Street, finished in 1971, bulges near the base and is nicknamed the Pregnant Building.",
+      "date": "1971",
+      "source": "https://en.wikipedia.org/wiki/100_Federal_Street"
+    }
+  ]
+}

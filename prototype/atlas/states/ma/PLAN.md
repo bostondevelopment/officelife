@@ -8,28 +8,28 @@ Made 2026-12-26 by `rollout.py plan ma` from 2024 job figures. Do not edit: put 
 
 | Order | Section | Wave | Jobs | People | On the map | Map areas to add | Would reach | Target | Score | Known for |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Boston area | 1 | 1,229,662 | 1,661,503 | 69% | 4 | 92% | 525 | 96.7 | finance and insurance, professional and technical services, information and media |
-| 2 | Worcester area | 1 | 251,610 | 558,566 | 0% | 4 | 67% | 240 | 87.9 | a typical mix |
-| 3 | Burlington and Woburn area | 1 | 187,675 | 249,178 | 0% | 4 | 95% | 205 | 87.0 | wholesale, information and media, professional and technical services, construction |
-| 4 | Springfield area | 1 | 212,661 | 495,158 | 0% | 5 | 84% | 220 | 85.4 | transport and warehousing, health care |
-| 5 | Brockton and Canton area | 1 | 179,894 | 417,792 | 0% | 5 | 78% | 200 | 82.7 | construction, wholesale, other services |
-| 6 | Framingham and Marlborough area | 1 | 163,188 | 308,209 | 0% | 5 | 84% | 190 | 82.6 | company head offices, information and media, manufacturing |
-| 7 | Lowell and Andover area | 1 | 173,138 | 361,956 | 0% | 6 | 92% | 200 | 81.2 | manufacturing |
-| 8 | North Shore (Danvers, Salem and Lynn) | 1 | 158,929 | 376,560 | 0% | 5 | 91% | 190 | 80.8 | a typical mix |
-| 9 | Waltham and Newton area | 2 | 235,212 | 388,454 | 52% | 1 | 90% | 230 | 76.1 | company head offices, professional and technical services, information and media |
-| 10 | Merrimack Valley (Lawrence and Haverhill) | 2 | 109,806 | 318,956 | 0% | 3 | 87% | 155 | 74.5 | manufacturing, construction |
-| 11 | Milford and Franklin area | 2 | 111,346 | 250,569 | 0% | 6 | 84% | 160 | 72.8 | arts and recreation, construction, manufacturing, retail |
-| 12 | Taunton and Attleboro area | 2 | 91,770 | 227,208 | 0% | 5 | 85% | 145 | 67.8 | wholesale, manufacturing |
-| 13 | Leominster and Fitchburg area | 2 | 86,337 | 252,058 | 0% | 4 | 65% | 140 | 65.4 | manufacturing, government |
-| 14 | Fall River area | 2 | 66,689 | 170,523 | 0% | 4 | 90% | 125 | 65.0 | transport and warehousing, retail, manufacturing |
-| 15 | New Bedford area | 2 | 67,277 | 178,987 | 0% | 4 | 94% | 125 | 64.8 | manufacturing |
-| 16 | Cape Cod (Barnstable to Provincetown) | 3 | 60,389 | 157,303 | 0% | 6 | 87% | 115 | 63.2 * | arts and recreation, construction, hotels and restaurants, retail |
-| 17 | Northampton and Amherst area | 3 | 68,251 | 143,824 | 0% | 5 | 91% | 125 | 62.7 | education |
-| 18 | Plymouth and the South Shore | 3 | 56,273 | 158,382 | 0% | 4 | 78% | 115 | 61.8 | hotels and restaurants, retail, construction |
-| 19 | The Berkshires (Pittsfield and North Adams) | 3 | 55,750 | 128,422 | 0% | 5 | 82% | 110 | 58.7 * | a typical mix |
-| 20 | Greenfield area | 3 | 27,325 | 77,704 | 0% | 3 | 76% | 80 | 49.0 | manufacturing, government, education |
-| 21 | Falmouth and Bourne area | 3 | 25,156 | 68,029 | 0% | 5 | 95% | 75 | 48.9 | arts and recreation, construction, government, retail |
-| 22 | Gloucester area | 3 | 15,337 | 45,791 | 0% | 2 | 99% | 60 | 48.6 | manufacturing, hotels and restaurants |
+| 1 | Boston area | 1 | 1,229,662 | 1,661,503 | 69% | 4 | 92% | 545 | 96.7 | finance and insurance, professional and technical services, information and media |
+| 2 | Worcester area | 1 | 251,610 | 558,566 | 0% | 4 | 67% | 245 | 88.2 | a typical mix |
+| 3 | Burlington and Woburn area | 1 | 187,675 | 249,178 | 0% | 4 | 95% | 210 | 87.4 | wholesale, information and media, professional and technical services, construction |
+| 4 | Springfield area | 1 | 212,661 | 495,158 | 0% | 5 | 84% | 225 | 85.7 | transport and warehousing, health care |
+| 5 | Brockton and Canton area | 1 | 179,894 | 417,792 | 0% | 5 | 78% | 210 | 83.2 | construction, wholesale, other services |
+| 6 | Framingham and Marlborough area | 1 | 163,188 | 308,209 | 0% | 5 | 84% | 200 | 83.0 | company head offices, information and media, manufacturing |
+| 7 | Lowell and Andover area | 1 | 173,138 | 361,956 | 0% | 6 | 92% | 205 | 81.5 | manufacturing |
+| 8 | North Shore (Danvers, Salem and Lynn) | 1 | 158,929 | 376,560 | 0% | 5 | 91% | 195 | 81.1 | a typical mix |
+| 9 | Waltham and Newton area | 2 | 235,212 | 388,454 | 52% | 1 | 90% | 240 | 76.5 | company head offices, professional and technical services, information and media |
+| 10 | Merrimack Valley (Lawrence and Haverhill) | 2 | 109,806 | 318,956 | 0% | 3 | 87% | 165 | 74.7 | manufacturing, construction |
+| 11 | Milford and Franklin area | 2 | 111,346 | 250,569 | 0% | 6 | 84% | 165 | 73.2 | arts and recreation, construction, manufacturing, retail |
+| 12 | Taunton and Attleboro area | 2 | 91,770 | 227,208 | 0% | 5 | 85% | 150 | 68.0 | wholesale, manufacturing |
+| 13 | Leominster and Fitchburg area | 2 | 86,337 | 252,058 | 0% | 4 | 65% | 145 | 65.5 | manufacturing, government |
+| 14 | Fall River area | 2 | 66,689 | 170,523 | 0% | 4 | 90% | 125 | 65.1 | transport and warehousing, retail, manufacturing |
+| 15 | New Bedford area | 2 | 67,277 | 178,987 | 0% | 4 | 94% | 125 | 65.0 | manufacturing |
+| 16 | Cape Cod (Barnstable to Provincetown) | 3 | 60,389 | 157,303 | 0% | 6 | 87% | 120 | 63.3 * | arts and recreation, construction, hotels and restaurants, retail |
+| 17 | Northampton and Amherst area | 3 | 68,251 | 143,824 | 0% | 5 | 91% | 130 | 62.9 | education |
+| 18 | Plymouth and the South Shore | 3 | 56,273 | 158,382 | 0% | 4 | 78% | 115 | 61.9 | hotels and restaurants, retail, construction |
+| 19 | The Berkshires (Pittsfield and North Adams) | 3 | 55,750 | 128,422 | 0% | 5 | 82% | 115 | 58.8 * | a typical mix |
+| 20 | Greenfield area | 3 | 27,325 | 77,704 | 0% | 3 | 76% | 80 | 49.1 | manufacturing, government, education |
+| 21 | Falmouth and Bourne area | 3 | 25,156 | 68,029 | 0% | 5 | 95% | 80 | 49.0 | arts and recreation, construction, government, retail |
+| 22 | Gloucester area | 3 | 15,337 | 45,791 | 0% | 2 | 99% | 60 | 48.7 | manufacturing, hotels and restaurants |
 | 23 | Martha's Vineyard | 3 | 8,020 | 20,530 | 0% | 1 | 67% | 45 | 32.4 | arts and recreation, construction, government, retail |
 | 24 | Nantucket area | 3 | 6,694 | 14,255 | 0% | 1 | 91% | 40 | 29.1 | construction, arts and recreation, business support |
 
@@ -52,10 +52,10 @@ Decide on these before the sections that depend on them: construction (9 section
 
 ## Famous names still to add
 
-1. **Boston area:** PC World, University of Massachusetts, Fenway Sports Group, National Fire Protection Association, Object Management Group, Archdiocese of Boston, American Meteorological Society, Xiph.Org Foundation, Harmonix Music Systems, The Fletcher School of Law and Diplomacy, United States Court of Appeals for the First Circuit, WB Games Boston, GoTo, Ghost Story Games, Ceres
+1. **Boston area:** PC World, University of Massachusetts, National Fire Protection Association, Object Management Group, Archdiocese of Boston, American Meteorological Society, Xiph.Org Foundation, Harmonix Music Systems, The Fletcher School of Law and Diplomacy, United States Court of Appeals for the First Circuit, WB Games Boston, Ghost Story Games, Ceres, Federal Home Loan Banks, Mark of the Unicorn
 2. **Worcester area:** Clark University, College of the Holy Cross, Diocese of Worcester, American Antiquarian Society, BJ's Wholesale Club, Saba University School of Medicine, Virtusa, David Clark Company, Worcester State University, Assumption University, IPG Photonics, One World Youth Project, Telegram & Gazette, American Optical, Norton Abrasives
-3. **Burlington and Woburn area:** iRobot, Avid Technology, Analog Devices, OASIS, Nuance Communications, Monotype, RSA, Alliance for Open Media, Shirley Jackson Award, EnterpriseDB, MITRE Corporation, Skyworks Solutions, Teradyne, Progress Software, Charles River Laboratories
-4. **Springfield area:** Naismith Memorial Basketball Hall of Fame, Merriam-Webster, Smith & Wesson, Webster's Dictionary, Diocese of Springfield in Massachusetts, Savage Arms, Volleyball Hall of Fame, Springfield Thunderbirds, Massachusetts Mutual Life Insurance Company, Western Mass Pioneers, Springfield College, Peter Pan Bus Lines, Thompson Center Arms, Titanic Historical Society, Big Y World Class Market
+3. **Burlington and Woburn area:** iRobot, Avid Technology, Analog Devices, OASIS, Nuance Communications, Monotype, RSA, Alliance for Open Media, Shirley Jackson Award, EnterpriseDB, MITRE Corporation, Skyworks Solutions, Teradyne, Charles River Laboratories, New England Association of Schools and Colleges
+4. **Springfield area:** Naismith Memorial Basketball Hall of Fame, Merriam-Webster, Smith & Wesson, Webster's Dictionary, Diocese of Springfield in Massachusetts, Savage Arms, Volleyball Hall of Fame, Springfield Thunderbirds, Western Mass Pioneers, Springfield College, Peter Pan Bus Lines, Thompson Center Arms, Titanic Historical Society, Big Y World Class Market, Friendly's
 5. **Brockton and Canton area:** Baskin-Robbins, Dunkin', Avedis Zildjian Company, Stone & Webster, Rockport Company, Judge Rotenberg Center, Clean Harbors, Fuller Craft Museum, LoJack, Stonehill College, W.B. Mason
 6. **Framingham and Marlborough area:** Bose Corporation, Staples Inc., MathWorks, Boston Scientific, TJX Companies, Cognex Corporation, International Data Corporation, T.J. Maxx, The Princeton Review, Tilted Mill Entertainment, Marshalls, Hologic, Netezza, Sunovion, A K Peters, Ltd.
 7. **Lowell and Andover area:** University of Massachusetts Lowell, Bruker, Millipore Corporation, Automatix, E Ink Corporation, Entegris, M/A-COM Technology Solutions, MKS Instruments, Market Basket, Shawsheen Indians, Wellfleet Communications, Aras Corp, Fishman, Konarka Technologies, NetScout Systems
@@ -107,27 +107,27 @@ Decide on these before the sections that depend on them: construction (9 section
 | Section | jobs not on the map yet | jobs in its best map area | a busy center | people | famous names not on the map | close to what we have | Judgment |
 |---|---|---|---|---|---|---|---|
 | Boston area | 35.0 | 18.6 | 8.3 | 15.0 | 10.0 | 9.8 | 0 |
-| Worcester area | 32.6 | 20.0 | 9.3 | 12.8 | 6.1 | 7.1 | 0 |
-| Burlington and Woburn area | 30.9 | 18.7 | 8.4 | 11.2 | 8.4 | 9.4 | 0 |
-| Springfield area | 31.6 | 19.4 | 10.0 | 12.6 | 8.7 | 3.1 | 0 |
-| Brockton and Canton area | 30.7 | 16.6 | 6.9 | 12.2 | 8.1 | 8.2 | 0 |
-| Framingham and Marlborough area | 30.1 | 17.5 | 7.0 | 11.6 | 7.6 | 8.8 | 0 |
-| Lowell and Andover area | 30.4 | 18.1 | 6.8 | 11.9 | 5.1 | 8.9 | 0 |
-| North Shore (Danvers, Salem and Lynn) | 29.9 | 18.6 | 6.8 | 12.0 | 5.0 | 8.5 | 0 |
-| Waltham and Newton area | 27.9 | 12.4 | 6.0 | 12.1 | 7.9 | 9.8 | 0 |
-| Merrimack Valley (Lawrence and Haverhill) | 27.8 | 17.1 | 5.7 | 11.7 | 4.3 | 7.9 | 0 |
-| Milford and Franklin area | 27.9 | 14.6 | 5.2 | 11.2 | 5.7 | 8.2 | 0 |
-| Taunton and Attleboro area | 26.7 | 14.6 | 5.0 | 11.0 | 3.2 | 7.3 | 0 |
-| Leominster and Fitchburg area | 26.4 | 14.0 | 3.8 | 11.2 | 2.6 | 7.4 | 0 |
-| Fall River area | 24.9 | 15.8 | 5.7 | 10.4 | 2.2 | 6.0 | 0 |
-| New Bedford area | 24.9 | 16.1 | 5.7 | 10.5 | 2.3 | 5.3 | 0 |
-| Cape Cod (Barnstable to Provincetown) | 24.3 | 14.0 | 5.7 | 10.2 | 2.2 | 3.8 | 3 |
-| Northampton and Amherst area | 25.0 | 12.6 | 7.7 | 10.1 | 4.2 | 3.1 | 0 |
-| Plymouth and the South Shore | 23.9 | 13.8 | 5.2 | 10.3 | 2.1 | 6.5 | 0 |
-| The Berkshires (Pittsfield and North Adams) | 23.8 | 13.8 | 6.1 | 9.8 | 2.2 | 0.0 | 3 |
-| Greenfield area | 19.7 | 11.1 | 3.6 | 8.8 | 2.3 | 3.5 | 0 |
-| Falmouth and Bourne area | 19.3 | 10.1 | 3.7 | 8.6 | 2.8 | 4.4 | 0 |
-| Gloucester area | 16.5 | 10.7 | 4.5 | 7.8 | 1.8 | 7.3 | 0 |
+| Worcester area | 32.6 | 20.0 | 9.3 | 12.8 | 6.4 | 7.1 | 0 |
+| Burlington and Woburn area | 30.9 | 18.7 | 8.4 | 11.2 | 8.8 | 9.4 | 0 |
+| Springfield area | 31.6 | 19.4 | 10.0 | 12.6 | 9.0 | 3.1 | 0 |
+| Brockton and Canton area | 30.7 | 16.6 | 6.9 | 12.2 | 8.6 | 8.2 | 0 |
+| Framingham and Marlborough area | 30.1 | 17.5 | 7.0 | 11.6 | 8.0 | 8.8 | 0 |
+| Lowell and Andover area | 30.4 | 18.1 | 6.8 | 11.9 | 5.4 | 8.9 | 0 |
+| North Shore (Danvers, Salem and Lynn) | 29.9 | 18.6 | 6.8 | 12.0 | 5.3 | 8.5 | 0 |
+| Waltham and Newton area | 27.9 | 12.4 | 6.0 | 12.1 | 8.3 | 9.8 | 0 |
+| Merrimack Valley (Lawrence and Haverhill) | 27.8 | 17.1 | 5.7 | 11.7 | 4.5 | 7.9 | 0 |
+| Milford and Franklin area | 27.9 | 14.6 | 5.2 | 11.2 | 6.1 | 8.2 | 0 |
+| Taunton and Attleboro area | 26.7 | 14.6 | 5.0 | 11.0 | 3.4 | 7.3 | 0 |
+| Leominster and Fitchburg area | 26.4 | 14.0 | 3.8 | 11.2 | 2.7 | 7.4 | 0 |
+| Fall River area | 24.9 | 15.8 | 5.7 | 10.4 | 2.3 | 6.0 | 0 |
+| New Bedford area | 24.9 | 16.1 | 5.7 | 10.5 | 2.5 | 5.3 | 0 |
+| Cape Cod (Barnstable to Provincetown) | 24.3 | 14.0 | 5.7 | 10.2 | 2.3 | 3.8 | 3 |
+| Northampton and Amherst area | 25.0 | 12.6 | 7.7 | 10.1 | 4.4 | 3.1 | 0 |
+| Plymouth and the South Shore | 23.9 | 13.8 | 5.2 | 10.3 | 2.2 | 6.5 | 0 |
+| The Berkshires (Pittsfield and North Adams) | 23.8 | 13.8 | 6.1 | 9.8 | 2.3 | 0.0 | 3 |
+| Greenfield area | 19.7 | 11.1 | 3.6 | 8.8 | 2.4 | 3.5 | 0 |
+| Falmouth and Bourne area | 19.3 | 10.1 | 3.7 | 8.6 | 2.9 | 4.4 | 0 |
+| Gloucester area | 16.5 | 10.7 | 4.5 | 7.8 | 1.9 | 7.3 | 0 |
 | Martha's Vineyard | 13.0 | 7.9 | 2.1 | 6.2 | 0.0 | 3.2 | 0 |
 | Nantucket area | 12.0 | 8.3 | 2.3 | 5.5 | 0.0 | 1.0 | 0 |
 

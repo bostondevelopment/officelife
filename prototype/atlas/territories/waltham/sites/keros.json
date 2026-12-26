@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "keros",
+  "name": "1050 Waltham Street, Lexington",
+  "type": "lab",
+  "address": "1050 Waltham Street, Lexington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e4577f41"
+    ]
+  }
+}

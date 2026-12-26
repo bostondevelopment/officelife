@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "stoke",
+  "name": "Stoke Therapeutics",
+  "legalName": "Stoke Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "stoketherapeutics.com",
+  "founded": 2014,
+  "logo": {
+    "file": "stoke.png",
+    "aspect": 1.95
+  },
+  "presences": [
+    {
+      "site": "lexington:stoke",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://data.sec.gov/submissions/CIK0001623526.json"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 184420000,
+      "approx": true,
+      "scope": "whole company, 2025 (mostly collaboration income)",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://stockanalysis.com/stocks/stok/revenue/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ian F. Smith",
+      "title": "Chief Executive Officer",
+      "source": "https://www.stoketherapeutics.com/about-us/leadership/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Stoke co-founder Adrian Krainer of Cold Spring Harbor Laboratory won a 2019 Breakthrough Prize for work on RNA splicing.",
+      "source": "https://en.wikipedia.org/wiki/Adrian_Krainer_(scientist)"
+    }
+  ]
+}

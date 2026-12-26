@@ -128,7 +128,7 @@ def run(P, tid, round_name):
     def low(b):
         h, f, _ = BLD[b]; return bool(h and f and f >= 6 and h < f * 2.6)
     sites = lambda: {p.stem: J(p) for p in sorted((T / "sites").glob("*.json"))}
-    owners = lambda S: {b[:8]: s for s, r in S.items() for b in r["geometry"].get("buildings", [])}
+    owners = lambda S: {b[:8]: s for s, r in S.items() for b in [*r["geometry"].get("heights", {}), *r["geometry"].get("buildings", [])]}
     orgfile = lambda i: A / f"orgs/{i}.json"
     here = lambda r: [p["site"].split(":")[1] for p in r["presences"] if p["site"].startswith(tid + ":")]
     TYPES = {t["id"] for t in J(A / "taxonomy/site-types.json")}; METRICS = {m["id"] for m in J(A / "taxonomy/metrics.json")}

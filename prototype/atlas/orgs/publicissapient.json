@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "publicissapient",
+  "name": "Publicis Sapient",
+  "legalName": "Publicis Sapient",
+  "industries": [
+    "services",
+    "software"
+  ],
+  "domain": "publicissapient.com",
+  "founded": 1990,
+  "logo": {
+    "file": "publicissapient.png",
+    "aspect": 1.64
+  },
+  "presences": [
+    {
+      "site": "boston:water40",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://boston.aitinkerers.org/p/ai-tinkerers-boston-meetup-at-publicis-sapient"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 20000,
+      "approx": true,
+      "scope": "'20K+ Experts', whole company",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.publicissapient.com/locations",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Nigel Vaz",
+      "title": "Chief Executive Officer",
+      "source": "https://www.publicissapient.com/company",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It began as Sapient, founded in Cambridge in 1990 by Jerry Greenberg and J. Stuart Moore.",
+      "date": "1990",
+      "source": "https://en.wikipedia.org/wiki/Publicis_Sapient"
+    }
+  ]
+}

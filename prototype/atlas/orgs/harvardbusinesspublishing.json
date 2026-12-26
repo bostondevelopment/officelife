@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "harvardbusinesspublishing",
+  "name": "Harvard Business Publishing",
+  "legalName": "Harvard Business Publishing",
+  "industries": [
+    "media",
+    "education"
+  ],
+  "domain": "harvardbusiness.org",
+  "founded": 1994,
+  "presences": [
+    {
+      "site": "boston:bra",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.harvardbusiness.org/contact-us/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 300000000,
+      "approx": true,
+      "scope": "annual revenue, whole organization, over this figure",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.hbs.edu/about/leadership/sarah-mcconville",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sarah McConville",
+      "title": "Co-President",
+      "source": "https://www.hbs.edu/about/leadership/sarah-mcconville",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "When Harvard Business Review began in 1922, the dean behind it insisted: “It is not a school paper.”",
+      "source": "https://en.wikipedia.org/wiki/Harvard_Business_Review"
+    }
+  ]
+}

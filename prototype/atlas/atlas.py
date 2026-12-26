@@ -484,7 +484,8 @@ ORG_KEYS = ("id", "name", "legalName", "industries", "activity", "parent", "doma
 def draft(tid, file, write_it=False):
     """Survey files list {"orgs": [...]}; each org has place.site (an existing site) or place.buildings (Overture ids)."""
     tax, orgs, terr = load(); d = read(file)["orgs"]; today = datetime.date.today().isoformat(); sites = terr[tid]["sites"]
-    owner = {b[:8]: s for s, r in sites.items() for b in r["geometry"].get("buildings", [])}; made = 0
+    # A campus also owns the buildings it gives a height, such as the stands of a ballpark: a tenant there joins that site.
+    owner = {b[:8]: s for s, r in sites.items() for b in [*r["geometry"].get("heights", {}), *r["geometry"].get("buildings", [])]}; made = 0
     need = [o for o in d if not o["place"].get("site") and not o["place"].get("buildings")]
     ask = {f"{o['place'].get('number') or ''} {o['place'].get('street') or ''}".strip(): (o["place"].get("lng") or 0, o["place"].get("lat") or 0) for o in need}
     found = locate(tid, ask, hints=ask) if need else {}

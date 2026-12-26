@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wasabi",
+  "name": "185 Dartmouth Street",
+  "type": "office",
+  "address": "185 Dartmouth Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e32378c4"
+    ]
+  }
+}

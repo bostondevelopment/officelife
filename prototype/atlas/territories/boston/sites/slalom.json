@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "slalom",
+  "name": "399 Boylston Street",
+  "type": "office",
+  "address": "399 Boylston Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e0f59a3d"
+    ]
+  }
+}

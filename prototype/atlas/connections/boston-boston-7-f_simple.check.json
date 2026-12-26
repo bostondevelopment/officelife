@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "from": "hbs",
+  "to": "harvardbusinesspublishing",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://en.wikipedia.org/wiki/Harvard_Business_Review",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "mit",
+  "to": "harmonix",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://news.mit.edu/2021/harmonix-music-gameplay-1214",
+  "how": "opened page"
+ },
+ {
+  "i": 2,
+  "from": "biolabswatertown",
+  "to": "labcentral",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://en.wikipedia.org/wiki/LabCentral",
+  "how": "opened page"
+ }
+]

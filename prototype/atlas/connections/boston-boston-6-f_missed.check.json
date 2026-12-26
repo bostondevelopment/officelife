@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "from": "fenwaysports",
+  "to": "redsox",
+  "verdict": "corrected",
+  "new": {
+   "source": "https://www.bostonglobe.com/2026/08/14/business/red-sox-fenway-offices/"
+  },
+  "source": "https://www.bostonglobe.com/2026/08/14/business/red-sox-fenway-offices/",
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "wasabi",
+  "to": "redsox",
+  "verdict": "confirmed",
+  "source": "https://wasabi.com/company/newsroom/press-releases/wasabi-raises-70m-in-new-equity-to-power-the-next-era-of-data-infrastructure",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "skanska",
+  "to": "mbta",
+  "verdict": "confirmed",
+  "source": "https://www.skanska.com/group/en/media/press-releases/2026/skanska-replaces-north-station-draw-one-bridge-in-massachusetts-usa-for-usd-1-billion-about-sek-9.3-billion",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "gensler",
+  "to": "globe",
+  "verdict": "confirmed",
+  "source": "https://www.gensler.com/projects/boston-globe",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "skanska",
+  "to": "pwc",
+  "verdict": "corrected",
+  "new": {
+   "source": "https://nerej.com/skanska-usa-commercial-development-inc-breaks-ground-on-126-million-17-story-101-seaport",
+   "how": "opened page",
+   "current": false
+  },
+  "source": "https://nerej.com/skanska-usa-commercial-development-inc-breaks-ground-on-126-million-17-story-101-seaport",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "fenwaysports",
+  "to": "globe",
+  "verdict": "confirmed",
+  "source": "https://www.bostonglobe.com/2026/08/14/business/red-sox-fenway-offices/",
+  "how": "opened page",
+  "new": {}
+ }
+]

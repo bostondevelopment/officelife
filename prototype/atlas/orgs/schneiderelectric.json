@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "schneiderelectric",
+  "name": "Schneider Electric",
+  "legalName": "Schneider Electric",
+  "industries": [
+    "energy",
+    "manufacturing"
+  ],
+  "domain": "se.com",
+  "founded": 1836,
+  "logo": {
+    "file": "schneiderelectric.png",
+    "aspect": 2.82
+  },
+  "presences": [
+    {
+      "site": "boston:irm",
+      "role": "North American headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.bostonglobe.com/2026/10/05/business/schneider-electric-ptc/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2000,
+      "approx": true,
+      "scope": "employees living and working across New England, 'more than'",
+      "scopeLevel": "region",
+      "asOf": "April 2026",
+      "source": "https://blog.se.com/sustainability/2026/04/20/upping-performance-and-sustainability-at-boston-marathon/",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kelly Becker",
+      "title": "President, North America Operations",
+      "source": "https://tedmag.com/schneider-electric-appoints-president-of-north-america-operations/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its Boston home, Winthrop Center, is the largest Passive House office building in the world.",
+      "date": "2025-11",
+      "source": "https://winthropcenter.com/office"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "comsol",
+  "name": "100 District Avenue, Burlington",
+  "type": "office",
+  "address": "100 District Avenue, Burlington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4d270283"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "seyfarth",
+  "name": "Seyfarth",
+  "legalName": "Seyfarth Shaw LLP",
+  "industries": [
+    "services"
+  ],
+  "domain": "seyfarth.com",
+  "founded": 1945,
+  "logo": {
+    "file": "seyfarth.png",
+    "aspect": 3.0,
+    "source": "https://www.seyfarth.com/cached/40124/images/seyfarth_logo_black.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:aew",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.seyfarth.com/locations/americas"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1000,
+      "approx": true,
+      "scope": "attorneys, whole firm",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://en.wikipedia.org/wiki/Seyfarth_Shaw",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Lorie Almon",
+      "title": "Chair and Managing Partner",
+      "source": "https://en.wikipedia.org/wiki/Seyfarth_Shaw",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Co-founder Lee Shaw played football at the University of Michigan alongside future President Gerald Ford.",
+      "source": "https://en.wikipedia.org/wiki/Seyfarth_Shaw"
+    }
+  ]
+}

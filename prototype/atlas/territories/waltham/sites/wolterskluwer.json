@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wolterskluwer",
+  "name": "Stony Brook Office Park",
+  "type": "office",
+  "address": "130 Turner Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1f9f48e6"
+    ]
+  }
+}

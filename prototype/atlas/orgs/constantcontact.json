@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "constantcontact",
+  "name": "Constant Contact",
+  "legalName": "Constant Contact, Inc.",
+  "industries": [
+    "software"
+  ],
+  "domain": "constantcontact.com",
+  "founded": 1995,
+  "logo": {
+    "file": "constantcontact.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "waltham:lionbridge",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://jdlcorporateinteriors.com/projects/constant-contact/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Frank Vella",
+      "title": "Chief Executive Officer",
+      "source": "https://news.constantcontact.com/2026-07-22-Constant-Contact-Launches-Great-Needs-Great,-Defining-the-Company-as-the-AI-Partner-for-Small-Business-Growth",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Constant Contact started in 1995 as Roving Software, setting up shop in a cramped attic in Brookline.",
+      "source": "https://nydla.org/sponsors/constant-contact/"
+    }
+  ]
+}

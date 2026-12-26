@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wolterskluwer",
+  "name": "Wolters Kluwer",
+  "legalName": "Wolters Kluwer",
+  "industries": [
+    "software"
+  ],
+  "domain": "wolterskluwer.com",
+  "founded": 1836,
+  "logo": {
+    "file": "wolterskluwer.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "waltham:wolterskluwer",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.builtinboston.com/job/director-clinical-content-management-pharmacist-uptodate-lexidrug/8325109"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 21100,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://en.wikipedia.org/wiki/Wolters_Kluwer",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 6100000000,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "2025",
+      "source": "https://en.wikipedia.org/wiki/Wolters_Kluwer",
+      "currency": "EUR",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Stacey Caywood",
+      "title": "Chief Executive Officer",
+      "source": "https://en.wikipedia.org/wiki/Wolters_Kluwer",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "UpToDate, now a Wolters Kluwer product, was first built by Dr. Burton Rose in his house in 1992 and shipped on floppy disks.",
+      "source": "https://en.wikipedia.org/wiki/Burton_Rose"
+    }
+  ]
+}

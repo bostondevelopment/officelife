@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "analysisgroup",
+  "name": "Analysis Group",
+  "legalName": "Analysis Group, Inc.",
+  "industries": [
+    "services"
+  ],
+  "domain": "analysisgroup.com",
+  "founded": 1981,
+  "logo": {
+    "file": "analysisgroup.png",
+    "aspect": 3.0,
+    "source": "https://www.analysisgroup.com/globalassets/about/ag_logo_primary_black.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:h111",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://data.boston.gov/api/3/action/datastore_search?resource_id=6ddcd912-32a0-43df-9908-63574f8c7e77&limit=300&q=Analysis%20Group"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1500,
+      "approx": true,
+      "scope": "professionals, whole firm",
+      "scopeLevel": "world",
+      "asOf": "January 2025",
+      "source": "https://www.prnewswire.com/news-releases/analysis-group-announces-leadership-transition-302340692.html",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Pierre Cremieux",
+      "title": "Chief Executive Officer",
+      "source": "https://www.prnewswire.com/news-releases/analysis-group-announces-leadership-transition-302340692.html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Economists Bruce Stangle and Michael Koehn co-founded Analysis Group in 1981; Stangle had been at Arthur D. Little.",
+      "date": "1981",
+      "source": "https://en.wikipedia.org/wiki/Bruce_E._Stangle"
+    }
+  ]
+}

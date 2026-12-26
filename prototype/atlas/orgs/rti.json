@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "rti",
+  "name": "RTI International",
+  "legalName": "Research Triangle Institute",
+  "industries": [
+    "services",
+    "health"
+  ],
+  "domain": "rti.org",
+  "founded": 1958,
+  "logo": {
+    "file": "rti.png",
+    "aspect": 2.16,
+    "source": "https://www.rti.org/"
+  },
+  "presences": [
+    {
+      "site": "waltham:springwell",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.rti.org"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Tim J. Gabel",
+      "title": "President and CEO",
+      "source": "https://en.wikipedia.org/wiki/RTI_International",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "RTI scientists Monroe Wall and Mansukh Wani developed the cancer drug Taxol, drawn from the Pacific yew tree.",
+      "source": "https://en.wikipedia.org/wiki/RTI_International"
+    }
+  ]
+}

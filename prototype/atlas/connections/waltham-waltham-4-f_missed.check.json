@@ -1,0 +1,55 @@
+[
+ {
+  "i": 0,
+  "from": "merck",
+  "to": "dragonfly",
+  "verdict": "confirmed",
+  "source": "https://www.dragonflytx.com/news",
+  "how": "opened page",
+  "note": "since 2018 per news page; merck.com release confirms the collaboration",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "bms",
+  "to": "dragonfly",
+  "verdict": "confirmed",
+  "source": "https://www.dragonflytx.com/news",
+  "how": "opened page",
+  "note": "latest opt-in news is Jan 2023; BMS returned one IL-12 asset in 2023",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "takeda",
+  "to": "keros",
+  "verdict": "corrected",
+  "new": {
+   "since": "2024",
+   "source": "https://www.takeda.com/newsroom/newsreleases/2024/elritercept-licensing-agreement/"
+  },
+  "source": "https://www.takeda.com/newsroom/newsreleases/2024/elritercept-licensing-agreement/",
+  "how": "opened page",
+  "note": "signed 2024-12-03"
+ },
+ {
+  "i": 3,
+  "from": "novartis",
+  "to": "voyager",
+  "verdict": "confirmed",
+  "source": "https://www.genengnews.com/topics/drug-discovery/novartis-voyager-ink-up-to-1-3b-expansion-of-neuro-gene-therapy-collaboration/",
+  "how": "opened page",
+  "note": "Novartis still listed as a partner in Voyager's Oct 2026 release",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "thirdrock",
+  "to": "voyager",
+  "verdict": "confirmed",
+  "source": "https://www.eurekalert.org/news-releases/650594",
+  "how": "opened page",
+  "note": "",
+  "new": {}
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "oracle",
+  "name": "10 Van de Graaff Drive, Burlington",
+  "type": "office",
+  "address": "10 Van de Graaff Drive, Burlington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4f0424f9"
+    ]
+  }
+}

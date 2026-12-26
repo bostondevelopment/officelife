@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "harmonix",
+  "name": "Insurance Exchange Building",
+  "type": "office",
+  "address": "40 Broad Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0829b14d"
+    ]
+  }
+}

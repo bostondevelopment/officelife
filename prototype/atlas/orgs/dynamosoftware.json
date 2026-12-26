@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "dynamosoftware",
+  "name": "Dynamo Software",
+  "legalName": "Dynamo Software",
+  "industries": [
+    "software"
+  ],
+  "domain": "dynamosoftware.com",
+  "presences": [
+    {
+      "site": "waltham:dynamosoftware",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.dynamosoftware.com/global-offices"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Hank Boughner",
+      "title": "CEO",
+      "source": "https://briefglance.com/companies/dynamo-software-inc",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

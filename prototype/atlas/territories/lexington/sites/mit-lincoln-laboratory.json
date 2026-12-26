@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mit-lincoln-laboratory",
+  "name": "MIT Lincoln Laboratory",
+  "type": "lab",
+  "address": "244 Wood Street, Lexington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "8c3335af"
+    ]
+  }
+}

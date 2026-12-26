@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "gensler",
+  "name": "Gensler",
+  "legalName": "M. Arthur Gensler Jr. & Associates, Inc.",
+  "industries": [
+    "services"
+  ],
+  "domain": "gensler.com",
+  "founded": 1965,
+  "logo": {
+    "file": "gensler.png",
+    "aspect": 3.0,
+    "source": "https://www.gensler.com/"
+  },
+  "presences": [
+    {
+      "site": "boston:brattle",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.gensler.com/offices/boston"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Fran Noval",
+      "title": "Co-Managing Director, Boston",
+      "source": "https://www.gensler.com/offices/boston",
+      "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jared Krieger",
+      "title": "Co-Managing Director, Boston",
+      "source": "https://www.gensler.com/offices/boston",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Gensler's Boston office began in 1993 to plan a law firm's possible move. The firm stayed put, and Gensler redesigned its space.",
+      "date": "1993",
+      "source": "https://gensler.com/gensler-boston-celebrates-21-years-of-amazing-partnerships"
+    }
+  ]
+}

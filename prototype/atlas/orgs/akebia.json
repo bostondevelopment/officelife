@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "akebia",
+  "name": "Akebia Therapeutics",
+  "legalName": "Akebia Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "akebia.com",
+  "founded": 2007,
+  "logo": {
+    "file": "akebia.png",
+    "aspect": 3.0,
+    "source": "https://akebia.com/wp-content/uploads/2022/04/Akebia_Logo_NoTag_FullColor_RGB.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:cogent",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://data.sec.gov/submissions/CIK0001517022.json"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "John Butler",
+      "title": "President and Chief Executive Officer",
+      "source": "https://akebia.com/about/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

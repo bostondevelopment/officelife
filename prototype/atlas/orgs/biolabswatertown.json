@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "biolabswatertown",
+  "name": "BioLabs Watertown",
+  "legalName": "BioLabs Watertown",
+  "industries": [
+    "hub",
+    "biotech"
+  ],
+  "domain": "biolabs.io",
+  "logo": {
+    "file": "biolabswatertown.png",
+    "aspect": 1.0,
+    "source": "https://static.wixstatic.com/media/749f3d_db7538d0a47f4af58495e5c70a8fe2b5%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/749f3d_db7538d0a47f4af58495e5c70a8fe2b5%7Emv2.png"
+  },
+  "presences": [
+    {
+      "site": "boston:biolabswatertown",
+      "role": "Lab",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.biolabs.io/watertown-usa"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Johannes Fruehauf",
+      "title": "Founder and President, BioLabs",
+      "source": "https://www.biolabs.io/about",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "BioLabs’ founder first dreamed up flexible, ready-to-use lab space for startups in 2006, while launching a biotech company.",
+      "source": "https://en.wikipedia.org/wiki/LabCentral"
+    }
+  ]
+}

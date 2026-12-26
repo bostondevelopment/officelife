@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "boozallen",
+  "name": "1 Hartwell Place",
+  "type": "office",
+  "address": "1 Hartwell Place",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0b573f26"
+    ]
+  }
+}

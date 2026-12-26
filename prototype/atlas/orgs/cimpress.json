@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cimpress",
+  "name": "Vista (Cimpress)",
+  "legalName": "Cimpress USA Incorporated",
+  "industries": [
+    "brand"
+  ],
+  "domain": "vistaprint.com",
+  "founded": 1995,
+  "logo": {
+    "file": "cimpress.png",
+    "aspect": 1.24,
+    "source": "https://cms.cloudinary.vpsvc.com/image/upload/c_scale,dpr_auto,w_auto/vistaPrint%20Logos/VistaPrint_V_Color.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:nationalgrid",
+      "role": "Office (VistaPrint and Cimpress US)",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.vistaprint.com/copyright-and-trademark-complaints"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 3740000000,
+      "approx": true,
+      "scope": "Cimpress worldwide, fiscal year to June 2026",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://members.asicentral.com/news/industry-news/july-2026/cimpress-revenue-rises-10-in-fiscal-year-2026/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Robert Keane",
+      "title": "Founder, Chairman and CEO of Cimpress",
+      "source": "https://members.asicentral.com/news/industry-news/july-2026/cimpress-revenue-rises-10-in-fiscal-year-2026/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "VistaPrint began in Paris in 1995 as Bonne Impression, a small-business mail-order venture started by Robert Keane.",
+      "source": "https://en.wikipedia.org/wiki/Cimpress"
+    }
+  ]
+}

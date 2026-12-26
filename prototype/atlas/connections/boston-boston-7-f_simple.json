@@ -1,0 +1,42 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "hbs",
+   "to": "harvardbusinesspublishing",
+   "type": "family",
+   "label": "formed",
+   "detail": "Harvard Business School formed Harvard Business Publishing as a not-for-profit affiliate in 1994.",
+   "since": "1994",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/Harvard_Business_Review",
+   "how": "opened page"
+  },
+  {
+   "from": "mit",
+   "to": "harmonix",
+   "type": "family",
+   "label": "incubated",
+   "detail": "Harmonix was formed in MIT’s Media Lab, where its two founders met.",
+   "since": "1995",
+   "until": null,
+   "current": true,
+   "source": "https://news.mit.edu/2021/harmonix-music-gameplay-1214",
+   "how": "opened page"
+  },
+  {
+   "from": "biolabswatertown",
+   "to": "labcentral",
+   "type": "people",
+   "label": "shared founder",
+   "detail": "Johannes Fruehauf founded BioLabs and co-founded LabCentral.",
+   "since": "2012",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/LabCentral",
+   "how": "opened page"
+  }
+ ]
+}

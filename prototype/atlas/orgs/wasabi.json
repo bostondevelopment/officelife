@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "wasabi",
+  "name": "Wasabi Technologies",
+  "legalName": "Wasabi Technologies LLC",
+  "industries": [
+    "software"
+  ],
+  "domain": "wasabi.com",
+  "founded": 2017,
+  "presences": [
+    {
+      "site": "boston:wasabi",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://wasabi.com/about/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "valuation",
+      "value": 1800000000,
+      "approx": false,
+      "scope": "January 2026 funding round",
+      "scopeLevel": "world",
+      "asOf": "January 2026",
+      "source": "https://wasabi.com/company/newsroom/press-releases/wasabi-raises-70m-in-new-equity-to-power-the-next-era-of-data-infrastructure",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "David Friend",
+      "title": "Co-founder and Chief Executive Officer",
+      "source": "https://wasabi.com/company/newsroom/press-releases/wasabi-raises-70m-in-new-equity-to-power-the-next-era-of-data-infrastructure",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Wasabi began with a question: could cloud storage cost 80% less and also be faster and simpler?",
+      "date": "2017",
+      "source": "https://wasabi.com/about/"
+    }
+  ]
+}

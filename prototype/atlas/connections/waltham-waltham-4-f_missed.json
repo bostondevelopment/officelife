@@ -1,0 +1,66 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "merck",
+   "to": "dragonfly",
+   "type": "partner",
+   "label": "develops immunotherapies with",
+   "detail": "Merck and Dragonfly collaborate on natural killer cell engager immunotherapies.",
+   "since": "2018",
+   "until": null,
+   "current": true,
+   "source": "https://www.merck.com/bdl_item/dragonfly-therapeutics-announces-multi-target-expansion-of-its-collaboration-with-merck/",
+   "how": "opened page"
+  },
+  {
+   "from": "bms",
+   "to": "dragonfly",
+   "type": "partner",
+   "label": "develops immunotherapies with",
+   "detail": "Bristol Myers Squibb has opted in to several of Dragonfly's immune cell engager candidates.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.dragonflytx.com/news",
+   "how": "opened page"
+  },
+  {
+   "from": "takeda",
+   "to": "keros",
+   "type": "partner",
+   "label": "licenses elritercept from",
+   "detail": "Takeda holds a license to elritercept, a Keros medicine candidate for blood disorders.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://www.biospace.com/press-releases/keros-therapeutics-to-receive-development-milestone-payment-from-partner-takeda",
+   "how": "opened page"
+  },
+  {
+   "from": "novartis",
+   "to": "voyager",
+   "type": "partner",
+   "label": "develops gene therapies with",
+   "detail": "Novartis and Voyager work together on gene therapies for neurological diseases.",
+   "since": "2022",
+   "until": null,
+   "current": true,
+   "source": "https://www.genengnews.com/topics/drug-discovery/novartis-voyager-ink-up-to-1-3b-expansion-of-neuro-gene-therapy-collaboration/",
+   "how": "opened page"
+  },
+  {
+   "from": "thirdrock",
+   "to": "voyager",
+   "type": "money",
+   "label": "launched and funded",
+   "detail": "Third Rock Ventures launched Voyager in February 2014 with $45 million.",
+   "since": "2014",
+   "until": null,
+   "current": true,
+   "source": "https://www.eurekalert.org/news-releases/650594",
+   "how": "opened page"
+  }
+ ]
+}

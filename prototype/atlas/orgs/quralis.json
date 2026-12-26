@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "quralis",
+  "name": "QurAlis",
+  "legalName": "QurAlis",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "quralis.com",
+  "logo": {
+    "file": "quralis.png",
+    "aspect": 3.0,
+    "source": "https://www.quralis.com/"
+  },
+  "presences": [
+    {
+      "site": "boston:zealand",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.quralis.com"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Kasper Roet",
+      "title": "CEO and co-founder",
+      "source": "https://pharmashots.com/17588/advancing-neurodegenerative-care-kasper-roet-from-quralis-corporation-in-a-stimulating-conversation-with-pharmashots/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "QurAlis, built to take on ALS, won two \"Golden Tickets\" for startups: one from Amgen and one from Pfizer.",
+      "source": "https://pharmashots.com/17588/advancing-neurodegenerative-care-kasper-roet-from-quralis-corporation-in-a-stimulating-conversation-with-pharmashots/"
+    }
+  ]
+}

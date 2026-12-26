@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "epam",
+  "name": "EPAM Continuum",
+  "legalName": "EPAM Systems",
+  "industries": [
+    "software",
+    "services"
+  ],
+  "domain": "epam.com",
+  "founded": 1983,
+  "presences": [
+    {
+      "site": "boston:bostonbeer",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.epam.com/about/who-we-are/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Balazs Fejes",
+      "title": "CEO, EPAM",
+      "source": "https://analyticsindiamag.com/ai-highlights/epams-new-ceo-bets-on-an-ai-native-future/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Continuum design studio helped give the world the Reebok Pump sneaker and the Swiffer.",
+      "source": "https://www.cooperhewitt.org/2019/09/03/product-design-continumm/"
+    }
+  ]
+}

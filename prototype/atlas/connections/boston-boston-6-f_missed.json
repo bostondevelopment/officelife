@@ -1,0 +1,78 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "fenwaysports",
+   "to": "redsox",
+   "type": "family",
+   "label": "is the parent of",
+   "detail": "Fenway Sports Group is the parent company of the Boston Red Sox.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://bankerandtradesman.com/red-sox-lease-100k-sf-at-samuels-fenway-tower/",
+   "how": "opened page"
+  },
+  {
+   "from": "wasabi",
+   "to": "redsox",
+   "type": "client",
+   "label": "stores data for",
+   "detail": "Wasabi names the Boston Red Sox among its cloud storage customers.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://wasabi.com/company/newsroom/press-releases/wasabi-raises-70m-in-new-equity-to-power-the-next-era-of-data-infrastructure",
+   "how": "opened page"
+  },
+  {
+   "from": "skanska",
+   "to": "mbta",
+   "type": "client",
+   "label": "is replacing a rail bridge for",
+   "detail": "Skanska holds the design-build contract for the MBTA's North Station Draw One Bridge replacement.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.skanska.com/group/en/media/press-releases/2026/skanska-replaces-north-station-draw-one-bridge-in-massachusetts-usa-for-usd-1-billion-about-sek-9.3-billion",
+   "how": "opened page"
+  },
+  {
+   "from": "gensler",
+   "to": "globe",
+   "type": "client",
+   "label": "designed the newsroom of",
+   "detail": "Gensler designed The Boston Globe's move and new offices at 53 State Street.",
+   "since": null,
+   "until": null,
+   "current": false,
+   "source": "https://www.gensler.com/projects/boston-globe",
+   "how": "opened page"
+  },
+  {
+   "from": "skanska",
+   "to": "pwc",
+   "type": "client",
+   "label": "developed the tower of",
+   "detail": "Skanska developed 101 Seaport with PwC as its anchor tenant.",
+   "since": null,
+   "until": "2015",
+   "current": false,
+   "source": "https://www.skanska.pl/en-us/offer/projects/203183/101-Seaport",
+   "how": "search text only"
+  },
+  {
+   "from": "fenwaysports",
+   "to": "globe",
+   "type": "people",
+   "label": "shares an owner with",
+   "detail": "John Henry is principal owner of Fenway Sports Group and publisher of The Boston Globe.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.bostonglobe.com/2026/08/14/business/red-sox-fenway-offices/",
+   "how": "opened page"
+  }
+ ]
+}

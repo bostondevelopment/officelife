@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ruegilt",
+  "name": "281 Summer Street",
+  "type": "office",
+  "address": "281 Summer Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d2e7a302"
+    ]
+  }
+}

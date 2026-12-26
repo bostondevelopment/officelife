@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "veolia",
+  "name": "Veolia North America",
+  "legalName": "Veolia North America",
+  "industries": [
+    "energy"
+  ],
+  "domain": "veolianorthamerica.com",
+  "founded": 1853,
+  "logo": {
+    "file": "veolia.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:fed100",
+      "role": "US headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.veolianorthamerica.com/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Nadège Petit",
+      "title": "CEO, North America",
+      "source": "https://www.wastedive.com/news/veolia-north-america-names-new-ceo/802206/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Veolia began in 1853 by decree of Napoleon III, and its first big job was supplying water to the city of Lyon.",
+      "source": "https://en.wikipedia.org/wiki/Veolia"
+    }
+  ]
+}

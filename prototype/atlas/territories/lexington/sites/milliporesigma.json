@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "milliporesigma",
+  "name": "400 Summit Drive, Burlington",
+  "type": "office",
+  "address": "400 Summit Drive, Burlington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ed61ffa3"
+    ]
+  }
+}

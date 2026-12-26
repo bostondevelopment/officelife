@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "workday",
+  "name": "Workday",
+  "legalName": "Workday, Inc.",
+  "industries": [
+    "software"
+  ],
+  "domain": "workday.com",
+  "founded": 2005,
+  "logo": {
+    "file": "workday.png",
+    "aspect": 2.15
+  },
+  "presences": [
+    {
+      "site": "boston:datarobot",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.workday.com/en-us/company/about-workday/contact-us.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 9552000000,
+      "approx": false,
+      "scope": "whole company, fiscal year to 31 January 2026",
+      "scopeLevel": "world",
+      "asOf": "January 2026",
+      "source": "https://newsroom.workday.com/2026-02-24-Workday-Announces-Fiscal-2026-Fourth-Quarter-and-Full-Year-Financial-Results",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Aneel Bhusri",
+      "title": "Co-founder, Chair and Chief Executive Officer",
+      "source": "https://newsroom.workday.com/2026-02-24-Workday-Announces-Fiscal-2026-Fourth-Quarter-and-Full-Year-Financial-Results",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

@@ -76,6 +76,8 @@ A round is a folder of research files and their independent checks in `drafts/RO
 |---|---|
 | `uv run atlas/survey.py rank CITY ROUND` | Lists the largest unexplained buildings with their tax records, split into beats |
 | `uv run atlas/survey.py score CITY` | Compares a city's coverage with Boston's |
+| `uv run atlas/missed.py offices CITY` | Lists well-known employers from anywhere with a workplace listed there that the map lacks |
+| `uv run atlas/missed.py audit` | Lists organizations we researched that never reached the map, and names left out for weak proof |
 | `uv run atlas/logos.py fetch ROUND` | Collects logo candidates; then `sheet` and `plates` |
 | `uv run atlas/import_round.py CITY ROUND` | Trial import in a copy; add `--write` to do it for real |
 | `uv run atlas/learn.py review CITY ROUND` | Shows what the round teaches: error rates, missing fields, new leads |

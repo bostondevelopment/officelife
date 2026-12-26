@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "boozallen",
+  "name": "Booz Allen",
+  "legalName": "Booz Allen Hamilton",
+  "industries": [
+    "services",
+    "software"
+  ],
+  "domain": "boozallen.com",
+  "founded": 1914,
+  "logo": {
+    "file": "boozallen.png",
+    "aspect": 1.0,
+    "source": "https://www.boozallen.com/etc/designs/boozallen/favicons/apple-touch-icon.png"
+  },
+  "presences": [
+    {
+      "site": "lexington:boozallen",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.boozallen.com/menu/office-locations.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 34200,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "2024",
+      "source": "https://en.wikipedia.org/wiki/Booz_Allen_Hamilton",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Horacio Rozanski",
+      "title": "Chairman, President and CEO",
+      "source": "https://en.wikipedia.org/wiki/Booz_Allen_Hamilton",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In the late 1950s Booz Allen worked with NASA on how best to reach the moon.",
+      "source": "https://www.fundinguniverse.com/company-histories/booz-allen-hamilton-inc-history/"
+    }
+  ]
+}

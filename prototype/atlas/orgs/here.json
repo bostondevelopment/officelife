@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "here",
+  "name": "HERE Technologies",
+  "legalName": "HERE North America LLC",
+  "industries": [
+    "software"
+  ],
+  "domain": "here.com",
+  "founded": 1985,
+  "logo": {
+    "file": "here.png",
+    "aspect": 1.07,
+    "source": "https://images.here.com/x7rx8ayph7ee/45Ulm6tVkVRD5dpdtWx9Ea/99128403e01460a9e824f4b871869c5d/HERE_logo_32px.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:microsoft-office-burlington",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.here.com/about/here-offices"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Mike Nefkens",
+      "title": "Chief Executive Officer",
+      "source": "https://www.here.com/about/leadership",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "HERE's map business goes back to Karlin & Collins, founded in 1985, later known as Navteq, a pioneer of car navigation maps.",
+      "source": "https://en.wikipedia.org/wiki/Here_Technologies"
+    }
+  ]
+}

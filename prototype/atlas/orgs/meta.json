@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "meta",
+  "name": "Meta",
+  "legalName": "Meta Platforms, Inc.",
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "domain": "meta.com",
+  "founded": 2004,
+  "logo": {
+    "file": "meta.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:100-binney-street",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://data.cambridgema.gov/resource/iect-ma2e.json?id=1239333"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 78865,
+      "approx": false,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results-2026.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 200970000000,
+      "approx": false,
+      "scope": "whole company, 2025",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results-2026.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mark Zuckerberg",
+      "title": "Founder and Chief Executive Officer",
+      "source": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results-2026.pdf",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Facebook launched in February 2004, at first only for students at Harvard, just up the road.",
+      "date": "2004",
+      "source": "https://en.wikipedia.org/wiki/Facebook"
+    }
+  ]
+}

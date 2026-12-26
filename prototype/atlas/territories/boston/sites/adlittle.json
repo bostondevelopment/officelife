@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "adlittle",
+  "name": "176 Federal Street",
+  "type": "office",
+  "address": "176 Federal Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a86b81d0"
+    ]
+  }
+}

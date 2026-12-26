@@ -47,7 +47,7 @@ Then open http://localhost:5178.
 | `src/trains.js` | Live trains |
 
 ## Known limits
-- Many of the 637 organizations have no employee or open-jobs count (`atlas.py coverage` lists them), because no reliable figure was found.
+- Many of the 689 organizations have no employee or open-jobs count (`atlas.py coverage` lists them), because no reliable figure was found.
 - Employee counts mix worldwide, Massachusetts and single-site figures. The panel says which. People mode uses the whole organization where it can.
 - Some building heights are estimates. The site record says so in its notes.
 - People, games, ambulances and window lights are decoration. The Fenway game is invented, not a live score. Figures are drawn larger than life so you can see them.

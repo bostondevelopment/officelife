@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ardelyx",
+  "name": "400 Fifth Avenue",
+  "type": "office",
+  "address": "400 Fifth Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "dae36eea"
+    ]
+  }
+}

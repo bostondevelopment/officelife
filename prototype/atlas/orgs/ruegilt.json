@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ruegilt",
+  "name": "Rue Gilt Groupe",
+  "legalName": "Rue Gilt Groupe",
+  "industries": [
+    "brand",
+    "software"
+  ],
+  "domain": "ruegiltgroupe.com",
+  "founded": 2008,
+  "logo": {
+    "file": "ruegilt.png",
+    "aspect": 2.93,
+    "source": "https://careers.ruegiltgroupe.com/images/logo.png"
+  },
+  "presences": [
+    {
+      "site": "boston:ruegilt",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.builtinboston.com/company/rue-gilt-groupe/offices"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1000,
+      "approx": true,
+      "scope": "company total per Built In profile",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://builtin.com/company/rue-gilt-groupe",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [],
+  "stories": []
+}

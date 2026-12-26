@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "sasaki",
+  "name": "110 Chauncy Street",
+  "type": "office",
+  "address": "110 Chauncy Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "14f24afd"
+    ]
+  }
+}

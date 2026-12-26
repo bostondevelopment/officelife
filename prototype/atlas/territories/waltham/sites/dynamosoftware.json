@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "dynamosoftware",
+  "name": "Riverworks",
+  "type": "office",
+  "address": "480 Pleasant Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0806b20d"
+    ]
+  }
+}

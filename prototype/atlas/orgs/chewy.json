@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "chewy",
+  "name": "Chewy",
+  "legalName": "Chewy, Inc.",
+  "industries": [
+    "brand"
+  ],
+  "domain": "chewy.com",
+  "founded": 2011,
+  "logo": {
+    "file": "chewy.png",
+    "aspect": 2.77
+  },
+  "presences": [
+    {
+      "site": "boston:chewy",
+      "role": "Co-headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://careers.chewy.com/us/en/chewyboston"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 12601500000,
+      "approx": false,
+      "scope": "whole company net sales, fiscal 2025",
+      "scopeLevel": "world",
+      "asOf": "February 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 18000,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "February 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sumit Singh",
+      "title": "Chief Executive Officer",
+      "source": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Chewy's Boston office has an indoor dog park, stocked with toys, dog beds and food and water bowls.",
+      "date": "2022-10",
+      "source": "https://www.builtinboston.com/articles/chewy-boston-office-indoor-dog-park-hiring"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "oracle",
+  "name": "Oracle",
+  "legalName": "Oracle Corporation",
+  "industries": [
+    "software"
+  ],
+  "domain": "oracle.com",
+  "founded": 1977,
+  "logo": {
+    "file": "oracle.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "lexington:oracle",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.oracle.com/corporate/contact/field-offices.html"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 67400000000,
+      "approx": true,
+      "scope": "whole company, fiscal year to May 2026",
+      "scopeLevel": "world",
+      "asOf": "2026",
+      "source": "https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Clay Magouyrk",
+      "title": "Chief Executive Officer",
+      "source": "https://www.oracle.com/corporate/executives/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mike Sicilia",
+      "title": "Chief Executive Officer",
+      "source": "https://www.oracle.com/corporate/executives/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Oracle's name comes from the code name of a 1977 project for the CIA, the company's first customer.",
+      "source": "https://en.wikipedia.org/wiki/Oracle_Corporation"
+    }
+  ]
+}

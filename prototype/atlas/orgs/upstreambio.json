@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "upstreambio",
+  "name": "Upstream Bio",
+  "legalName": "Upstream Bio, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "upstreambio.com",
+  "founded": 2021,
+  "logo": {
+    "file": "upstreambio.png",
+    "aspect": 1.0,
+    "source": "https://upstreambio.com/wp-content/uploads/2024/06/icon-upstream.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:lionbridge",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://upstreambio.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Rand Sutherland",
+      "title": "Chief Executive Officer",
+      "source": "https://upstreambio.com/about/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

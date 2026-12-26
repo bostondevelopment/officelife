@@ -156,6 +156,7 @@
   "Counties have little government here. Look for facts at the town or the state, not the county."
  ],
  "quirks": [
-  "Methuen, Amesbury and Easthampton carry different numbers in the job and population files; the planner matches them by name."
+  "Methuen, Amesbury and Easthampton carry different numbers in the job and population files; the planner matches them by name.",
+  "Boston and Cambridge publish permits as open data (data.boston.gov building and electrical permits, data.cambridgema.gov food permits). Comments and business names often give an office tenant, street and day: use them to date an address."
  ]
 }

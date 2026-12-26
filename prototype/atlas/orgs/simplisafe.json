@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "simplisafe",
+  "name": "SimpliSafe",
+  "legalName": "SimpliSafe, Inc.",
+  "industries": [
+    "brand"
+  ],
+  "domain": "simplisafe.com",
+  "founded": 2006,
+  "logo": {
+    "file": "simplisafe.png",
+    "aspect": 1.0,
+    "source": "https://simplisafe.com/assets/apple-touch-icon.png"
+  },
+  "presences": [
+    {
+      "site": "boston:snyk",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://simplisafe.com/privacy-policy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "customers",
+      "value": 6000000,
+      "approx": true,
+      "scope": "people protected across the US, company's claim ('more than')",
+      "scopeLevel": "country",
+      "asOf": "June 2026",
+      "source": "https://www.prnewswire.com/news-releases/simplisafe-strengthens-executive-leadership-team-with-three-strategic-appointments-302798248.html",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Hilary Schneider",
+      "title": "Chief Executive Officer",
+      "source": "https://www.prnewswire.com/news-releases/simplisafe-strengthens-executive-leadership-team-with-three-strategic-appointments-302798248.html",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Chad and Eleanor Laurans started SimpliSafe while they were students at Harvard Business School.",
+      "date": "2006",
+      "source": "https://en.wikipedia.org/wiki/SimpliSafe"
+    }
+  ]
+}

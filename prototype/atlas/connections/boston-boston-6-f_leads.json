@@ -1,0 +1,30 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [],
+ "links": [
+  {
+   "from": "aptiv",
+   "to": "motional",
+   "type": "family",
+   "label": "co-founded",
+   "detail": "Motional began as an autonomous driving joint venture between Aptiv and Hyundai Motor Group.",
+   "since": "2020",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/NuTonomy",
+   "how": "opened page"
+  },
+  {
+   "from": "harvard",
+   "to": "meta",
+   "type": "people",
+   "label": "is where students started",
+   "detail": "Facebook was started by Harvard students and launched in 2004 for Harvard College.",
+   "since": "2004",
+   "until": null,
+   "current": true,
+   "source": "https://en.wikipedia.org/wiki/Facebook",
+   "how": "opened page"
+  }
+ ]
+}

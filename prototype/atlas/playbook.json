@@ -111,6 +111,30 @@
    "why": "Checkers corrected or rejected 20 to 30 percent of facts in four rounds, often old or second-hand figures.",
    "from": "waltham-3",
    "learned": "2026-12-26"
+  },
+  {
+   "id": "outside-offices",
+   "kind": "source",
+   "what": "Find the offices of well-known companies based elsewhere: run missed.py offices CITY, add names from job boards and your own knowledge, and settle each one a local would recognize",
+   "why": "Chewy's Boston office was missing. The famous-names list covers only organizations based in the state, and the place data files Chewy as a pet store",
+   "from": "boston-6",
+   "learned": "2026-12-26"
+  },
+  {
+   "id": "weak-proof-again",
+   "kind": "rule",
+   "what": "Prove an address with the simple search first: company name plus town, then the company's own locations page and its Google Maps listing. Two that agree are enough, dated or not. Search for a dated third source only when they disagree, and never try to confirm an address from an old directory.",
+   "why": "The user found Booz Allen's Lexington office in one search after two agents had failed. The same check then proved 15 names dropped earlier for weak proof, and showed that two others had closed or moved away",
+   "from": "the user, 2026-12-26",
+   "learned": "2026-12-26"
+  },
+  {
+   "id": "permits-date-tenants",
+   "kind": "rule",
+   "what": "When the company's own page and Google Maps disagree, search the city's open permit data (electrical, building, food service), a SEC auditor consent letter, or the company's dated online terms: each names a tenant and street on a known day.",
+   "why": "Boston and Cambridge permits proved Bank of America, Slalom, Analysis Group and Meta in boston-6, where news and job boards had not",
+   "from": "boston-6",
+   "learned": "2026-12-26"
   }
  ],
  "covered": {
@@ -210,6 +234,28 @@
    "famous-names": {
     "on": "2026-12-25",
     "note": "164 names sorted, 33 added; 114 left out with reasons, the rest are leads"
+   },
+   "outside-offices": {
+    "on": "2026-12-26",
+    "note": "The best-known names searched: 20 added, Chewy among them; Apple and SAP need dated addresses; the rest of the list are leads"
+   }
+  },
+  "newton": {
+   "outside-offices": {
+    "on": "2026-12-26",
+    "note": "26 names read: branches, advisers and old listings; Panera is moving in 2027"
+   }
+  },
+  "waltham": {
+   "outside-offices": {
+    "on": "2026-12-26",
+    "note": "10 added; Synopsys needs a dated street address"
+   }
+  },
+  "lexington": {
+   "outside-offices": {
+    "on": "2026-12-26",
+    "note": "6 added and MIT Lincoln Laboratory; Booz Allen needs a dated page"
    }
   }
  },
@@ -398,6 +444,76 @@
    {
     "name": "Baystate Financial",
     "from": "newton-1",
+    "why": "also has an office here"
+   },
+   {
+    "name": "Apple (Cambridge): 2026 job postings say Cambridge, MA; need a dated source with the street address (1 Broadway unverified).",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Meta (100 Binney Street, Cambridge): newest address proof found is 2022; need a 2025-2026 posting, filing or news naming the address.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Schneider Electric: announced move from One Boston Place to Winthrop Center (115 Federal) from mid-2026; need proof the move happened.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Hasbro (400 Summer Street): headquarters move due by end of 2026; need an opening announcement, likely early 2027.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Anthropic (Cambridge): in WeWork space now, One Kendall Square lease for 2027; need the current address.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Eaton Vance (One Post Office Square): Form ADV dated 2026-03-31 seen in search text only (morganstanley.com eaton.pdf timed out); open it.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Aptiv (Boston): only a 2017 opening release found; need a 2025-2026 address.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "SAP (Cambridge or 60 State Street): need a current SAP location page naming the address.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Publicis Sapient: locations page says Boston with no street address.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Harmonix: need a 2026 source showing the studio still operates and its address.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Rue Gilt Groupe: conflicting addresses (281 Summer, 20 Channel Center); need a current one.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Hill Holliday: conflicting addresses (2 Drydock Avenue, 53 State Street); need a current one.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Fenway Sports Group move to 1325 Boylston Street: update the address once staff move in 2027.",
+    "from": "boston-6",
+    "why": "left over from research"
+   },
+   {
+    "name": "Adobe",
+    "from": "waltham-4",
     "why": "also has an office here"
    }
   ],
@@ -736,6 +852,31 @@
     "name": "Upstream Bio",
     "from": "waltham-3",
     "why": "left over from research"
+   },
+   {
+    "name": "Ansys (now Synopsys), Waltham: June 2026 job posting shows the office; need a current street address (400 Fifth Avenue Suite 500 is from an undated contact page)",
+    "from": "waltham-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Ardelyx, 400 Fifth Avenue Suite 210: 2026 proxy supports it (search text); cut to fit, needs an opened page",
+    "from": "waltham-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "ZoomInfo, Waltham (named from own knowledge): moved within Wyman Street; need a dated current address",
+    "from": "waltham-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Wolters Kluwer, Waltham (named from own knowledge): 2026 job postings only; need street address",
+    "from": "waltham-4",
+    "why": "left over from research"
+   },
+   {
+    "name": "Stoke Therapeutics, 245 Fifth Avenue: move not yet proven",
+    "from": "waltham-4",
+    "why": "left over from research"
    }
   ],
   "newton": [
@@ -979,6 +1120,26 @@
    {
     "name": "QuickPivot (2400 District Avenue)",
     "from": "lexington-1",
+    "why": "left over from research"
+   },
+   {
+    "name": "Stoke Therapeutics: November 2026 releases still datelined Bedford; lease at 245 Fifth Avenue, Waltham, with move expected late 2026. Need proof the move happened",
+    "from": "lexington-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Booz Allen Hamilton, 91 Hartwell Avenue, Lexington: March 2026 job postings give the address (search text); need one opened page",
+    "from": "lexington-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Synopsys, 800 District Avenue, Burlington: seen only in a cached office list; live page omits it",
+    "from": "lexington-2",
+    "why": "left over from research"
+   },
+   {
+    "name": "Oracle: need a dated page for 8 Van de Graaff Drive",
+    "from": "lexington-2",
     "why": "left over from research"
    }
   ]
@@ -1293,6 +1454,198 @@
     "extra": [
      0,
      2
+    ]
+   }
+  },
+  {
+   "round": "boston-6",
+   "territory": "boston",
+   "on": "2026-12-26",
+   "organizations": 20,
+   "wrong": {
+    "links": [
+     43,
+     7
+    ],
+    "stories": [
+     29,
+     17
+    ],
+    "people": [
+     26,
+     19
+    ],
+    "facts": [
+     12,
+     16
+    ],
+    "addresses": [
+     5,
+     20
+    ],
+    "founded": [
+     0,
+     16
+    ]
+   }
+  },
+  {
+   "round": "waltham-4",
+   "territory": "waltham",
+   "on": "2026-12-26",
+   "organizations": 10,
+   "wrong": {
+    "people": [
+     30,
+     10
+    ],
+    "founded": [
+     25,
+     8
+    ],
+    "addresses": [
+     20,
+     10
+    ],
+    "links": [
+     20,
+     5
+    ],
+    "facts": [
+     0,
+     5
+    ],
+    "stories": [
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "round": "lexington-2",
+   "territory": "lexington",
+   "on": "2026-12-26",
+   "organizations": 6,
+   "wrong": {
+    "extra": [
+     50,
+     2
+    ],
+    "people": [
+     29,
+     7
+    ],
+    "addresses": [
+     0,
+     6
+    ],
+    "facts": [
+     0,
+     4
+    ],
+    "stories": [
+     0,
+     6
+    ],
+    "founded": [
+     0,
+     4
+    ]
+   }
+  },
+  {
+   "round": "boston-7",
+   "territory": "boston",
+   "on": "2026-12-26",
+   "organizations": 12,
+   "wrong": {
+    "stories": [
+     25,
+     12
+    ],
+    "addresses": [
+     0,
+     12
+    ],
+    "facts": [
+     0,
+     5
+    ],
+    "people": [
+     0,
+     10
+    ],
+    "links": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "round": "waltham-5",
+   "territory": "waltham",
+   "on": "2026-12-26",
+   "organizations": 2,
+   "wrong": {
+    "addresses": [
+     0,
+     2
+    ],
+    "people": [
+     0,
+     2
+    ],
+    "stories": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "round": "lexington-3",
+   "territory": "lexington",
+   "on": "2026-12-26",
+   "organizations": 1,
+   "wrong": {
+    "addresses": [
+     0,
+     1
+    ],
+    "facts": [
+     0,
+     1
+    ],
+    "people": [
+     0,
+     1
+    ],
+    "stories": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "round": "newton-2",
+   "territory": "newton",
+   "on": "2026-12-26",
+   "organizations": 1,
+   "wrong": {
+    "people": [
+     100,
+     1
+    ],
+    "stories": [
+     100,
+     1
+    ],
+    "addresses": [
+     0,
+     1
+    ],
+    "facts": [
+     0,
+     1
     ]
    }
   }

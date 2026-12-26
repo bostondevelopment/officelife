@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "aptiv",
+  "name": "Aptiv",
+  "legalName": "Aptiv PLC",
+  "industries": [
+    "manufacturing",
+    "robotics"
+  ],
+  "domain": "aptiv.com",
+  "founded": 1994,
+  "logo": {
+    "file": "aptiv.png",
+    "aspect": 3.0,
+    "source": "https://www.aptiv.com/Assets/aptiv-logo.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:northern100",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.builtinboston.com/job/executive-officer-it-engineer/13859977"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 3650,
+      "approx": true,
+      "scope": "Aptiv in the United States, 'more than', company careers page",
+      "scopeLevel": "country",
+      "asOf": "2026",
+      "source": "https://www.aptiv.com/en/jobs/working-here/global-locations/usa",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kevin Clark",
+      "title": "Chair and Chief Executive Officer",
+      "source": "https://en.wikipedia.org/wiki/Aptiv",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Aptiv traces its American roots back to the late 1880s, long before today's smart, connected cars.",
+      "source": "https://www.aptiv.com/en/jobs/working-here/global-locations/usa"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "primark",
+  "name": "Primark",
+  "legalName": "Primark US Corp.",
+  "industries": [
+    "brand"
+  ],
+  "domain": "primark.com",
+  "founded": 1969,
+  "logo": {
+    "file": "primark.png",
+    "aspect": 3.0
+  },
+  "presences": [
+    {
+      "site": "boston:primark",
+      "role": "US headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://nerej.com/primark-signs-9-396-s-f-expansion-lease-at-101-arch-st-with-synergy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "locations",
+      "value": 40,
+      "approx": false,
+      "scope": "US stores",
+      "scopeLevel": "country",
+      "asOf": "May 2026",
+      "source": "https://fashionunited.com/news/retail/primark-opens-manhattan-store-amid-broader-us-growth/2026051272300",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kevin Tulip",
+      "title": "President, Primark USA",
+      "source": "https://fashionunited.com/news/retail/primark-opens-manhattan-store-amid-broader-us-growth/2026051272300",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Boston got Primark's first US store in 2015, and the American headquarters sits right next door.",
+      "date": "2015",
+      "source": "https://www.cbsnews.com/boston/news/irish-clothing-retailer-primark-opens-in-boston"
+    }
+  ]
+}

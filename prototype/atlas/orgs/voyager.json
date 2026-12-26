@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "voyager",
+  "name": "Voyager Therapeutics",
+  "legalName": "Voyager Therapeutics, Inc.",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "voyagertherapeutics.com",
+  "founded": 2014,
+  "logo": {
+    "file": "voyager.png",
+    "aspect": 1.73,
+    "source": "https://www.voyagertherapeutics.com/wp-content/uploads/2023/10/Voyager_logo_web.png"
+  },
+  "presences": [
+    {
+      "site": "waltham:voyager",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://data.sec.gov/submissions/CIK0001640266.json"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Alfred Sandrock",
+      "title": "Chief Executive Officer",
+      "source": "https://voyagertherapeutics.com/about-leadership/",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

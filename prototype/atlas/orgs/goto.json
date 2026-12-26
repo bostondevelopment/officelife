@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "goto",
+  "name": "GoTo",
+  "legalName": "GoTo Technologies USA, LLC",
+  "industries": [
+    "software"
+  ],
+  "domain": "goto.com",
+  "founded": 2003,
+  "logo": {
+    "file": "goto.png",
+    "aspect": 1.78
+  },
+  "presences": [
+    {
+      "site": "boston:toast",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.goto.com/company/legal/terms-and-conditions"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2500,
+      "approx": true,
+      "scope": "whole company",
+      "scopeLevel": "world",
+      "asOf": "May 2026",
+      "source": "https://finance.yahoo.com/sectors/technology/articles/half-employees-rely-too-much-130000966.html",
+      "status": "corrected",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rich Veldran",
+      "title": "Chief Executive Officer",
+      "source": "https://en.wikipedia.org/wiki/GoTo_(US_company)",
+      "group": "leader",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "GoTo began in Budapest in 2003 under the name 3am Labs, and later became LogMeIn.",
+      "date": "2003",
+      "source": "https://en.wikipedia.org/wiki/GoTo_(US_company)"
+    }
+  ]
+}

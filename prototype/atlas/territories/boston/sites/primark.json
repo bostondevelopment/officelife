@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "primark",
+  "name": "101 Arch Street",
+  "type": "office",
+  "address": "101 Arch Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "374c99ea"
+    ]
+  }
+}

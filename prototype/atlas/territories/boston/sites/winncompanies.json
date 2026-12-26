@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "winncompanies",
+  "name": "One Washington Mall",
+  "type": "office",
+  "address": "1 Washington Mall",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "70c94c99"
+    ]
+  }
+}

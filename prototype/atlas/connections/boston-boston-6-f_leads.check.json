@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "from": "aptiv",
+  "to": "motional",
+  "verdict": "corrected",
+  "new": {
+   "source": "https://en.wikipedia.org/wiki/Motional"
+  },
+  "how": "opened page"
+ },
+ {
+  "i": 1,
+  "from": "harvard",
+  "to": "meta",
+  "verdict": "confirmed",
+  "new": {},
+  "how": "opened page"
+ }
+]
