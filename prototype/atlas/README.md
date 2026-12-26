@@ -30,7 +30,7 @@ Recombining these is data only. A new building block, such as a hockey game, nee
 Walking routes are traced from real footpaths and around the buildings each time you run `shapes`.
 
 ## What stays off the map
-Restaurants, cafes, bars and shops, however famous. The map shows where organizations work, so a chain's corporate office belongs and its branches do not: Stop & Shop's headquarters, never a Stop & Shop store. `check` stops on a place whose `role` is a restaurant or shop, and an import leaves it out and says so. Makers that also have a taproom or a counter are filed by what they make.
+Restaurants, cafes, bars, shops, shopping centers and food halls, however famous. Faneuil Hall Marketplace is the one exception, kept as a historic landmark. The map shows where organizations work, so a chain's corporate office belongs and its branches do not: Stop & Shop's headquarters, never a Stop & Shop store. `check` stops on a place whose `role` is a restaurant or shop, and an import leaves it out and says so. Makers that also have a taproom or a counter are filed by what they make.
 
 ## Add an organization
 1. Put a sign image in `public/logos/`. Without one, the app draws the name.

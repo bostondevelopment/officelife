@@ -1821,9 +1821,6 @@
     }
    ]
   },
-  "publicmarket": {
-   "ownership": "nonprofit"
-  },
   "puma": {
    "ownership": "public"
   },

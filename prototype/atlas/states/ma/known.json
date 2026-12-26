@@ -1996,8 +1996,9 @@
   "fame": 8,
   "town": "Boston",
   "unit": "2502507000",
-  "org": "publicmarket",
-  "status": "part of one on the map"
+  "org": null,
+  "status": "left out",
+  "why": "Not a workplace for this map: A restaurant chain; no corporate office found here"
  },
  {
   "id": "Q431454",

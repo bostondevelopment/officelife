@@ -31,7 +31,7 @@ def write(p, o, pretty=False):
 def die(msg): sys.exit(f"atlas: {msg}")
 
 # The map shows where organizations work, not where people shop or eat. A chain's corporate office belongs; its shops and restaurants do not.
-STOREFRONT = re.compile(r"(?:(?!and\b|repair\b|machine\b)[\w'-]+ ){0,2}(?:restaurant|caf[eé]|coffee shop|bar|pub|diner|store|shop|boutique|supermarket|grocery|pharmacy)s?(?: and (?:restaurant|caf[eé]|bar|store|shop|market)s?)?(?: \(.*\))?", re.I)
+STOREFRONT = re.compile(r"(?:(?!and\b|repair\b|machine\b)[\w'-]+ ){0,2}(?:restaurant|caf[eé]|coffee shop|bar|pub|diner|store|shop|boutique|supermarket|grocery|pharmacy|shopping cent(?:er|re)|mall|food market|food hall)s?(?: and (?:restaurant|caf[eé]|bar|store|shop|market)s?)?(?: \(.*\))?", re.I)
 def storefront(role): return bool(STOREFRONT.fullmatch((role or "").strip()))
 
 # ---------------------------------------------------------------- records
