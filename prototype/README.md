@@ -19,7 +19,8 @@ Then open http://localhost:5178.
 - **People and Open jobs.** Every employer becomes a ball of lights, sized by its number.
 - **Live trains.** Real MBTA trains, updated every 12 seconds.
 - **Why no company?** Lights up 412 of the largest buildings that have no organization, each coloured by one of 10 reasons (homes, hotel, offices and labs, and so on). Click one for a card with the reason, year built, height and source.
-- **Tour, Browse and the industry filters.** Add `#fenway` or another site id to the address to open a place directly.
+- **Filters.** Industry, kind of connection, ownership, employees, founding year, revenue, market value, money raised, open jobs, connections and building size. The first click shows only that item; more clicks add or remove. The address keeps the filters, so a link brings back the same view.
+- **Tour and Browse.** Add `#fenway` or another site id to the address to open a place directly.
 
 ## Where things are
 | Path | What it holds |
@@ -32,10 +33,11 @@ Then open http://localhost:5178.
 | `src/materials.js` | Windows and the silhouettes in them, glow, ground |
 | `src/main.js` | Map, camera, buttons, tour |
 | `src/panel.js` | The information panel |
+| `src/filters/` | `state.js` decides what is shown, `panel.js` draws the controls, `profiles.json` holds ownership, market value and extra revenue with sources |
 | `src/trains.js` | Live trains |
 
 ## Known limits
-- Many of the 474 organizations have no employee or open-jobs count (`atlas.py coverage` lists them), because no reliable figure was found.
+- Many of the 469 organizations have no employee or open-jobs count (`atlas.py coverage` lists them), because no reliable figure was found.
 - Employee counts mix worldwide, Massachusetts and single-site figures. The panel says which. People mode uses the whole organization where it can.
 - Some building heights are estimates. The site record says so in its notes.
 - People, games, ambulances and window lights are decoration. The Fenway game is invented, not a live score. Figures are drawn larger than life so you can see them.

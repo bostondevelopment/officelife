@@ -2,24 +2,36 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import '@fontsource-variable/overpass';
 import './style.css';
 import maplibregl from 'maplibre-gl';
-import { CityScene, best } from './scene.js';
+import { CityScene } from './scene.js';
 import { heights, sheet } from './sheets.js';
 import { Connections } from './connections/index.js';
-import './phone.css'; // last, so the phone layout wins
+import './phone.css'; // after the rest, so the phone layout wins
+import './filters/filters.css';
+import { Filters, PRESETS, drawable, floorArea, inDollars, money } from './filters/state.js';
+import { mountFilters } from './filters/panel.js';
+import { TYPES } from './connections/arcs.js';
+import linkData from './connections/data.json';
+import profiles from './filters/profiles.json';
 import { unpack } from './shapes.js';
 import { Trains } from './trains.js';
 import { card } from './panel.js';
 import { Plain } from './plain.js';
-import { amount, esc } from './format.js';
+import { amount, best, esc } from './format.js';
 
 const $ = id => document.getElementById(id);
 const load = (url, as = 'json') => fetch(url).then(r => { if (!r.ok) throw new Error(`${url}: ${r.status}`); return r[as](); });
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const GROUND = '#0b1219';
 // Each light stands for `per` people or jobs; `spread` and `dot` are sizes in metres.
+const area = (o, s) => ({ value: floorArea(s) });
 const MEASURES = {
-  people: { id: 'employees', per: 25, spread: 9.5, dot: 8, legend: 'Each light is 25 employees. Most counts cover the whole organization, not just {place}.' },
-  jobs: { id: 'openings', per: 1, spread: 15, dot: 10, legend: 'Each light is one open job, as listed by the employer. Some lists cover all locations.' },
+  people: { name: 'Employees', per: 25, spread: 9.5, dot: 8, of: o => best(o, 'employees'), legend: 'Each light is 25 employees. Most counts cover the whole organization, not just {place}.' },
+  jobs: { name: 'Open jobs', per: 1, spread: 15, dot: 10, of: o => best(o, 'openings'), legend: 'Each light is one open job, as listed by the employer. Some lists cover all locations.' },
+  revenue: { name: 'Revenue', unit: 'money', per: 1e8, spread: 11, dot: 9, of: o => inDollars(money(o)), legend: 'Each light is $100 million of yearly revenue, for the whole organization.' },
+  market: { name: 'Market value', unit: 'money', per: 1e8, spread: 10, dot: 8, of: o => inDollars(best(o, 'market-value')), legend: 'Each light is $100 million of market value. Only companies listed on a stock exchange have one.' },
+  raised: { name: 'Money raised', unit: 'money', per: 2e6, spread: 9.5, dot: 8, of: o => inDollars(best(o, 'raised')), legend: 'Each light is $2 million raised. For investors, this is usually their latest fund.' },
+  connections: { name: 'Connections', per: 1, spread: 42, dot: 26, of: (o, s, x) => ({ value: x.degree.get(o.id) ?? 0 }), legend: 'Each light is one known connection to another organization on the map.' },
+  building: { name: 'Building size', unit: 'area', per: 1000, spread: 11, dot: 9, perSite: true, of: area, legend: 'Each light is about 1,000 square feet, estimated from the shape and height of the whole building.' },
 };
 
 async function baseStyle() {
@@ -43,6 +55,7 @@ async function start() {
   const index = await load('atlas/index.json'), asked = new URLSearchParams(location.search).get('territory');
   const here = index.territories.find(t => t.id === asked) ?? index.territories[0], dir = `atlas/${here.id}`;
   const [style, T, sites, orgs, bin, plainList] = await Promise.all([baseStyle(), load(`${dir}/territory.json`), load(`${dir}/sites.json`), load(`${dir}/orgs.json`), load(`${dir}/city.bin`, 'arrayBuffer'), load(`${dir}/plain.json`).catch(() => [])]);
+  for (const o of orgs) { const p = profiles.orgs[o.id]; if (!p) continue; o.ownership = p.ownership; o.ticker = p.ticker; o.owner = p.parent; for (const f of p.facts ?? []) if (!best(o, f.metric)) o.facts.push(f); }
   const industries = index.industries.filter(i => orgs.some(o => o.industries.includes(i.id))).sort((a, b) => a.order - b.order);
   document.title = `Office Life: ${T.name}`; $('map').setAttribute('aria-label', `3D map of ${T.name}`);
   // Organizations in the other areas we cover, for search and for connections that leave this one.
@@ -61,10 +74,11 @@ async function start() {
   map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: `Buildings: ${['Overture Maps', 'OpenStreetMap', ...T.credits].join(', ')}. Logos belong to their owners; not affiliated.` }));
   map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
   const city = new CityScene({ background: unpack(bin, T.frame.mid, T.frame.step), sites, orgs, industries, activities: index.activities, casts: index.casts, frame: T.frame, mercator: maplibregl.MercatorCoordinate.fromLngLat(T.origin) });
+  const filters = new Filters({ orgs, sites, industries, types: TYPES, links: drawable(linkData, new Set(orgs.map(o => o.id))) });
   const plain = new Plain(city, plainList, index['plain-reasons'] ?? []);
   let trains = null;
   let links = null; // lines between organizations, a layer over the finished city
-  if (import.meta.env.DEV) window.app = { map, city, plain, get trains() { return trains; } };
+  if (import.meta.env.DEV) window.app = { map, city, plain, filters, get trains() { return trains; } };
 
   const pool = [];
   let last = 0, spin = false, flight = 0, flying = null, arrived = true, opened = false;
@@ -72,7 +86,7 @@ async function start() {
   city.onChange = wake;
   const layer = {
     id: 'city', type: 'custom', renderingMode: '3d',
-    onAdd: (_, gl) => { city.attach(gl, map.getCanvas()); links ??= new Connections(city, away); },
+    onAdd: (_, gl) => { city.attach(gl, map.getCanvas()); links ??= new Connections(city, filters, away); },
     render: (_, args) => {
       const now = performance.now(), dt = Math.min(.1, (now - last) / 1000 || .016); last = now;
       links.before(); let moving = city.step(dt, map, args.defaultProjectionData.mainMatrix); moving = links.after(dt, map) || moving; moving = plain.step(dt, calm) || moving;
@@ -105,13 +119,14 @@ async function start() {
     if (p && city.selected) select(null);
     plain.choose(p); $('tip').hidden = true; $('panel').hidden = !p; document.body.classList.toggle('chosen', !!p); wake();
     if (!p) { glide({ center: map.getCenter(), zoom: Math.min(map.getZoom(), 15.2), pitch: map.getPitch(), bearing: map.getBearing(), elevation: 0, padding: { right: 0, bottom: 0 } }, 900, () => map.setCenterClampedToGround(true)); return; }
-    closeList(); const el = $('panel'); el.innerHTML = plain.card(p); el.scrollTop = 0; $('close').onclick = () => { selectPlain(null); $('listBtn').focus(); };
+    closeList(); if (small()) ui.close(); const el = $('panel'); el.innerHTML = plain.card(p); el.scrollTop = 0; $('close').onclick = () => { selectPlain(null); $('listBtn').focus(); };
     glide({ center: place(p.center), zoom: Math.min(16.3, fit({ ...p, radius: Math.max(p.radius, 60) })), pitch: 60, bearing: map.getBearing() + 12, elevation: p.top * .5, padding: small() ? { right: 0, bottom: 58 + heights.half() } : { right: 300, bottom: 0 } }, 1800);
   }
   function select(spot, { orbit = true } = {}) {
     if (plain.chosen) { if (spot) plain.choose(null); else { selectPlain(null); return; } }
     if (city.selected === spot) { if (spot) { closeList(); if (!arrived) approach(spot, orbit); } return; }
     city.selected = spot; spin = false; $('tip').hidden = true;
+    if (spot && small()) ui.close();
     $('panel').hidden = !spot; document.body.classList.toggle('chosen', !!spot);
     history.replaceState(null, '', spot ? `#${spot.id}` : location.pathname + location.search);
     if (spot) {
@@ -163,42 +178,57 @@ async function start() {
     el.querySelectorAll('.tabs button').forEach((b, i) => { b.onclick = () => { drawPanel(spot, i); el.querySelectorAll('.tabs button')[i].focus(); }; });
   }
 
-  // ---- industries
-  function setIndustry(key) {
-    city.industry = key; plain.on = key === 'plain'; plain.only = null; $('tip').hidden = true; $('plainKey').hidden = !plain.on; for (const b of $('plainKey').querySelectorAll('button')) b.setAttribute('aria-pressed', 'false');
-    if (plain.chosen) selectPlain(null);
-    for (const b of $('chips').children) b.setAttribute('aria-pressed', String(b.dataset.id === key));
-    if (city.measure) city.placeSwarms();
-    if (city.selected) select(null);
-    else if (key && !city.measure && map.getZoom() > 15.4) map.easeTo({ zoom: 14.5, duration: calm ? 0 : 1600 });
-    wake();
+  // ---- filters
+  let was = false;
+  /** Bring the map in line with the filters. Showing buildings without a company sets every organization aside. */
+  function applyFilters() {
+    const on = filters.active;
+    city.setOnly(plain.on ? () => false : on ? o => filters.passes(o) : null); $('tip').hidden = true;
+    if (city.selected && on && !city.selected.tenants.some(o => filters.passes(o))) select(null);
+    else if (on && !was && !city.selected && !city.measure && !links?.on && map.getZoom() > 15.4) map.easeTo({ zoom: 14.5, duration: calm ? 0 : 1600 });
+    was = on; drawList(); wake();
   }
-  for (const i of industries) {
-    const btn = document.createElement('button');
-    btn.dataset.id = i.id; btn.textContent = i.name; btn.style.setProperty('--c', i.color); btn.setAttribute('aria-pressed', 'false');
-    btn.onclick = () => { endTour(); setIndustry(city.industry === i.id ? null : i.id); btn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: calm ? 'auto' : 'smooth' }); };
-    $('chips').append(btn);
+  function setPlain(on) {
+    if (plain.on === on) return; plain.on = on; plain.only = null; $('plainKey').hidden = !on; for (const b of $('plainKey').querySelectorAll('button')) b.setAttribute('aria-pressed', 'false');
+    $('plainBtn')?.setAttribute('aria-pressed', String(on)); if (plain.chosen) selectPlain(null);
+    if (on && filters.active) filters.reset(); else applyFilters();
   }
+  const sizes = Object.entries(MEASURES).map(([id, m]) => ({ id, name: m.name })), modeOf = { employees: 'people', openings: 'jobs' };
+  const ui = mountFilters({
+    filters, presets: PRESETS, sizes, calm,
+    setSize: id => { endTour(); if (links?.on && id) $('linkBtn').click(); setMode(id ?? 'city'); },
+    usePreset: p => {
+      endTour(); if (city.selected) select(null); if (!!p.linking !== !!links?.on) $('linkBtn').click();
+      setMode(p.size ? modeOf[p.size] ?? p.size : 'city'); filters.read(new URLSearchParams(p.q));
+    },
+    onOpen: open => { if (open) { closeList(); if (small() && (city.selected || plain.chosen)) select(null); } if (links?.on) $('linkTray').hidden = open || !$('list').hidden; },
+  });
+  filters.onChange(() => {
+    if (filters.active && plain.on) { plain.on = false; plain.only = null; $('plainKey').hidden = true; $('plainBtn')?.setAttribute('aria-pressed', 'false'); if (plain.chosen) selectPlain(null); }
+    if (stopAt >= 0) endTour(); applyFilters(); address();
+  });
+  /** Keep filters in the address bar, so a link brings back the same view. */
+  let later = 0;
+  const address = () => { clearTimeout(later); later = setTimeout(() => { const q = filters.write(new URLSearchParams(location.search)).toString().replaceAll('%2C', ','); history.replaceState(null, '', `${location.pathname}${q ? `?${q}` : ''}${location.hash}`); }, 250); };
 
   if (plainList.length) {
     const btn = document.createElement('button'); btn.dataset.id = 'plain'; btn.id = 'plainBtn'; btn.textContent = 'Why no company?'; btn.style.setProperty('--c', '#dfe7ec'); btn.setAttribute('aria-pressed', 'false');
-    btn.onclick = () => { endTour(); if (city.measure) setMode('city'); if (document.body.classList.contains('linking')) $('linkBtn').click(); if (city.selected) select(null); setIndustry(city.industry === 'plain' ? null : 'plain'); btn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: calm ? 'auto' : 'smooth' }); };
+    btn.onclick = () => { endTour(); if (city.measure) setMode('city'); if (document.body.classList.contains('linking')) $('linkBtn').click(); if (city.selected) select(null); setPlain(!plain.on); btn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: calm ? 'auto' : 'smooth' }); };
     $('chips').append(btn);
     $('plainKey').innerHTML = `<p>${plainList.length} large buildings with no company on the map. Pick one to see why.</p><div>${plain.groups.map(g => `<button data-id="${g.id}" aria-pressed="false" style="--c:${plain.kind[g.id].color}">${esc(plain.kind[g.id].name)} <b>${g.count}</b></button>`).join('')}</div>`;
     for (const b of $('plainKey').querySelectorAll('button')) b.onclick = () => { plain.only = plain.only === b.dataset.id ? null : b.dataset.id; for (const x of $('plainKey').querySelectorAll('button')) x.setAttribute('aria-pressed', String(x.dataset.id === plain.only)); wake(); };
-    $('linkBtn').addEventListener('click', () => { if (plain.chosen) selectPlain(null); if (plain.on) setIndustry(null); }, true);
+    $('linkBtn').addEventListener('click', () => { if (plain.chosen) selectPlain(null); setPlain(false); }, true);
   }
 
-  new ResizeObserver(([r]) => document.body.style.setProperty('--chips', `${Math.round(r.target.offsetHeight)}px`)).observe($('chips'));
-
   // ---- compare by size
+  let sized = 'city';
   function setMode(mode) {
     const m = MEASURES[mode] ?? null;
-    for (const b of $('modes').children) b.setAttribute('aria-pressed', String(b.dataset.mode === mode));
-    if (city.measure === m) return;
+    for (const b of $('modes').children) b.setAttribute('aria-pressed', String(b.dataset.mode === mode)); ui.setSizeId(m ? mode : null);
+    if (sized === mode) return; sized = mode;
     if (m && (city.selected || plain.chosen)) select(null);
-    if (m && plain.on) setIndustry(null);
-    city.setMeasure(m); $('legend').hidden = !m; $('legend').textContent = m?.legend.replace('{place}', T.name) ?? '';
+    if (m) setPlain(false);
+    city.setMeasure(m && { ...m, of: (o, s) => m.of(o, s, filters) }); $('legend').hidden = !m; $('legend').textContent = m?.legend.replace('{place}', T.name) ?? '';
     if (m) glide({ center: [home.center[0] + .006, home.center[1]], zoom: home.zoom - (small() ? 1 : .05), pitch: 64, bearing: home.bearing, elevation: 230, padding: { right: 0, bottom: 0 } }, 2200);
     else if (!city.selected) glide({ center: map.getCenter(), zoom: map.getZoom(), pitch: 60, bearing: map.getBearing(), elevation: 0, padding: { right: 0, bottom: 0 } }, 900, () => map.setCenterClampedToGround(true));
     wake();
@@ -210,18 +240,18 @@ async function start() {
     pool.forEach((p, i) => {
       const l = list[i]; if (!l) { p.hidden = true; return; }
       p.hidden = false;
-      const text = amount(l.fact, 'count'); if (p.textContent !== text) p.textContent = text;
+      const text = l.unit === 'area' ? `${amount(l.fact, 'count')} sq ft` : amount(l.fact, l.unit ?? 'count'); if (p.textContent !== text) p.textContent = text;
       p.style.transform = `translate(-50%,0) translate(${l.x.toFixed(1)}px,${(l.y + 3).toFixed(1)}px)`;
     });
   }
 
   // ---- browse list
   const closeList = () => { $('list').hidden = true; $('listBtn').setAttribute('aria-expanded', 'false'); };
-  $('listBtn').onclick = () => { const open = $('list').hidden; $('list').hidden = !open; $('listBtn').setAttribute('aria-expanded', String(open)); if (open && !small()) $('search').focus(); };
+  $('listBtn').onclick = () => { const open = $('list').hidden; if (open) ui.close(); $('list').hidden = !open; $('listBtn').setAttribute('aria-expanded', String(open)); if (open && !small()) $('search').focus(); };
   function drawList() {
     const q = $('search').value.trim().toLowerCase(), box = $('results'); box.textContent = '';
     for (const i of industries) {
-      const rows = orgs.filter(o => o.industries[0] === i.id && [o.name, i.name, ...o.people.filter(p => p.group === 'leader').map(p => p.name), ...o.presences.map(p => sites.find(x => x.id === p.site)?.address)].join(' ').toLowerCase().includes(q)).sort((a, b) => a.name.localeCompare(b.name));
+      const rows = orgs.filter(o => o.industries[0] === i.id && (!filters.active || filters.passes(o)) && [o.name, i.name, ...o.people.filter(p => p.group === 'leader').map(p => p.name), ...o.presences.map(p => sites.find(x => x.id === p.site)?.address)].join(' ').toLowerCase().includes(q)).sort((a, b) => a.name.localeCompare(b.name));
       if (!rows.length) continue;
       const h = document.createElement('h2'); h.textContent = i.name; box.append(h);
       for (const o of rows) {
@@ -236,7 +266,7 @@ async function start() {
       const h = document.createElement('h2'); h.textContent = 'In other areas'; box.append(h);
       for (const x of far) { const btn = document.createElement('button'); btn.style.setProperty('--c', index.industries.find(i => i.id === x.industry)?.color ?? '#888'); btn.innerHTML = `<i></i><span>${esc(x.name)}<small>Opens the ${esc(x.area)} map</small></span>`; btn.onclick = () => { location.href = x.href; }; box.append(btn); }
     }
-    if (!box.children.length) { const p = document.createElement('p'); p.textContent = 'Nothing matches. Try a name, a street or an industry.'; box.append(p); }
+    if (!box.children.length) { const p = document.createElement('p'); p.textContent = filters.active ? 'Nothing matches with these filters on.' : 'Nothing matches. Try a name, a street or an industry.'; box.append(p); if (filters.active) { const b = document.createElement('button'); b.textContent = 'Clear filters'; b.onclick = () => filters.reset(); box.append(b); } }
   }
   $('search').oninput = drawList; drawList();
   sheet($('list'), ['half', 'full'], 'full', closeList); sheet($('panel'), ['half', 'full'], 'half', () => $('close')?.click());
@@ -246,8 +276,8 @@ async function start() {
   const stops = (T.tour ?? []).map(id => city.spots.find(x => x.id === id)).filter(Boolean);
   function tour(i) {
     clearTimeout(timer); stopAt = i;
-    if (i >= stops.length) { select(null); setIndustry(null); setMode('people'); caption('Everyone at once', 'Every ball of lights is one employer, sized by how many people work there.', i); return; }
-    const spot = stops[i], o = spot.tenants[0]; if (city.measure) setMode('city'); if (city.industry) setIndustry(null);
+    if (i >= stops.length) { select(null); filters.reset(); setMode('people'); stopAt = i; caption('Everyone at once', 'Every ball of lights is one employer, sized by how many people work there.', i); return; }
+    const spot = stops[i], o = spot.tenants[0]; if (city.measure) setMode('city'); if (filters.active) { filters.reset(); stopAt = i; } setPlain(false);
     select(spot); caption(o.name, o.stories.find(x => x.kind === 'fact')?.text ?? `${o.here.role} at ${spot.address}.`, i);
     if (!calm) timer = setTimeout(() => tour(i + 1), 11000);
   }
@@ -283,10 +313,12 @@ async function start() {
     document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
   }
 
+  if (location.search) filters.read(new URLSearchParams(location.search));
+
   // ---- pointer and keys
   const box = () => { const c = map.getContainer(); return [c.clientWidth, c.clientHeight]; };
   map.on('click', ev => { const hit = city.pick(ev.point.x, ev.point.y, ...box()); const p = plain.on || !hit ? plainAt(ev.point) : null; if (stopAt >= 0 && (hit || p)) endTour(); if (p) { selectPlain(p); return; } select(hit?.spot ?? null); if (hit?.company && hit.spot === city.selected) { const i = hit.spot.tenants.findIndex(o => o.id === hit.company.id); if (i >= 0) drawPanel(hit.spot, i); } });
-  const plainAt = q => document.body.classList.contains('linking') || city.measure || (city.industry && !plain.on) || city.selected ? null : plain.pick(q.x, q.y, ...box());
+  const plainAt = q => document.body.classList.contains('linking') || city.measure || filters.active || city.selected ? null : plain.pick(q.x, q.y, ...box());
   let hover = 0;
   map.on('mousemove', ev => {
     if (map.isMoving() && !spin) { $('tip').hidden = true; map.getCanvas().style.cursor = ''; return; }
@@ -300,7 +332,7 @@ async function start() {
   addEventListener('hashchange', () => { const spot = city.spots.find(x => x.id === decodeURIComponent(location.hash.slice(1))); if (spot) { endTour(); select(spot); } });
   addEventListener('keydown', ev => {
     if (ev.key !== 'Escape') return;
-    if (!$('list').hidden) { closeList(); $('listBtn').focus(); } else if (stopAt >= 0) endTour(); else if (city.selected || plain.chosen) { const held = $('panel').contains(document.activeElement); select(null); if (held) $('listBtn').focus(); } else if (city.measure) setMode('city'); else if (city.industry) setIndustry(null);
+    if (!$('list').hidden) { closeList(); $('listBtn').focus(); } else if (stopAt >= 0) endTour(); else if (city.selected || plain.chosen) { const held = $('panel').contains(document.activeElement); select(null); if (held) $('listBtn').focus(); } else if (city.measure) setMode('city'); else if (ui.isOpen()) ui.close(); else if (plain.on) setPlain(false); else if (filters.active) filters.reset();
   });
 }
 

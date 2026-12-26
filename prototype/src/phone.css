@@ -41,7 +41,7 @@ header svg{display:none}
  #list #search{margin:0 10px 8px}
  #results{overscroll-behavior:contain}
  #results button{min-height:48px}
- [data-size=peek]{height:122px}
+ [data-size=peek]{height:140px}
  [data-size=half]{height:44dvh}
  [data-size=full]{height:calc(100dvh - var(--nav) - 56px - env(safe-area-inset-top))}
  .dragging{transition:none!important}

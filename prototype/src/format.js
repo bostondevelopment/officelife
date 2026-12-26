@@ -19,3 +19,9 @@ export function day(d) {
   const [y, m, k] = d.split('-').map(Number);
   return m ? new Date(Date.UTC(y, m - 1, k || 1)).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', ...(k ? { day: 'numeric' } : {}) }) : d;
 }
+
+/** The figure to show for a metric: the whole organization, or the local one first when `near`. */
+export function best(org, metric, near = false) {
+  const fs = org.facts.filter(f => f.metric === metric), local = f => ['region', 'territory', 'site'].includes(f.scopeLevel);
+  return (near ? fs.find(local) : fs.find(f => !local(f))) ?? fs[0];
+}

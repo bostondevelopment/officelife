@@ -11,8 +11,8 @@ const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), HUB_HEIGHT = 780
 
 /** A layer of lines between organizations. It reads the city and restores everything it borrows. */
 export class Connections {
-  constructor(city, away = new Map()) {
-    this.away = away; this.city = city; this.on = false; this.types = new Set(Object.keys(TYPES)); this.focus = null; this.hover = -1; this.wasSelected = null; this.held = {}; this.time = 0; this.fade = 0; this.quiet = 0; this.peek = null;
+  constructor(city, filters, away = new Map()) {
+    this.away = away; this.city = city; this.filters = filters; this.on = false; this.focus = null; this.hover = -1; this.wasSelected = null; this.held = {}; this.time = 0; this.fade = 0; this.quiet = 0; this.peek = null;
     this.nodes = new Map();
     for (const s of city.spots) s.tenants.forEach((o, i) => { const n = this.nodes.get(o.id) ?? { id: o.id, name: o.name, org: o, color: o.color, homes: [] }; n.homes.push({ spot: s, logo: s.logos[i], rank: o.here.rank ?? 99 }); this.nodes.set(o.id, n); });
     for (const n of this.nodes.values()) n.homes.sort((a, b) => a.rank - b.rank);
@@ -57,9 +57,9 @@ export class Connections {
   }
 
   // ---- what is lit
-  of(id) { return this.links.filter(l => this.types.has(l.type) && (l.from === id || l.to === id)); }
+  of(id) { return this.links.filter(l => this.filters.isOn('links', l.type) && (l.from === id || l.to === id)); }
   /** Connections to organizations in another area we cover. No line can be drawn, so the panel lists them and links across. */
-  beyond(id) { return data.links.filter(l => l.current !== false && this.types.has(l.type) && (l.from === id ? this.away.has(l.to) : l.to === id && this.away.has(l.from))).map(l => ({ ...l, far: this.away.get(l.from === id ? l.to : l.from) })); }
+  beyond(id) { return data.links.filter(l => l.current !== false && this.filters.isOn('links', l.type) && (l.from === id ? this.away.has(l.to) : l.to === id && this.away.has(l.from))).map(l => ({ ...l, far: this.away.get(l.from === id ? l.to : l.from) })); }
   other(l, id) { return this.nodes.get(l.from === id ? l.to : l.from); }
   route(a, b) {
     const seen = new Map([[a, null]]), queue = [a];
@@ -127,9 +127,9 @@ export class Connections {
     // The more lines are out at once, the fainter each one is, so the full view stays calm.
     const thin = clamp(165 / Math.max(1, this.links.filter(l => l.live).length), .62, 1);
     for (const l of this.links) {
-      const inIndustry = !c.industry || l.ends.some(x => x.spot?.tenants.some(t => t.industries.includes(c.industry)));
-      const hub = l.ends.some(x => x.at); l.live = this.on && !l.roofless && this.types.has(l.type) && !c.measure && inIndustry;
-      const goal = !this.on || l.roofless || !this.types.has(l.type) || c.measure ? 0 : f ? (f.links.has(l.i) ? 1 : this.peek && inIndustry && !hub ? .06 : 0) : !inIndustry ? 0 : this.hover === l.i ? 1 : this.hover >= 0 ? .08 : hub ? 0 : (small() ? .24 : .46) * thin;
+      const passes = this.filters.linkPasses(l);
+      const hub = l.ends.some(x => x.at); l.live = this.on && !l.roofless && !c.measure && passes;
+      const goal = !this.on || l.roofless || c.measure ? 0 : f ? (f.links.has(l.i) ? 1 : this.peek && passes && !hub ? .06 : 0) : !passes ? 0 : this.hover === l.i ? 1 : this.hover >= 0 ? .08 : hub ? 0 : (small() ? .24 : .46) * thin;
       l.amt = ease(l.amt, goal, 5); const A = at(l.ends[0]), B = at(l.ends[1]); l.h = hub ? 40 : height(A, B) * (1 + l.nth * .45);
       l.A = A; l.B = B; this.arcs.set(l.i, A, B, l.h, l.amt, l.seed, l.type === 'money' || l.type === 'client' || l.type === 'family');
     }
@@ -232,12 +232,14 @@ export class Connections {
     sheet($('linkTray'), ['peek', 'half', 'full'], 'peek', () => this.toggle(false)); sheet($('hubPanel'), ['half', 'full'], 'half', () => { this.clear(); this.frame(); });
     $('listBtn').addEventListener('click', () => { $('linkTray').hidden = !this.on || !$('list').hidden; }); $('tourBtn').addEventListener('click', () => { if (this.on) this.toggle(false); }, true);
     new MutationObserver(() => { if (this.on) $('linkTray').hidden = !$('list').hidden; }).observe($('list'), { attributes: true, attributeFilter: ['hidden'] });
-    for (const [id, t] of Object.entries(TYPES)) {
-      const b = document.createElement('button'), n = this.links.filter(l => l.type === id).length; if (!n) { this.types.delete(id); continue; }
-      b.type = 'button'; b.innerHTML = `${swatch(id)}<span>${t.name}</span><em>${n}</em>`; b.setAttribute('aria-pressed', 'true');
-      b.onclick = () => { const on = !this.types.has(id); on ? this.types.add(id) : this.types.delete(id); b.setAttribute('aria-pressed', String(on)); if (this.city.selected) this.panelChanged(); else if (this.hubOpen) this.openHub(this.nodes.get(this.hubOpen)); else if ($('linkTo').value) this.find(); this.wake(); };
-      $('linkTypes').append(b);
-    }
+    const group = this.filters.group('links'), rows = (group?.items ?? []).map(({ id, name }) => {
+      const b = document.createElement('button'); b.type = 'button'; b.innerHTML = `${swatch(id)}<span>${name}</span><em></em>`;
+      b.onclick = () => this.filters.pick('links', id); $('linkTypes').append(b); return { id, b };
+    });
+    const show = () => { if (!group) return; const n = this.filters.counts('links'); for (const { id, b } of rows) { b.setAttribute('aria-pressed', String(this.filters.isOn('links', id))); b.querySelector('em').textContent = n.get(id); } };
+    show(); this.filters.onChange(() => {
+      show(); if (this.on) { if (this.city.selected) this.panelChanged(); else if (this.hubOpen) this.openHub(this.nodes.get(this.hubOpen)); else if ($('linkTo').value) this.find(); else if (this.focus) this.setFocus(null); } this.wake();
+    });
     const linked = [...this.nodes.values()].filter(n => this.links.some(l => l.from === n.id || l.to === n.id)).sort((a, b) => a.name.localeCompare(b.name));
     for (const s of [$('linkFrom'), $('linkTo')]) { s.append(new Option('Choose', ''), ...linked.map(n => new Option(n.name, n.id))); s.onchange = () => this.find(); }
     $('linkPath').onsubmit = ev => ev.preventDefault();

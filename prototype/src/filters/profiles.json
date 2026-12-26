@@ -1,0 +1,2416 @@
+{
+ "checked": "2026-12-25",
+ "orgs": {
+  "accomplice": {
+   "ownership": "private"
+  },
+  "adaforsyth": {
+   "ownership": "nonprofit"
+  },
+  "advent": {
+   "ownership": "private"
+  },
+  "aeronaut": {
+   "ownership": "private"
+  },
+  "aew": {
+   "ownership": "subsidiary",
+   "parent": "Natixis Investment Managers"
+  },
+  "agios": {
+   "ownership": "public",
+   "ticker": "NASDAQ: AGIO",
+   "ownershipSource": "https://stockanalysis.com/stocks/agio/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 1790000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/agio/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "airworks": {
+   "ownership": "private"
+  },
+  "akamai": {
+   "ownership": "public",
+   "ticker": "NASDAQ: AKAM",
+   "ownershipSource": "https://stockanalysis.com/stocks/akam/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 17100000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/akam/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "akouos": {
+   "ownership": "subsidiary",
+   "parent": "Eli Lilly"
+  },
+  "aktis": {
+   "ownership": "public",
+   "ticker": "NASDAQ: AKTS",
+   "ownershipSource": "https://stockanalysis.com/stocks/akts/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 989850000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/akts/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "alnylam": {
+   "ownership": "public",
+   "ticker": "NASDAQ: ALNY",
+   "ownershipSource": "https://stockanalysis.com/stocks/alny/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 23040000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/alny/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "amazon": {
+   "ownership": "public",
+   "ticker": "NASDAQ: AMZN",
+   "ownershipSource": "https://stockanalysis.com/stocks/amzn/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 2970000000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/amzn/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "amgen": {
+   "ownership": "public",
+   "ticker": "NASDAQ: AMGN",
+   "ownershipSource": "https://stockanalysis.com/stocks/amgn/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 257710000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/amgn/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "aquarium": {
+   "ownership": "nonprofit"
+  },
+  "arbor": {
+   "ownership": "private"
+  },
+  "arrowstreet": {
+   "ownership": "private"
+  },
+  "artsemerson": {
+   "ownership": "nonprofit"
+  },
+  "astrazeneca": {
+   "ownership": "public",
+   "ticker": "NYSE: AZN",
+   "ownershipSource": "https://stockanalysis.com/stocks/azn/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 276260000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/azn/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "athenahealth": {
+   "ownership": "private"
+  },
+  "atk": {
+   "ownership": "private"
+  },
+  "atlas": {
+   "ownership": "private"
+  },
+  "atrius": {
+   "ownership": "subsidiary",
+   "parent": "Optum (UnitedHealth Group)",
+   "ownershipSource": "https://www.unitedhealthgroup.com/content/ma/atrius/en/faqs.html"
+  },
+  "aura": {
+   "ownership": "private"
+  },
+  "autodesk": {
+   "ownership": "public",
+   "ticker": "NASDAQ: ADSK",
+   "ownershipSource": "https://stockanalysis.com/stocks/adsk/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 45480000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/adsk/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "bain": {
+   "ownership": "private"
+  },
+  "baincapital": {
+   "ownership": "private"
+  },
+  "baldor": {
+   "ownership": "private"
+  },
+  "battery": {
+   "ownership": "private"
+  },
+  "bbh": {
+   "ownership": "private"
+  },
+  "bbn": {
+   "ownership": "subsidiary",
+   "parent": "RTX"
+  },
+  "bcbsma": {
+   "ownership": "nonprofit"
+  },
+  "bcg": {
+   "ownership": "private"
+  },
+  "bcv": {
+   "ownership": "private"
+  },
+  "beacon": {
+   "ownership": "public",
+   "ticker": "NYSE: BBT",
+   "ownershipSource": "https://stockanalysis.com/stocks/bbt/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 2260000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/bbt/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 552990000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/bbt/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "beaconpress": {
+   "ownership": "nonprofit"
+  },
+  "beam": {
+   "ownership": "public",
+   "ticker": "NASDAQ: BEAM",
+   "ownershipSource": "https://stockanalysis.com/stocks/beam/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 2600000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/beam/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "berklee": {
+   "ownership": "nonprofit"
+  },
+  "berkshire": {
+   "ownership": "private"
+  },
+  "bfd": {
+   "ownership": "government"
+  },
+  "bhsi": {
+   "ownership": "subsidiary",
+   "parent": "Berkshire Hathaway"
+  },
+  "bicara": {
+   "ownership": "public",
+   "ticker": "NASDAQ: BCAX",
+   "ownershipSource": "https://stockanalysis.com/stocks/bcax/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 613420000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/bcax/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "bidmc": {
+   "ownership": "nonprofit"
+  },
+  "biobot": {
+   "ownership": "private"
+  },
+  "biogen": {
+   "ownership": "public",
+   "ticker": "NASDAQ: BIIB",
+   "ownershipSource": "https://stockanalysis.com/stocks/biib/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 45000000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/biib/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "blitzy": {
+   "ownership": "private"
+  },
+  "bls": {
+   "ownership": "government"
+  },
+  "bmc": {
+   "ownership": "nonprofit"
+  },
+  "bms": {
+   "ownership": "public",
+   "ticker": "NYSE: BMY",
+   "ownershipSource": "https://stockanalysis.com/stocks/bmy/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 115550000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/bmy/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "bny": {
+   "ownership": "public",
+   "ticker": "NYSE: BK",
+   "ownershipSource": "https://stockanalysis.com/stocks/bk/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 95580000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/bk/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 20080000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/bk/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "bochcenter": {
+   "ownership": "nonprofit"
+  },
+  "bostonbeer": {
+   "ownership": "public",
+   "ticker": "NYSE: SAM",
+   "ownershipSource": "https://stockanalysis.com/stocks/sam/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 2100000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/sam/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 1960000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/sam/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "bostonfed": {
+   "ownership": "government"
+  },
+  "bostonshiprepair": {
+   "ownership": "private"
+  },
+  "bostonsword": {
+   "ownership": "private"
+  },
+  "bostontrust": {
+   "ownership": "private"
+  },
+  "boulderingproject": {
+   "ownership": "private"
+  },
+  "bpd": {
+   "ownership": "government"
+  },
+  "bpl": {
+   "ownership": "government"
+  },
+  "bps": {
+   "ownership": "government"
+  },
+  "bra": {
+   "ownership": "private"
+  },
+  "bracebridge": {
+   "ownership": "private"
+  },
+  "brattle": {
+   "ownership": "private"
+  },
+  "breckinridge": {
+   "ownership": "private"
+  },
+  "brigham": {
+   "ownership": "nonprofit"
+  },
+  "brightonhigh": {
+   "ownership": "government"
+  },
+  "broad": {
+   "ownership": "nonprofit"
+  },
+  "bruins": {
+   "ownership": "private"
+  },
+  "bso": {
+   "ownership": "nonprofit"
+  },
+  "bu": {
+   "ownership": "nonprofit",
+   "facts": [
+    {
+     "metric": "revenue",
+     "value": 2768046000,
+     "scope": "whole university operating revenue",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://ar.bu.edu/2025/files/2025/11/AR_Dashboard_FinStatementsFY25_Final-copy.pdf",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "bullyboy": {
+   "ownership": "private"
+  },
+  "bunkerhill": {
+   "ownership": "government"
+  },
+  "bwsc": {
+   "ownership": "government"
+  },
+  "c10labs": {
+   "ownership": "private"
+  },
+  "cabot": {
+   "ownership": "public",
+   "ticker": "NYSE: CBT",
+   "ownershipSource": "https://stockanalysis.com/stocks/cbt/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 3250000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/cbt/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "cambridgebrands": {
+   "ownership": "subsidiary",
+   "parent": "Tootsie Roll Industries"
+  },
+  "cambridgecity": {
+   "ownership": "government"
+  },
+  "cambridgelibrary": {
+   "ownership": "government"
+  },
+  "cambridgepolice": {
+   "ownership": "government"
+  },
+  "cambridgeretirement": {
+   "ownership": "government"
+  },
+  "cambridgewater": {
+   "ownership": "government"
+  },
+  "cannistraro": {
+   "ownership": "private"
+  },
+  "cargurus": {
+   "ownership": "public",
+   "ticker": "NASDAQ: CARG",
+   "ownershipSource": "https://stockanalysis.com/stocks/carg/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 2970000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/carg/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "catalent": {
+   "ownership": "subsidiary",
+   "parent": "Novo Holdings"
+  },
+  "celtics": {
+   "ownership": "private"
+  },
+  "cha": {
+   "ownership": "government"
+  },
+  "charlesbank": {
+   "ownership": "private"
+  },
+  "charlesriver": {
+   "ownership": "private"
+  },
+  "childrens": {
+   "ownership": "nonprofit"
+  },
+  "childrensmuseum": {
+   "ownership": "nonprofit"
+  },
+  "choate": {
+   "ownership": "private"
+  },
+  "chubb": {
+   "ownership": "public",
+   "ticker": "NYSE: CB",
+   "ownershipSource": "https://stockanalysis.com/stocks/cb/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 138690000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/cb/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 59400000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/cb/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "cic": {
+   "ownership": "private"
+  },
+  "cimentquebec": {
+   "ownership": "private"
+  },
+  "citizensenergy": {
+   "ownership": "nonprofit"
+  },
+  "cityhall": {
+   "ownership": "government"
+  },
+  "constellation": {
+   "ownership": "public"
+  },
+  "converse": {
+   "ownership": "subsidiary",
+   "parent": "Nike"
+  },
+  "coresite": {
+   "ownership": "subsidiary",
+   "parent": "American Tower"
+  },
+  "corporateink": {
+   "ownership": "private"
+  },
+  "corvus": {
+   "ownership": "subsidiary",
+   "parent": "Travelers"
+  },
+  "coverys": {
+   "ownership": "private"
+  },
+  "crispr": {
+   "ownership": "public",
+   "ticker": "NASDAQ: CRSP",
+   "ownershipSource": "https://stockanalysis.com/stocks/crsp/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 3900000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/crsp/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "crls": {
+   "ownership": "government"
+  },
+  "csb": {
+   "ownership": "private"
+  },
+  "csmonitor": {
+   "ownership": "nonprofit"
+  },
+  "curium": {
+   "ownership": "private"
+  },
+  "danafarber": {
+   "ownership": "nonprofit"
+  },
+  "datacebo": {
+   "ownership": "private"
+  },
+  "datadog": {
+   "ownership": "public",
+   "ticker": "NASDAQ: DDOG",
+   "ownershipSource": "https://stockanalysis.com/stocks/ddog/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 71060000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/ddog/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "datalign": {
+   "ownership": "private"
+  },
+  "datarobot": {
+   "ownership": "private"
+  },
+  "deepgenomics": {
+   "ownership": "private"
+  },
+  "delta": {
+   "ownership": "public",
+   "ticker": "NYSE: DAL",
+   "ownershipSource": "https://stockanalysis.com/stocks/dal/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 55130000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/dal/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 63360000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/dal/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "downeast": {
+   "ownership": "private"
+  },
+  "draftkings": {
+   "ownership": "public",
+   "ticker": "NASDAQ: DKNG",
+   "ownershipSource": "https://stockanalysis.com/stocks/dkng/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 8820000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/dkng/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "draper": {
+   "ownership": "nonprofit"
+  },
+  "eastern": {
+   "ownership": "public",
+   "ticker": "NASDAQ: EBC",
+   "ownershipSource": "https://stockanalysis.com/stocks/ebc/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 4030000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/ebc/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 696450000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/ebc/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "ecogacrin": {
+   "ownership": "nonprofit"
+  },
+  "ecsb": {
+   "ownership": "private"
+  },
+  "editas": {
+   "ownership": "public",
+   "ticker": "NASDAQ: EDIT",
+   "ownershipSource": "https://stockanalysis.com/stocks/edit/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 253120000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/edit/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "ef": {
+   "ownership": "private"
+  },
+  "elkusmanfredi": {
+   "ownership": "private"
+  },
+  "emerson": {
+   "ownership": "nonprofit"
+  },
+  "emmanuel": {
+   "ownership": "nonprofit"
+  },
+  "encore": {
+   "ownership": "subsidiary",
+   "parent": "Wynn Resorts"
+  },
+  "engineventures": {
+   "ownership": "private"
+  },
+  "enlaye": {
+   "ownership": "private"
+  },
+  "epa": {
+   "ownership": "government"
+  },
+  "everquote": {
+   "ownership": "public",
+   "ticker": "NASDAQ: EVER",
+   "ownershipSource": "https://stockanalysis.com/stocks/ever/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 998190000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/ever/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "exo": {
+   "ownership": "private"
+  },
+  "ey": {
+   "ownership": "private",
+   "facts": [
+    {
+     "metric": "revenue",
+     "value": 53200000000,
+     "scope": "combined global member firms",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://www.ey.com/en_gl/newsroom/2025/10/ey-announces-global-revenue-of-us-53-2b-for-fiscal-year-2025",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "ezcater": {
+   "ownership": "subsidiary",
+   "parent": "Uber",
+   "ownershipSource": "https://kalkine.com/news/announcements/uber-registers-1863373-shares-from-ezcater-acquisition"
+  },
+  "fairmontcopley": {
+   "ownership": "subsidiary",
+   "parent": "Accor"
+  },
+  "fbi": {
+   "ownership": "government"
+  },
+  "fidelity": {
+   "ownership": "private"
+  },
+  "flagship": {
+   "ownership": "private"
+  },
+  "flaretx": {
+   "ownership": "private"
+  },
+  "flywire": {
+   "ownership": "public",
+   "ticker": "NASDAQ: FLYW",
+   "ownershipSource": "https://stockanalysis.com/stocks/flyw/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 2720000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/flyw/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "foghorn": {
+   "ownership": "public",
+   "ticker": "NASDAQ: FHTX",
+   "ownershipSource": "https://stockanalysis.com/stocks/fhtx/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 127120000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/fhtx/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "foleyhoag": {
+   "ownership": "private"
+  },
+  "formenergy": {
+   "ownership": "private"
+  },
+  "formlabs": {
+   "ownership": "private"
+  },
+  "forrester": {
+   "ownership": "public",
+   "ticker": "NASDAQ: FORR",
+   "ownershipSource": "https://stockanalysis.com/stocks/forr/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 157890000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/forr/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "foundationmedicine": {
+   "ownership": "subsidiary",
+   "parent": "Roche"
+  },
+  "foundercollective": {
+   "ownership": "private"
+  },
+  "fourseasonsdalton": {
+   "ownership": "subsidiary",
+   "parent": "Four Seasons Hotels and Resorts"
+  },
+  "fprime": {
+   "ownership": "private"
+  },
+  "gardner": {
+   "ownership": "nonprofit"
+  },
+  "gbfb": {
+   "ownership": "nonprofit"
+  },
+  "gbh": {
+   "ownership": "nonprofit"
+  },
+  "general-catalyst": {
+   "ownership": "private"
+  },
+  "generate": {
+   "ownership": "public",
+   "ticker": "NASDAQ: GENB",
+   "ownershipSource": "https://stockanalysis.com/stocks/genb/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 1570000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/genb/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "gevernova": {
+   "ownership": "public",
+   "ticker": "NYSE: GEV",
+   "ownershipSource": "https://stockanalysis.com/stocks/gev/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 214240000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/gev/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "gilbane": {
+   "ownership": "private",
+   "facts": [
+    {
+     "metric": "revenue",
+     "value": 8700000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "calendar year 2025",
+     "source": "https://completeaitraining.com/news/gilbane-revenue-grows-13-percent-to-87-billion-as-company/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "gillette": {
+   "ownership": "subsidiary",
+   "parent": "Procter & Gamble"
+  },
+  "ginkgo": {
+   "ownership": "public",
+   "ticker": "NYSE: DNA",
+   "ownershipSource": "https://stockanalysis.com/stocks/dna/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 440110000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/dna/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "glasswing": {
+   "ownership": "private"
+  },
+  "globe": {
+   "ownership": "private"
+  },
+  "goodwin": {
+   "ownership": "private"
+  },
+  "google": {
+   "ownership": "public",
+   "ticker": "NASDAQ: GOOG",
+   "ownershipSource": "https://stockanalysis.com/stocks/goog/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 3580000000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/goog/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "goulston": {
+   "ownership": "private"
+  },
+  "gradientai": {
+   "ownership": "private"
+  },
+  "greathill": {
+   "ownership": "private"
+  },
+  "greensight": {
+   "ownership": "private"
+  },
+  "gsk": {
+   "ownership": "public",
+   "ticker": "NYSE: GSK",
+   "ownershipSource": "https://stockanalysis.com/stocks/gsk/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 98980000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/gsk/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "haemonetics": {
+   "ownership": "public",
+   "ticker": "NYSE: HAE",
+   "ownershipSource": "https://stockanalysis.com/stocks/hae/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 6130000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/hae/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "hancock": {
+   "ownership": "subsidiary",
+   "parent": "Manulife"
+  },
+  "harbourvest": {
+   "ownership": "private"
+  },
+  "harvard": {
+   "ownership": "nonprofit",
+   "facts": [
+    {
+     "metric": "revenue",
+     "value": 6700000000,
+     "scope": "whole university operating revenue",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://finance.harvard.edu/fy25-financial-overview",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "harvardartmuseums": {
+   "ownership": "nonprofit"
+  },
+  "harvardilab": {
+   "ownership": "nonprofit"
+  },
+  "hbs": {
+   "ownership": "nonprofit"
+  },
+  "himarley": {
+   "ownership": "private"
+  },
+  "hms": {
+   "ownership": "nonprofit"
+  },
+  "hometap": {
+   "ownership": "private"
+  },
+  "hqo": {
+   "ownership": "private"
+  },
+  "hubspot": {
+   "ownership": "public",
+   "ticker": "NYSE: HUBS",
+   "ownershipSource": "https://stockanalysis.com/stocks/hubs/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 7860000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/hubs/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "hult": {
+   "ownership": "nonprofit"
+  },
+  "huntington": {
+   "ownership": "nonprofit"
+  },
+  "hyattcambridge": {
+   "ownership": "subsidiary",
+   "parent": "Hyatt Hotels"
+  },
+  "ibm": {
+   "ownership": "public",
+   "ticker": "NYSE: IBM",
+   "ownershipSource": "https://stockanalysis.com/stocks/ibm/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 268920000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/ibm/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "ica": {
+   "ownership": "nonprofit"
+  },
+  "iggys": {
+   "ownership": "private"
+  },
+  "indigo": {
+   "ownership": "private"
+  },
+  "insurify": {
+   "ownership": "private"
+  },
+  "intellia": {
+   "ownership": "public",
+   "ticker": "NASDAQ: NTLA",
+   "ownershipSource": "https://stockanalysis.com/stocks/ntla/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 1340000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/ntla/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "intercontinental": {
+   "ownership": "subsidiary",
+   "parent": "IHG Hotels & Resorts"
+  },
+  "ipsen": {
+   "ownership": "public",
+   "ticker": "EPA: IPN",
+   "ownershipSource": "https://stockanalysis.com/quote/epa/IPN/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 15625395000,
+     "scope": "whole organization; converted from EUR 14.61 billion at 1.0695 USD per EUR (ECB rate, 24 December 2026)",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/quote/epa/IPN/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "irm": {
+   "ownership": "private"
+  },
+  "jellyfish": {
+   "ownership": "private"
+  },
+  "jobcase": {
+   "ownership": "private"
+  },
+  "jonesday": {
+   "ownership": "private"
+  },
+  "jpm": {
+   "ownership": "public",
+   "ticker": "NYSE: JPM",
+   "ownershipSource": "https://stockanalysis.com/stocks/jpm/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 827220000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/jpm/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 168240000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/jpm/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "karenclark": {
+   "ownership": "private"
+  },
+  "kayak": {
+   "ownership": "subsidiary",
+   "parent": "Booking Holdings"
+  },
+  "kayem": {
+   "ownership": "private"
+  },
+  "kensho": {
+   "ownership": "subsidiary",
+   "parent": "S&P Global"
+  },
+  "kimptonmarlowe": {
+   "ownership": "subsidiary",
+   "parent": "IHG Hotels & Resorts"
+  },
+  "klaviyo": {
+   "ownership": "public",
+   "ticker": "NYSE: KVYO",
+   "ownershipSource": "https://stockanalysis.com/stocks/kvyo/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 5430000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/kvyo/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "kolect": {
+   "ownership": "private"
+  },
+  "korro": {
+   "ownership": "public",
+   "ticker": "NASDAQ: KRRO",
+   "ownershipSource": "https://stockanalysis.com/stocks/krro/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 153450000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/krro/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "kpmg": {
+   "ownership": "private",
+   "facts": [
+    {
+     "metric": "revenue",
+     "value": 39800000000,
+     "scope": "combined global member firms",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://www.cpapracticeadvisor.com/2025/12/17/kpmg-sees-global-revenue-rise-to-39-8-billion-in-2025/175177/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "kravet": {
+   "ownership": "private"
+  },
+  "labcentral": {
+   "ownership": "nonprofit"
+  },
+  "lamplighter": {
+   "ownership": "private"
+  },
+  "lego": {
+   "ownership": "private"
+  },
+  "lesley": {
+   "ownership": "nonprofit"
+  },
+  "liberty": {
+   "ownership": "private"
+  },
+  "lightkeeper": {
+   "ownership": "private"
+  },
+  "lila": {
+   "ownership": "private"
+  },
+  "lilly": {
+   "ownership": "public",
+   "ticker": "NYSE: LLY",
+   "ownershipSource": "https://stockanalysis.com/stocks/lly/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 1200000000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/lly/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "lineage": {
+   "ownership": "public",
+   "ticker": "NASDAQ: LINE",
+   "ownershipSource": "https://stockanalysis.com/stocks/line/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 8020000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/line/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 5360000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/line/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "linkventures": {
+   "ownership": "private"
+  },
+  "liquid": {
+   "ownership": "private"
+  },
+  "longpoint": {
+   "ownership": "private"
+  },
+  "longroad": {
+   "ownership": "private"
+  },
+  "loomis": {
+   "ownership": "subsidiary",
+   "parent": "Natixis Investment Managers"
+  },
+  "lovable": {
+   "ownership": "private"
+  },
+  "lovepop": {
+   "ownership": "private"
+  },
+  "mandarinoriental": {
+   "ownership": "subsidiary",
+   "parent": "Mandarin Oriental Hotel Group"
+  },
+  "mantel": {
+   "ownership": "private"
+  },
+  "markley": {
+   "ownership": "private"
+  },
+  "marriottcambridge": {
+   "ownership": "subsidiary",
+   "parent": "Marriott International"
+  },
+  "masschallenge": {
+   "ownership": "nonprofit"
+  },
+  "massdor": {
+   "ownership": "government"
+  },
+  "massinc": {
+   "ownership": "nonprofit"
+  },
+  "massport": {
+   "ownership": "government"
+  },
+  "massrobotics": {
+   "ownership": "nonprofit"
+  },
+  "matrix": {
+   "ownership": "private"
+  },
+  "mbelibrary": {
+   "ownership": "nonprofit"
+  },
+  "mbta": {
+   "ownership": "government"
+  },
+  "mcca": {
+   "ownership": "government"
+  },
+  "mcphs": {
+   "ownership": "nonprofit"
+  },
+  "medtronic": {
+   "ownership": "public",
+   "ticker": "NYSE: MDT",
+   "ownershipSource": "https://stockanalysis.com/stocks/mdt/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 115600000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/mdt/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 36360000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2026 (ended 24 April 2026)",
+     "source": "https://stockanalysis.com/stocks/mdt/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "mee": {
+   "ownership": "nonprofit"
+  },
+  "merck": {
+   "ownership": "public",
+   "ticker": "NYSE: MRK",
+   "ownershipSource": "https://stockanalysis.com/stocks/mrk/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 342320000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/mrk/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 65010000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/mrk/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "metpipe": {
+   "ownership": "private"
+  },
+  "mfa": {
+   "ownership": "nonprofit"
+  },
+  "mfs": {
+   "ownership": "subsidiary",
+   "parent": "Sun Life"
+  },
+  "mgb": {
+   "ownership": "nonprofit",
+   "facts": [
+    {
+     "metric": "revenue",
+     "value": 22807769000,
+     "scope": "whole system operating revenue",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://www.mghihp.edu/sites/default/files/2025-12/mgb_consolidated_audited_financial_statements_-_2025_and_2024.pdf",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "mgh": {
+   "ownership": "nonprofit"
+  },
+  "microsoft": {
+   "ownership": "public",
+   "ticker": "NASDAQ: MSFT",
+   "ownershipSource": "https://stockanalysis.com/stocks/msft/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 3470000000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/msft/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "mindgard": {
+   "ownership": "private"
+  },
+  "mintz": {
+   "ownership": "private"
+  },
+  "mit": {
+   "ownership": "nonprofit",
+   "facts": [
+    {
+     "metric": "revenue",
+     "value": 5372800000,
+     "scope": "whole institute operating revenue",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://facts.mit.edu/operating-financials/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "mitmuseum": {
+   "ownership": "nonprofit"
+  },
+  "mlri": {
+   "ownership": "nonprofit"
+  },
+  "moderna": {
+   "ownership": "public",
+   "ticker": "NASDAQ: MRNA",
+   "ownershipSource": "https://stockanalysis.com/stocks/mrna/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 101500000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/mrna/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "morganlewis": {
+   "ownership": "private"
+  },
+  "mos": {
+   "ownership": "nonprofit"
+  },
+  "motherchurch": {
+   "ownership": "nonprofit"
+  },
+  "motional": {
+   "ownership": "subsidiary",
+   "parent": "Hyundai Motor Group"
+  },
+  "mountauburn": {
+   "ownership": "nonprofit"
+  },
+  "mwra": {
+   "ownership": "government"
+  },
+  "natixisim": {
+   "ownership": "subsidiary",
+   "parent": "Groupe BPCE"
+  },
+  "nebh": {
+   "ownership": "nonprofit"
+  },
+  "nec": {
+   "ownership": "nonprofit"
+  },
+  "neidl": {
+   "ownership": "nonprofit"
+  },
+  "neonwilliams": {
+   "ownership": "private"
+  },
+  "newbalance": {
+   "ownership": "private"
+  },
+  "nexamp": {
+   "ownership": "private"
+  },
+  "nimbus": {
+   "ownership": "private"
+  },
+  "northcoast": {
+   "ownership": "private"
+  },
+  "northeastern": {
+   "ownership": "nonprofit",
+   "facts": [
+    {
+     "metric": "revenue",
+     "value": 2487186000,
+     "scope": "whole university operating revenue",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://finance.northeastern.edu/wp-content/uploads/Northeastern-University-Financial-Statements-FY25-Final.pdf",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "novartis": {
+   "ownership": "public",
+   "ticker": "NYSE: NVS",
+   "ownershipSource": "https://stockanalysis.com/stocks/nvs/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 285060000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/nvs/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "omniseaport": {
+   "ownership": "subsidiary",
+   "parent": "Omni Hotels & Resorts"
+  },
+  "oncorps": {
+   "ownership": "private"
+  },
+  "openly": {
+   "ownership": "private"
+  },
+  "orpheum": {
+   "ownership": "private"
+  },
+  "panorama": {
+   "ownership": "private"
+  },
+  "parabilis": {
+   "ownership": "public",
+   "ticker": "NASDAQ: PBLS",
+   "ownershipSource": "https://stockanalysis.com/stocks/pbls/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 4780000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/pbls/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "parkerhouse": {
+   "ownership": "subsidiary",
+   "parent": "Omni Hotels & Resorts"
+  },
+  "pfizer": {
+   "ownership": "public",
+   "ticker": "NYSE: PFE",
+   "ownershipSource": "https://stockanalysis.com/stocks/pfe/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 152240000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/pfe/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "philips": {
+   "ownership": "public",
+   "ticker": "NYSE: PHG",
+   "ownershipSource": "https://stockanalysis.com/stocks/phg/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 28380000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/phg/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "piaggioff": {
+   "ownership": "subsidiary",
+   "parent": "Piaggio Group"
+  },
+  "picklerobot": {
+   "ownership": "private"
+  },
+  "pillar": {
+   "ownership": "private"
+  },
+  "pinestreet": {
+   "ownership": "nonprofit"
+  },
+  "plymouth": {
+   "ownership": "private"
+  },
+  "primemedicine": {
+   "ownership": "public",
+   "ticker": "NASDAQ: PRME",
+   "ownershipSource": "https://stockanalysis.com/stocks/prme/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 873790000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/prme/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "prometrika": {
+   "ownership": "private"
+  },
+  "psg": {
+   "ownership": "private"
+  },
+  "ptc": {
+   "ownership": "public",
+   "ticker": "NASDAQ: PTC",
+   "ownershipSource": "https://stockanalysis.com/stocks/ptc/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 21470000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/ptc/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "publicmarket": {
+   "ownership": "nonprofit"
+  },
+  "puma": {
+   "ownership": "public"
+  },
+  "racapital": {
+   "ownership": "private"
+  },
+  "radius": {
+   "ownership": "private"
+  },
+  "ragon": {
+   "ownership": "nonprofit"
+  },
+  "rai": {
+   "ownership": "subsidiary",
+   "parent": "Hyundai Motor Group"
+  },
+  "rapdev": {
+   "ownership": "private"
+  },
+  "rapid7": {
+   "ownership": "public",
+   "ticker": "NASDAQ: RPD",
+   "ownershipSource": "https://stockanalysis.com/stocks/rpd/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 1500000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/rpd/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "rapport": {
+   "ownership": "public",
+   "ticker": "NASDAQ: RAPP",
+   "ownershipSource": "https://stockanalysis.com/stocks/rapp/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 1350000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/rapp/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "ratio": {
+   "ownership": "private"
+  },
+  "rcc": {
+   "ownership": "government"
+  },
+  "recordedfuture": {
+   "ownership": "subsidiary",
+   "parent": "Mastercard"
+  },
+  "redhat": {
+   "ownership": "subsidiary",
+   "parent": "IBM"
+  },
+  "redsox": {
+   "ownership": "private"
+  },
+  "reebok": {
+   "ownership": "subsidiary",
+   "parent": "Authentic Brands Group"
+  },
+  "reedsmith": {
+   "ownership": "private",
+   "facts": [
+    {
+     "metric": "revenue",
+     "value": 1588000000,
+     "scope": "whole firm gross revenue",
+     "scopeLevel": "world",
+     "asOf": "calendar year 2025",
+     "source": "https://finance.yahoo.com/markets/stocks/articles/two-pittsburgh-law-firms-amlaw-143546258.html",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "relaytx": {
+   "ownership": "public",
+   "ticker": "NASDAQ: RLAY",
+   "ownershipSource": "https://stockanalysis.com/stocks/rlay/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 5690000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/rlay/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "rhythm": {
+   "ownership": "public",
+   "ticker": "NASDAQ: RYTM",
+   "ownershipSource": "https://stockanalysis.com/stocks/rytm/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 8840000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/rytm/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "righthand": {
+   "ownership": "private"
+  },
+  "riserobotics": {
+   "ownership": "private"
+  },
+  "ritzcarlton": {
+   "ownership": "subsidiary",
+   "parent": "Marriott International"
+  },
+  "ropesgray": {
+   "ownership": "private"
+  },
+  "royalsonesta": {
+   "ownership": "subsidiary",
+   "parent": "Sonesta"
+  },
+  "rwsullivan": {
+   "ownership": "private"
+  },
+  "safar": {
+   "ownership": "private"
+  },
+  "safety": {
+   "ownership": "public",
+   "ticker": "NASDAQ: SAFT",
+   "ownershipSource": "https://stockanalysis.com/stocks/saft/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 1530000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/saft/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 1260000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/saft/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "sailbio": {
+   "ownership": "private"
+  },
+  "salsify": {
+   "ownership": "private"
+  },
+  "sanofi": {
+   "ownership": "public",
+   "ticker": "NASDAQ: SNY",
+   "ownershipSource": "https://stockanalysis.com/stocks/sny/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 128650000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/sny/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "santander": {
+   "ownership": "subsidiary",
+   "parent": "Banco Santander"
+  },
+  "sappi": {
+   "ownership": "public"
+  },
+  "sarepta": {
+   "ownership": "public",
+   "ticker": "NASDAQ: SRPT",
+   "ownershipSource": "https://stockanalysis.com/stocks/srpt/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 1500000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/srpt/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "sattler": {
+   "ownership": "nonprofit"
+  },
+  "scholarrock": {
+   "ownership": "public",
+   "ticker": "NASDAQ: SRRK",
+   "ownershipSource": "https://stockanalysis.com/stocks/srrk/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 5440000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/srrk/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "scullers": {
+   "ownership": "private"
+  },
+  "seaporttx": {
+   "ownership": "public",
+   "ticker": "NASDAQ: SPTX",
+   "ownershipSource": "https://stockanalysis.com/stocks/sptx/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 1120000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/sptx/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "seres": {
+   "ownership": "public",
+   "ticker": "NASDAQ: MCRB",
+   "ownershipSource": "https://stockanalysis.com/stocks/mcrb/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 14270000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/mcrb/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "shawmut": {
+   "ownership": "private"
+  },
+  "sheratonboston": {
+   "ownership": "subsidiary",
+   "parent": "Marriott International"
+  },
+  "shrinersboston": {
+   "ownership": "nonprofit"
+  },
+  "silversmith": {
+   "ownership": "private"
+  },
+  "simmons": {
+   "ownership": "nonprofit"
+  },
+  "skadden": {
+   "ownership": "private"
+  },
+  "smartbear": {
+   "ownership": "private"
+  },
+  "smartertravel": {
+   "ownership": "subsidiary",
+   "parent": "Hopjump",
+   "ownershipSource": "https://www.businesswire.com/news/home/20200716005218/en/Hopjump-Announces-Acquisition-of-Travel-Brands-From-Industry-Leader"
+  },
+  "snyk": {
+   "ownership": "private"
+  },
+  "sociallaw": {
+   "ownership": "nonprofit"
+  },
+  "spark": {
+   "ownership": "private"
+  },
+  "spaulding": {
+   "ownership": "nonprofit"
+  },
+  "stategarden": {
+   "ownership": "private"
+  },
+  "statehouse": {
+   "ownership": "government"
+  },
+  "statestreet": {
+   "ownership": "public",
+   "ticker": "NYSE: STT",
+   "ownershipSource": "https://stockanalysis.com/stocks/stt/revenue/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 43210000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/stt/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    },
+    {
+     "metric": "revenue",
+     "value": 13940000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "fiscal year 2025",
+     "source": "https://stockanalysis.com/stocks/stt/revenue/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "stavis": {
+   "ownership": "private"
+  },
+  "sublime": {
+   "ownership": "private"
+  },
+  "suffolk": {
+   "ownership": "nonprofit"
+  },
+  "suffolksheriff": {
+   "ownership": "government"
+  },
+  "summit": {
+   "ownership": "private"
+  },
+  "suno": {
+   "ownership": "private"
+  },
+  "synergy": {
+   "ownership": "private"
+  },
+  "ta": {
+   "ownership": "private"
+  },
+  "takeda": {
+   "ownership": "public",
+   "ticker": "NYSE: TAK",
+   "ownershipSource": "https://stockanalysis.com/stocks/tak/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 68670000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/tak/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "tamr": {
+   "ownership": "private"
+  },
+  "tangotx": {
+   "ownership": "public",
+   "ticker": "NASDAQ: TNGX",
+   "ownershipSource": "https://stockanalysis.com/stocks/tngx/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 4460000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/tngx/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "taza": {
+   "ownership": "private"
+  },
+  "tbf": {
+   "ownership": "nonprofit"
+  },
+  "teradar": {
+   "ownership": "private"
+  },
+  "terrestrialbio": {
+   "ownership": "private"
+  },
+  "tessera": {
+   "ownership": "private"
+  },
+  "themisai": {
+   "ownership": "private"
+  },
+  "thirdrock": {
+   "ownership": "private"
+  },
+  "thl": {
+   "ownership": "private"
+  },
+  "tines": {
+   "ownership": "private"
+  },
+  "toast": {
+   "ownership": "public",
+   "ticker": "NYSE: TOST",
+   "ownershipSource": "https://stockanalysis.com/stocks/tost/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 19970000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/tost/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "tobinvassall": {
+   "ownership": "government"
+  },
+  "tomorrowio": {
+   "ownership": "private"
+  },
+  "tri": {
+   "ownership": "subsidiary",
+   "parent": "Toyota"
+  },
+  "trillium": {
+   "ownership": "private"
+  },
+  "trinitychurch": {
+   "ownership": "nonprofit"
+  },
+  "triumvirate": {
+   "ownership": "private"
+  },
+  "tuftsdental": {
+   "ownership": "nonprofit"
+  },
+  "tuftsmc": {
+   "ownership": "nonprofit"
+  },
+  "underscore": {
+   "ownership": "private"
+  },
+  "usdcma": {
+   "ownership": "government"
+  },
+  "vaboston": {
+   "ownership": "government"
+  },
+  "ventures406": {
+   "ownership": "private"
+  },
+  "vertex": {
+   "ownership": "public",
+   "ticker": "NASDAQ: VRTX",
+   "ownershipSource": "https://stockanalysis.com/stocks/vrtx/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 133210000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/vrtx/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "verve": {
+   "ownership": "subsidiary",
+   "parent": "Eli Lilly"
+  },
+  "vicinity": {
+   "ownership": "private"
+  },
+  "vocara": {
+   "ownership": "private"
+  },
+  "volpe": {
+   "ownership": "government"
+  },
+  "washingtonstreetart": {
+   "ownership": "nonprofit"
+  },
+  "wayfair": {
+   "ownership": "public",
+   "ticker": "NYSE: W",
+   "ownershipSource": "https://stockanalysis.com/stocks/w/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 13250000000,
+     "scope": "whole organization",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/stocks/w/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  },
+  "wbur": {
+   "ownership": "nonprofit"
+  },
+  "wellington": {
+   "ownership": "private"
+  },
+  "wellsense": {
+   "ownership": "nonprofit"
+  },
+  "wentworth": {
+   "ownership": "nonprofit"
+  },
+  "whitehead": {
+   "ownership": "nonprofit"
+  },
+  "whoop": {
+   "ownership": "private"
+  },
+  "wilmerhale": {
+   "ownership": "private"
+  },
+  "winsor": {
+   "ownership": "nonprofit"
+  },
+  "winterhill": {
+   "ownership": "private"
+  },
+  "workbar": {
+   "ownership": "private"
+  },
+  "zealand": {
+   "ownership": "public",
+   "ticker": "CPH: ZEAL",
+   "ownershipSource": "https://stockanalysis.com/quote/cph/ZEAL/market-cap/",
+   "facts": [
+    {
+     "metric": "market-value",
+     "value": 2197424893,
+     "scope": "whole organization; converted from DKK 15.36 billion at 6.99 DKK per USD",
+     "scopeLevel": "world",
+     "asOf": "24 December 2026",
+     "source": "https://stockanalysis.com/quote/cph/ZEAL/market-cap/",
+     "checked": "2026-12-25",
+     "status": "single-source"
+    }
+   ]
+  }
+ }
+}

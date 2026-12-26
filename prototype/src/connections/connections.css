@@ -9,7 +9,6 @@
 #linkTypes em{font-style:normal;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
 #linkTypes button[aria-pressed=false]{color:var(--soft)}
 #linkTypes button[aria-pressed=false] .kindline{opacity:.25}
-#linkTypes button[aria-pressed=false] span{text-decoration:line-through}
 .kindline{flex:none;width:34px;height:12px}
 #linkTray h2{margin:14px 8px 6px;font-size:14px;font-weight:650;color:var(--soft)}
 #linkPath label{display:flex;align-items:center;gap:10px;margin:6px 8px;font-size:14px;color:var(--soft)}

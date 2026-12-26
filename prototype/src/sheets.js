@@ -2,7 +2,7 @@
 const small = () => innerWidth <= 720;
 
 /** Snap heights in pixels for each size a sheet can take. */
-export const heights = { peek: () => 122, half: () => Math.round(innerHeight * .44), full: () => innerHeight - 58 - 56 };
+export const heights = { peek: () => 140, half: () => Math.round(innerHeight * .44), full: () => innerHeight - 58 - 56 };
 
 export function setSize(el, size) { el.dataset.size = size; el.style.removeProperty('height'); const g = el.querySelector(':scope > .grip'); if (g) g.setAttribute('aria-label', size === 'full' ? 'Make panel smaller' : 'Make panel taller'); }
 

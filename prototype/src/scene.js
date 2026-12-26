@@ -2,18 +2,13 @@ import * as THREE from 'three';
 import { extrude, signGeometry } from './shapes.js';
 import { buildingMaterial, earthMaterial, beamMaterial, fieldMaterial, lampMaterial, swarmMaterial, swarmPoints, city } from './materials.js';
 import { SiteLife } from './life.js';
+import { best } from './format.js';
 
 const SLAB = 20, PIT = 22, RISE = 62;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
 const mix = (a, b, t) => a + (b - a) * t;
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/** The figure to show for a metric: the whole organization, or the local one first when `near`. */
-export function best(org, metric, near = false) {
-  const fs = org.facts.filter(f => f.metric === metric), local = f => ['region', 'territory', 'site'].includes(f.scopeLevel);
-  return (near ? fs.find(local) : fs.find(f => !local(f))) ?? fs[0];
-}
 
 /** A plain sign with the name on it, for organizations without a logo file. */
 function nameSign({ name, color, logo }) {
@@ -31,7 +26,7 @@ export class CityScene {
     this.scene = new THREE.Scene();
     this.camera = new THREE.Camera();
     this.camera.matrixAutoUpdate = false;
-    this.industry = null; this.selected = null; this.measure = null;
+    this.only = null; this.few = true; this.selected = null; this.measure = null;
     this.view = new THREE.Matrix4(); this.inverse = new THREE.Matrix4(); this.eye = new THREE.Vector3();
     city.uFrame.value.set(...frame.mid, ...frame.half);
     this.add(new THREE.Mesh(extrude(background), buildingMaterial()), 0);
@@ -86,7 +81,7 @@ export class CityScene {
       const here = Math.hypot(mc[0] - s.center[0], mc[1] - s.center[1]) < s.radius, px = Math.max(0, here ? Math.max(pxCenter, s.px) : s.px);
       const w = wAt(s.center[0], s.center[1], 0), sx = (e[0] * s.center[0] + e[4] * s.center[1] + e[12]) / w, sy = (e[1] * s.center[0] + e[5] * s.center[1] + e[13]) / w, reach = 1 + s.radius * px * 2 / Math.min(W, H);
       const seen = here || w > 0 && Math.abs(sx) < reach && Math.abs(sy) < reach, chosen = s === this.selected;
-      const on = seen && !this.measure && (chosen || !this.selected && px > (s.life.wide ?? (s.radius > 130 ? .75 : 1.5)) && (!this.industry || s.tenants.some(t => t.industries.includes(this.industry))));
+      const on = seen && !this.measure && (chosen || !this.selected && px > (s.life.wide ?? (s.radius > 130 ? .75 : 1.5)) && (!this.only || s.tenants.some(this.only)));
       if (on && !s.people && !built) { s.people = new SiteLife(s, s.tenants, s.act, this.casts, .3); s.group.add(s.people.group); built = true; }
       if (on && !s.people) any = true;
       if (s.people?.step(dt, on, px, s.dim, calm)) any = true;
@@ -110,6 +105,14 @@ export class CityScene {
     return all;
   }
 
+  /** Show only the organizations a test lets through, or pass null for all. */
+  setOnly(test) {
+    this.only = test;
+    // Matching buildings rise out of the ground, which only reads as a highlight while there are not too many of them.
+    this.few = !!test && this.spots.filter(s => s.tenants.some(test)).length <= 140;
+    if (this.measure) this.placeSwarms();
+  }
+
   /** Show every organization as a ball of lights sized by a metric, or pass null to go back. */
   setMeasure(m) {
     this.measure = m;
@@ -118,8 +121,8 @@ export class CityScene {
     this.shared ??= new THREE.BufferAttribute(swarmPoints(65000), 4);
     const seen = new Set();
     for (const { s, l } of this.signs) {
-      const f = best(l.company, m.id); if (!f || seen.has(l.company.id)) continue; seen.add(l.company.id);
-      const n = Math.min(65000, Math.max(1, Math.round(f.value / m.per)));
+      const key = m.perSite ? s.id : l.company.id, f = seen.has(key) ? null : m.of(l.company, s); if (!f?.value) continue; seen.add(key);
+      const n = Math.min(65000, Math.max(1, Math.round((f.size ?? f.value) / m.per)));
       const geo = new THREE.BufferGeometry(); geo.setAttribute('dot4', this.shared); geo.setAttribute('position', this.shared); geo.setDrawRange(0, n);
       const mesh = this.add(new THREE.Points(geo, swarmMaterial(l.company.color)), 9);
       this.swarms.push({ s, l, m, mesh, fact: f, radius: Math.max(9, m.spread * Math.cbrt(n)), z: null, amt: 0, on: true, dim: 1 });
@@ -129,7 +132,9 @@ export class CityScene {
 
   /** Stack the balls so none overlap: small ones hang low, big ones float above. */
   placeSwarms() {
-    const placed = [], ok = w => w.on && (!this.industry || w.l.company.industries.includes(this.industry));
+    // A building's ball carries the sign of its first tenant that passes the filters.
+    for (const w of this.swarms) if (w.on && w.m.perSite) w.l = w.s.logos.find(l => !this.only || this.only(l.company)) ?? w.s.logos[0];
+    const placed = [], ok = w => w.on && (!this.only || this.only(w.l.company));
     for (const w of this.swarms.filter(ok).sort((a, b) => a.radius - b.radius)) {
       const [x, y, top] = w.s.roof; let z = top * .5 + w.radius + 45;
       for (let hit = true; hit;) { hit = false; for (const p of placed) { const gap = w.radius + p.r + 14, flat = Math.hypot(x - p.x, y - p.y); if (flat < gap && Math.abs(z - p.z) < Math.sqrt(gap * gap - flat * flat) - .01) { z = p.z + Math.sqrt(gap * gap - flat * flat); hit = true; } } }
@@ -164,7 +169,7 @@ export class CityScene {
 
     let moving = false;
     const ease = (from, to, rate) => { const n = from + (to - from) * (calm ? 1 : 1 - Math.exp(-dt * rate)); if (Math.abs(to - n) < .002 * Math.max(1, Math.abs(to))) return to; moving = true; return n; };
-    const sel = this.selected, ind = this.industry;
+    const sel = this.selected, ind = this.only;
     city.uFlat.value = ease(city.uFlat.value, this.measure && !sel ? .22 : ind && !sel ? .38 : 1, 3.5);
     city.uFar.value = smooth(16.2, 13.6, zoom);
     city.uDim.value = ease(city.uDim.value, sel || this.quiet ? .6 : this.measure ? .34 : ind ? .58 : 1, 4);
@@ -173,11 +178,11 @@ export class CityScene {
 
     let close = 512 * 2 ** zoom * this.unit > 1.6;
     for (const s of this.spots) {
-      const match = !ind || s.tenants.some(t => t.industries.includes(ind)), chosen = s === sel;
+      const match = !ind || s.tenants.some(ind), chosen = s === sel;
       s.px = pxCenter / Math.max(1e-6, wAt(s.roof[0], s.roof[1], s.roof[2]));
       const mid = wAt(s.roof[0], s.roof[1], s.top / 2 + s.lift);
       if (mid > 0 && pxCenter / mid > 1.6) close = true;
-      const goal = chosen ? RISE : ind && match && !sel && !this.measure ? clamp(36 / s.px, 30, 90) : 0;
+      const goal = chosen ? RISE : ind && this.few && match && !sel && !this.measure ? clamp(36 / s.px, 30, 90) : 0;
       if (calm) { s.lift = goal; s.speed = 0; }
       else {
         for (let i = 0, h = Math.min(dt, .05) / 4; i < 4; i++) { s.speed += ((goal - s.lift) * 26 - s.speed * 7.4) * h; s.lift += s.speed * h; }
@@ -210,7 +215,7 @@ export class CityScene {
     // Keep the window silhouettes moving, but only while some are close enough to see.
     if ((close || this.swarms.length) && !calm) { city.uTime.value += dt; moving = true; }
     this.swarms = this.swarms.filter(w => {
-      const show = w.on && (!ind || w.l.company.industries.includes(ind));
+      const show = w.on && (!ind || ind(w.l.company));
       w.amt = calm ? +show : clamp(w.amt + (show ? 1 : -1.6) * dt / 2.6); if (w.amt > 0 && w.amt < 1) moving = true;
       if (w.goal != null) w.z = ease(w.z, w.goal, 3);
       const u = w.mesh.material.uniforms; u.uHome.value.set(w.s.roof[0], w.s.roof[1], w.s.roof[2] * w.s.scale + w.s.lift); u.uCenter.value.set(w.s.roof[0], w.s.roof[1], w.z); u.uRadius.value = w.radius; u.uAmt.value = w.amt;
@@ -225,12 +230,12 @@ export class CityScene {
     const far = smooth(15.2, 13.2, zoom), small = W < 720 ? .78 : 1;
     // A shared tower shows its three main tenants; selecting it brings out all of them, side by side when there are many.
     for (const s of this.spots) {
-      const list = s === sel ? s.logos : s.logos.filter(l => !ind || l.company.industries.includes(ind)).slice(0, 3);
+      const list = s === sel ? s.logos : s.logos.filter(l => !ind || ind(l.company)).slice(0, 3);
       s.cols = s === sel ? list.length > 6 ? 3 : list.length > 3 ? 2 : 1 : 1; s.rows = Math.max(1, Math.ceil(list.length / s.cols)); s.base = list.at(-1) ?? s.logos.at(-1);
       for (const l of s.logos) { const k = list.indexOf(l); l.in = k >= 0; if (l.in) { l.row = k % s.rows; l.col = Math.floor(k / s.rows); } else { l.row ??= 0; l.col ??= 0; } }
     }
     for (const { s, l, i } of this.signs) {
-      const n = s.rows, a = l.company.logo.aspect, chosen = s === sel, match = !ind || l.company.industries.includes(ind);
+      const n = s.rows, a = l.company.logo.aspect, chosen = s === sel, match = !ind || ind(l.company);
       const flatH = Math.max(11, s.roof[3] * 2.15 / Math.hypot(1, a) / (s.logos.length > 1 ? 1.25 : 1));
       const raised = Math.max(s.sel, 1 - smooth(44, 82, flatH * s.px), sel ? 0 : clamp(s.lift / 30));
       const px = mix((l.company.rank < 14 ? 58 : 45) * mix(1, 1.12, far), s.cols > 1 ? 62 : s.logos.length > 1 ? 78 : 96, s.sel) * small / Math.sqrt(a) * (a > 1 ? 1.1 : 1);
@@ -275,7 +280,7 @@ export class CityScene {
       if (calm && (was !== l.climb || seen !== l.show)) moving = true;
       l.mesh.visible = l.show > .01;
       l.mesh.scale.setScalar(size2 * (.6 + .4 * l.show));
-      if (ball && ok && up1 > .8) this.labels.push({ x: sx, y: sy + size2 * s.px / 2, fact: ball.fact, id: l.company.id, big: ball.radius * s.px });
+      if (ball && ok && up1 > .8) this.labels.push({ x: sx, y: sy + size2 * s.px / 2, fact: ball.fact, unit: ball.m.unit, id: l.company.id, big: ball.radius * s.px });
       for (const m of l.mesh.material) m.opacity = l.show;
       if (l === s.base) {
         const on = raised * (match ? 1 : 0) * (sel && !chosen ? 0 : 1) * (this.measure && !sel || this.quiet ? 0 : 1);

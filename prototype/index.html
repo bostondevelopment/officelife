@@ -23,6 +23,7 @@
   <button id="linkBtn" class="plate" aria-pressed="false" aria-controls="linkTray"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="2.500"/><circle cx="19" cy="18" r="2.500"/><path d="M5.500 15.500C6 8 9 5 12 5s6 3 6.500 10.500"/></svg>Connections</button>
 </header>
 <section id="linkTray" hidden aria-label="Connections">
+  <div id="linkTools"></div>
   <div id="linkTypes" role="group" aria-label="Kinds of connection"></div>
   <form id="linkPath">
     <h2>How are these two connected?</h2>
@@ -39,9 +40,10 @@
   <input id="search" type="search" placeholder="Name, street or industry" aria-label="Search organizations" autocomplete="off">
   <div id="results"></div>
 </nav>
+<section id="filters" hidden aria-label="Filters"></section>
 <p id="legend" hidden></p>
 <div id="plainKey" hidden role="group" aria-label="Reasons"></div>
-<div id="chips" role="group" aria-label="Filter by industry"></div>
+<div id="dock"><div id="tags" hidden></div><div id="chips" role="group" aria-label="Filter by industry"></div></div>
 <section id="tour" hidden aria-label="Tour">
   <p id="tourText" aria-live="polite"></p>
   <div><span id="tourStep"></span><button id="tourBack">Back</button><button id="tourNext">Next</button><button id="tourEnd">End tour</button></div>
