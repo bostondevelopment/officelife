@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "envpartners",
+  "name": "Environmental Partners",
+  "industries": [
+    "services"
+  ],
+  "domain": "apexcos.com",
+  "founded": 1997,
+  "logo": {
+    "file": "envpartners.png",
+    "aspect": 1.18,
+    "source": "https://apexcos.com/wp-content/uploads/2021/02/cropped-apex-favicon-192x192.png"
+  },
+  "presences": [
+    {
+      "site": "quincy:envpartners",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://apexcos.com/contact-us"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

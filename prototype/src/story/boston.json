@@ -4,11 +4,11 @@
   "chapters": [
     {
       "id": "schools",
-      "title": "It started in a classroom",
-      "text": "Boston Latin opened in 1635 and is the oldest public school in the United States. Harvard followed a year later, and MIT in 1861.",
+      "title": "It started with colleges",
+      "text": "Harvard was founded in 1636 and is the oldest college in the United States. MIT followed in 1861, and research grew up around both.",
       "sources": [
-        "https://en.wikipedia.org/wiki/Boston_Latin_School",
-        "https://www.harvard.edu/about/"
+        "https://www.harvard.edu/about/",
+        "https://www.mit.edu/about/"
       ],
       "industries": [
         "education"

@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "archies",
+  "name": "Archbishop Williams High School",
+  "legalName": "Archbishop Williams High School",
+  "industries": [
+    "education"
+  ],
+  "domain": "awhs.org",
+  "founded": 1949,
+  "logo": {
+    "file": "archies.png",
+    "aspect": 1.06,
+    "source": "https://resources.finalsite.net/images/v1722293448/awhsorg/mfrfp9z36m2jcg3f5z60/favicon.ico",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "quincy:archies",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://aisne.org/schools/archbishop-williams-high-school/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Alumni include James McConville, who rose to be the 40th Chief of Staff of the U.S. Army.",
+      "source": "https://en.wikipedia.org/wiki/Archbishop_Williams_High_School"
+    }
+  ]
+}

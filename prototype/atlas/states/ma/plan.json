@@ -1,7 +1,7 @@
 {
  "state": "ma",
  "name": "Massachusetts",
- "made": "2026-12-26",
+ "made": "2026-12-27",
  "jobsYear": 2024,
  "jobs": 3648389,
  "people": 7029917,
@@ -26,7 +26,7 @@
    "noIndustry": [],
    "distance": 3,
    "busiest": 11814,
-   "after": 0.916,
+   "after": 0.927,
    "areas": [
     {
      "name": "Boston",
@@ -36,25 +36,15 @@
       "Milton"
      ],
      "center": [
-      -71.0622,
-      42.294
+      -71.0825,
+      42.2944
      ],
-     "jobs": 76655,
+     "jobs": 66229,
      "hot": [
-      [
-       -71.0348,
-       42.2758,
-       5474
-      ],
       [
        -71.0393,
        42.3152,
        5189
-      ],
-      [
-       -71.0375,
-       42.2794,
-       3181
       ],
       [
        -71.0525,
@@ -62,50 +52,19 @@
        2552
       ],
       [
-       -71.0327,
-       42.2776,
-       1670
-      ]
-     ]
-    },
-    {
-     "name": "Quincy",
-     "towns": [
-      "Quincy",
-      "Braintree",
-      "Weymouth",
-      "Hingham"
-     ],
-     "center": [
-      -70.9807,
-      42.2275
-     ],
-     "jobs": 70485,
-     "hot": [
-      [
-       -71.0278,
-       42.2269,
-       3234
+       -71.128,
+       42.3015,
+       1839
       ],
       [
-       -71.0277,
-       42.2212,
-       3097
+       -71.1309,
+       42.2969,
+       1801
       ],
       [
-       -71.0029,
-       42.2523,
-       2291
-      ],
-      [
-       -71.0329,
-       42.2042,
-       2172
-      ],
-      [
-       -71.0023,
-       42.2484,
-       2073
+       -71.056,
+       42.3073,
+       1266
       ]
      ]
     },
@@ -162,10 +121,10 @@
       "Milton"
      ],
      "center": [
-      -71.1722,
-      42.2224
+      -71.1723,
+      42.2223
      ],
-     "jobs": 46956,
+     "jobs": 46900,
      "hot": [
       [
        -71.1895,
@@ -198,9 +157,16 @@
    "territories": [
     "boston",
     "newton",
+    "quincy",
     "waltham"
    ],
-   "started": [],
+   "started": [
+    {
+     "id": "quincy",
+     "organizations": 42,
+     "target": 158
+    }
+   ],
    "towns": [
     {
      "id": "2502507000",
@@ -470,15 +436,12 @@
    "famous": [
     "PC World",
     "University of Massachusetts",
-    "National Fire Protection Association",
-    "Archdiocese of Boston",
     "Xiph.Org Foundation",
     "The Fletcher School of Law and Diplomacy",
     "United States Court of Appeals for the First Circuit",
     "WB Games Boston",
     "Ghost Story Games",
     "Earthwatch Institute",
-    "Stop & Shop",
     "Talbots",
     "iZotope",
     "ActBlue",
@@ -496,20 +459,20 @@
    ],
    "parts": {
     "jobs not on the map yet": 35.0,
-    "jobs in its best map area": 18.6,
+    "jobs in its best map area": 17.9,
     "a busy center": 8.3,
     "people": 15.0,
-    "famous names not on the map": 9.2,
+    "famous names not on the map": 8.2,
     "close to what we have": 9.8
    },
    "adjusted": null,
-   "score": 95.9,
+   "score": 94.2,
    "target": 565,
-   "status": "partly mapped",
+   "status": "in progress",
    "depth": "full",
    "order": 1,
    "wave": 1,
-   "reach": 0.342
+   "reach": 0.346
   },
   {
    "id": "worcester",
@@ -1100,7 +1063,7 @@
    "depth": "full",
    "order": 2,
    "wave": 1,
-   "reach": 0.389
+   "reach": 0.393
   },
   {
    "id": "burlington",
@@ -1448,7 +1411,7 @@
    "depth": "full",
    "order": 3,
    "wave": 1,
-   "reach": 0.438
+   "reach": 0.442
   },
   {
    "id": "springfield",
@@ -1990,7 +1953,7 @@
    "depth": "full",
    "order": 4,
    "wave": 1,
-   "reach": 0.487
+   "reach": 0.491
   },
   {
    "id": "brockton",
@@ -2013,7 +1976,7 @@
     "wholesale",
     "other services"
    ],
-   "distance": 29,
+   "distance": 14,
    "busiest": 7293,
    "after": 0.783,
    "areas": [
@@ -2066,10 +2029,10 @@
       "Avon"
      ],
      "center": [
-      -71.0831,
-      42.1527
+      -71.0841,
+      42.1522
      ],
-     "jobs": 39834,
+     "jobs": 39160,
      "hot": [
       [
        -71.1146,
@@ -2440,7 +2403,6 @@
     "Stone & Webster",
     "Rockport Company",
     "Judge Rotenberg Center",
-    "Clean Harbors",
     "Fuller Craft Museum",
     "LoJack",
     "Stonehill College",
@@ -2451,17 +2413,17 @@
     "jobs in its best map area": 16.6,
     "a busy center": 6.9,
     "people": 12.2,
-    "famous names not on the map": 9.5,
-    "close to what we have": 8.2
+    "famous names not on the map": 9.4,
+    "close to what we have": 9.2
    },
    "adjusted": null,
-   "score": 84.1,
+   "score": 85.0,
    "target": 215,
    "status": "to do",
    "depth": "full",
    "order": 5,
    "wave": 1,
-   "reach": 0.526
+   "reach": 0.53
   },
   {
    "id": "framingham",
@@ -2891,7 +2853,7 @@
    "depth": "full",
    "order": 6,
    "wave": 1,
-   "reach": 0.563
+   "reach": 0.567
   },
   {
    "id": "danvers",
@@ -3314,7 +3276,7 @@
    "depth": "full",
    "order": 7,
    "wave": 1,
-   "reach": 0.603
+   "reach": 0.607
   },
   {
    "id": "lowell",
@@ -3745,7 +3707,7 @@
    "depth": "full",
    "order": 8,
    "wave": 1,
-   "reach": 0.647
+   "reach": 0.651
   },
   {
    "id": "lawrence",
@@ -4047,7 +4009,7 @@
    "depth": "full",
    "order": 9,
    "wave": 2,
-   "reach": 0.673
+   "reach": 0.677
   },
   {
    "id": "milford",
@@ -4519,7 +4481,7 @@
    "depth": "full",
    "order": 10,
    "wave": 2,
-   "reach": 0.699
+   "reach": 0.703
   },
   {
    "id": "waltham",
@@ -4751,7 +4713,7 @@
    "depth": "full",
    "order": 11,
    "wave": 2,
-   "reach": 0.723
+   "reach": 0.727
   },
   {
    "id": "taunton",
@@ -4771,7 +4733,7 @@
    "noIndustry": [
     "wholesale"
    ],
-   "distance": 44,
+   "distance": 36,
    "busiest": 3649,
    "after": 0.846,
    "areas": [
@@ -5099,16 +5061,580 @@
     "a busy center": 5.0,
     "people": 11.0,
     "famous names not on the map": 3.7,
-    "close to what we have": 7.3
+    "close to what we have": 7.8
    },
    "adjusted": null,
-   "score": 68.3,
+   "score": 68.8,
    "target": 155,
    "status": "to do",
    "depth": "full",
    "order": 12,
    "wave": 2,
-   "reach": 0.744
+   "reach": 0.748
+  },
+  {
+   "id": "new-bedford",
+   "name": "New Bedford area",
+   "at": [
+    -70.9295,
+    41.6564
+   ],
+   "people": 178987,
+   "jobs": 67277,
+   "mapped": 0.0,
+   "variety": 0.839,
+   "knownFor": [
+    "manufacturing"
+   ],
+   "noIndustry": [],
+   "distance": 64,
+   "busiest": 4794,
+   "after": 0.936,
+   "areas": [
+    {
+     "name": "New Bedford",
+     "towns": [
+      "New Bedford",
+      "Fairhaven",
+      "Dartmouth"
+     ],
+     "center": [
+      -70.9298,
+      41.6451
+     ],
+     "jobs": 42905,
+     "hot": [
+      [
+       -70.9319,
+       41.6347,
+       2165
+      ],
+      [
+       -70.9383,
+       41.6266,
+       2026
+      ],
+      [
+       -70.9863,
+       41.6674,
+       1750
+      ],
+      [
+       -70.8826,
+       41.6557,
+       1694
+      ],
+      [
+       -70.88,
+       41.6479,
+       1272
+      ]
+     ]
+    },
+    {
+     "name": "Acushnet",
+     "towns": [
+      "New Bedford",
+      "Acushnet",
+      "Dartmouth"
+     ],
+     "center": [
+      -70.9455,
+      41.7095
+     ],
+     "jobs": 8621,
+     "hot": [
+      [
+       -70.9556,
+       41.7261,
+       1381
+      ],
+      [
+       -70.9785,
+       41.7048,
+       964
+      ],
+      [
+       -70.9379,
+       41.69,
+       463
+      ],
+      [
+       -70.9575,
+       41.6905,
+       393
+      ],
+      [
+       -70.9363,
+       41.7019,
+       356
+      ]
+     ]
+    },
+    {
+     "name": "Dartmouth",
+     "towns": [
+      "Dartmouth"
+     ],
+     "center": [
+      -71.0268,
+      41.6637
+     ],
+     "jobs": 7206,
+     "hot": [
+      [
+       -70.9997,
+       41.6296,
+       1379
+      ],
+      [
+       -70.9984,
+       41.6467,
+       1140
+      ],
+      [
+       -71.002,
+       41.6707,
+       1099
+      ],
+      [
+       -71.0058,
+       41.6415,
+       527
+      ],
+      [
+       -71.0076,
+       41.6457,
+       526
+      ]
+     ]
+    },
+    {
+     "name": "Mattapoisett",
+     "towns": [
+      "Mattapoisett",
+      "Marion",
+      "Fairhaven"
+     ],
+     "center": [
+      -70.789,
+      41.6879
+     ],
+     "jobs": 4240,
+     "hot": [
+      [
+       -70.7786,
+       41.7129,
+       469
+      ],
+      [
+       -70.8109,
+       41.6739,
+       378
+      ],
+      [
+       -70.7712,
+       41.7158,
+       366
+      ],
+      [
+       -70.7692,
+       41.7056,
+       350
+      ],
+      [
+       -70.7992,
+       41.672,
+       308
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500545000",
+     "name": "New Bedford",
+     "at": [
+      -70.9334,
+      41.6547
+     ],
+     "people": 101079,
+     "jobs": 34317,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500516425",
+     "name": "Dartmouth",
+     "at": [
+      -70.9872,
+      41.6394
+     ],
+     "people": 33783,
+     "jobs": 17100,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500522130",
+     "name": "Fairhaven",
+     "at": [
+      -70.8877,
+      41.646
+     ],
+     "people": 15924,
+     "jobs": 8486,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502339450",
+     "name": "Mattapoisett",
+     "at": [
+      -70.8099,
+      41.6658
+     ],
+     "people": 6508,
+     "jobs": 2187,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502338540",
+     "name": "Marion",
+     "at": [
+      -70.7668,
+      41.7107
+     ],
+     "people": 5347,
+     "jobs": 2122,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500500520",
+     "name": "Acushnet",
+     "at": [
+      -70.9091,
+      41.7013
+     ],
+     "people": 10559,
+     "jobs": 1785,
+     "mapped": 0.0
+    },
+    {
+     "id": "2502357600",
+     "name": "Rochester",
+     "at": [
+      -70.8257,
+      41.7662
+     ],
+     "people": 5717,
+     "jobs": 1259,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500726325",
+     "name": "Gosnold",
+     "at": [
+      -70.9008,
+      41.431
+     ],
+     "people": 70,
+     "jobs": 21,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Titleist",
+    "Acushnet Company"
+   ],
+   "parts": {
+    "jobs not on the map yet": 24.9,
+    "jobs in its best map area": 16.1,
+    "a busy center": 5.7,
+    "people": 10.5,
+    "famous names not on the map": 2.7,
+    "close to what we have": 6.1
+   },
+   "adjusted": null,
+   "score": 66.0,
+   "target": 130,
+   "status": "to do",
+   "depth": "full",
+   "order": 13,
+   "wave": 2,
+   "reach": 0.765
+  },
+  {
+   "id": "fall-river",
+   "name": "Fall River area",
+   "at": [
+    -71.1636,
+    41.7266
+   ],
+   "people": 170523,
+   "jobs": 66689,
+   "mapped": 0.0,
+   "variety": 0.83,
+   "knownFor": [
+    "transport and warehousing",
+    "retail",
+    "manufacturing"
+   ],
+   "noIndustry": [
+    "transport and warehousing"
+   ],
+   "distance": 58,
+   "busiest": 4812,
+   "after": 0.9,
+   "areas": [
+    {
+     "name": "Fall River",
+     "towns": [
+      "Fall River",
+      "Somerset",
+      "Swansea"
+     ],
+     "center": [
+      -71.1474,
+      41.7121
+     ],
+     "jobs": 39384,
+     "hot": [
+      [
+       -71.1512,
+       41.7074,
+       2431
+      ],
+      [
+       -71.146,
+       41.7096,
+       1922
+      ],
+      [
+       -71.1638,
+       41.693,
+       1534
+      ],
+      [
+       -71.1105,
+       41.7397,
+       1403
+      ],
+      [
+       -71.1708,
+       41.7255,
+       1317
+      ]
+     ]
+    },
+    {
+     "name": "Freetown",
+     "towns": [
+      "Fall River",
+      "Freetown",
+      "Somerset"
+     ],
+     "center": [
+      -71.0986,
+      41.7667
+     ],
+     "jobs": 8586,
+     "hot": [
+      [
+       -71.0971,
+       41.7598,
+       2075
+      ],
+      [
+       -71.1087,
+       41.7525,
+       1990
+      ],
+      [
+       -71.0871,
+       41.7785,
+       1689
+      ],
+      [
+       -71.0986,
+       41.7786,
+       581
+      ],
+      [
+       -71.1451,
+       41.7807,
+       527
+      ]
+     ]
+    },
+    {
+     "name": "Seekonk",
+     "towns": [
+      "Seekonk",
+      "Swansea"
+     ],
+     "center": [
+      -71.3086,
+      41.7907
+     ],
+     "jobs": 7690,
+     "hot": [
+      [
+       -71.3383,
+       41.8013,
+       698
+      ],
+      [
+       -71.3089,
+       41.78,
+       673
+      ],
+      [
+       -71.2635,
+       41.7692,
+       624
+      ],
+      [
+       -71.3236,
+       41.7946,
+       603
+      ],
+      [
+       -71.3319,
+       41.7983,
+       487
+      ]
+     ]
+    },
+    {
+     "name": "Westport",
+     "towns": [
+      "Westport",
+      "Fall River"
+     ],
+     "center": [
+      -71.1096,
+      41.6532
+     ],
+     "jobs": 4334,
+     "hot": [
+      [
+       -71.1577,
+       41.6714,
+       692
+      ],
+      [
+       -71.0944,
+       41.6213,
+       526
+      ],
+      [
+       -71.1598,
+       41.6658,
+       334
+      ],
+      [
+       -71.1034,
+       41.6655,
+       331
+      ],
+      [
+       -71.0624,
+       41.6533,
+       220
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500523000",
+     "name": "Fall River",
+     "at": [
+      -71.1436,
+      41.7073
+     ],
+     "people": 94000,
+     "jobs": 39351,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500560645",
+     "name": "Seekonk",
+     "at": [
+      -71.3242,
+      41.8174
+     ],
+     "people": 15531,
+     "jobs": 8165,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500568750",
+     "name": "Swansea",
+     "at": [
+      -71.2201,
+      41.7533
+     ],
+     "people": 17144,
+     "jobs": 5462,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500562430",
+     "name": "Somerset",
+     "at": [
+      -71.1578,
+      41.744
+     ],
+     "people": 18303,
+     "jobs": 5182,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500577570",
+     "name": "Westport",
+     "at": [
+      -71.0881,
+      41.6239
+     ],
+     "people": 16339,
+     "jobs": 4346,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500525240",
+     "name": "Freetown",
+     "at": [
+      -71.0458,
+      41.776
+     ],
+     "people": 9206,
+     "jobs": 4183,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Diocese of Fall River",
+    "Fall River Rovers"
+   ],
+   "parts": {
+    "jobs not on the map yet": 24.9,
+    "jobs in its best map area": 15.8,
+    "a busy center": 5.7,
+    "people": 10.4,
+    "famous names not on the map": 2.6,
+    "close to what we have": 6.5
+   },
+   "adjusted": null,
+   "score": 65.9,
+   "target": 130,
+   "status": "to do",
+   "depth": "full",
+   "order": 14,
+   "wave": 2,
+   "reach": 0.782
   },
   {
    "id": "leominster",
@@ -5567,573 +6093,9 @@
    "target": 150,
    "status": "to do",
    "depth": "full",
-   "order": 13,
-   "wave": 2,
-   "reach": 0.76
-  },
-  {
-   "id": "fall-river",
-   "name": "Fall River area",
-   "at": [
-    -71.1636,
-    41.7266
-   ],
-   "people": 170523,
-   "jobs": 66689,
-   "mapped": 0.0,
-   "variety": 0.83,
-   "knownFor": [
-    "transport and warehousing",
-    "retail",
-    "manufacturing"
-   ],
-   "noIndustry": [
-    "transport and warehousing"
-   ],
-   "distance": 66,
-   "busiest": 4812,
-   "after": 0.9,
-   "areas": [
-    {
-     "name": "Fall River",
-     "towns": [
-      "Fall River",
-      "Somerset",
-      "Swansea"
-     ],
-     "center": [
-      -71.1474,
-      41.7121
-     ],
-     "jobs": 39384,
-     "hot": [
-      [
-       -71.1512,
-       41.7074,
-       2431
-      ],
-      [
-       -71.146,
-       41.7096,
-       1922
-      ],
-      [
-       -71.1638,
-       41.693,
-       1534
-      ],
-      [
-       -71.1105,
-       41.7397,
-       1403
-      ],
-      [
-       -71.1708,
-       41.7255,
-       1317
-      ]
-     ]
-    },
-    {
-     "name": "Freetown",
-     "towns": [
-      "Fall River",
-      "Freetown",
-      "Somerset"
-     ],
-     "center": [
-      -71.0986,
-      41.7667
-     ],
-     "jobs": 8586,
-     "hot": [
-      [
-       -71.0971,
-       41.7598,
-       2075
-      ],
-      [
-       -71.1087,
-       41.7525,
-       1990
-      ],
-      [
-       -71.0871,
-       41.7785,
-       1689
-      ],
-      [
-       -71.0986,
-       41.7786,
-       581
-      ],
-      [
-       -71.1451,
-       41.7807,
-       527
-      ]
-     ]
-    },
-    {
-     "name": "Seekonk",
-     "towns": [
-      "Seekonk",
-      "Swansea"
-     ],
-     "center": [
-      -71.3086,
-      41.7907
-     ],
-     "jobs": 7690,
-     "hot": [
-      [
-       -71.3383,
-       41.8013,
-       698
-      ],
-      [
-       -71.3089,
-       41.78,
-       673
-      ],
-      [
-       -71.2635,
-       41.7692,
-       624
-      ],
-      [
-       -71.3236,
-       41.7946,
-       603
-      ],
-      [
-       -71.3319,
-       41.7983,
-       487
-      ]
-     ]
-    },
-    {
-     "name": "Westport",
-     "towns": [
-      "Westport",
-      "Fall River"
-     ],
-     "center": [
-      -71.1096,
-      41.6532
-     ],
-     "jobs": 4334,
-     "hot": [
-      [
-       -71.1577,
-       41.6714,
-       692
-      ],
-      [
-       -71.0944,
-       41.6213,
-       526
-      ],
-      [
-       -71.1598,
-       41.6658,
-       334
-      ],
-      [
-       -71.1034,
-       41.6655,
-       331
-      ],
-      [
-       -71.0624,
-       41.6533,
-       220
-      ]
-     ]
-    }
-   ],
-   "territories": [],
-   "started": [],
-   "towns": [
-    {
-     "id": "2500523000",
-     "name": "Fall River",
-     "at": [
-      -71.1436,
-      41.7073
-     ],
-     "people": 94000,
-     "jobs": 39351,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500560645",
-     "name": "Seekonk",
-     "at": [
-      -71.3242,
-      41.8174
-     ],
-     "people": 15531,
-     "jobs": 8165,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500568750",
-     "name": "Swansea",
-     "at": [
-      -71.2201,
-      41.7533
-     ],
-     "people": 17144,
-     "jobs": 5462,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500562430",
-     "name": "Somerset",
-     "at": [
-      -71.1578,
-      41.744
-     ],
-     "people": 18303,
-     "jobs": 5182,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500577570",
-     "name": "Westport",
-     "at": [
-      -71.0881,
-      41.6239
-     ],
-     "people": 16339,
-     "jobs": 4346,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500525240",
-     "name": "Freetown",
-     "at": [
-      -71.0458,
-      41.776
-     ],
-     "people": 9206,
-     "jobs": 4183,
-     "mapped": 0.0
-    }
-   ],
-   "famous": [
-    "Diocese of Fall River",
-    "Fall River Rovers"
-   ],
-   "parts": {
-    "jobs not on the map yet": 24.9,
-    "jobs in its best map area": 15.8,
-    "a busy center": 5.7,
-    "people": 10.4,
-    "famous names not on the map": 2.6,
-    "close to what we have": 6.0
-   },
-   "adjusted": null,
-   "score": 65.4,
-   "target": 130,
-   "status": "to do",
-   "depth": "full",
-   "order": 14,
-   "wave": 2,
-   "reach": 0.776
-  },
-  {
-   "id": "new-bedford",
-   "name": "New Bedford area",
-   "at": [
-    -70.9295,
-    41.6564
-   ],
-   "people": 178987,
-   "jobs": 67277,
-   "mapped": 0.0,
-   "variety": 0.839,
-   "knownFor": [
-    "manufacturing"
-   ],
-   "noIndustry": [],
-   "distance": 78,
-   "busiest": 4794,
-   "after": 0.936,
-   "areas": [
-    {
-     "name": "New Bedford",
-     "towns": [
-      "New Bedford",
-      "Fairhaven",
-      "Dartmouth"
-     ],
-     "center": [
-      -70.9298,
-      41.6451
-     ],
-     "jobs": 42905,
-     "hot": [
-      [
-       -70.9319,
-       41.6347,
-       2165
-      ],
-      [
-       -70.9383,
-       41.6266,
-       2026
-      ],
-      [
-       -70.9863,
-       41.6674,
-       1750
-      ],
-      [
-       -70.8826,
-       41.6557,
-       1694
-      ],
-      [
-       -70.88,
-       41.6479,
-       1272
-      ]
-     ]
-    },
-    {
-     "name": "Acushnet",
-     "towns": [
-      "New Bedford",
-      "Acushnet",
-      "Dartmouth"
-     ],
-     "center": [
-      -70.9455,
-      41.7095
-     ],
-     "jobs": 8621,
-     "hot": [
-      [
-       -70.9556,
-       41.7261,
-       1381
-      ],
-      [
-       -70.9785,
-       41.7048,
-       964
-      ],
-      [
-       -70.9379,
-       41.69,
-       463
-      ],
-      [
-       -70.9575,
-       41.6905,
-       393
-      ],
-      [
-       -70.9363,
-       41.7019,
-       356
-      ]
-     ]
-    },
-    {
-     "name": "Dartmouth",
-     "towns": [
-      "Dartmouth"
-     ],
-     "center": [
-      -71.0268,
-      41.6637
-     ],
-     "jobs": 7206,
-     "hot": [
-      [
-       -70.9997,
-       41.6296,
-       1379
-      ],
-      [
-       -70.9984,
-       41.6467,
-       1140
-      ],
-      [
-       -71.002,
-       41.6707,
-       1099
-      ],
-      [
-       -71.0058,
-       41.6415,
-       527
-      ],
-      [
-       -71.0076,
-       41.6457,
-       526
-      ]
-     ]
-    },
-    {
-     "name": "Mattapoisett",
-     "towns": [
-      "Mattapoisett",
-      "Marion",
-      "Fairhaven"
-     ],
-     "center": [
-      -70.789,
-      41.6879
-     ],
-     "jobs": 4240,
-     "hot": [
-      [
-       -70.7786,
-       41.7129,
-       469
-      ],
-      [
-       -70.8109,
-       41.6739,
-       378
-      ],
-      [
-       -70.7712,
-       41.7158,
-       366
-      ],
-      [
-       -70.7692,
-       41.7056,
-       350
-      ],
-      [
-       -70.7992,
-       41.672,
-       308
-      ]
-     ]
-    }
-   ],
-   "territories": [],
-   "started": [],
-   "towns": [
-    {
-     "id": "2500545000",
-     "name": "New Bedford",
-     "at": [
-      -70.9334,
-      41.6547
-     ],
-     "people": 101079,
-     "jobs": 34317,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500516425",
-     "name": "Dartmouth",
-     "at": [
-      -70.9872,
-      41.6394
-     ],
-     "people": 33783,
-     "jobs": 17100,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500522130",
-     "name": "Fairhaven",
-     "at": [
-      -70.8877,
-      41.646
-     ],
-     "people": 15924,
-     "jobs": 8486,
-     "mapped": 0.0
-    },
-    {
-     "id": "2502339450",
-     "name": "Mattapoisett",
-     "at": [
-      -70.8099,
-      41.6658
-     ],
-     "people": 6508,
-     "jobs": 2187,
-     "mapped": 0.0
-    },
-    {
-     "id": "2502338540",
-     "name": "Marion",
-     "at": [
-      -70.7668,
-      41.7107
-     ],
-     "people": 5347,
-     "jobs": 2122,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500500520",
-     "name": "Acushnet",
-     "at": [
-      -70.9091,
-      41.7013
-     ],
-     "people": 10559,
-     "jobs": 1785,
-     "mapped": 0.0
-    },
-    {
-     "id": "2502357600",
-     "name": "Rochester",
-     "at": [
-      -70.8257,
-      41.7662
-     ],
-     "people": 5717,
-     "jobs": 1259,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500726325",
-     "name": "Gosnold",
-     "at": [
-      -70.9008,
-      41.431
-     ],
-     "people": 70,
-     "jobs": 21,
-     "mapped": 0.0
-    }
-   ],
-   "famous": [
-    "Titleist",
-    "Acushnet Company"
-   ],
-   "parts": {
-    "jobs not on the map yet": 24.9,
-    "jobs in its best map area": 16.1,
-    "a busy center": 5.7,
-    "people": 10.5,
-    "famous names not on the map": 2.7,
-    "close to what we have": 5.3
-   },
-   "adjusted": null,
-   "score": 65.2,
-   "target": 130,
-   "status": "to do",
-   "depth": "full",
    "order": 15,
    "wave": 2,
-   "reach": 0.793
+   "reach": 0.797
   },
   {
    "id": "barnstable",
@@ -6155,7 +6117,7 @@
    "noIndustry": [
     "construction"
    ],
-   "distance": 102,
+   "distance": 86,
    "busiest": 4773,
    "after": 0.87,
    "areas": [
@@ -6528,19 +6490,19 @@
     "a busy center": 5.7,
     "people": 10.2,
     "famous names not on the map": 2.5,
-    "close to what we have": 3.8
+    "close to what we have": 4.8
    },
    "adjusted": {
     "points": 3,
     "why": "Job figures are averaged over quiet months, so they understate a summer economy of hotels, theaters and harbors."
    },
-   "score": 63.5,
+   "score": 64.5,
    "target": 125,
    "status": "to do",
    "depth": "full",
    "order": 16,
    "wave": 3,
-   "reach": 0.808
+   "reach": 0.812
   },
   {
    "id": "northampton",
@@ -7018,7 +6980,7 @@
    "depth": "full",
    "order": 17,
    "wave": 3,
-   "reach": 0.825
+   "reach": 0.829
   },
   {
    "id": "plymouth",
@@ -7039,7 +7001,7 @@
    "noIndustry": [
     "construction"
    ],
-   "distance": 58,
+   "distance": 41,
    "busiest": 3929,
    "after": 0.78,
    "areas": [
@@ -7302,16 +7264,16 @@
     "a busy center": 5.2,
     "people": 10.3,
     "famous names not on the map": 2.5,
-    "close to what we have": 6.5
+    "close to what we have": 7.5
    },
    "adjusted": null,
-   "score": 62.2,
+   "score": 63.2,
    "target": 120,
    "status": "to do",
    "depth": "full",
    "order": 18,
    "wave": 3,
-   "reach": 0.837
+   "reach": 0.841
   },
   {
    "id": "pittsfield",
@@ -7908,7 +7870,282 @@
    "depth": "full",
    "order": 19,
    "wave": 3,
-   "reach": 0.849
+   "reach": 0.853
+  },
+  {
+   "id": "falmouth",
+   "name": "Falmouth and Bourne area",
+   "at": [
+    -70.5776,
+    41.628
+   ],
+   "people": 68029,
+   "jobs": 25156,
+   "mapped": 0.0,
+   "variety": 0.847,
+   "knownFor": [
+    "arts and recreation",
+    "construction",
+    "government",
+    "retail"
+   ],
+   "noIndustry": [
+    "construction"
+   ],
+   "distance": 75,
+   "busiest": 2127,
+   "after": 0.949,
+   "areas": [
+    {
+     "name": "Falmouth",
+     "towns": [
+      "Falmouth"
+     ],
+     "center": [
+      -70.6004,
+      41.5678
+     ],
+     "jobs": 9577,
+     "hot": [
+      [
+       -70.6231,
+       41.5631,
+       973
+      ],
+      [
+       -70.595,
+       41.5618,
+       849
+      ],
+      [
+       -70.6209,
+       41.5595,
+       678
+      ],
+      [
+       -70.6362,
+       41.5601,
+       551
+      ],
+      [
+       -70.6032,
+       41.5552,
+       540
+      ]
+     ]
+    },
+    {
+     "name": "Mashpee",
+     "towns": [
+      "Mashpee",
+      "Falmouth"
+     ],
+     "center": [
+      -70.4913,
+      41.6236
+     ],
+     "jobs": 5209,
+     "hot": [
+      [
+       -70.4901,
+       41.6168,
+       1078
+      ],
+      [
+       -70.4983,
+       41.6567,
+       655
+      ],
+      [
+       -70.4933,
+       41.5997,
+       500
+      ],
+      [
+       -70.4909,
+       41.6215,
+       290
+      ],
+      [
+       -70.4612,
+       41.6315,
+       272
+      ]
+     ]
+    },
+    {
+     "name": "Bourne",
+     "towns": [
+      "Bourne"
+     ],
+     "center": [
+      -70.5584,
+      41.7628
+     ],
+     "jobs": 4659,
+     "hot": [
+      [
+       -70.588,
+       41.7323,
+       504
+      ],
+      [
+       -70.5357,
+       41.7996,
+       482
+      ],
+      [
+       -70.5961,
+       41.7414,
+       453
+      ],
+      [
+       -70.5798,
+       41.7445,
+       283
+      ],
+      [
+       -70.5384,
+       41.7891,
+       201
+      ]
+     ]
+    },
+    {
+     "name": "Falmouth",
+     "towns": [
+      "Falmouth",
+      "Bourne"
+     ],
+     "center": [
+      -70.6063,
+      41.6387
+     ],
+     "jobs": 2740,
+     "hot": [
+      [
+       -70.6183,
+       41.608,
+       378
+      ],
+      [
+       -70.6206,
+       41.6252,
+       289
+      ],
+      [
+       -70.5732,
+       41.6753,
+       213
+      ],
+      [
+       -70.5988,
+       41.621,
+       158
+      ],
+      [
+       -70.6028,
+       41.6133,
+       144
+      ]
+     ]
+    },
+    {
+     "name": "Bourne",
+     "towns": [
+      "Bourne"
+     ],
+     "center": [
+      -70.6013,
+      41.7066
+     ],
+     "jobs": 1694,
+     "hot": [
+      [
+       -70.6251,
+       41.7394,
+       322
+      ],
+      [
+       -70.5974,
+       41.7011,
+       171
+      ],
+      [
+       -70.5866,
+       41.6984,
+       154
+      ],
+      [
+       -70.5969,
+       41.694,
+       114
+      ],
+      [
+       -70.6053,
+       41.6848,
+       105
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2500123105",
+     "name": "Falmouth",
+     "at": [
+      -70.6061,
+      41.5731
+     ],
+     "people": 32517,
+     "jobs": 12770,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500107175",
+     "name": "Bourne",
+     "at": [
+      -70.5847,
+      41.7378
+     ],
+     "people": 20452,
+     "jobs": 7096,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500139100",
+     "name": "Mashpee",
+     "at": [
+      -70.4878,
+      41.6221
+     ],
+     "people": 15060,
+     "jobs": 5290,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Woods Hole Oceanographic Institution",
+    "Marine Biological Laboratory"
+   ],
+   "parts": {
+    "jobs not on the map yet": 19.3,
+    "jobs in its best map area": 10.1,
+    "a busy center": 3.7,
+    "people": 8.6,
+    "famous names not on the map": 3.2,
+    "close to what we have": 5.4
+   },
+   "adjusted": null,
+   "score": 50.3,
+   "target": 80,
+   "status": "to do",
+   "depth": "medium",
+   "order": 20,
+   "wave": 3,
+   "reach": 0.86
   },
   {
    "id": "greenfield",
@@ -8347,284 +8584,9 @@
    "target": 85,
    "status": "to do",
    "depth": "medium",
-   "order": 20,
-   "wave": 3,
-   "reach": 0.855
-  },
-  {
-   "id": "falmouth",
-   "name": "Falmouth and Bourne area",
-   "at": [
-    -70.5776,
-    41.628
-   ],
-   "people": 68029,
-   "jobs": 25156,
-   "mapped": 0.0,
-   "variety": 0.847,
-   "knownFor": [
-    "arts and recreation",
-    "construction",
-    "government",
-    "retail"
-   ],
-   "noIndustry": [
-    "construction"
-   ],
-   "distance": 92,
-   "busiest": 2127,
-   "after": 0.949,
-   "areas": [
-    {
-     "name": "Falmouth",
-     "towns": [
-      "Falmouth"
-     ],
-     "center": [
-      -70.6004,
-      41.5678
-     ],
-     "jobs": 9577,
-     "hot": [
-      [
-       -70.6231,
-       41.5631,
-       973
-      ],
-      [
-       -70.595,
-       41.5618,
-       849
-      ],
-      [
-       -70.6209,
-       41.5595,
-       678
-      ],
-      [
-       -70.6362,
-       41.5601,
-       551
-      ],
-      [
-       -70.6032,
-       41.5552,
-       540
-      ]
-     ]
-    },
-    {
-     "name": "Mashpee",
-     "towns": [
-      "Mashpee",
-      "Falmouth"
-     ],
-     "center": [
-      -70.4913,
-      41.6236
-     ],
-     "jobs": 5209,
-     "hot": [
-      [
-       -70.4901,
-       41.6168,
-       1078
-      ],
-      [
-       -70.4983,
-       41.6567,
-       655
-      ],
-      [
-       -70.4933,
-       41.5997,
-       500
-      ],
-      [
-       -70.4909,
-       41.6215,
-       290
-      ],
-      [
-       -70.4612,
-       41.6315,
-       272
-      ]
-     ]
-    },
-    {
-     "name": "Bourne",
-     "towns": [
-      "Bourne"
-     ],
-     "center": [
-      -70.5584,
-      41.7628
-     ],
-     "jobs": 4659,
-     "hot": [
-      [
-       -70.588,
-       41.7323,
-       504
-      ],
-      [
-       -70.5357,
-       41.7996,
-       482
-      ],
-      [
-       -70.5961,
-       41.7414,
-       453
-      ],
-      [
-       -70.5798,
-       41.7445,
-       283
-      ],
-      [
-       -70.5384,
-       41.7891,
-       201
-      ]
-     ]
-    },
-    {
-     "name": "Falmouth",
-     "towns": [
-      "Falmouth",
-      "Bourne"
-     ],
-     "center": [
-      -70.6063,
-      41.6387
-     ],
-     "jobs": 2740,
-     "hot": [
-      [
-       -70.6183,
-       41.608,
-       378
-      ],
-      [
-       -70.6206,
-       41.6252,
-       289
-      ],
-      [
-       -70.5732,
-       41.6753,
-       213
-      ],
-      [
-       -70.5988,
-       41.621,
-       158
-      ],
-      [
-       -70.6028,
-       41.6133,
-       144
-      ]
-     ]
-    },
-    {
-     "name": "Bourne",
-     "towns": [
-      "Bourne"
-     ],
-     "center": [
-      -70.6013,
-      41.7066
-     ],
-     "jobs": 1694,
-     "hot": [
-      [
-       -70.6251,
-       41.7394,
-       322
-      ],
-      [
-       -70.5974,
-       41.7011,
-       171
-      ],
-      [
-       -70.5866,
-       41.6984,
-       154
-      ],
-      [
-       -70.5969,
-       41.694,
-       114
-      ],
-      [
-       -70.6053,
-       41.6848,
-       105
-      ]
-     ]
-    }
-   ],
-   "territories": [],
-   "started": [],
-   "towns": [
-    {
-     "id": "2500123105",
-     "name": "Falmouth",
-     "at": [
-      -70.6061,
-      41.5731
-     ],
-     "people": 32517,
-     "jobs": 12770,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500107175",
-     "name": "Bourne",
-     "at": [
-      -70.5847,
-      41.7378
-     ],
-     "people": 20452,
-     "jobs": 7096,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500139100",
-     "name": "Mashpee",
-     "at": [
-      -70.4878,
-      41.6221
-     ],
-     "people": 15060,
-     "jobs": 5290,
-     "mapped": 0.0
-    }
-   ],
-   "famous": [
-    "Woods Hole Oceanographic Institution",
-    "Marine Biological Laboratory"
-   ],
-   "parts": {
-    "jobs not on the map yet": 19.3,
-    "jobs in its best map area": 10.1,
-    "a busy center": 3.7,
-    "people": 8.6,
-    "famous names not on the map": 3.2,
-    "close to what we have": 4.4
-   },
-   "adjusted": null,
-   "score": 49.3,
-   "target": 80,
-   "status": "to do",
-   "depth": "medium",
    "order": 21,
    "wave": 3,
-   "reach": 0.861
+   "reach": 0.865
   },
   {
    "id": "gloucester",
@@ -8793,7 +8755,7 @@
    "depth": "medium",
    "order": 22,
    "wave": 3,
-   "reach": 0.866
+   "reach": 0.869
   },
   {
    "id": "oak-bluffs",
@@ -8815,7 +8777,7 @@
    "noIndustry": [
     "construction"
    ],
-   "distance": 112,
+   "distance": 95,
    "busiest": 920,
    "after": 0.671,
    "areas": [
@@ -8938,16 +8900,16 @@
     "a busy center": 2.1,
     "people": 6.2,
     "famous names not on the map": 0.0,
-    "close to what we have": 3.2
+    "close to what we have": 4.2
    },
    "adjusted": null,
-   "score": 32.4,
+   "score": 33.4,
    "target": 45,
    "status": "to do",
    "depth": "light",
    "order": 23,
    "wave": 3,
-   "reach": 0.867
+   "reach": 0.871
   },
   {
    "id": "nantucket",
@@ -8969,7 +8931,7 @@
     "construction",
     "business support"
    ],
-   "distance": 147,
+   "distance": 130,
    "busiest": 1010,
    "after": 0.907,
    "areas": [
@@ -9034,16 +8996,16 @@
     "a busy center": 2.3,
     "people": 5.5,
     "famous names not on the map": 0.0,
-    "close to what we have": 1.0
+    "close to what we have": 2.1
    },
    "adjusted": null,
-   "score": 29.1,
+   "score": 30.2,
    "target": 40,
    "status": "to do",
    "depth": "light",
    "order": 24,
    "wave": 3,
-   "reach": 0.869
+   "reach": 0.873
   }
  ]
 }

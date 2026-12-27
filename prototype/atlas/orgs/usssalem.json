@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "usssalem",
+  "name": "US Naval Shipbuilding Museum (USS Salem)",
+  "legalName": "US Naval Shipbuilding Museum (USS Salem)",
+  "industries": [
+    "venue"
+  ],
+  "domain": "uss-salem.org",
+  "founded": 1993,
+  "presences": [
+    {
+      "site": "quincy:usssalem",
+      "role": "Museum ship",
+      "status": "open",
+      "rank": 60,
+      "source": "https://massachusetts250.org/listings/united-states-naval-shipbuilding-museum-uss-salem/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The Quincy-built cruiser USS Salem played the German Graf Spee in the 1956 film The Battle of the River Plate.",
+      "source": "https://en.wikipedia.org/wiki/USS_Salem_(CA-139)"
+    }
+  ]
+}

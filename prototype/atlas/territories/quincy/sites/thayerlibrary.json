@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "thayerlibrary",
+  "name": "798 Washington Street, Braintree",
+  "type": "library",
+  "address": "798 Washington Street, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0304fa02"
+    ]
+  }
+}

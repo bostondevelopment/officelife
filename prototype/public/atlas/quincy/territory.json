@@ -1,0 +1,1 @@
+{"id":"quincy","name":"Quincy","timezone":"America/New_York","origin":[-70.985,42.2295],"bbox":[-71.049,42.175,-70.921,42.284],"home":{"center":[-70.985,42.2295],"zoom":14,"pitch":60,"bearing":-18},"transit":null,"frame":{"mid":[0.0,2.6],"half":[5269.5,6060.1],"step":0.1950605725373095,"volumes":60825},"credits":["MassGIS"]}

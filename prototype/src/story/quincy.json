@@ -1,0 +1,205 @@
+{
+  "area": "quincy",
+  "title": "The businesses that power Quincy",
+  "chapters": [
+    {
+      "id": "quincy-money",
+      "title": "Banks and insurers",
+      "text": "Quincy Mutual has been in business here since 1851, and it owns Burgin Platner, an agency a Quincy mayor started in 1925. State Street and Arbella Insurance have offices in the city too.",
+      "industries": [
+        "bank",
+        "insurer"
+      ],
+      "sources": [
+        "https://agencychecklists.com/2026/01/03/quincy-mutual-to-mark-175th-anniversary-in-2026-78791/"
+      ],
+      "view": [
+        [
+          -71.0065,
+          42.243
+        ],
+        [
+          -70.9925,
+          42.251
+        ]
+      ]
+    },
+    {
+      "id": "quincy-brands",
+      "title": "A grocery giant’s home",
+      "text": "Stop & Shop began as a grocery in Boston’s North End in 1892. Today it and its parent, Ahold Delhaize USA, work from Quincy.",
+      "industries": [
+        "brand"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stop_%26_Shop"
+      ],
+      "view": [
+        [
+          -71.0104,
+          42.2459
+        ],
+        [
+          -70.9964,
+          42.2539
+        ]
+      ]
+    },
+    {
+      "id": "quincy-services",
+      "title": "Head offices",
+      "text": "The office parks by the highway hold SS&C, which started in its founder’s basement, the National Fire Protection Association, and MIB, begun in 1902 by the medical directors of 15 insurers. Granite and Clean Harbors are nearby.",
+      "industries": [
+        "services",
+        "software"
+      ],
+      "sources": [
+        "https://granitenet.com/granite-unveils-high-tech-customer-service-center-at-new-quincy-headquarters/",
+        "https://www.cleanharbors.com/about-us/history",
+        "https://www.ssctech.com/blog/40-years-of-building-technology-for-financial-services-and-healthcare"
+      ],
+      "view": [
+        [
+          -71.0335,
+          42.2237
+        ],
+        [
+          -71.0195,
+          42.2317
+        ]
+      ]
+    },
+    {
+      "id": "quincy-makers",
+      "title": "Working on the Fore River",
+      "text": "Twin Rivers restarted an old Procter & Gamble soap plant in 1994. Braintree runs its own electric utility, whose first manager, in 1893, was Thomas A. Watson.",
+      "industries": [
+        "manufacturing",
+        "energy"
+      ],
+      "sources": [
+        "https://oukosher.org/blog/ou-companies-speak/at-twin-rivers-technologies-ou-kosher-glycerin-is-now-in-production/",
+        "https://www.beld.com/history-of-beld/"
+      ],
+      "view": [
+        [
+          -70.9737,
+          42.235
+        ],
+        [
+          -70.9597,
+          42.2468
+        ]
+      ]
+    },
+    {
+      "id": "quincy-health",
+      "title": "Care close to home",
+      "text": "South Shore Health began after a doctor had to send his pregnant wife to Boston by trolley. Today it partners with Boston Children’s Hospital, and Manet has served Quincy since 1979.",
+      "industries": [
+        "health"
+      ],
+      "sources": [
+        "https://www.southshorehealth.org/about-us/news-media/news/humble-beginnings-regions-largest-health-system-south-shore-hospital",
+        "https://chcchronicles.org/node/9107"
+      ],
+      "view": [
+        [
+          -70.9543,
+          42.1754
+        ],
+        [
+          -70.9403,
+          42.1923
+        ]
+      ],
+      "uprightView": [
+        [
+          -70.9579,
+          42.1714
+        ],
+        [
+          -70.9499,
+          42.1794
+        ]
+      ]
+    },
+    {
+      "id": "quincy-connections",
+      "title": "Everyone knows someone",
+      "text": "Follow the lines out of Granite. Its chief executive, Rob Hale, and his family have given to hospitals in Boston, the South Shore YMCA and Quincy College’s graduates.",
+      "industries": [],
+      "links": "granite",
+      "sources": [],
+      "view": [
+        [
+          -71.038,
+          42.2522
+        ],
+        [
+          -70.9978,
+          42.275
+        ]
+      ],
+      "uprightView": [
+        [
+          -71.042,
+          42.271
+        ],
+        [
+          -71.034,
+          42.279
+        ]
+      ]
+    },
+    {
+      "id": "quincy-century",
+      "title": "A century at work",
+      "text": "All of these were already going in 1926. It is one of the ready-made views: each asks a question and sets the filters to answer it.",
+      "industries": [],
+      "preset": "founded=-1926",
+      "sources": [],
+      "view": [
+        [
+          -71.0106,
+          42.2479
+        ],
+        [
+          -70.9966,
+          42.2559
+        ]
+      ]
+    },
+    {
+      "id": "quincy-billion-dollar-club",
+      "title": "The billion-dollar club",
+      "text": "These bring in $1 billion or more a year, counted across the whole organization. The revenue filter is set for you; move it to try your own.",
+      "industries": [],
+      "figure": {
+        "id": "revenue",
+        "min": 1000000000
+      },
+      "sources": [],
+      "view": [
+        [
+          -71.0342,
+          42.2356
+        ],
+        [
+          -70.9725,
+          42.2768
+        ]
+      ],
+      "uprightView": [
+        [
+          -71.0382,
+          42.2728
+        ],
+        [
+          -71.0302,
+          42.2808
+        ]
+      ]
+    }
+  ]
+}

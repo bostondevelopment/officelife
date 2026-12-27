@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ssc",
+  "name": "30 Braintree Hill Park, Braintree",
+  "type": "office",
+  "address": "30 Braintree Hill Park, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "5212ed16"
+    ]
+  }
+}

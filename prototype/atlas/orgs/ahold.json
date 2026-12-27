@@ -1,0 +1,21 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ahold",
+  "name": "Ahold Delhaize USA",
+  "industries": [
+    "brand"
+  ],
+  "domain": "aholddelhaizeusa.com",
+  "presences": [
+    {
+      "site": "quincy:stopandshop",
+      "role": "Corporate office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.builtinboston.com/company/ahold-delhaize-usa/offices"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

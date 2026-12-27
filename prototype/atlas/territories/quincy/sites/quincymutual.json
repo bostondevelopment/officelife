@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "quincymutual",
+  "name": "57 Washington Street",
+  "type": "office",
+  "address": "57 Washington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3defd1a5"
+    ]
+  }
+}

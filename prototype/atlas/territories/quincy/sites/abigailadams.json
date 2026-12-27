@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "abigailadams",
+  "name": "180 Norton Street, Weymouth",
+  "type": "museum",
+  "address": "180 Norton Street, Weymouth",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1838d185"
+    ]
+  }
+}

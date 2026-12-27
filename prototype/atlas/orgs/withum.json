@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "withum",
+  "name": "Withum",
+  "industries": [
+    "services"
+  ],
+  "domain": "withum.com",
+  "logo": {
+    "file": "withum.png",
+    "aspect": 3.0,
+    "source": "https://www.withum.com/wp-content/uploads/2026/03/logo-1-1.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "quincy:withum",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.withum.com/our-locations/braintree-ma/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Withum's Braintree office grew from O'Connor & Drew, an accounting firm founded in 1949.",
+      "source": "https://www.withum.com/resources/oconnor-drew-joins-its-practice-with-withum"
+    }
+  ]
+}

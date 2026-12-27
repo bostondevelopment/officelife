@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "campanelli",
+  "name": "One Campanelli Drive, Braintree",
+  "type": "office",
+  "address": "One Campanelli Drive, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ca278272"
+    ]
+  }
+}

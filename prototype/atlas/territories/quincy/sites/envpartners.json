@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "envpartners",
+  "name": "1900 Crown Colony Drive, Suite 402",
+  "type": "office",
+  "address": "1900 Crown Colony Drive, Suite 402",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "3129998c"
+    ]
+  }
+}

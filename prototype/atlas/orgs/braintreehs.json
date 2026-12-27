@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "braintreehs",
+  "name": "Braintree High School",
+  "legalName": "Braintree High School",
+  "industries": [
+    "education"
+  ],
+  "domain": "braintreeschools.org",
+  "founded": 1858,
+  "logo": {
+    "file": "braintreehs.png",
+    "aspect": 1.0,
+    "source": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQe8R-2uhyWerMbxISk-myEQ1pvyYFsKMqAMR8AHqsZeW4BQ2pgh2D_e3sygagEXDWshB_iz-UqPMaTtHsoGYHcokJ0sUPnsK-NhL_63DpQAO-jXhWi-jb_-1JCs7wuPAggNo0JdqW3wwe0B4EcesINQPeBxFP9ELmtABP7fyU3mrofmqo7jR6N5HmRiv8houju5aCKLaiU0z_THxLB_oCa36Q"
+  },
+  "presences": [
+    {
+      "site": "quincy:braintreehs",
+      "role": "School",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/Braintree_High_School"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Alumnus Peter Kormann's 1976 bronze was the first individual Olympic medal for a US gymnast in 44 years.",
+      "source": "https://en.wikipedia.org/wiki/Peter_Kormann"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "quincycityhall",
+  "name": "1305 Hancock Street",
+  "type": "civic",
+  "address": "1305 Hancock Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "493e318e"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "quincycollege",
+  "name": "Quincy College",
+  "industries": [
+    "education"
+  ],
+  "domain": "quincycollege.edu",
+  "founded": 1958,
+  "logo": {
+    "file": "quincycollege.png",
+    "aspect": 2.36,
+    "source": "https://quincycollege.edu/"
+  },
+  "presences": [
+    {
+      "site": "quincy:quincycollege",
+      "role": "Campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.quincycollege.edu/about"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "students",
+      "value": 3500,
+      "approx": true,
+      "scope": "both campuses",
+      "scopeLevel": "system",
+      "asOf": "2026",
+      "source": "https://www.quincycollege.edu/about",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
+  "people": [
+    {
+      "name": "Richard DeCristofaro",
+      "title": "President",
+      "source": "https://www.quincycollege.edu/about",
+      "group": "leader",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Jessica Cherry",
+      "title": "Executive Vice President & General Counsel",
+      "group": "executive",
+      "source": "https://quincycollege.edu/about/president-leadership-team/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Quincy College's first classes met in 1956 at Coddington Elementary School, before it became a junior college in 1958.",
+      "source": "https://en.wikipedia.org/wiki/Quincy_College"
+    }
+  ]
+}

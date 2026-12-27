@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "quincycu",
+  "name": "100 Quincy Avenue",
+  "type": "office",
+  "address": "100 Quincy Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "da40dd73"
+    ]
+  }
+}

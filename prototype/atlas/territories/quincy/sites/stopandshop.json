@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "stopandshop",
+  "name": "1385 Hancock Street",
+  "type": "office",
+  "address": "1385 Hancock Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "0dfa2ba0"
+    ]
+  }
+}

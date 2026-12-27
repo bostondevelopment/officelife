@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "northquincyhs",
+  "name": "316 Hancock Street",
+  "type": "school",
+  "address": "316 Hancock Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b5cd0ace"
+    ]
+  }
+}

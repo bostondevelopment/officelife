@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "thayer",
+  "name": "745 Washington Street, Braintree",
+  "type": "school",
+  "address": "745 Washington Street, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "ab9eac0e"
+    ]
+  }
+}

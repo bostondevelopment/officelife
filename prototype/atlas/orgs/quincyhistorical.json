@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "quincyhistorical",
+  "name": "Quincy Historical Society",
+  "legalName": "Quincy Historical Society",
+  "industries": [
+    "venue"
+  ],
+  "domain": "quincyhistoricalsociety.org",
+  "founded": 1893,
+  "presences": [
+    {
+      "site": "quincy:quincyhistorical",
+      "role": "Museum and library",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.quincyhistory.org/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its home, Adams Academy, stands on John Hancock's birthplace, a spot John Adams picked for a school in 1822.",
+      "source": "https://en.wikipedia.org/wiki/Adams_Academy"
+    }
+  ]
+}

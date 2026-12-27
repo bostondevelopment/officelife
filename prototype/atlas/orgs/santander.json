@@ -17,6 +17,13 @@
       "status": "open",
       "rank": 30,
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=811830"
+    },
+    {
+      "site": "quincy:1-enterprise-drive",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://locations.santanderbank.com/ma/quincy/"
     }
   ],
   "facts": [

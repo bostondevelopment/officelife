@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "1776-heritage-drive",
+  "name": "1776 Heritage Drive",
+  "type": "office",
+  "address": "1776 Heritage Drive, Quincy, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e34ebce2"
+    ]
+  }
+}

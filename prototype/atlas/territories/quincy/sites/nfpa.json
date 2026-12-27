@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "nfpa",
+  "name": "1 Batterymarch Park",
+  "type": "office",
+  "address": "1 Batterymarch Park",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e59abad0"
+    ]
+  }
+}

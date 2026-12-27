@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "qatv",
+  "name": "88 Washington Street",
+  "type": "studio",
+  "address": "88 Washington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "45e4374f"
+    ]
+  }
+}

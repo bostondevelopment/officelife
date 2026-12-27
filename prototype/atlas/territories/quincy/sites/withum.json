@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "withum",
+  "name": "25 Braintree Hill Office Park, Suite 102, Braintree",
+  "type": "office",
+  "address": "25 Braintree Hill Office Park, Suite 102, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b944f66b"
+    ]
+  }
+}

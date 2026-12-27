@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "peabody",
+  "name": "The Peabody Companies",
+  "industries": [
+    "services"
+  ],
+  "domain": "peabodyproperties.com",
+  "founded": 1976,
+  "logo": {
+    "file": "peabody.png",
+    "aspect": 1.75,
+    "source": "https://res.cloudinary.com/g5-assets-cld/image/upload/x_33,y_26,h_307,w_546,c_crop/q_auto,f_auto,fl_lossy,g_center,h_180,w_320/g5/g5-c-5wq1x8clb-peabody-properties-inc/g5-cl-1n38j8zao3-peabody-properties-inc-braintree-ma/uploads/Logo_qj2cjm.png"
+  },
+  "presences": [
+    {
+      "site": "quincy:peabody",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://capeplymouthbusiness.com/?p=41616"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "news",
+      "text": "The Peabody Companies is marking 50 years in 2026 with a year of '50 Acts of Kindness' by staff and residents.",
+      "source": "https://capeplymouthbusiness.com/?p=41616",
+      "date": "2026-01"
+    }
+  ]
+}

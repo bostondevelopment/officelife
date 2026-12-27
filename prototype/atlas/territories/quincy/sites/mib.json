@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "mib",
+  "name": "50 Braintree Hill Park, Suite 400, Braintree",
+  "type": "office",
+  "address": "50 Braintree Hill Park, Suite 400, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6f700069"
+    ]
+  }
+}

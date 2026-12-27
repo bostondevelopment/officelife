@@ -16,6 +16,13 @@
       "status": "open",
       "rank": 4,
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=93751"
+    },
+    {
+      "site": "quincy:1776-heritage-drive",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.statestreet.com/us/en/asset-manager/contactus"
     }
   ],
   "facts": [

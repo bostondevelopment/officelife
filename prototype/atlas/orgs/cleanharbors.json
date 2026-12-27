@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cleanharbors",
+  "name": "Clean Harbors",
+  "industries": [
+    "services"
+  ],
+  "domain": "cleanharbors.com",
+  "founded": 1980,
+  "founders": {
+    "names": [
+      "Alan McKim"
+    ],
+    "source": "https://finviz.com/news/369098/clean-harbors-appoints-robert-willett-chairman-of-the-board"
+  },
+  "logo": {
+    "file": "cleanharbors.png",
+    "aspect": 2.98,
+    "source": "https://www.cleanharbors.com/themes/custom/clean_harbor/logo.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "quincy:cleanharbors",
+      "role": "Environmental services facility",
+      "status": "open",
+      "rank": 60,
+      "source": "https://cleanharbors.com/fr/node/866"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 6030837000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/822818/000082281826000009/0000822818-26-000009-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
+  "people": [
+    {
+      "name": "Eric Gerstenberg",
+      "title": "Co-Chief Executive Officer",
+      "group": "leader",
+      "source": "https://offshoresource.com/business-wire/clean-harbors-announces-eric-gerstenberg-as-ceo-mike-battles-to-retire-as-co-ceo-and-director-at-year-end",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Eric J. Dugas",
+      "title": "Executive Vice President and Chief Financial Officer",
+      "group": "executive",
+      "source": "https://ir.cleanharbors.com/corporate-governance/management",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Robert Willett",
+      "title": "Chairman of the Board",
+      "group": "board",
+      "source": "https://ir.cleanharbors.com/corporate-governance/board-of-directors",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Clean Harbors, now a North American environmental services company, began in 1980 as a four-person tank cleaning business.",
+      "source": "https://www.cleanharbors.com/about-us/history"
+    }
+  ]
+}

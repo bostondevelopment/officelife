@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cleanharbors",
+  "name": "1 Hill Avenue, Braintree",
+  "type": "factory",
+  "address": "1 Hill Avenue, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1895efc6"
+    ]
+  }
+}

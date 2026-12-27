@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "1-enterprise-drive",
+  "name": "1 Enterprise Drive",
+  "type": "office",
+  "address": "1 Enterprise Drive, Quincy, MA 02171",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6513b01c"
+    ]
+  }
+}

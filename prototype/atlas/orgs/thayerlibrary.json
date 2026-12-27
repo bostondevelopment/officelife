@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "thayerlibrary",
+  "name": "Thayer Public Library",
+  "legalName": "Thayer Public Library",
+  "industries": [
+    "venue",
+    "education"
+  ],
+  "domain": "braintreema.gov",
+  "founded": 1874,
+  "presences": [
+    {
+      "site": "quincy:thayerlibrary",
+      "role": "Town library",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.thayerpubliclibrary.org/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "A $30,000 bequest from General Sylvanus Thayer helped open Braintree's library in 1874.",
+      "source": "https://en.wikipedia.org/wiki/Thayer_Public_Library"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "dellbrook",
+  "name": "One Adams Place, 859 Willard Street",
+  "type": "office",
+  "address": "One Adams Place, 859 Willard Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "985e8178"
+    ]
+  }
+}

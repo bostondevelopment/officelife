@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "arbella",
+  "name": "Arbella Insurance Group",
+  "industries": [
+    "insurer"
+  ],
+  "domain": "arbella.com",
+  "founded": 1988,
+  "founders": {
+    "names": [
+      "John Donohue",
+      "Francis X. Bellotti"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Arbella_Insurance_Group"
+  },
+  "logo": {
+    "file": "arbella.png",
+    "aspect": 3.0,
+    "source": "https://www.arbella.com/themes/custom/arbella_site_studio/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "quincy:arbella",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://bankerandtradesman.com/foxrock-lands-arbella-hq-in-236k-sf-lease-deal/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "braintreehs",
+  "name": "128 Town Street, Braintree",
+  "type": "school",
+  "address": "128 Town Street, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "30af6275"
+    ]
+  }
+}

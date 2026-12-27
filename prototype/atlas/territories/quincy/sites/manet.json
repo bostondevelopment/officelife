@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "manet",
+  "name": "110 West Squantum Street",
+  "type": "office",
+  "address": "110 West Squantum Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "542c6430"
+    ]
+  }
+}

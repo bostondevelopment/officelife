@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "archies",
+  "name": "80 Independence Avenue, Braintree",
+  "type": "school",
+  "address": "80 Independence Avenue, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "a87a80c2"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/territory.schema.json",
+  "id": "quincy",
+  "name": "Quincy",
+  "parent": "Massachusetts",
+  "state": "ma",
+  "country": "US",
+  "timezone": "America/New_York",
+  "origin": [
+    -70.985,
+    42.2295
+  ],
+  "bbox": [
+    -71.049,
+    42.175,
+    -70.921,
+    42.284
+  ],
+  "home": {
+    "center": [
+      -70.985,
+      42.2295
+    ],
+    "zoom": 14,
+    "pitch": 60,
+    "bearing": -18
+  },
+  "buildings": {
+    "provider": "overture",
+    "release": "2026-12-16.0"
+  },
+  "parcels": {
+    "provider": "arcgis",
+    "url": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Property_Tax_Parcels/FeatureServer/0/query",
+    "addressField": "SITE_ADDR",
+    "credit": "MassGIS",
+    "page": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels"
+  },
+  "transit": null
+}

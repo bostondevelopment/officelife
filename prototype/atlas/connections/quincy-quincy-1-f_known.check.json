@@ -1,0 +1,14 @@
+[
+ {
+  "i": 0,
+  "from": "ahold",
+  "to": "stopandshop",
+  "verdict": "corrected",
+  "source": "https://www.bluebookservices.com/stop-shop-releases-2025-impact-report/",
+  "how": "opened page",
+  "new": {
+   "detail": "The Stop & Shop Supermarket Company is an Ahold Delhaize USA company.",
+   "source": "https://www.bluebookservices.com/stop-shop-releases-2025-impact-report/"
+  }
+ }
+]

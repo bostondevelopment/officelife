@@ -19,6 +19,13 @@
       "status": "open",
       "rank": 60,
       "source": "https://www.constellationenergy.com/about/locations/everett-lng-facility.html"
+    },
+    {
+      "site": "quincy:9-bridge-street",
+      "role": "Fore River Energy Center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.gridinfo.com/plant/fore-river-generating-station/55317"
     }
   ],
   "facts": [],

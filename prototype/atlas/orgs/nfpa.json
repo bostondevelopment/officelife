@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "nfpa",
+  "name": "National Fire Protection Association",
+  "industries": [
+    "services"
+  ],
+  "domain": "nfpa.org",
+  "founded": 1896,
+  "presences": [
+    {
+      "site": "quincy:nfpa",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://docinfofiles.nfpa.org/files/AboutTheCodes/1/1_A2026_FCC_FUN_SDagenda_06_25.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 115193294,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "December 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/41653090",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ross Ashley",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.securitysystemsnews.com/article/nfpa-board-names-ross-ashley-as-next-ceo-and-president",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "NFPA grew from a push to settle nine different sprinkler standards in use within 100 miles of Boston.",
+      "source": "https://en.wikipedia.org/wiki/National_Fire_Protection_Association"
+    }
+  ]
+}

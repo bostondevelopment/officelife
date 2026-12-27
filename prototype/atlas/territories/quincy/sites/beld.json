@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "beld",
+  "name": "150 Potter Road, Braintree",
+  "type": "office",
+  "address": "150 Potter Road, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "dcda7d7f"
+    ]
+  }
+}

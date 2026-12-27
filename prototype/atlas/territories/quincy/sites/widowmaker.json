@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "widowmaker",
+  "name": "220 Wood Road, Braintree",
+  "type": "factory",
+  "address": "220 Wood Road, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "cccac1b3"
+    ]
+  }
+}

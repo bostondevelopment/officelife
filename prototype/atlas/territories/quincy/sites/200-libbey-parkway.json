@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "200-libbey-parkway",
+  "name": "200 Libbey Parkway",
+  "type": "office",
+  "address": "200 Libbey Parkway, Weymouth, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4b5cc20f"
+    ]
+  }
+}

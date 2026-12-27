@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "jaycashman",
+  "name": "549 South Street",
+  "type": "office",
+  "address": "549 South Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7aca1f68"
+    ]
+  }
+}

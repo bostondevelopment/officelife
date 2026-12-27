@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "peabody",
+  "name": "536 Granite Street, Braintree",
+  "type": "office",
+  "address": "536 Granite Street, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "1ac37b43"
+    ]
+  }
+}

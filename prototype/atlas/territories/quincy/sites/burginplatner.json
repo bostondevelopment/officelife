@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "burginplatner",
+  "name": "14 Franklin Street",
+  "type": "office",
+  "address": "14 Franklin Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "51ffab4a"
+    ]
+  }
+}

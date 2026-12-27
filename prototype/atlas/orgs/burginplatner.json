@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "burginplatner",
+  "name": "Burgin Platner Insurance",
+  "industries": [
+    "insurer"
+  ],
+  "domain": "burginplatner.com",
+  "founded": 1925,
+  "presences": [
+    {
+      "site": "quincy:burginplatner",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.andovercompanies.com/agent-locator/burgin-platner-and-company-quincy"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Steve Cohen",
+      "title": "Agency President",
+      "group": "leader",
+      "source": "https://agencychecklists.com/2025/11/03/burgin-platner-acquires-walpoles-millis-insurance-agency-acting-as-herb-lewis-insurance-78070/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Thomas Burgin, a Quincy mayor, started the agency in 1925, and Nelford Platner joined him in 1930.",
+      "source": "https://agencychecklists.com/2017/11/14/burgin-platner-hurley-insurance-acquires-the-brendon-potter-insurance-agency-20817/"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "quincycu",
+  "name": "Quincy Credit Union",
+  "industries": [
+    "bank"
+  ],
+  "domain": "qcu.org",
+  "logo": {
+    "file": "quincycu.png",
+    "aspect": 1.86,
+    "source": "https://www.qcu.org/wp-content/themes/ncr-child-theme/images/logo.png"
+  },
+  "presences": [
+    {
+      "site": "quincy:quincycu",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.qcu.org/about-qcu/locations/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 31740273,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "December 2023",
+      "source": "https://990finder.com/042314232/",
+      "status": "corrected",
+      "checked": "2026-12-27"
+    }
+  ],
+  "people": [],
+  "stories": []
+}

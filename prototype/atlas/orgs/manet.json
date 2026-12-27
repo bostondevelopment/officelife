@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "manet",
+  "name": "Manet Community Health Center",
+  "industries": [
+    "health"
+  ],
+  "domain": "manetchc.org",
+  "founded": 1979,
+  "logo": {
+    "file": "manet.png",
+    "aspect": 1.12,
+    "source": "https://www.manetchc.org/wp-content/uploads/2020/01/favicon-01-300x300.png"
+  },
+  "presences": [
+    {
+      "site": "quincy:manet",
+      "role": "Administrative offices and health center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.manetchc.org/locations/"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "patients",
+      "value": 25000,
+      "approx": true,
+      "scope": "all sites, per year",
+      "scopeLevel": "system",
+      "asOf": "2025",
+      "source": "https://chcchronicles.org/node/9107",
+      "status": "corrected",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "revenue",
+      "value": 36183449,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2025",
+      "source": "https://impala.digital/public/profiles/04-2646695/financials/income-statement",
+      "status": "corrected",
+      "checked": "2026-12-27"
+    }
+  ],
+  "people": [
+    {
+      "name": "Cynthia H. Sierra",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.manetchc.org/about-us/board-of-directors/",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Marc Conroy",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.manetchc.org/about-us/leadership/",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Karman Lee",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.manetchc.org/about-us/leadership/",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Anita Christie",
+      "title": "Board President",
+      "group": "board",
+      "source": "https://www.manetchc.org/about-us/board-of-directors/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Manet began in 1979 with one site in Quincy's Houghs Neck and now serves nearly 25,000 people a year.",
+      "source": "https://chcchronicles.org/node/9107"
+    }
+  ]
+}

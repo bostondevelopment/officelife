@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "stopandshop",
+  "name": "Stop & Shop",
+  "industries": [
+    "brand"
+  ],
+  "domain": "stopandshop.com",
+  "founded": 1914,
+  "presences": [
+    {
+      "site": "quincy:stopandshop",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.builtinboston.com/company/ahold-delhaize-usa/offices"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Stop & Shop traces its roots to the Greenie Store, a grocery the Rabinowitz family opened in Boston's North End in 1892.",
+      "source": "https://en.wikipedia.org/wiki/Stop_%26_Shop"
+    }
+  ]
+}

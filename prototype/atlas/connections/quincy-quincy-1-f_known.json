@@ -1,0 +1,18 @@
+{
+ "checked": "2026-12-27",
+ "hubs": [],
+ "links": [
+  {
+   "from": "ahold",
+   "to": "stopandshop",
+   "type": "family",
+   "label": "owns",
+   "detail": "Stop & Shop is one of Ahold Delhaize's US supermarket brands.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://www.cbinsights.com/company/stop-shop",
+   "how": "search text only"
+  }
+ ]
+}

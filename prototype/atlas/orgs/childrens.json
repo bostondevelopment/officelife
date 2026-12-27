@@ -37,6 +37,13 @@
       "status": "open",
       "rank": 60,
       "source": "https://www.childrenshospital.org/locations/waltham"
+    },
+    {
+      "site": "quincy:200-libbey-parkway",
+      "role": "Outpatient center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.childrenshospital.org/locations/weymouth"
     }
   ],
   "domain": "childrenshospital.org",

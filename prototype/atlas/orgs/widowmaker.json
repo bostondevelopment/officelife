@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "widowmaker",
+  "name": "Widowmaker Brewing",
+  "legalName": "Widowmaker Brewing",
+  "industries": [
+    "brand"
+  ],
+  "domain": "widowmakerbrewing.com",
+  "founded": 2017,
+  "logo": {
+    "file": "widowmaker.png",
+    "aspect": 1.0,
+    "source": "https://www.widowmakerbrewing.com/uploads/b/855870f0-07de-11ea-b129-5fa88085ba40/Copy%20of%20Untitled%20(1).jpg",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "quincy:widowmaker",
+      "role": "Brewery and taproom",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.thebostoncalendar.com/events/taproom-social-at-widowmaker-brewing"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its home-brewing founders chose the name for the long hours spent away from their families working on recipes.",
+      "source": "https://bostonmagazine.com/?p=2336924"
+    }
+  ]
+}

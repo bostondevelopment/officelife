@@ -137,7 +137,11 @@ async function start() {
     if (await pages.start()) return;
     const spot = city.spots.find(x => x.id === wanted); if (spot) { select(spot); return; }
     // A visit to the plain map opens on the story; a link to a building, a view or a filter goes where it says.
-    if ((asked.has('tour') || [...asked.keys()].every(k => /^(utm_\w+|fbclid|gclid|msclkid)$/.test(k)) && !location.hash) && story.start(first.id, asked.get('tour'))) return;
+    if ((asked.has('tour') || [...asked.keys()].every(k => /^(utm_\w+|fbclid|gclid|msclkid)$/.test(k)) && !location.hash)) {
+      const area = story.areaOf(asked.get('tour')) ?? first.id;
+      if (area !== first.id) await areas.ensure(area).catch(e => console.error(e));
+      if (story.start(area, asked.get('tour'))) return;
+    }
     if (!view && !calm && !flying) map.flyTo({ ...home, duration: 5200, essential: true });
   }
 
@@ -372,7 +376,7 @@ async function start() {
         const east = apart([view[0][0], center[1]], [view[1][0], center[1]]), north = apart([center[0], view[0][1]], [center[0], view[1][1]]);
         const wide = east * Math.abs(Math.cos(turn)) + north * Math.abs(Math.sin(turn)), tall = (east * Math.abs(Math.sin(turn)) + north * Math.abs(Math.cos(turn))) * Math.cos(pitch * Math.PI / 180);
         const room = Math.min((innerWidth - pad.left - pad.right) / wide, Math.max(160, innerHeight - pad.top - pad.bottom) / tall) / 1000;
-        glide({ center, zoom: Math.min(15.6, Math.log2(room / 512 / city.unit)), pitch, bearing: home.bearing, elevation: 0, padding: pad }, 2600, settle);
+        glide({ center, zoom: Math.max(12.4, Math.min(15.6, Math.log2(room / 512 / city.unit))), pitch, bearing: home.bearing, elevation: 0, padding: pad }, 2600, settle);
         return;
       }
       const box = [0, 1].map(k => { const v = sites.map(s => s.at[k]).sort((a, b) => a - b), cut = Math.floor(v.length * .08); return [v[cut], v[v.length - 1 - cut]]; }), wide = !small();
@@ -393,7 +397,7 @@ async function start() {
       // The view in use may sit below the fold: bring it up, so it can be seen switched on.
       if (tab === 'views') setTimeout(() => { const tray = $('filters'), on = tray.querySelector('[data-act=view][aria-pressed=true]'); if (on) tray.scrollTop += on.getBoundingClientRect().top - tray.getBoundingClientRect().top - tray.clientHeight * .4; }, 250);
     },
-    finish: () => { glide({ ...home, elevation: 0, padding: FLAT }, 2200, settle); ui.open(); },
+    finish: area => { glide({ ...(known(area)?.home ?? home), elevation: 0, padding: FLAT }, 2200, settle); ui.open(); },
   });
 
   // ---- tour
@@ -415,7 +419,7 @@ async function start() {
   $('tourBtn').onclick = () => { if (story.has(here?.id)) { endTour(); story.start(here.id); $('tourNext').focus(); return; } const a = areas.live.get(here?.id); stops = (a?.info.tour ?? []).map(id => a.spots.find(x => x.id === id)).filter(Boolean); if (!stops.length) return; closeList(); tour(0); $('tourNext').focus(); };
   $('tourNext').onclick = () => { if (story.isOpen()) { story.next(); return; } if (stopAt >= stops.length) { endTour(); setMode('city'); $('tourBtn').focus(); } else tour(stopAt + 1); };
   $('tourBack').onclick = () => { if (story.isOpen()) { story.back(); return; } tour(Math.max(0, stopAt - 1)); if (!stopAt) $('tourNext').focus(); };
-  $('tourEnd').onclick = () => { if (story.end()) { glide({ ...home, elevation: 0, padding: FLAT }, 2200, settle); $('tourBtn').focus(); return; } endTour(); (city.selected ? $('close') : $('tourBtn')).focus(); };
+  $('tourEnd').onclick = () => { const toured = story.end(); if (toured) { glide({ ...(known(toured)?.home ?? home), elevation: 0, padding: FLAT }, 2200, settle); $('tourBtn').focus(); return; } endTour(); (city.selected ? $('close') : $('tourBtn')).focus(); };
   // Taking the wheel pauses the tour; Next picks it up again.
   for (const type of ['mousedown', 'touchstart', 'wheel']) map.on(type, () => clearTimeout(timer));
 

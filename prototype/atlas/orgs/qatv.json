@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "qatv",
+  "name": "Quincy Access Television",
+  "industries": [
+    "media"
+  ],
+  "domain": "qatv.org",
+  "founded": 1996,
+  "logo": {
+    "file": "qatv.png",
+    "aspect": 1.82,
+    "source": "https://images.squarespace-cdn.com/content/v1/6508bcaf76350a2a83f13c84/738579e8-f596-4dcc-b387-eabda590855d/QATV+Logo+with+Bevel+%26+Text.png?format=1500w"
+  },
+  "presences": [
+    {
+      "site": "quincy:qatv",
+      "role": "Studio",
+      "status": "open",
+      "rank": 60,
+      "source": "https://qatv.org/contact"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Quincy's community TV studio, formed in 1996, is part of the Thomas Crane Public Library complex.",
+      "source": "https://qatv.org/contact"
+    }
+  ]
+}

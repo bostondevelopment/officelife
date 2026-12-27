@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "southshoreymca",
+  "name": "South Shore YMCA",
+  "legalName": "South Shore YMCA",
+  "industries": [
+    "venue"
+  ],
+  "domain": "ssymca.org",
+  "logo": {
+    "file": "southshoreymca.png",
+    "aspect": 1.27,
+    "source": "https://ssymca-media-offload.s3.amazonaws.com/wp-content/uploads/2018/03/04032956/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "quincy:southshoreymca",
+      "role": "Hale Family YMCA branch",
+      "status": "open",
+      "rank": 60,
+      "source": "https://ssymca-media-offload.s3.amazonaws.com/wp-content/uploads/2025/12/01141305/2026-SSYMCA-Camp-Quirk-Guide_WEB.pdf"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Trevor Williams",
+      "title": "President & CEO",
+      "group": "leader",
+      "source": "https://ssymca.org/about/leadership/",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Serah Selmon",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://ssymca.org/about/leadership/",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Craig Schultze",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://ssymca.org/about/leadership/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stories": []
+}

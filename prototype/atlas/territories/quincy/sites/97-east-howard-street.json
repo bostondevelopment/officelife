@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "97-east-howard-street",
+  "name": "97 East Howard Street",
+  "type": "office",
+  "address": "97 East Howard Street, Quincy, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c71b6544"
+    ]
+  }
+}

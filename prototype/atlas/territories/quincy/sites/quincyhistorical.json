@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "quincyhistorical",
+  "name": "8 Adams Street",
+  "type": "museum",
+  "address": "8 Adams Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "eabcb323"
+    ]
+  }
+}

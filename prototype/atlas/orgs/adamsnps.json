@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "adamsnps",
+  "name": "Adams National Historical Park",
+  "legalName": "Adams National Historical Park",
+  "industries": [
+    "venue",
+    "government"
+  ],
+  "domain": "nps.gov",
+  "presences": [
+    {
+      "site": "quincy:quincycollege",
+      "role": "Visitor center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.nps.gov/adam/planyourvisit/2026-tour-season.htm"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Its 1873 Stone Library holds thousands of the Adams family's own books, beside the house where they lived.",
+      "source": "https://www.nps.gov/adam/learn/historyculture/places.htm"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "mib",
+  "name": "MIB Group",
+  "industries": [
+    "services",
+    "insurer"
+  ],
+  "domain": "mib.com",
+  "founded": 1902,
+  "logo": {
+    "file": "mib.png",
+    "aspect": 2.33,
+    "source": "https://mib.com/images_new/mib_logo_large.png",
+    "quality": "soft"
+  },
+  "presences": [
+    {
+      "site": "quincy:mib",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.mib.com/contact.html"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "MIB began in 1902, when the medical directors of 15 insurers teamed up to share underwriting information.",
+      "source": "https://mib.com/registrations/html/about_mib.html"
+    }
+  ]
+}

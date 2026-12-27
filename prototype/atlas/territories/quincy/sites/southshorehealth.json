@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "southshorehealth",
+  "name": "55 Fogg Road, Weymouth",
+  "type": "hospital",
+  "address": "55 Fogg Road, Weymouth",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9881b0a2"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "quincycityhall",
+  "name": "City of Quincy",
+  "legalName": "City of Quincy",
+  "industries": [
+    "government"
+  ],
+  "domain": "quincyma.gov",
+  "logo": {
+    "file": "quincycityhall.png",
+    "aspect": 3.0,
+    "source": "https://cms7files1.revize.com/quincyma2024/_assets_/images/logo.png"
+  },
+  "presences": [
+    {
+      "site": "quincy:quincycityhall",
+      "role": "City Hall",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.quincyma.gov/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Old City Hall, built in 1844, wears a Greek Revival temple front; its architect was Solomon Willard.",
+      "source": "https://en.wikipedia.org/wiki/Quincy_City_Hall"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "archboston",
+  "name": "66 Brooks Drive, Braintree",
+  "type": "office",
+  "address": "66 Brooks Drive, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "465365ae"
+    ]
+  }
+}

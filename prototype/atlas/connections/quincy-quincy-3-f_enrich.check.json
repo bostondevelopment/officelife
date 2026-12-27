@@ -1,0 +1,247 @@
+[
+ {
+  "i": 0,
+  "from": "cleanharbors",
+  "to": "southshorehealth",
+  "verdict": "confirmed",
+  "source": "https://www.southshorehealth.org/about-us/news-media/news/alan-mckim-pledges-historic-100000-sponsorship-south-shore-health-gala",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 1,
+  "from": "cleanharbors",
+  "to": "northeastern",
+  "verdict": "confirmed",
+  "source": "https://news.northeastern.edu/2022/10/27/alan-mckim-donation",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 2,
+  "from": "granite",
+  "to": "childrens",
+  "verdict": "confirmed",
+  "source": "https://cancerletter.com/in-brief/20180126_4f/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 3,
+  "from": "granite",
+  "to": "brigham",
+  "verdict": "confirmed",
+  "source": "https://cancerletter.com/in-brief/20180126_4f/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 4,
+  "from": "granite",
+  "to": "quincycollege",
+  "verdict": "confirmed",
+  "source": "https://quincycollege.edu/news/quincy-college-graduates-surprised-with-1000-gift-from-granite-ceo-rob-hale/",
+  "how": "opened page",
+  "new": {
+   "current": false
+  }
+ },
+ {
+  "i": 5,
+  "from": "granite",
+  "to": "southshoreymca",
+  "verdict": "confirmed",
+  "source": "https://fortune.com/2022/10/10/billionaire-rob-hale-donating-one-million-weekly-nonprofits/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 6,
+  "from": "southshorehealth",
+  "to": "childrens",
+  "verdict": "confirmed",
+  "source": "https://www.southshorehealth.org/about-us/news-media/news/south-shore-health-and-boston-childrens-hospital-expand-collaboration",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 7,
+  "from": "southshorehealth",
+  "to": "danafarber",
+  "verdict": "confirmed",
+  "source": "https://www.southshorehealth.org/cancer/about-our-cancer-center",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 8,
+  "from": "southshorehealth",
+  "to": "brigham",
+  "verdict": "confirmed",
+  "source": "https://www.southshorehealth.org/cancer/about-our-cancer-center",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 9,
+  "from": "stopandshop",
+  "to": "danafarber",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Stop & Shop's Triple Winner Game, begun in 1991, helped build the pediatric brain tumor clinic at Dana-Farber that carries its name."
+  },
+  "source": "https://prnewswire.com/news-releases/stop--shop-awarded-with-sidney-farber-medical-research-award-105175599.html",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "arbella",
+  "to": "danafarber",
+  "verdict": "confirmed",
+  "source": "https://www.dana-farber.org/newsroom/news-releases/2026/the-24th-annual-weeinesn-jimmy-fund-radio-telethon-presented-by-arbella-insurance-returns-to-fenway-park-to-strike-out-cancer-on-august-17-18",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 11,
+  "from": "arbella",
+  "to": "bruins",
+  "verdict": "corrected",
+  "new": {
+   "type": "partner",
+   "current": false
+  },
+  "source": "https://www.nhl.com/bruins/news/boston-bruins-announce-arbella-insurance-kid-captain-program-310613710",
+  "how": "opened page",
+  "note": "a paid sponsorship is not supplier-to-customer in this direction"
+ },
+ {
+  "i": 12,
+  "from": "quincymutual",
+  "to": "burginplatner",
+  "verdict": "confirmed",
+  "source": "https://agencychecklists.com/?p=20817",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 13,
+  "from": "quincycityhall",
+  "to": "quincycollege",
+  "verdict": "confirmed",
+  "source": "https://quincycollege.edu/policies/policy-2-02-1994-statute-establishing-a-new-board-of-governors/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 14,
+  "from": "quincycityhall",
+  "to": "cranelibrary",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://tcplquincy.org/about/trustees/"
+  },
+  "source": "https://tcplquincy.org/about/trustees/",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "cranelibrary",
+  "to": "qatv",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://qatv.org/directions"
+  },
+  "source": "https://qatv.org/directions",
+  "how": "opened page"
+ },
+ {
+  "i": 16,
+  "from": "thayer",
+  "to": "thayerlibrary",
+  "verdict": "corrected",
+  "new": {
+   "detail": "General Sylvanus Thayer's gifts gave Braintree both Thayer Academy and its first Thayer Public Library.",
+   "since": null
+  },
+  "source": "https://braintreehistoricalsociety9.wildapricot.org/page-1075259",
+  "how": "opened page",
+  "note": "page does not give 1871"
+ },
+ {
+  "i": 17,
+  "from": "archboston",
+  "to": "archies",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Richard Cushing, then Archbishop of Boston, founded Archbishop Williams High School in 1949 with the Sisters of Charity of Nazareth."
+  },
+  "source": "https://www.thebostonpilot.com/article.php?ID=198723",
+  "how": "opened page",
+  "note": "Cushing became cardinal in 1958"
+ },
+ {
+  "i": 18,
+  "from": "quincycollege",
+  "to": "emmanuel",
+  "verdict": "confirmed",
+  "source": "https://quincycollege.edu/news/quincy-emmanuel-colleges-form-admissions-agreement/",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 19,
+  "from": "rcc",
+  "to": "quincycollege",
+  "verdict": "confirmed",
+  "source": "https://rcc.mass.edu/explore/news-updates/rcc-and-quincy-college-agreement-creates-new-transfer-opportunities.html",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 20,
+  "from": "flatley",
+  "to": "wentworth",
+  "verdict": "confirmed",
+  "source": "https://wit.edu/news/flatley-foundation-creates-scholarship-fund-wentworth",
+  "how": "opened page",
+  "new": {}
+ },
+ {
+  "i": 21,
+  "from": "campanelli",
+  "to": "southshoreymca",
+  "verdict": "corrected",
+  "new": {
+   "label": "helped build a new Quincy facility for",
+   "detail": "Campanelli's consulting helped the South Shore YMCA build its new facility in Quincy.",
+   "current": false,
+   "until": "2014"
+  },
+  "source": "https://nerej.com/campanelli-joins-the-germantown-ymca-dove-inc-to-give-back-to-hundreds-of-quincy-south-shore-based-families-this-holiday-season",
+  "how": "opened page",
+  "note": "only source is from 2014"
+ },
+ {
+  "i": 22,
+  "from": "quincymutual",
+  "to": "southshoreymca",
+  "verdict": "confirmed",
+  "source": "https://nerej.com/south-shore-ymca-honors-dan-and-patty-demarco-at-its-a-taste-of-the-south-shore-fundraiser",
+  "how": "opened page",
+  "new": {
+   "current": false
+  }
+ },
+ {
+  "i": 23,
+  "from": "manet",
+  "to": "bmc",
+  "verdict": "corrected",
+  "new": {
+   "detail": "Manet is one of the community health centers in Boston HealthNet, a partnership that includes Boston Medical Center."
+  },
+  "source": "https://www.bu.edu/familymed/clinical-initiatives/boston-healthnet-community-partnerships/",
+  "how": "opened page"
+ }
+]

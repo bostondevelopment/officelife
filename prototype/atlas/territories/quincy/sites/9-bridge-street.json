@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "9-bridge-street",
+  "name": "9 Bridge Street",
+  "type": "office",
+  "address": "9 Bridge Street, Weymouth, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "05b1d8b8",
+      "a4035215"
+    ]
+  }
+}

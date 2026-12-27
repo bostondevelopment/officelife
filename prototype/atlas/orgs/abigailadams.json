@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "abigailadams",
+  "name": "Abigail Adams Birthplace",
+  "legalName": "Abigail Adams Birthplace",
+  "industries": [
+    "venue"
+  ],
+  "domain": "abigailadamsbirthplace.com",
+  "presences": [
+    {
+      "site": "quincy:abigailadams",
+      "role": "Historic house museum",
+      "status": "open",
+      "rank": 60,
+      "source": "https://massachusetts250.org/event/abigail-adams-birthplace-open-hours/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "In 1949 Abigail Adams's birthplace was sliced in half and trucked on flatbeds to its spot on Norton Street.",
+      "source": "https://savingplaces.org/stories/abigail-adams-birthplace-american-history-through-a-womans-eyes"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cranelibrary",
+  "name": "Thomas Crane Public Library",
+  "legalName": "Thomas Crane Public Library",
+  "industries": [
+    "venue",
+    "education"
+  ],
+  "domain": "tcplquincy.org",
+  "logo": {
+    "file": "cranelibrary.png",
+    "aspect": 3.0,
+    "source": "https://tcplquincy.org/wp-content/uploads/2026/01/TCPL-Logo-2026-Website-Header.png"
+  },
+  "presences": [
+    {
+      "site": "quincy:qatv",
+      "role": "Main library",
+      "status": "open",
+      "rank": 60,
+      "source": "https://tcplquincy.org/visit/locations/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Peter Tam",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://tcplquincy.org/about/trustees/",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Liberty Schaaf",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://tcplquincy.org/about/trustees/",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Julia Wu",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://tcplquincy.org/about/trustees/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Harper's Weekly called H. H. Richardson's building here the best village library in the United States.",
+      "source": "https://en.wikipedia.org/wiki/Thomas_Crane_Public_Library"
+    }
+  ]
+}

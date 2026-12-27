@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "flatley",
+  "name": "45 Braintree Hill Office Park, Braintree",
+  "type": "office",
+  "address": "45 Braintree Hill Office Park, Braintree",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "47289904"
+    ]
+  }
+}

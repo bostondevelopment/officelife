@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "arbella",
+  "name": "1100 Crown Colony Drive",
+  "type": "office",
+  "address": "1100 Crown Colony Drive",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "dfd21677"
+    ]
+  }
+}

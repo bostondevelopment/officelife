@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "twinrivers",
+  "name": "Twin Rivers Technologies",
+  "legalName": "Twin Rivers Technologies",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "twinriverstechnologies.com",
+  "founded": 1994,
+  "logo": {
+    "file": "twinrivers.png",
+    "aspect": 3.0,
+    "source": "https://www.twinriverstechnologies.com/wp-content/uploads/2024/03/logo-twinriverstechnologies.png"
+  },
+  "presences": [
+    {
+      "site": "quincy:twinrivers",
+      "role": "Headquarters and plant",
+      "status": "open",
+      "rank": 60,
+      "source": "https://twinriverstechnologies.com/contact-us/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Scott Chatlin",
+      "title": "President & CEO",
+      "group": "leader",
+      "source": "https://www.twinriverstechnologies.com/about-us/our-team/",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Hisham Bin Bakar",
+      "title": "CFO",
+      "group": "executive",
+      "source": "https://www.twinriverstechnologies.com/about-us/our-team/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It restarted an old Procter & Gamble soap plant in 1994 and took its name from the two rivers that meet there.",
+      "source": "https://oukosher.org/blog/ou-companies-speak/at-twin-rivers-technologies-ou-kosher-glycerin-is-now-in-production/"
+    }
+  ]
+}

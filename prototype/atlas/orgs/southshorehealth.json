@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "southshorehealth",
+  "name": "South Shore Health",
+  "industries": [
+    "health"
+  ],
+  "domain": "southshorehealth.org",
+  "founded": 1922,
+  "founders": {
+    "names": [
+      "George F. Emerson"
+    ],
+    "source": "https://www.southshorehealth.org/about-us/news-media/news/humble-beginnings-regions-largest-health-system-south-shore-hospital"
+  },
+  "logo": {
+    "file": "southshorehealth.png",
+    "aspect": 1.26,
+    "source": "https://d18unesthp5g3j.cloudfront.net/www.southshorehealth.org/assets/2018-09/img-footer-logo-2x_0.png"
+  },
+  "presences": [
+    {
+      "site": "quincy:southshorehealth",
+      "role": "Hospital",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.southshorehealth.org/locations/south-shore-hospital"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "It began after Dr. George Emerson had to send his pregnant wife to Boston by trolley and vowed to bring care closer to home.",
+      "source": "https://www.southshorehealth.org/about-us/news-media/news/humble-beginnings-regions-largest-health-system-south-shore-hospital"
+    }
+  ]
+}

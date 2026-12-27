@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "southshoreymca",
+  "name": "79 Coddington Street",
+  "type": "office",
+  "address": "79 Coddington Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6159d3a8"
+    ]
+  }
+}

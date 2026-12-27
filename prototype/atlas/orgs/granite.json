@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "granite",
+  "name": "Granite Telecommunications",
+  "industries": [
+    "services"
+  ],
+  "domain": "granitenet.com",
+  "founded": 2002,
+  "logo": {
+    "file": "granite.png",
+    "aspect": 2.22,
+    "source": "https://granitenet.com/wp-content/uploads/2024/01/Logo-Test.png"
+  },
+  "presences": [
+    {
+      "site": "quincy:granite",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://granitenet.com/granite-named-to-times-list-of-americas-best-private-companies-2026/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Rob Hale",
+      "title": "President and CEO",
+      "source": "https://granitenet.com/granite-unveils-high-tech-customer-service-center-at-new-quincy-headquarters/",
+      "group": "leader",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Granite started in Quincy in 2002 and in 2024 cut the ribbon on a 240,000-square-foot headquarters in its home city.",
+      "source": "https://granitenet.com/granite-unveils-high-tech-customer-service-center-at-new-quincy-headquarters/"
+    }
+  ]
+}

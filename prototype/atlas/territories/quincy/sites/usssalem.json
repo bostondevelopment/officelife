@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "usssalem",
+  "name": "549 South Street",
+  "type": "museum",
+  "address": "549 South Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "d6c5ae4d"
+    ]
+  }
+}

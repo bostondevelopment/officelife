@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "flatley",
+  "name": "The Flatley Company",
+  "industries": [
+    "services"
+  ],
+  "domain": "flatleyco.com",
+  "founded": 1959,
+  "logo": {
+    "file": "flatley.png",
+    "aspect": 3.0,
+    "source": "https://images.squarespace-cdn.com/content/v1/65f65b2cf9022b06af57154a/312a3b11-257c-4b31-80c8-fc3a380a036c/FlatleycoW.png?format=1500w"
+  },
+  "presences": [
+    {
+      "site": "quincy:flatley",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.flatleyco.com/about"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "John Roche",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.flatleyco.com/about",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Thomas J. Flatley started the family firm in 1959; it says it has developed, owned and managed over 24 million square feet.",
+      "source": "https://flatleyco.com/?p=15"
+    }
+  ]
+}

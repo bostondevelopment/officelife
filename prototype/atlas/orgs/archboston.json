@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "archboston",
+  "name": "Archdiocese of Boston",
+  "industries": [
+    "services"
+  ],
+  "domain": "bostoncatholic.org",
+  "founded": 1808,
+  "logo": {
+    "file": "archboston.png",
+    "aspect": 2.76,
+    "source": "https://files.ecatholic.com/32494/pictures/2022/12/BC_Logo3.png?t=1672150670000"
+  },
+  "presences": [
+    {
+      "site": "quincy:archboston",
+      "role": "Pastoral center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://gcatholic.org/dioceses/diocese/bost0.htm"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Boston became a diocese in 1808, with Jean-Louis Lefebvre de Cheverus as its first bishop.",
+      "source": "https://en.wikipedia.org/wiki/Roman_Catholic_Archdiocese_of_Boston"
+    }
+  ]
+}

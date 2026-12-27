@@ -116,6 +116,7 @@ export class Filters {
   // ---- what passes
   /** Whether an organization passes every filter, leaving out the one named (so its own counts do not collapse). */
   test(o, skip) {
+    if (this.held?.has(o.id)) return false; // the tour leaves some out while it shows
     for (const g of this.groups) if (g.id !== skip && g.set && !g.of(o).some(i => g.set.has(i))) return false;
     for (const r of this.ranges) if (r.id !== skip && r.range) {
       const v = r.values.get(o.id), [a, b] = r.range;
