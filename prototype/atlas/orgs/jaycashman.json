@@ -27,7 +27,49 @@
       "source": "https://www.jaycashman.com/contact"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 8,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www.jaycashman.com/careers/",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "employees",
+      "value": 1000,
+      "scope": "company, 'more than 1,000'",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www.jaycashman.com/about/",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "revenue",
+      "value": 500000000,
+      "scope": "company, 'reaching $500 million'",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www.jaycashman.com/about/",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "openings",
+      "value": 4,
+      "scope": "in Quincy and next door",
+      "scopeLevel": "territory",
+      "asOf": "27 December 2026",
+      "source": "https://www.jaycashman.com/careers/",
+      "status": "confirmed",
+      "checked": "2026-12-27",
+      "place": "quincy"
+    }
+  ],
   "people": [
     {
       "name": "Jay M. Cashman",

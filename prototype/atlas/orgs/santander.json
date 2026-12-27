@@ -48,6 +48,16 @@
       "source": "https://www.santanderus.com/wp-content/uploads/2026/03/Q425-SHUSA-Fixed-Income-Deck-Final-to-File.pdf",
       "checked": "2026-12-24",
       "status": "confirmed"
+    },
+    {
+      "metric": "openings",
+      "value": 177,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www.santandercareers.com/search-jobs",
+      "status": "confirmed",
+      "checked": "2026-12-27"
     }
   ],
   "people": [

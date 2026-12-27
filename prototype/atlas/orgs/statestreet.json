@@ -86,6 +86,17 @@
       "source": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000124/0000093751-26-000124-index.htm",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 3774,
+      "scope": "in Quincy",
+      "scopeLevel": "territory",
+      "asOf": "August 2024 (city official statement)",
+      "source": "https://cms7files1.revize.com/quincyma2024/Municipal%20Finance/N-25-04-15%20Quincy%20BAN%20Final%20OS%20(1).pdf",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "place": "quincy"
     }
   ],
   "people": [

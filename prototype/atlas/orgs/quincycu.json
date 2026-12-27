@@ -31,6 +31,27 @@
       "source": "https://990finder.com/042314232/",
       "status": "corrected",
       "checked": "2026-12-27"
+    },
+    {
+      "metric": "openings",
+      "value": 3,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://recruiting.paylocity.com/recruiting/jobs/All/6fc8d160-b7b8-4d09-bae3-b5088c70f450/Quincy-Credit-Union",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "openings",
+      "value": 1,
+      "scope": "in Quincy and next door",
+      "scopeLevel": "territory",
+      "asOf": "27 December 2026",
+      "source": "https://recruiting.paylocity.com/recruiting/jobs/All/6fc8d160-b7b8-4d09-bae3-b5088c70f450/Quincy-Credit-Union",
+      "status": "confirmed",
+      "checked": "2026-12-27",
+      "place": "quincy"
     }
   ],
   "people": [],

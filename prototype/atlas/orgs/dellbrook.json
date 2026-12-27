@@ -21,6 +21,14 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Mike Fish",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://www.dellbrook.com/annual-company-meeting-26/",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": []
 }

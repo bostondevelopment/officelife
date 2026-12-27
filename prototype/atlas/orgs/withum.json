@@ -21,8 +21,47 @@
       "source": "https://www.withum.com/our-locations/braintree-ma/"
     }
   ],
-  "facts": [],
-  "people": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 2400,
+      "scope": "worldwide",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www.withum.com/about/",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "revenue",
+      "value": 500000000,
+      "scope": "firm, 'over half a billion'",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www.withum.com/about/",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "openings",
+      "value": 11,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://withum.wd108.myworkdayjobs.com/wday/cxs/withum/CR_Career_Site/jobs",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
+  "people": [
+    {
+      "name": "Pat Walsh",
+      "title": "Managing Partner and CEO",
+      "group": "leader",
+      "source": "https://www.withum.com/our-people/patrick-j-walsh/",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

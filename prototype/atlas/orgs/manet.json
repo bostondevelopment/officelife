@@ -43,6 +43,27 @@
       "source": "https://impala.digital/public/profiles/04-2646695/financials/income-statement",
       "status": "corrected",
       "checked": "2026-12-27"
+    },
+    {
+      "metric": "openings",
+      "value": 17,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www.manetchc.org/careers/",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "openings",
+      "value": 12,
+      "scope": "in Quincy and next door",
+      "scopeLevel": "territory",
+      "asOf": "27 December 2026",
+      "source": "https://www.manetchc.org/careers/",
+      "status": "confirmed",
+      "checked": "2026-12-27",
+      "place": "quincy"
     }
   ],
   "people": [

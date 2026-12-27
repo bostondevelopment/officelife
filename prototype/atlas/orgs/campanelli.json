@@ -21,7 +21,29 @@
       "source": "https://www.campanelli.com/contact"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 2,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d877daa-a53d-4c44-8ded-002b8c536f30&ccId=19000101_000001&type=MP&lang=en_US",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "openings",
+      "value": 2,
+      "scope": "in Quincy and next door",
+      "scopeLevel": "territory",
+      "asOf": "27 December 2026",
+      "source": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d877daa-a53d-4c44-8ded-002b8c536f30&ccId=19000101_000001&type=MP&lang=en_US",
+      "status": "confirmed",
+      "checked": "2026-12-27",
+      "place": "quincy"
+    }
+  ],
   "people": [],
   "stories": [
     {

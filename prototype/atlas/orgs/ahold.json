@@ -15,7 +15,36 @@
       "source": "https://www.builtinboston.com/company/ahold-delhaize-usa/offices"
     }
   ],
-  "facts": [],
-  "people": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 224000,
+      "scope": "United States",
+      "scopeLevel": "world",
+      "asOf": "end of 2025",
+      "source": "https://media.aholddelhaize.com/media/um1hqw4v/annual-report-2025.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "revenue",
+      "value": 60000000000,
+      "scope": "U.S. brands net sales",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://media.aholddelhaize.com/media/um1hqw4v/annual-report-2025.pdf",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
+  "people": [
+    {
+      "name": "Claire Peters",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://theshelbyreport.com/2026/11/23/ahold-delhaize-usa-taps-giant-co-s-lupfer-as-chief-commercial-officer/",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": []
 }

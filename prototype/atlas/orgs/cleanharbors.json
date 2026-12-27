@@ -39,6 +39,16 @@
       "source": "https://www.sec.gov/Archives/edgar/data/822818/000082281826000009/0000822818-26-000009-index.htm",
       "status": "confirmed",
       "checked": "2026-12-27"
+    },
+    {
+      "metric": "openings",
+      "value": 1218,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://epyc.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CLH-US,limit=1",
+      "status": "confirmed",
+      "checked": "2026-12-27"
     }
   ],
   "people": [

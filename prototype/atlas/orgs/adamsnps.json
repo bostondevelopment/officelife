@@ -18,7 +18,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Marianne Peak",
+      "title": "Superintendent",
+      "group": "leader",
+      "source": "https://www.nps.gov/adam/learn/news/adams-national-historical-park-commemorates-veterans-day-with-special-programs-and-tours.htm",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

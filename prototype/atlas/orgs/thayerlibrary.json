@@ -19,7 +19,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Terri Stano",
+      "title": "Library Director",
+      "group": "leader",
+      "source": "https://braintreema.gov/DocumentCenter/View/17247",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

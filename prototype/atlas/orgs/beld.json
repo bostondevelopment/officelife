@@ -36,6 +36,13 @@
       "group": "board",
       "source": "https://www.beld.com/mlb/",
       "checked": "2026-12-27"
+    },
+    {
+      "name": "William G. Bottiggi",
+      "title": "General Manager",
+      "group": "leader",
+      "source": "https://www.beld.com/wp-content/uploads/2026/07/10T2-Advertisement.pdf",
+      "checked": "2026-12-27"
     }
   ],
   "stories": [

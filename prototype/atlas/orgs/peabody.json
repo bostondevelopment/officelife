@@ -21,8 +21,27 @@
       "source": "https://capeplymouthbusiness.com/?p=41616"
     }
   ],
-  "facts": [],
-  "people": [],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 37,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www2.appone.com/Search/Search.aspx?ServerVar=PeabodyPropertiesInc.appone.com&results=yes",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
+  "people": [
+    {
+      "name": "Melissa Fish-Crane",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://nerej.com/the-peabody-cos-launches-50-acts-of-kindness-campaign",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": [
     {
       "kind": "news",

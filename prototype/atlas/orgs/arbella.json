@@ -28,7 +28,58 @@
       "source": "https://bankerandtradesman.com/foxrock-lands-arbella-hq-in-236k-sf-lease-deal/"
     }
   ],
-  "facts": [],
-  "people": [],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 34,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://arbella.wd5.myworkdayjobs.com/Arbella",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "employees",
+      "value": 1100,
+      "scope": "in Quincy",
+      "scopeLevel": "territory",
+      "asOf": "August 2024 (city official statement)",
+      "source": "https://cms7files1.revize.com/quincyma2024/Municipal%20Finance/N-25-04-15%20Quincy%20BAN%20Final%20OS%20(1).pdf",
+      "status": "confirmed",
+      "checked": "2026-12-27",
+      "place": "quincy"
+    },
+    {
+      "metric": "openings",
+      "value": 16,
+      "scope": "in Quincy and next door",
+      "scopeLevel": "territory",
+      "asOf": "27 December 2026",
+      "source": "https://arbella.wd5.myworkdayjobs.com/Arbella",
+      "status": "confirmed",
+      "checked": "2026-12-27",
+      "place": "quincy"
+    },
+    {
+      "metric": "employees",
+      "value": 1100,
+      "scope": "in Quincy",
+      "scopeLevel": "world",
+      "asOf": "August 2024 (city official statement)",
+      "source": "https://cms7files1.revize.com/quincyma2024/Municipal%20Finance/N-25-04-15%20Quincy%20BAN%20Final%20OS%20(1).pdf",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
+  "people": [
+    {
+      "name": "Paul Brady",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://agencychecklists.com/2026/11/09/facts-figures-photos-from-the-2026-big-event-84418/",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": []
 }

@@ -17,7 +17,18 @@
       "source": "https://www.quincyhistory.org/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 164769,
+      "scope": "organization",
+      "scopeLevel": "world",
+      "asOf": "April 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/46053558",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
   "people": [],
   "stories": [
     {

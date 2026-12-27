@@ -21,8 +21,38 @@
       "source": "https://www.quincyma.gov/"
     }
   ],
-  "facts": [],
-  "people": [],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 9,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www.quincyma.gov/departments/human_resources/job_postings.php",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "openings",
+      "value": 9,
+      "scope": "in Quincy and next door",
+      "scopeLevel": "territory",
+      "asOf": "27 December 2026",
+      "source": "https://www.quincyma.gov/departments/human_resources/job_postings.php",
+      "status": "confirmed",
+      "checked": "2026-12-27",
+      "place": "quincy"
+    }
+  ],
+  "people": [
+    {
+      "name": "Thomas P. Koch",
+      "title": "Mayor",
+      "group": "leader",
+      "source": "https://www.wbur.org/news/2026/06/24/quincy-mayor-pay-raise-rejected",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

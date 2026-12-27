@@ -18,7 +18,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Margaret Laforest",
+      "title": "President",
+      "group": "leader",
+      "source": "https://am-quincy.castos.com/episodes/united-states-naval-and-shipbuilding-museum-july-17-2026",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

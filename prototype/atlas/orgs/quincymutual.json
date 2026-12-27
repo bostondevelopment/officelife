@@ -23,7 +23,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Gerald F. Cox",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://agencychecklists.com/2026/07/27/quincy-mutual-names-new-ceo-82932/",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": [
     {
       "kind": "news",

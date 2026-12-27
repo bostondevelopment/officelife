@@ -126,7 +126,7 @@ def measure(tid):
     return {"orgs": len(here), "work": work, "large": len(bs), "links": len(links), "industries": collections.Counter(i for o in here.values() for i in o["industries"][:1]), "names": {i["id"]: i["name"] for i in tax["industries"]},
             "rows": {"Largest 200 buildings explained %": round(100 * sum(b["why"] not in (None, "unknown") for b in top) / max(1, len(top))), "All large floor space explained %": round(100 * sum(b["gross"] for b in bs if b["why"] not in (None, "unknown")) / floor),
                      "Connections per organization": round(len(links) / n, 2), "Organizations with a connection %": round(100 * len(tied) / n), "With a leader %": share(lambda o: any(p["group"] == "leader" for p in o["people"])),
-                     "With a sourced number %": share(lambda o: bool(o["facts"])), "With a logo %": share(lambda o: "logo" in o), "With a story %": share(lambda o: bool(o.get("stories")))}}
+                     "With a sourced number %": share(lambda o: bool(o["facts"])), "With open jobs %": share(lambda o: any(f["metric"] in ("openings",) for f in o["facts"])), "With a headcount %": share(lambda o: any(f["metric"] in ("employees",) for f in o["facts"])), "With a money figure %": share(lambda o: any(f["metric"] in ("revenue", "operating-revenue", "raised", "market-value") for f in o["facts"])), "With a logo %": share(lambda o: "logo" in o), "With a story %": share(lambda o: bool(o.get("stories")))}}
 
 def score(tid, *more):
     like = more[more.index("--like") + 1] if "--like" in more else "boston"

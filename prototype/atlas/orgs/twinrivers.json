@@ -22,7 +22,18 @@
       "source": "https://twinriverstechnologies.com/contact-us/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 120,
+      "scope": "company, 'over 120'",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www.twinriverstechnologies.com/about-us/",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
   "people": [
     {
       "name": "Scott Chatlin",

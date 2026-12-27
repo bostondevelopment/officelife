@@ -21,7 +21,49 @@
       "source": "https://granitenet.com/granite-named-to-times-list-of-americas-best-private-companies-2026/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 34,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://myjobs.adp.com/granitecareers/cx/job-listing",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "employees",
+      "value": 2000,
+      "scope": "in Quincy",
+      "scopeLevel": "territory",
+      "asOf": "August 2024 (city official statement)",
+      "source": "https://cms7files1.revize.com/quincyma2024/Municipal%20Finance/N-25-04-15%20Quincy%20BAN%20Final%20OS%20(1).pdf",
+      "status": "confirmed",
+      "checked": "2026-12-27",
+      "place": "quincy"
+    },
+    {
+      "metric": "revenue",
+      "value": 1800000000,
+      "scope": "company",
+      "scopeLevel": "world",
+      "asOf": "September 2025",
+      "source": "https://www.granitenet.com/?p=10446",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "employees",
+      "value": 2000,
+      "scope": "in Quincy",
+      "scopeLevel": "world",
+      "asOf": "August 2024 (city official statement)",
+      "source": "https://cms7files1.revize.com/quincyma2024/Municipal%20Finance/N-25-04-15%20Quincy%20BAN%20Final%20OS%20(1).pdf",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
   "people": [
     {
       "name": "Rob Hale",

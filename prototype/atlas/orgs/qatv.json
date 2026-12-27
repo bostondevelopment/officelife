@@ -22,7 +22,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Jonathan Caliri",
+      "title": "Executive Director",
+      "group": "leader",
+      "source": "https://www.qatv.org/staff",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

@@ -22,7 +22,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Richard G. Henning",
+      "title": "Archbishop",
+      "group": "leader",
+      "source": "https://www.bc.edu/bc-web/centers/church21/events/past-events/Spring-2026/Archbishop-Richard-G--Henning---A-Conversation-on-Reconciliation.html",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

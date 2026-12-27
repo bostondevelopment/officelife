@@ -27,8 +27,27 @@
       "source": "https://www.southshorehealth.org/locations/south-shore-hospital"
     }
   ],
-  "facts": [],
-  "people": [],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 246,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://southshorehealth.wd5.myworkdayjobs.com/wday/cxs/southshorehealth/SSH_Careers/jobs",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    }
+  ],
+  "people": [
+    {
+      "name": "Allen L. Smith",
+      "title": "President and CEO",
+      "group": "leader",
+      "source": "https://www.southshorehealth.org/about-us/leadership/board-directors",
+      "checked": "2026-12-27"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

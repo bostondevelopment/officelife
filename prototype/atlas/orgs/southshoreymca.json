@@ -21,7 +21,39 @@
       "source": "https://ssymca-media-offload.s3.amazonaws.com/wp-content/uploads/2025/12/01141305/2026-SSYMCA-Camp-Quirk-Guide_WEB.pdf"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "openings",
+      "value": 37,
+      "scope": "all locations",
+      "scopeLevel": "world",
+      "asOf": "27 December 2026",
+      "source": "https://www.paycomonline.net/v4/ats/web.php/portal/AA43F324F7EBD14A81D4EAF4C743102B/career-page",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "revenue",
+      "value": 40156542,
+      "scope": "organization",
+      "scopeLevel": "world",
+      "asOf": "December 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42105881",
+      "status": "confirmed",
+      "checked": "2026-12-27"
+    },
+    {
+      "metric": "openings",
+      "value": 18,
+      "scope": "in Quincy and next door",
+      "scopeLevel": "territory",
+      "asOf": "27 December 2026",
+      "source": "https://www.paycomonline.net/v4/ats/web.php/portal/AA43F324F7EBD14A81D4EAF4C743102B/career-page",
+      "status": "confirmed",
+      "checked": "2026-12-27",
+      "place": "quincy"
+    }
+  ],
   "people": [
     {
       "name": "Trevor Williams",
