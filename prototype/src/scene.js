@@ -30,7 +30,7 @@ export class CityScene {
     this.scene = new THREE.Scene();
     this.camera = new THREE.Camera();
     this.camera.matrixAutoUpdate = false;
-    this.only = null; this.few = true; this.selected = null; this.measure = null; this.focus = null; // focus: the organization singled out in the selected building
+    this.only = null; this.all = false; this.few = true; this.selected = null; this.measure = null; this.focus = null; // focus: the organization singled out in the selected building
     this.view = new THREE.Matrix4(); this.inverse = new THREE.Matrix4(); this.eye = new THREE.Vector3(); this.near = new THREE.Vector4(0, 0, 0, 1);
     this.kinds = Object.fromEntries(industries.map(i => [i.id, i])); this.acts = Object.fromEntries(activities.map(a => [a.id, a])); this.casts = Object.fromEntries(casts.map(c => [c.id, c]));
     this.plates = {}; this.areas = []; this.spots = []; this.signs = []; this.swarms = []; this.fade = [0, 1]; // fade: map zooms between which the buildings appear
@@ -263,17 +263,25 @@ export class CityScene {
     const far = smooth(15.2, 13.2, zoom), small = W < 720 ? .78 : 1;
     // From afar a shared tower shows its three main tenants and a count of the rest. Up close, or when selected, it fans out to show every one.
     for (const s of this.shown) {
-      const all = s === sel ? s.logos : s.logos.filter(l => !ind || ind(l.company));
+      const all = s === sel ? s.logos : s.logos.filter(l => (!ind || ind(l.company)) && (!this.all || s.area.id === this.all));
       s.wide = !sel && !this.measure && all.length > 3 && s.px > (s.wide ? .62 : .72); s.fan = ease(s.fan, s.wide ? 1 : 0, 5); s.match = all.length;
       if (s.wide) s.gap = .22 + Math.max(...all.map(l => Math.sqrt(l.company.logo.aspect) * (l.company.logo.aspect > 1 ? 1.1 : 1)));
-      const list = s === sel || s.wide ? all : all.slice(0, 3);
+      const list = s === sel || s.wide || this.all ? all : all.slice(0, 3);
       s.cols = s === sel || s.wide ? list.length > 6 ? 3 : list.length > 3 ? 2 : 1 : 1; s.rows = Math.max(1, Math.ceil(list.length / s.cols)); s.base = list.at(-1) ?? s.logos.at(-1);
       for (const l of s.logos) { const k = list.indexOf(l); l.in = k >= 0; if (l.in) { l.row = k % s.rows; l.col = Math.floor(k / s.rows); } else { l.row ??= 0; l.col ??= 0; } }
     }
     // A fanned tower is placed as a group before its neighbours, so its signs keep their rows and the others climb around them.
     const signs = this.shown.length === this.spots.length ? this.signs : this.signs.filter(q => q.s.area.group.visible);
+    // In the tour the signs take the room there is: large where few buildings are on screen, small where they crowd.
+    // Counted from the buildings, not from where signs have ended up, so the size cannot chase itself.
+    let boost = 1;
+    if (this.all) {
+      const onScreen = signs.filter(({ s, l }) => { if (!l.in || (ind && !ind(l.company))) return false; const [x, y, z] = [s.roof[0], s.roof[1], s.roof[2]], w = wAt(x, y, z); return w > 0 && Math.abs((e[0] * x + e[4] * y + e[8] * z + e[12]) / w) < 1 && Math.abs((e[1] * x + e[5] * y + e[9] * z + e[13]) / w) < 1; }).length;
+      boost = clamp(Math.sqrt(W * H / Math.max(1, onScreen)) / 170, .68, W < 720 ? 1 : 1.3);
+    }
     for (const { s, l } of [...signs.filter(q => q.s.wide), ...signs.filter(q => !q.s.wide)]) {
       const lay = Math.max(s.sel, s.fan), n = s.rows, a = l.company.logo.aspect, chosen = s === sel, match = !ind || ind(l.company);
+      const tight = this.all && !chosen ? boost : 1;
       const flatH = Math.max(11, s.roof[3] * 2.15 / Math.hypot(1, a) / (s.logos.length > 1 ? 1.25 : 1));
       const raised = Math.max(lay, 1 - smooth(44, 82, flatH * s.px), sel ? 0 : clamp(s.lift / 30));
       const px = mix((l.company.rank < 14 ? 58 : 45) * mix(1, 1.12, far), s.cols > 1 ? 62 : s.logos.length > 1 ? 78 : 96, s.sel) * small / Math.sqrt(a) * (a > 1 ? 1.1 : 1);
@@ -288,10 +296,10 @@ export class CityScene {
       P.z = mix(P.z, anchor + size * .85, raised);
       const even = size * Math.sqrt(a) / (a > 1 ? 1.1 : 1), step1 = mix(size * 1.16, even * 1.16, lay), side = (l.col - (s.cols - 1) / 2) * even * mix(2.05, s.gap ?? 2.05, s.fan) * raised;
       l.up = ease(l.up ?? n - 1 - l.row, Math.max(0, n - 1 - l.row), 7); l.side = ease(l.side ?? 0, side, 7);
-      P.addScaledVector(up, l.up * step1 * raised).addScaledVector(right, l.side);
+      P.addScaledVector(up, l.up * step1 * tight * raised).addScaledVector(right, l.side * tight);
       // Where the sign would sit without climbing. Crowding is judged from here, so a sign's own movement never changes the answer.
-      const w0 = wAt(P.x, P.y, P.z), sy0 = (.5 - (e[1] * P.x + e[5] * P.y + e[9] * P.z + e[13]) / w0 * .5) * H;
-      P.addScaledVector(up, l.climb * size * raised);
+      const w0 = wAt(P.x, P.y, P.z), sy0 = (.5 - (e[1] * P.x + e[5] * P.y + e[9] * P.z + e[13]) / w0 * .5) * H, sx0 = ((e[0] * P.x + e[4] * P.y + e[8] * P.z + e[12]) / w0 * .5 + .5) * W;
+      P.addScaledVector(up, l.climb * size * tight * raised).addScaledVector(right, (l.shift ?? 0) / s.px * raised); // the beam ends at the sign, so it leans with it
       const ball = balls.get(l), up1 = this.measure && !sel ? ease(l.ball || 0, ball ? 1 : 0, 3) : ease(l.ball || 0, 0, 5); l.ball = up1;
       let size2 = size;
       if (up1 > 0 && ball) { const reach = pxCenter / Math.max(1e-6, wAt(s.roof[0], s.roof[1], ball.z)); size2 = mix(size, clamp(ball.radius * reach * .55, 20, 74) * small / Math.sqrt(a) / reach, up1); P.lerp(V.set(s.roof[0], s.roof[1], ball.z).addScaledVector(toward, ball.radius), up1); }
@@ -300,33 +308,44 @@ export class CityScene {
 
       // The more important sign wins when two would overlap on screen.
       const w = wAt(P.x, P.y, P.z), sx = ((e[0] * P.x + e[4] * P.y + e[8] * P.z + e[12]) / w * .5 + .5) * W, sy = (.5 - (e[1] * P.x + e[5] * P.y + e[9] * P.z + e[13]) / w * .5) * H;
-      const hw = size * a * s.px / 2 + 3, hh = size * s.px / 2 + 3;
+      const hw = size * tight * a * s.px / 2 + 3, hh = size * tight * s.px / 2 + 3;
       let ok = w > 0 && veil > .6 && (l.in || !!ball) && (match || chosen) && (!sel || chosen) && (!this.measure || !!sel || !!ball) && !this.quiet;
-      let climb = 0;
+      let climb = 0, nudge = 0;
       if (ok && raised > .35 && !chosen && up1 < .5) {
-        const held = l.goal ?? 0, most = s.px > .72 ? 8.8 : 4.4;
-        // Crowded signs climb a taller post; taller still up close, so only the hopeless cases hide.
-        const step = size * s.px, base = sy0, hit = (c, slack = 0) => placed.some(q => Math.abs(q.x - sx) < q.w + hw - slack && Math.abs(q.y - (base - c * step)) < q.h + hh - slack);
-        while (climb <= most && hit(climb)) climb += .55;
-        ok = climb <= most; if (!ok) climb = 0;
-        // Stay put when the current height still works, so signs do not hop about.
-        if (held <= most && Math.abs(held - climb) < 1.7 && !hit(held, 7)) { climb = held; ok = true; }
-        if (ok) placed.push({ x: sx, y: base - climb * step, w: hw, h: hh });
+        const held = l.goal ?? 0, lean0 = l.lean ?? 0, most = this.all ? 30 : s.px > .72 ? 8.8 : 4.4;
+        // Crowded signs climb a taller post, but never past the bar at the top of the screen: then they lean out to one side instead.
+        // Every place is judged from where the sign started (sx0, base), never from where it has moved to, or it would chase itself.
+        const step = size * tight * s.px, base = sy0, roof = W < 720 ? 66 : 76, cap = clamp((base - hh - roof) / step, 0, most);
+        const hit = (c, dx, slack = 0) => placed.some(q => Math.abs(q.x - sx0 - dx) < q.w + hw - slack && Math.abs(q.y - (base - c * step)) < q.h + hh - slack);
+        // Stay put while the current place still works, so signs do not hop about.
+        if (l.at && held <= cap + .6 && !hit(held, lean0, 7)) { climb = held; nudge = lean0; }
+        else {
+          let best = Infinity;
+          for (const k of this.all ? [0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5] : [0, 1, -1, 2, -2, 3, -3]) {
+            const dx = k * hw * 1.35, lean = Math.abs(dx) * 1.6; if (lean >= best) continue;
+            let c = 0; while (c <= cap && hit(c, dx)) c += .55;
+            if (c <= cap && lean + c * step < best) { best = lean + c * step; climb = c; nudge = dx; }
+          }
+          ok = best < Infinity;
+          // In the tour every organization is shown, so with no free place left it goes straight up as far as it may.
+          if (!ok && this.all) { ok = true; climb = cap; nudge = 0; } // rare: nothing free anywhere
+        }
+        if (ok) placed.push({ x: sx0 + nudge, y: base - climb * step, w: hw, h: hh }); else { climb = 0; nudge = 0; }
       } else if (ok && raised > .35 && up1 < .5) placed.push({ x: sx, y: sy, w: hw, h: hh });
-      const was = l.climb, seen = l.show; l.goal = climb;
-      l.climb = ease(l.climb, climb, 7);
-      l.show = ease(l.show, ok ? 1 : 0, 9); l.at = ok && raised > .6 ? [sx + hw - 3, sy - hh + 3] : null;
+      const was = l.climb, seen = l.show; l.goal = climb; l.lean = nudge;
+      l.climb = ease(l.climb, climb, 7); l.shift = ease(l.shift ?? 0, nudge, 7);
+      l.show = ease(l.show, ok ? 1 : 0, 9); l.at = ok && raised > .6 ? [sx + hw - 3, sy - hh + 3] : null; l.box = ok ? [sx, sy, hw - 3, hh - 3] : null; // box: where it is drawn, for tests
       if (calm && (was !== l.climb || seen !== l.show)) moving = true;
       l.mesh.visible = l.show > .01;
       // In a shared building, the chosen organization's sign stands out and the others step back.
       const only = chosen && s.logos.length > 1 ? this.focus : null; l.tone = ease(l.tone ?? 1, only && l.company.id !== only ? .3 : 1, 7); l.pop = ease(l.pop ?? 0, only === l.company.id ? 1 : 0, 7);
-      l.mesh.scale.setScalar(size2 * (.6 + .4 * l.show) * (1 + .24 * l.pop));
+      l.mesh.scale.setScalar(size2 * tight * (.6 + .4 * l.show) * (1 + .24 * l.pop));
       if (ball && ok && up1 > .8) this.labels.push({ x: sx, y: sy + size2 * s.px / 2, fact: ball.fact, unit: ball.m.unit, id: l.company.id, big: ball.radius * s.px });
       for (const m of l.mesh.material) m.opacity = l.show * l.tone;
       if (l === s.base) {
-        const on = raised * (match ? 1 : 0) * (sel && !chosen ? 0 : 1) * (this.measure && !sel || this.quiet ? 0 : 1);
+        const on = raised * (match ? 1 : 0) * (sel && !chosen ? 0 : 1) * (this.measure && !sel || this.quiet ? 0 : 1) * (this.all && !l.in ? 0 : 1); // no light without a sign to hold up
         s.beam.visible = on > .02;
-        const u = s.beam.material.uniforms; u.uA.value.set(s.roof[0], s.roof[1], roofZ); u.uB.value.copy(P).addScaledVector(up, -size * .5 * l.show).addScaledVector(right, -l.side);
+        const u = s.beam.material.uniforms; u.uA.value.set(s.roof[0], s.roof[1], roofZ); u.uB.value.copy(P).addScaledVector(up, -size * tight * .5 * l.show).addScaledVector(right, -l.side * tight);
         u.uAmt.value = on * mix(.62, 1, far); u.uRight.value.copy(right).multiplyScalar(mix(7, 11, far) / s.px);
       }
     }

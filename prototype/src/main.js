@@ -12,6 +12,7 @@ import { mountFilters } from './filters/panel.js';
 import { TYPES } from './connections/arcs.js';
 import linkData from './connections/data.json';
 import profiles from './filters/profiles.json';
+import { mountStory } from './story/index.js';
 import { Areas, apart } from './areas/index.js';
 import { mountSearch } from './search/index.js';
 import { Overview, FADE } from './overview/index.js';
@@ -87,7 +88,7 @@ async function start() {
   /** The map's own address: any filters, then the open building or the view. */
   let query = location.search;
   const mapUrl = spot => {
-    const q = new URLSearchParams(query); q.delete('territory'); q.delete('at');
+    const q = new URLSearchParams(query); q.delete('territory'); q.delete('at'); q.delete('tour');
     if (!spot && roamed) { const c = map.getCenter(); q.set('at', [c.lat.toFixed(5), c.lng.toFixed(5), map.getZoom().toFixed(2), Math.round(map.getPitch()), Math.round(map.getBearing())].join(',')); }
     const t = q.toString().replaceAll('%2C', ','); return `${ROOT}${t ? `?${t}` : ''}${spot ? `#${spot.id}` : ''}`;
   };
@@ -133,7 +134,10 @@ async function start() {
   async function arrive() {
     if (ready) await ready; $('status').hidden = true; document.body.classList.add('ready'); map.resize(); look(); // the window may have changed size while the city was loading
     if (await pages.start()) return;
-    const spot = city.spots.find(x => x.id === wanted); if (spot) select(spot); else if (!view && !calm && !flying) map.flyTo({ ...home, duration: 5200, essential: true });
+    const spot = city.spots.find(x => x.id === wanted); if (spot) { select(spot); return; }
+    // A visit to the plain map opens on the story; a link to a building, a view or a filter goes where it says.
+    if ((asked.has('tour') || !location.search && !location.hash) && story.start(first.id, asked.get('tour'))) return;
+    if (!view && !calm && !flying) map.flyTo({ ...home, duration: 5200, essential: true });
   }
 
   // ---- one map: which city you are in, and what to bring in next
@@ -143,7 +147,7 @@ async function start() {
     looked = performance.now(); const c = map.getCenter().toArray(), z = map.getZoom(), now = z > 10.5 ? areas.at(c, 5) : null;
     if (now !== here || !seen) {
       here = now; seen = 1; if (links) links.here = here?.id; if (!pages?.open) document.title = titled(); $('map').setAttribute('aria-label', `3D map of ${here?.name ?? 'the region'}`);
-      $('tourBtn').hidden = !here || !areas.live.get(here.id)?.info.tour?.length;
+      $('tourBtn').hidden = !here || !(story.has(here.id) || areas.live.get(here.id)?.info.tour?.length);
     }
     trainsHere();
     // Far out, the box names the state; between cities, the closest town.
@@ -153,7 +157,7 @@ async function start() {
   const titled = () => here ? `Office Life: ${here.name}` : 'Office Life', nearestArea = c => list.reduce((a, b) => apart(b.home.center, c) < apart(a.home.center, c) ? b : a);
   const near2 = c => { let best = null; for (const t of data.towns) { const d = apart(t.at, c); if (d < 12 && (!best || d < best.d)) best = { t, d }; } return best ? `Near ${best.t.name}` : nearestArea(c).parent ?? ''; };
   map.on('move', () => { if (performance.now() - looked > 160) look(); });
-  map.on('moveend', () => { clearTimeout(saver); saver = setTimeout(() => { look(); if (roamed && !pages?.open && !city.selected && !spin && !flying) history.replaceState(null, '', mapUrl(null)); }, 300); });
+  map.on('moveend', () => { clearTimeout(saver); saver = setTimeout(() => { look(); if (roamed && !story?.isOpen() && !pages?.open && !city.selected && !spin && !flying) history.replaceState(null, '', mapUrl(null)); }, 300); });
   for (const type of ['mousedown', 'touchstart', 'wheel', 'keydown']) map.on(type, () => { roamed = true; }); map.getCanvas().addEventListener('keydown', () => { roamed = true; });
   setInterval(() => { if (!document.hidden && !flying) look(); }, 1500); // a new area can also be due while the camera rests
 
@@ -298,11 +302,11 @@ async function start() {
   });
   filters.onChange(() => {
     if (filters.active && plain.on) { plain.on = false; plain.only = null; $('plainKey').hidden = true; $('plainBtn')?.setAttribute('aria-pressed', 'false'); if (plain.chosen) selectPlain(null); }
-    if (stopAt >= 0) endTour(); applyFilters(); address();
+    if (stopAt >= 0) endTour(); story.changed(); applyFilters(); address();
   });
   /** Keep filters in the address bar, so a link brings back the same view. */
   let later = 0;
-  const address = () => { clearTimeout(later); later = setTimeout(() => { const q = filters.write(new URLSearchParams(query)).toString().replaceAll('%2C', ','); query = q ? `?${q}` : ''; if (!pages?.open) history.replaceState(null, '', mapUrl(city.selected)); }, 250); };
+  const address = () => { clearTimeout(later); later = setTimeout(() => { const q = filters.write(new URLSearchParams(query)).toString().replaceAll('%2C', ','); query = q ? `?${q}` : ''; if (!pages?.open && !story?.isOpen()) history.replaceState(null, '', mapUrl(city.selected)); }, 250); };
 
   const why = document.createElement('button'); why.dataset.id = 'plain'; why.id = 'plainBtn'; why.textContent = 'Why no company?'; why.hidden = true; why.style.setProperty('--c', '#dfe7ec'); why.setAttribute('aria-pressed', 'false');
   why.onclick = () => { endTour(); if (city.measure) setMode('city'); if (document.body.classList.contains('linking')) $('linkBtn').click(); if (city.selected) select(null); setPlain(!plain.on); why.scrollIntoView({ inline: 'center', block: 'nearest', behavior: calm ? 'auto' : 'smooth' }); };
@@ -345,6 +349,41 @@ async function start() {
 
   sheet($('panel'), ['half', 'full'], 'half', () => $('close')?.click());
 
+  // ---- story
+  const story = mountStory({
+    city, filters, data, esc,
+    ready: () => { closeList(); leaveAll(); roamed = true; if (city.measure) setMode('city'); if (links?.on) links.toggle(false); setPlain(false); ui.close(); },
+    // Frame the industry clear of the card: beside it on a computer, above it on a phone. The farthest few do not set the view.
+    frame: (sites, view) => {
+      for (const id of new Set(sites.map(s => s.area))) areas.ensure(id).catch(e => console.error(e));
+      // A chapter with its own view is a close-up of one cluster, fitted to whatever room the card leaves on this screen.
+      if (view) {
+        const card = $('tour').getBoundingClientRect(), beside = !small() && innerWidth > innerHeight;
+        const pad = { left: beside ? Math.round(card.right) + 20 : 20, right: beside ? 40 : 20, top: small() ? 150 : 190, bottom: beside ? 110 : Math.round(innerHeight - card.top) + 20 };
+        const center = [(view[0][0] + view[1][0]) / 2, (view[0][1] + view[1][1]) / 2], turn = home.bearing * Math.PI / 180, pitch = 45;
+        // How wide and tall the box looks once the map is turned and tilted, in kilometres.
+        const east = apart([view[0][0], center[1]], [view[1][0], center[1]]), north = apart([center[0], view[0][1]], [center[0], view[1][1]]);
+        const wide = east * Math.abs(Math.cos(turn)) + north * Math.abs(Math.sin(turn)), tall = (east * Math.abs(Math.sin(turn)) + north * Math.abs(Math.cos(turn))) * Math.cos(pitch * Math.PI / 180);
+        const room = Math.min((innerWidth - pad.left - pad.right) / wide, Math.max(160, innerHeight - pad.top - pad.bottom) / tall) / 1000;
+        glide({ center, zoom: Math.min(15.6, Math.log2(room / 512 / city.unit)), pitch, bearing: home.bearing, elevation: 0, padding: pad }, 2600, settle);
+        return;
+      }
+      const box = [0, 1].map(k => { const v = sites.map(s => s.at[k]).sort((a, b) => a - b), cut = Math.floor(v.length * .08); return [v[cut], v[v.length - 1 - cut]]; }), wide = !small();
+      const size = Math.max(500, apart([box[0][0], box[1][0]], [box[0][1], box[1][1]]) * 1000), room = Math.min(wide ? innerWidth - 480 : innerWidth, innerHeight * (wide ? 1.1 : .6));
+      const zoom = Math.max(12.8, Math.min(14.6, Math.log2(room / size / 512 / city.unit)));
+      // Lean towards where most of them are, so the crowd downtown is not pushed to the edge.
+      const mid = k => { const v = sites.map(s => s.at[k]).sort((a, b) => a - b); return ((box[k][0] + box[k][1]) / 2 + v[v.length >> 1]) / 2; };
+      glide({ center: [mid(0), mid(1)], zoom, pitch: 45, bearing: home.bearing, elevation: 0, padding: wide ? { left: 420, right: document.body.classList.contains('filtering') ? 390 : 20, top: 80, bottom: 80 } : { left: 0, right: 0, top: 60, bottom: Math.round(innerHeight * (document.body.classList.contains('filtering') ? .52 : .36)) } }, 2600, settle);
+    },
+    address: stop => { if (!pages?.open) history.replaceState(null, '', location.pathname + (stop ? `?tour=${stop}` : '')); },
+    wires: id => {
+      if (!links) return; const still = links.still; links.still = true; // the story frames this itself
+      if (links.on !== !!id) links.toggle(!!id); if (id) links.focusOn(id, false); links.still = still;
+    },
+    panel: on => { if (on) ui.open('figures'); else ui.close(); },
+    finish: () => { glide({ ...home, elevation: 0, padding: FLAT }, 2200, settle); ui.open(); },
+  });
+
   // ---- tour
   let stopAt = -1, timer = 0;
   let stops = []; // the tour of the city you are in
@@ -360,11 +399,11 @@ async function start() {
     $('tourText').innerHTML = `<b>${esc(title)}</b> ${esc(text)}`; $('tourStep').textContent = `${i + 1} of ${stops.length + 1}`;
     $('tourBack').disabled = i === 0; $('tourNext').textContent = i >= stops.length ? 'Finish' : 'Next';
   }
-  function endTour() { if (stopAt < 0) return; clearTimeout(timer); stopAt = -1; $('tour').hidden = true; document.body.classList.remove('touring'); }
-  $('tourBtn').onclick = () => { const a = areas.live.get(here?.id); stops = (a?.info.tour ?? []).map(id => a.spots.find(x => x.id === id)).filter(Boolean); if (!stops.length) return; closeList(); tour(0); $('tourNext').focus(); };
-  $('tourNext').onclick = () => { if (stopAt >= stops.length) { endTour(); setMode('city'); $('tourBtn').focus(); } else tour(stopAt + 1); };
-  $('tourBack').onclick = () => { tour(Math.max(0, stopAt - 1)); if (!stopAt) $('tourNext').focus(); };
-  $('tourEnd').onclick = () => { endTour(); (city.selected ? $('close') : $('tourBtn')).focus(); };
+  function endTour() { story?.end(); if (stopAt < 0) return; clearTimeout(timer); stopAt = -1; $('tour').hidden = true; document.body.classList.remove('touring'); }
+  $('tourBtn').onclick = () => { if (story.has(here?.id)) { endTour(); story.start(here.id); $('tourNext').focus(); return; } const a = areas.live.get(here?.id); stops = (a?.info.tour ?? []).map(id => a.spots.find(x => x.id === id)).filter(Boolean); if (!stops.length) return; closeList(); tour(0); $('tourNext').focus(); };
+  $('tourNext').onclick = () => { if (story.isOpen()) { story.next(); return; } if (stopAt >= stops.length) { endTour(); setMode('city'); $('tourBtn').focus(); } else tour(stopAt + 1); };
+  $('tourBack').onclick = () => { if (story.isOpen()) { story.back(); return; } tour(Math.max(0, stopAt - 1)); if (!stopAt) $('tourNext').focus(); };
+  $('tourEnd').onclick = () => { if (story.end()) { glide({ ...home, elevation: 0, padding: FLAT }, 2200, settle); $('tourBtn').focus(); return; } endTour(); (city.selected ? $('close') : $('tourBtn')).focus(); };
   // Taking the wheel pauses the tour; Next picks it up again.
   for (const type of ['mousedown', 'touchstart', 'wheel']) map.on(type, () => clearTimeout(timer));
 
@@ -390,7 +429,7 @@ async function start() {
     document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
   }
 
-  if (location.search) filters.read(asked);
+  if (location.search && !asked.has('tour')) filters.read(asked);
 
   // ---- pages
   /** Frame a building beside its page's title, turning slowly. */
@@ -435,7 +474,7 @@ async function start() {
   addEventListener('hashchange', () => { if (pages.open || performance.now() - pages.left < 200) return; visit(null, decodeURIComponent(location.hash.slice(1))); });
   addEventListener('keydown', ev => {
     if (ev.key !== 'Escape') return;
-    if (stopAt >= 0) endTour(); else if (city.selected || plain.chosen) { const held = $('panel').contains(document.activeElement); select(null); if (held) map.getCanvas().focus({ preventScroll: true }); } else if (city.measure) setMode('city'); else if (ui.isOpen()) ui.close(); else if (plain.on) setPlain(false); else if (filters.active) filters.reset();
+    if (story.end()) return; if (stopAt >= 0) endTour(); else if (city.selected || plain.chosen) { const held = $('panel').contains(document.activeElement); select(null); if (held) map.getCanvas().focus({ preventScroll: true }); } else if (city.measure) setMode('city'); else if (ui.isOpen()) ui.close(); else if (plain.on) setPlain(false); else if (filters.active) filters.reset();
   });
 }
 

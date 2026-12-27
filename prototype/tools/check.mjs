@@ -66,7 +66,7 @@ async function whole(phone) {
   const search = (words, name) => c.run(`(()=>{const i=document.querySelector('#find input');i.focus();i.value=${JSON.stringify(words)};i.dispatchEvent(new Event('input',{bubbles:true}));const r=[...document.querySelectorAll('.find-row')].find(r=>r.querySelector('span').textContent.startsWith(${JSON.stringify(name)}));r?.click();return !!r})()`);
   try {
     const [a, b] = all.map(x => x.city), org = [...all[1].routes.values()].find(r => r.org && r.spot.tenants.length === 1);
-    await c.go(SITE + ROOT); t('opens', await c.until(ready)); await c.run('window.stayed=true');
+    await c.go(SITE + ROOT); t('opens', await c.until(ready)); t('on the story', await c.until("!document.getElementById('tour').hidden", 4000)); await c.run("document.getElementById('tourEnd').click()"); await c.run('window.stayed=true');
     t('the first city is named', await c.until(`${box}===${JSON.stringify(a.name)}`, 4000)); t('search finds a city', await search(b.name, b.name)); t('and flies there', await c.until(`${box}===${JSON.stringify(b.name)}&&document.title===${JSON.stringify(`Office Life: ${b.name}`)}`, 12000));
     t('search finds an organization', await search(org.org.name, org.org.name)); t('and opens its card', await c.until(`${text('#panel article h3')}===${JSON.stringify(org.org.name)}`, 9000)); t('without loading a new page', await c.run('window.stayed===true')); t('no sideways scroll', await c.run('document.documentElement.scrollWidth<=innerWidth'));
     await c.go('about:blank'); await c.go(`${SITE}${ROOT}?at=42.36000,-71.09000,10.50,0,0`); t('a saved view opens', await c.until(ready)); await wait(800);

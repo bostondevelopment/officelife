@@ -81,6 +81,12 @@ h1{margin:0 6px 0 0;font-size:22px;font-weight:800;letter-spacing:-.01em;white-s
 #tour button:disabled{opacity:.4;cursor:default}
 #tourNext{background:var(--text)!important;color:#10161c}
 .touring #legend{display:none}
+.story #tour,.story.chosen #tour{left:16px;transform:none;width:370px}
+.story #tourStep,.story #tour button{white-space:nowrap}
+/* With the filters open the card moves across, so both can be read. */
+.story.filtering #tour,.story.filtering.chosen #tour{left:auto;right:56px;transform:none}
+.story #tour small{display:block;margin-bottom:4px;font-size:13px;color:var(--soft)}
+#tourBack[hidden]{display:none}
 #tip{position:absolute;left:0;top:0;margin:0;padding:6px 10px 4px;background:var(--text);color:#10161c;font-size:14px;font-weight:650;border-radius:5px;pointer-events:none;white-space:nowrap}
 #note{position:absolute;left:50%;top:76px;transform:translateX(-50%);z-index:5;margin:0;width:max-content;max-width:min(460px,calc(100vw - 28px));padding:9px 14px 7px;background:var(--text);color:#10161c;font-size:15px;font-weight:600;line-height:1.35;border-radius:6px;text-align:center;text-wrap:balance}
 #status{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;font-size:17px;color:var(--soft)}

@@ -50,6 +50,8 @@ header svg{display:none}
  #panel article>:not(img,h3,.kind){clear:both}
  #panel summary{min-height:44px;display:list-item;padding:10px 0}
  .touring #panel{display:none}
+ .story #tour,.story.chosen #tour{left:8px;width:auto}
+  .story.filtering #tour,.story.filtering.chosen #tour{left:8px;right:8px;top:64px;bottom:auto}
  #tour,.chosen #tour{bottom:calc(var(--nav) + 8px)}
  #tour button{min-height:44px}
 

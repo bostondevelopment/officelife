@@ -1,0 +1,213 @@
+{
+  "area": "boston",
+  "title": "The businesses that built Boston",
+  "chapters": [
+    {
+      "id": "schools",
+      "title": "It started in a classroom",
+      "text": "Boston Latin opened in 1635 and is the oldest public school in the United States. Harvard followed a year later, and MIT in 1861.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boston_Latin_School",
+        "https://www.harvard.edu/about/"
+      ],
+      "industries": [
+        "education"
+      ]
+    },
+    {
+      "id": "banks",
+      "industries": [
+        "bank",
+        "insurer"
+      ],
+      "title": "Banks and insurers come first",
+      "text": "State Street traces its start to 1792, and Eastern Bank followed in 1818. John Hancock opened in 1862 and Liberty Mutual in 1912.",
+      "sources": [
+        "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
+        "https://en.wikipedia.org/wiki/Eastern_Bank",
+        "https://en.wikipedia.org/wiki/Liberty_Mutual"
+      ],
+      "view": [
+        [
+          -71.0785,
+          42.3455
+        ],
+        [
+          -71.05,
+          42.363
+        ]
+      ]
+    },
+    {
+      "id": "makers",
+      "industries": [
+        "manufacturing",
+        "brand"
+      ],
+      "title": "Boston makes things",
+      "text": "Gillette sold 51 razors in its first year. New Balance started out making arch supports, and Converse began in Malden as a rubber shoe company.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gillette",
+        "https://en.wikipedia.org/wiki/New_Balance",
+        "https://en.wikipedia.org/wiki/Converse_(brand)"
+      ]
+    },
+    {
+      "id": "hospitals",
+      "title": "Then the hospitals",
+      "text": "In Longwood, researchers at Boston Children's grew poliovirus in 1949, opening the way to polio vaccines. Across town, Mass General had already given ether anesthesia its first public showing, in 1846.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ether_Dome",
+        "https://answers.childrenshospital.org/poliovirus/"
+      ],
+      "view": [
+        [
+          -71.115,
+          42.3268
+        ],
+        [
+          -71.104,
+          42.3392
+        ]
+      ],
+      "industries": [
+        "health"
+      ]
+    },
+    {
+      "id": "investing",
+      "industries": [
+        "investing",
+        "venture"
+      ],
+      "title": "The city that minds the money",
+      "text": "Money made here went back to work. Wellington traces to a 1928 fund, Fidelity arrived in 1946, and Bain Capital began in 1984.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Walter_L._Morgan",
+        "https://www.wikipedia.org/wiki/Bain_Capital"
+      ],
+      "view": [
+        [
+          -71.0785,
+          42.3455
+        ],
+        [
+          -71.05,
+          42.363
+        ]
+      ]
+    },
+    {
+      "id": "law",
+      "industries": [
+        "services"
+      ],
+      "title": "Law and consulting",
+      "text": "Two Harvard Law graduates started Ropes & Gray in 1865. Boston Consulting Group began in 1963 with one employee, and Bill Bain opened Bain & Company in his Beacon Hill apartment in 1973.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ropes_%26_Gray",
+        "https://bcg.com/about/our-history/1960s",
+        "https://wikipedia.com/wiki/Bain_%26_Co."
+      ],
+      "view": [
+        [
+          -71.0785,
+          42.3455
+        ],
+        [
+          -71.05,
+          42.363
+        ]
+      ]
+    },
+    {
+      "id": "kendall-square",
+      "title": "Kendall Square turns to biology",
+      "text": "Biogen dates to 1978. Research centers grew up nearby, and Whitehead's genome center made the largest single contribution to the Human Genome Project.",
+      "sources": [
+        "https://news.mit.edu/2025/biogen-to-consolidate-operations-first-mit-k",
+        "https://wi.mit.edu/about"
+      ],
+      "view": [
+        [
+          -71.102,
+          42.3602
+        ],
+        [
+          -71.0724,
+          42.375
+        ]
+      ],
+      "industries": [
+        "biotech"
+      ]
+    },
+    {
+      "id": "software",
+      "industries": [
+        "software"
+      ],
+      "title": "Then software",
+      "text": "Boston's tech companies keep coming. Akamai's name is Hawaiian for clever, Wayfair began with a single website selling media stands, and Toast began as a phone payment app.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Akamai_Technologies",
+        "https://en.wikipedia.org/wiki/Wayfair",
+        "https://en.wikipedia.org/wiki/Toast,_Inc."
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "And now, AI",
+      "text": "Liquid AI spun out of MIT's computer science and AI lab. Lila uses AI to run lab experiments, and most of the team at Suno, which makes AI music, are musicians.",
+      "sources": [
+        "https://www.liquid.ai/company",
+        "https://www.lila.ai/news",
+        "https://suno.com/about"
+      ],
+      "uprightView": [
+        [
+          -71.095,
+          42.3595
+        ],
+        [
+          -71.072,
+          42.3735
+        ]
+      ],
+      "industries": [
+        "ai"
+      ]
+    },
+    {
+      "id": "connections",
+      "title": "Everyone knows someone",
+      "text": "Follow the lines out of MIT. It co-founded the Broad Institute, created The Engine to help science startups, and saw Liquid AI and Draper spin out of its labs.",
+      "industries": [],
+      "links": "mit",
+      "sources": [
+        "https://en.wikipedia.org/wiki/MIT_Museum"
+      ],
+      "view": [
+        [
+          -71.104,
+          42.356
+        ],
+        [
+          -71.07,
+          42.374
+        ]
+      ]
+    },
+    {
+      "id": "billion-dollar-club",
+      "title": "The billion-dollar club",
+      "text": "These all bring in $1 billion or more a year, counted across the whole organization. The revenue filter is set for you; move it to try your own.",
+      "figure": {
+        "id": "revenue",
+        "min": 1000000000
+      },
+      "industries": [],
+      "sources": []
+    }
+  ]
+}
