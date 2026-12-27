@@ -1,0 +1,222 @@
+[
+ {
+  "i": 0,
+  "from": "biogen",
+  "to": "stoke",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.sec.gov/Archives/edgar/data/1623526/000119312525028650/d889348dex991.htm"
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/1623526/000119312525028650/d889348dex991.htm",
+  "how": "opened page",
+  "note": "Biogen and Stoke pages returned 403; verified on SEC filing."
+ },
+ {
+  "i": 1,
+  "from": "softbank",
+  "to": "berkshiregrey",
+  "verdict": "corrected",
+  "new": {
+   "detail": "SoftBank, an investor since 2019, bought the rest of Berkshire Grey in 2023.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1824734/000114036123035336/brhc20056012_8k.htm"
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/1824734/000114036123035336/brhc20056012_8k.htm",
+  "how": "opened page",
+  "note": "Old source showed only an agreement; merger closed 2023-07-20."
+ },
+ {
+  "i": 2,
+  "from": "commonwealth",
+  "to": "advisor360",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.financial-planning.com/news/commonwealths-advisor360-reaches-deal-with-massmutual",
+  "how": "opened page"
+ },
+ {
+  "i": 3,
+  "from": "advisor360",
+  "to": "massmutual",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://riabiz.com/a/2019/4/12/commonwealth-ceo-wayne-bloom-brushes-off-rep-pushback-spins-off-advisor360-to-sell-formerly-exclusive-software-and-research-to-competitors",
+  "how": "opened page",
+  "note": "Still in use per advisor360.com release of 2026-03-31."
+ },
+ {
+  "i": 4,
+  "from": "danaher",
+  "to": "abcam",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.biospace.com/danaher-completes-acquisition-of-abcam",
+  "how": "opened page"
+ },
+ {
+  "i": 5,
+  "from": "danaher",
+  "to": "veralto",
+  "verdict": "confirmed",
+  "new": {
+   "current": false
+  },
+  "source": "https://www.biospace.com/danaher-corporation-completes-separation-of-veralto-corporation",
+  "how": "opened page"
+ },
+ {
+  "i": 6,
+  "from": "cimpress",
+  "to": "celtics",
+  "verdict": "confirmed",
+  "new": {
+   "current": false
+  },
+  "source": "https://www.nba.com/celtics/news/pressrelease/vistaprint-and-celtics-announce-new-multi-year-partnership",
+  "how": "opened page",
+  "note": "End: Amica replaced Vistaprint from 2024-25 (https://www.nbcsportsboston.com/nba/boston-celtics/wyc-grousbeck-celtics-jersey-patch-sponsor-amica/627910/?amp=1)."
+ },
+ {
+  "i": 7,
+  "from": "sharkninja",
+  "to": "bu",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://newsroom.sharkninja.com/sharkninja-and-boston-universitys-questrom-school-of-business-to-collaborate-on-a-dedicated-ai-analytics-lab/",
+  "how": "opened page"
+ },
+ {
+  "i": 8,
+  "from": "wcvb",
+  "to": "baa",
+  "verdict": "corrected",
+  "new": {
+   "since": "1982",
+   "detail": "WCVB has broadcast the Boston Marathon since 1982 and is the B.A.A.'s exclusive local TV partner."
+  },
+  "source": "https://www.baa.org/news/espn-and-wcvb-channel-5-extend-multi-year-broadcast-partnership-boston-marathon-presented-bank/",
+  "how": "opened page",
+  "note": "2023 not on the page."
+ },
+ {
+  "i": 9,
+  "from": "shawmut",
+  "to": "perkins",
+  "verdict": "confirmed",
+  "new": {
+   "current": false
+  },
+  "source": "https://nerej.com/shawmut-design-and-construction-completes-grousbeck-center-for-students-technology-at-perkins-school-for-the-blind-designed-by-gund-partnership",
+  "how": "opened page"
+ },
+ {
+  "i": 10,
+  "from": "atlas",
+  "to": "cogent",
+  "verdict": "corrected",
+  "new": {
+   "current": false,
+   "until": "2020"
+  },
+  "source": "https://www.lw.com/news/advises-the-placement-agent-in-unum-private-placement",
+  "how": "opened page",
+  "note": "A 2020 private placement is a finished stock purchase. Rename to Cogent: https://www.sec.gov/Archives/edgar/data/1622229/000119312520263412/d14737dex991.htm (search text)."
+ },
+ {
+  "i": 11,
+  "from": "bu",
+  "to": "hebrewcollege",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://hebrewcollege.edu/about/our-partners/",
+  "how": "opened page"
+ },
+ {
+  "i": 12,
+  "from": "bc",
+  "to": "hebrewcollege",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://hebrewcollege.edu/about/our-partners/",
+  "how": "opened page"
+ },
+ {
+  "i": 13,
+  "from": "amazon",
+  "to": "here",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://press.aboutamazon.com/aws/2025/1/here-and-aws-collaborate-on-new-here-ai-mapping-solutions-to-accelerate-the-development-of-software-defined-vehicles"
+  },
+  "source": "https://press.aboutamazon.com/aws/2025/1/here-and-aws-collaborate-on-new-here-ai-mapping-solutions-to-accelerate-the-development-of-software-defined-vehicles",
+  "how": "opened page"
+ },
+ {
+  "i": 14,
+  "from": "bcg",
+  "to": "agilent",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.bcg.com/news/3june2026-agilent-openai-bcg-collaborate-ai-innovation",
+  "how": "opened page"
+ },
+ {
+  "i": 15,
+  "from": "thermofisher",
+  "to": "werfen",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://werfen.com/na/en/werfen-signs-long-term-exclusive-worldwide-distributor-agreement-thermo-fisher-scientific",
+  "how": "opened page",
+  "note": "2023 release renews the 2015 agreement."
+ },
+ {
+  "i": 16,
+  "from": "oracle",
+  "to": "astrazeneca",
+  "verdict": "confirmed",
+  "new": {
+   "source": "https://www.biospace.com/press-releases/oracle-and-astrazeneca-partner-to-advance-ai-enabled-healthcare-innovation"
+  },
+  "source": "https://www.biospace.com/press-releases/oracle-and-astrazeneca-partner-to-advance-ai-enabled-healthcare-innovation",
+  "how": "opened page"
+ },
+ {
+  "i": 17,
+  "from": "villagebank",
+  "to": "newtv",
+  "verdict": "confirmed",
+  "new": {},
+  "source": "https://www.newtv.org/post/village-bank-match-donations-newtv",
+  "how": "opened page",
+  "note": "Weak currency: pledge dated 2025-03 within a two-year campaign begun late 2024; no end stated."
+ },
+ {
+  "i": 18,
+  "from": "mimecast",
+  "to": "rapid7",
+  "verdict": "corrected",
+  "new": {
+   "since": "2020",
+   "source": "https://www.mimecast.com/platform/integrations/tech-partners/rapid7/"
+  },
+  "source": "https://www.mimecast.com/platform/integrations/tech-partners/rapid7/",
+  "how": "opened page",
+  "note": "Still listed; integration release date October 2020."
+ },
+ {
+  "i": 19,
+  "from": "nwh",
+  "to": "jcc",
+  "verdict": "corrected",
+  "new": {
+   "label": "runs a walking group with",
+   "detail": "Newton-Wellesley Hospital and JCC Greater Boston offer a free weekly walking group for older adults.",
+   "until": null,
+   "current": true,
+   "source": "https://www.bostonjcc.org/calendar/walk-and-talk-health-walking-group/2026-12-08/"
+  },
+  "source": "https://www.bostonjcc.org/calendar/walk-and-talk-health-walking-group/2026-12-08/",
+  "how": "opened page",
+  "note": "Original source 404; 2025 series only in search text. Walking group page shows 2026 dates."
+ }
+]

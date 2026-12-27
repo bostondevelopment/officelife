@@ -8,6 +8,13 @@
   ],
   "domain": "adobe.com",
   "founded": 1982,
+  "founders": {
+    "names": [
+      "Charles Geschke",
+      "John Warnock"
+    ],
+    "source": "https://computerhistory.org/profile/john-warnock/"
+  },
   "logo": {
     "file": "adobe.png",
     "aspect": 3.0

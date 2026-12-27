@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ametsoc",
+  "name": "American Meteorological Society",
+  "industries": [
+    "services"
+  ],
+  "domain": "ametsoc.org",
+  "founded": 1919,
+  "logo": {
+    "file": "ametsoc.png",
+    "aspect": 2.34,
+    "source": "https://www.ametsoc.org/themes/ametsoc-new/images/AMSlogoFull-web.png"
+  },
+  "presences": [
+    {
+      "site": "boston:ametsoc",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://en.wikipedia.org/wiki/American_Meteorological_Society"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 18441042,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "December 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42103657",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Amanda Staudt",
+      "title": "Executive Director",
+      "group": "leader",
+      "source": "https://www.ametsoc.org/ams/about-ams/ams-commissions-boards-and-committees/ams-leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Andrea Mancinelli",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.ametsoc.org/ams/about-ams/ams-commissions-boards-and-committees/ams-leadership/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "The weather society's home is an 1806 Bulfinch mansion on Beacon Street, facing Boston Common.",
+      "source": "https://en.wikipedia.org/wiki/American_Meteorological_Society"
+    }
+  ]
+}

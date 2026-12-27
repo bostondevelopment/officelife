@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "theconversationus",
+  "name": "303 Wyman Street",
+  "type": "office",
+  "address": "303 Wyman Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b038023e"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "minuteman",
+  "name": "Minuteman High School",
+  "type": "school",
+  "address": "758 Marrett Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "dfdc65d4"
+    ]
+  }
+}

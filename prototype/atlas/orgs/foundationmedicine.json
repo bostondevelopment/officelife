@@ -41,6 +41,34 @@
       "group": "leader",
       "source": "https://www.morningstar.com/news/business-wire/20261022693654/foundation-medicine-appoints-chadi-nabhan-md-mba-as-chief-medical-officer",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Chadi Nabhan",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.foundationmedicine.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Troy Schurr",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.foundationmedicine.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Andrew Suchoff",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.foundationmedicine.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Winifred Lynn Swan",
+      "title": "General Counsel and Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.foundationmedicine.com/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

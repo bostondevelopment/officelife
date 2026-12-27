@@ -32,6 +32,17 @@
       "status": "confirmed",
       "label": "Latest fund",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 62384000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526092518/0001193125-26-092518-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -41,6 +52,41 @@
       "group": "leader",
       "source": "https://www.barchart.com/story/news/36949082/tango-therapeutics-announces-ceo-transition-barbara-weber-to-retire-malte-peters-appointed-successor",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Julie Carretero",
+      "title": "Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://www.tangotx.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Matthew Gall",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.tangotx.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Philippe Serrano",
+      "title": "Chief Regulatory Officer",
+      "group": "executive",
+      "source": "https://www.tangotx.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Fatma Ocak",
+      "title": "Chief Commercialization Officer",
+      "group": "executive",
+      "source": "https://www.tangotx.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Yen-Ching Chua",
+      "title": "Chief Development Operations Officer",
+      "group": "executive",
+      "source": "https://www.tangotx.com/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

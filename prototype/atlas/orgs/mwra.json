@@ -24,6 +24,41 @@
       "source": "https://www.mwra.com/about-mwra/governance-management/management-team",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Kathy Murtagh",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.mwra.com/about-mwra/governance-management/management-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Wendy Chu",
+      "title": "Chief Diversity and Equity Officer",
+      "group": "executive",
+      "source": "https://www.mwra.com/about-mwra/governance-management/management-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Carolyn Francisco Murphy",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://www.mwra.com/about-mwra/governance-management/management-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Stephanie C. Cooper",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.mwra.com/about-mwra/governance-management/board-directors",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Andrew M. Pappastergion",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.mwra.com/about-mwra/governance-management/board-directors",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

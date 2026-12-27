@@ -763,5 +763,647 @@
 "source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
 "basis": "tax-record",
 "checked": "2026-12-26"
+},
+{
+"building": "922d2aa5",
+"name": "Lexington High School",
+"address": "251 Waltham Street, Lexington",
+"reason": "public",
+"why": "A school.",
+"built": 1950,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f4833908",
+"address": "Airport Road, Hanscom, Lincoln",
+"reason": "public",
+"why": "A federal government building at Hanscom.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "493d19be",
+"address": "43 Middlesex Turnpike, Burlington",
+"reason": "shops",
+"why": "Shops for everyday errands.",
+"built": 1975,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "7c6e02d2",
+"address": "238 Wood Street, Lexington",
+"reason": "multi",
+"why": "An MIT-owned building next to Lincoln Laboratory.",
+"tenants": [
+"mit"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "571663b2",
+"address": "Hanscom Field, Lincoln",
+"reason": "industrial",
+"why": "An aircraft hangar at Hanscom Field.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "09c15191",
+"name": "Diamond Middle School",
+"address": "99 Hancock Street, Lexington",
+"reason": "public",
+"why": "A school.",
+"built": 1950,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "be7a16a3",
+"name": "Burlington Summit, 200 Summit Drive",
+"address": "200 Summit Drive, Burlington",
+"reason": "multi",
+"why": "An office tower that is home to life science company Azenta, among others.",
+"built": 1990,
+"tenants": [
+"azenta"
+],
+"source": "https://azenta.com/global-locations",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "2c17588c",
+"address": "17 Stedman Road, Lexington",
+"reason": "public",
+"why": "A school.",
+"built": 1976,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ffcda422",
+"name": "Joint Force Headquarters",
+"address": "Airport Road, Hanscom, Lincoln",
+"reason": "public",
+"why": "Massachusetts National Guard headquarters at Hanscom.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "dfdc65d4",
+"name": "Minuteman High School",
+"address": "758 Marrett Road, Lincoln",
+"reason": "multi",
+"why": "A regional career and technical high school.",
+"built": 2019,
+"tenants": [
+"minuteman"
+],
+"source": "https://patch.com/massachusetts/lexington/new-minuteman-high-school-opens-students-first-time",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "6bbf0ea0",
+"name": "Takeda Lexington campus",
+"address": "300 Shire Way, Lexington",
+"reason": "multi",
+"why": "Part of Takeda's suburban campus for drug research and manufacturing.",
+"built": 1960,
+"tenants": [
+"takeda"
+],
+"source": "https://www.takeda.com/en-us/main-addresses/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "34fa07be",
+"name": "Lincoln Laboratory parking garage",
+"address": "244 Wood Street, Lexington",
+"reason": "garage",
+"why": "A parking garage on the Lincoln Laboratory campus.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "9290aa94",
+"address": "145 South Bedford Street, Burlington",
+"reason": "multi",
+"why": "Part of Northeastern University's research campus in Burlington.",
+"built": 1964,
+"tenants": [
+"northeastern"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "70dfe0eb",
+"address": "Hanscom Field, Lincoln",
+"reason": "public",
+"why": "A Massport airfield building at Hanscom Field.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "c8d47015",
+"name": "Takeda Lexington campus",
+"address": "400 Shire Way, Lexington",
+"reason": "multi",
+"why": "Part of Takeda's suburban campus in Lexington.",
+"built": 2009,
+"tenants": [
+"takeda"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f266ef5a",
+"name": "Lincoln Laboratory J Building",
+"address": "244 Wood Street, Lexington",
+"reason": "multi",
+"why": "Part of MIT Lincoln Laboratory, a defense research center beside Hanscom Field.",
+"tenants": [
+"mit"
+],
+"source": "https://www.ll.mit.edu/careers/onboarding/getting-to-the-office",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "c661146a",
+"name": "One Cranberry Hill",
+"address": "750 Marrett Road, Lexington",
+"reason": "multi",
+"why": "A 1985 office building shared by several companies.",
+"built": 1985,
+"source": "https://www.commercialsearch.com/commercial-property/us/ma/lexington/one-cranberry-hill",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "26967ded",
+"name": "Lincoln Laboratory B Building",
+"address": "244 Wood Street, Lexington",
+"reason": "multi",
+"why": "Part of MIT Lincoln Laboratory, a defense research center beside Hanscom Field.",
+"tenants": [
+"mit"
+],
+"source": "https://www.ll.mit.edu/careers/onboarding/getting-to-the-office",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e48c79d8",
+"address": "Hanscom Field, Lincoln",
+"reason": "public",
+"why": "A Massport airfield building at Hanscom Field.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "14a7b339",
+"name": "Lincoln Laboratory D Building",
+"address": "244 Wood Street, Lexington",
+"reason": "multi",
+"why": "Part of MIT Lincoln Laboratory, a defense research center beside Hanscom Field.",
+"tenants": [
+"mit"
+],
+"source": "https://www.ll.mit.edu/careers/onboarding/getting-to-the-office",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "c879d0d0",
+"name": "Lincoln Laboratory L Building",
+"address": "290 Wood Street, Lexington",
+"reason": "public",
+"why": "A federal research building on the Lincoln Laboratory campus at Hanscom.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "9d81037e",
+"name": "Lincoln North",
+"address": "55 Old Bedford Road, Lincoln",
+"reason": "multi",
+"why": "An office building near Hanscom, home to a marketing agency and a university research institute.",
+"built": 1989,
+"tenants": [
+"thd",
+"umlri"
+],
+"source": "https://nerej.com/vantage-completes-build-out-for-umass-lowell-research-institute",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ff9a9d0a",
+"name": "Hanscom Middle School",
+"address": "Hanscom, Lincoln",
+"reason": "public",
+"why": "A school.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "7e64b8c7",
+"name": "Lincoln Laboratory C Building",
+"address": "244 Wood Street, Lexington",
+"reason": "multi",
+"why": "Part of MIT Lincoln Laboratory, a defense research center beside Hanscom Field.",
+"tenants": [
+"mit"
+],
+"source": "https://www.ll.mit.edu/careers/onboarding/getting-to-the-office",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "5e213ab3",
+"address": "Hanscom Field, Lincoln",
+"reason": "industrial",
+"why": "An aircraft hangar at Hanscom Field.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "6b60f44d",
+"name": "Lincoln Laboratory E Building",
+"address": "244 Wood Street, Lexington",
+"reason": "multi",
+"why": "Part of MIT Lincoln Laboratory, a defense research center beside Hanscom Field.",
+"tenants": [
+"mit"
+],
+"source": "https://www.ll.mit.edu/careers/onboarding/getting-to-the-office",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ae95bba7",
+"name": "Lexington Christian Academy",
+"address": "48 Bartlett Avenue, Lexington",
+"reason": "public",
+"why": "Home of Lexington Christian Academy.",
+"built": 1960,
+"source": "https://lca.edu/about",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "a3948c2c",
+"name": "Harrington School",
+"address": "328 Lowell Street, Lexington",
+"reason": "public",
+"why": "A school.",
+"built": 2004,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "12122c9f",
+"name": "Stop & Shop",
+"address": "32 Bedford Street, Lexington",
+"reason": "shops",
+"why": "Shops for everyday errands.",
+"built": 1965,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "009f2733",
+"name": "Lincoln Laboratory ML Building",
+"address": "290 Wood Street, Lexington",
+"reason": "public",
+"why": "A federal research building on the Lincoln Laboratory campus at Hanscom.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "4f6a33a1",
+"name": "Boston MedFlight",
+"address": "150 Hanscom Drive, Bedford",
+"reason": "multi",
+"why": "Headquarters and hangar of the region's critical care helicopter service.",
+"built": 2018,
+"tenants": [
+"bostonmedflight"
+],
+"source": "https://bostonmedflight.org/",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "d937d258",
+"name": "Sonesta ES Suites",
+"address": "11 Old Concord Road, Burlington",
+"reason": "hotel",
+"why": "A hotel.",
+"built": 1999,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "78bf09d6",
+"name": "Hanscom Primary School",
+"address": "Hanscom, Lincoln",
+"reason": "public",
+"why": "A school.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "828639f6",
+"address": "238 Wood Street, Lexington",
+"reason": "multi",
+"why": "An MIT-owned building next to Lincoln Laboratory.",
+"tenants": [
+"mit"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "132c9570",
+"name": "BAE Systems",
+"address": "2 Forbes Road, Lexington",
+"reason": "multi",
+"why": "A BAE Systems defense electronics site with labs and clean rooms.",
+"built": 1968,
+"tenants": [
+"baesystems"
+],
+"source": "https://builtin.com/job/facilities-maintenance-mechanic-onsite/7574077",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "d73a0722",
+"name": "Grace Chapel",
+"address": "59 Worthen Road, Lexington",
+"reason": "public",
+"why": "A church.",
+"built": 1990,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "2bc4386f",
+"name": "Bridge Elementary School",
+"address": "55 Middleby Road, Lexington",
+"reason": "public",
+"why": "A school.",
+"built": 1965,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "8edf2817",
+"name": "Kostas Research Institute",
+"address": "141 South Bedford Street, Burlington",
+"reason": "multi",
+"why": "Northeastern's research institute for security, drones and materials.",
+"built": 1964,
+"tenants": [
+"northeastern"
+],
+"source": "https://www.burlington.northeastern.edu/facilities/buildings-labs",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f57991c0",
+"name": "Lexington Tennis Club",
+"address": "475 Bedford Street, Lexington",
+"reason": "public",
+"why": "An indoor tennis club.",
+"built": 1965,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "7918d676",
+"name": "Lincoln Laboratory I Building",
+"address": "244 Wood Street, Lexington",
+"reason": "multi",
+"why": "Part of MIT Lincoln Laboratory, a defense research center beside Hanscom Field.",
+"tenants": [
+"mit"
+],
+"source": "https://www.ll.mit.edu/careers/onboarding/getting-to-the-office",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "b041a748",
+"name": "Samuel Hadley Public Services Building",
+"address": "201 Bedford Street, Lexington",
+"reason": "public",
+"why": "Home base of Lexington's public works crews.",
+"built": 2008,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "c8b03dda",
+"name": "Temple Emunah",
+"address": "9 Piper Road, Lexington",
+"reason": "public",
+"why": "A synagogue.",
+"built": 1965,
+"source": "https://www.totallyjewishtravel.com/Synagogues-TE22369-temple_emunah-shul-lexington_massachusetts-Minyan.html",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "c1caa433",
+"name": "CareOne at Lexington",
+"address": "178 Lowell Street, Lexington",
+"reason": "multi",
+"why": "A skilled nursing and rehabilitation center.",
+"built": 1965,
+"tenants": [
+"careonelex"
+],
+"source": "https://www.care-one.com/locations/careone-at-lexington",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "7a8ca580",
+"name": "Takeda Lexington campus",
+"address": "125 Spring Street, Lexington",
+"reason": "multi",
+"why": "Part of Takeda's suburban campus in Lexington.",
+"built": 1969,
+"tenants": [
+"takeda"
+],
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "f691f71a",
+"name": "Hayden Recreation Centre",
+"address": "24 Lincoln Street, Lexington",
+"reason": "public",
+"why": "A community recreation center with an ice rink.",
+"built": 1956,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "ae086038",
+"name": "Lincoln Laboratory A Building",
+"address": "244 Wood Street, Lexington",
+"reason": "multi",
+"why": "Part of MIT Lincoln Laboratory, a defense research center beside Hanscom Field.",
+"tenants": [
+"mit"
+],
+"source": "https://www.ll.mit.edu/careers/onboarding/getting-to-the-office",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "fcb1e52b",
+"name": "Estabrook School",
+"address": "117 Grove Street, Lexington",
+"reason": "public",
+"why": "A school.",
+"built": 2014,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "24728a61",
+"name": "Maria Hastings School",
+"address": "7 Crosby Road, Lexington",
+"reason": "public",
+"why": "A school.",
+"built": 1955,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "e847f2cd",
+"name": "Hilton Garden Inn",
+"address": "5 Wheeler Road, Burlington",
+"reason": "hotel",
+"why": "A hotel.",
+"built": 1970,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "422facde",
+"name": "H Mart",
+"address": "3 Old Concord Road, Burlington",
+"reason": "shops",
+"why": "Shops for everyday errands.",
+"built": 1995,
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
+},
+{
+"building": "14abbf65",
+"name": "Hanscom Clinic",
+"address": "Hanscom, Lincoln",
+"reason": "public",
+"why": "The medical clinic serving Hanscom Air Force Base.",
+"source": "https://www.mass.gov/info-details/massgis-data-property-tax-parcels",
+"basis": "researched",
+"asOf": "2026",
+"checked": "2026-12-26"
 }
 ]

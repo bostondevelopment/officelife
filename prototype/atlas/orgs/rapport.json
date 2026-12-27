@@ -42,6 +42,48 @@
       "group": "leader",
       "source": "https://biospace.com/press-releases/rapport-therapeutics-reports-third-quarter-2026-financials-and-provides-business-update",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "David Bredt",
+      "title": "Founder, Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://www.rapportrx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Cheryl Gault",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.rapportrx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Troy Ignelzi",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.rapportrx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jeffrey Sevigny",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.rapportrx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Swamy Yeleswaram",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.rapportrx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kathy Wilkinson",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.rapportrx.com/about/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

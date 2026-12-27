@@ -35,6 +35,17 @@
       "status": "confirmed",
       "place": "newton",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 1951175,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2025",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42104782",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -43,6 +54,20 @@
       "title": "Executive Director",
       "source": "https://www.allnewton.org/administration",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lisa Ferrante-Walsh",
+      "title": "President",
+      "group": "board",
+      "source": "https://www.allnewton.org/volunteer",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Margaret Braccio",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.allnewton.org/volunteer",
       "checked": "2026-12-26"
     }
   ],

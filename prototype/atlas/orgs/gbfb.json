@@ -8,6 +8,12 @@
   ],
   "domain": "gbfb.org",
   "founded": 1981,
+  "founders": {
+    "names": [
+      "Kip Tiernan"
+    ],
+    "source": "https://www.gbfb.org/who-we-are/executives-board/"
+  },
   "logo": {
     "file": "gbfb.png",
     "aspect": 1.0
@@ -33,6 +39,17 @@
       "status": "confirmed",
       "place": "boston",
       "checked": "2026-12-24"
+    },
+    {
+      "metric": "revenue",
+      "value": 173449165,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "September 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42717782",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "145-south-bedford-street",
+  "name": "145 South Bedford Street",
+  "type": "lab",
+  "address": "145 South Bedford Street, Burlington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9290aa94"
+    ]
+  }
+}

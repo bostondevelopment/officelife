@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "umlri",
+  "name": "UMass Lowell Research Institute",
+  "industries": [
+    "education"
+  ],
+  "domain": "uml.edu",
+  "logo": {
+    "file": "umlri.png",
+    "aspect": 1.0,
+    "source": "https://www.uml.edu/favicon.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:thd",
+      "role": "Research site",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.uml.edu/Research-Institute/who-we-are/Matthew-McSwain.aspx"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

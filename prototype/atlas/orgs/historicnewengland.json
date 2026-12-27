@@ -16,7 +16,19 @@
       "source": "https://en.wikipedia.org/wiki/First_Harrison_Gray_Otis_House"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 12097803,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "March 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42104937",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [],
   "stories": [
     {

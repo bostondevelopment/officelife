@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "95-hayden-avenue",
+  "name": "95 Hayden Avenue",
+  "type": "office",
+  "address": "95 Hayden Avenue, Lexington, MA",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "b977eeb3"
+    ]
+  }
+}

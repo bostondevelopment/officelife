@@ -8,6 +8,13 @@
   ],
   "domain": "foleyhoag.com",
   "founded": 1943,
+  "founders": {
+    "names": [
+      "Garrett Hoag",
+      "Henry Foley"
+    ],
+    "source": "https://foleyhoag.com/about/history/"
+  },
   "logo": {
     "file": "foleyhoag.png",
     "aspect": 1.04
@@ -36,6 +43,48 @@
       "group": "leader",
       "source": "https://foleyhoag.com/news-and-insights/news/2026/february/foley-hoag-names-new-leaders-for-key-practice-and-industry-groups/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Kate Boucher",
+      "title": "Chief Business Development Officer",
+      "group": "executive",
+      "source": "https://foleyhoag.com/people/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Karen Campbell",
+      "title": "Chief Information Officer",
+      "group": "executive",
+      "source": "https://foleyhoag.com/people/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jennifer Davenport",
+      "title": "Chief Growth and Legal Recruiting Officer",
+      "group": "executive",
+      "source": "https://foleyhoag.com/people/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Edmund DeStefano",
+      "title": "Chief Administrative and Human Resources Officer",
+      "group": "executive",
+      "source": "https://foleyhoag.com/people/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Christopher Ende",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://foleyhoag.com/people/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Charles J. Nebel",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://foleyhoag.com/people/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

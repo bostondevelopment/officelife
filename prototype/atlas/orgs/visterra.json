@@ -30,6 +30,27 @@
       "source": "https://www.visterrainc.com/about/leadership-team/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Greg Babcock",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://visterrainc.com/about-us/leadership-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Todd Curtis",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://visterrainc.com/about-us/leadership-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Chris Kiefer",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://visterrainc.com/about-us/leadership-team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

@@ -80,6 +80,13 @@
       "group": "executive",
       "source": "https://stockanalysis.com/stocks/srpt/company/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "M. Kathleen Behrens",
+      "title": "Chairwoman",
+      "group": "board",
+      "source": "https://www.sarepta.com/about-us/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

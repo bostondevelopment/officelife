@@ -8,6 +8,15 @@
   ],
   "domain": "liquid.ai",
   "founded": 2023,
+  "founders": {
+    "names": [
+      "Alexander Amini",
+      "Daniela L. Rus",
+      "Mathias Lechner",
+      "Ramin Hasani"
+    ],
+    "source": "https://www.liquid.ai/company"
+  },
   "logo": {
     "file": "liquid.png",
     "aspect": 2.68

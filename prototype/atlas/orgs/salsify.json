@@ -42,6 +42,48 @@
       "group": "leader",
       "source": "https://www.salsify.com/press-release-cinven-international-private-equity-firm-to-acquire-salsify-inc",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "David Forlizzi",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.salsify.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rob Gonzalez",
+      "title": "Co-Founder and Chief Strategy & Innovation Officer",
+      "group": "executive",
+      "source": "https://www.salsify.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lisa Schrumpf",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.salsify.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Colleen Habeski",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.salsify.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Femi Giwa",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.salsify.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Julie Marobella",
+      "title": "Chief Product Officer",
+      "group": "executive",
+      "source": "https://www.salsify.com/team",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

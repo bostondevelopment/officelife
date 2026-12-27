@@ -34,6 +34,17 @@
       "label": "Faculty",
       "place": "boston:massdor",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 13676623,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/821654425",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

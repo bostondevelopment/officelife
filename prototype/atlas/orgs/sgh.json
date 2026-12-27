@@ -18,7 +18,36 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "James Parker",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.sgh.com/who-we-are/our-people/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Niklas Vigener",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.sgh.com/who-we-are/our-people/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Martin Mullins",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.sgh.com/who-we-are/our-people/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jenifer Brannen",
+      "title": "General Counsel, VP",
+      "group": "executive",
+      "source": "https://www.sgh.com/who-we-are/our-people/",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

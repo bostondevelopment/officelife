@@ -5,6 +5,13 @@
   "industries": [
     "software"
   ],
+  "founders": {
+    "names": [
+      "Bill Gates",
+      "Paul Allen"
+    ],
+    "source": "https://news.microsoft.com/announcement/microsoft-is-born/"
+  },
   "logo": {
     "file": "microsoft.png",
     "aspect": 1.0

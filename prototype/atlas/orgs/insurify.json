@@ -55,6 +55,41 @@
       "group": "leader",
       "source": "https://en.wikipedia.org/wiki/Insurify",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Tod Kiryazov",
+      "title": "Co-founder/Chief Product Officer",
+      "group": "executive",
+      "source": "https://insurify.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Gene Shkolnik",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://insurify.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Chang Jo",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://insurify.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "James O'Neill",
+      "title": "Board Director",
+      "group": "board",
+      "source": "https://insurify.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Daniel Tsiddon",
+      "title": "Board Director",
+      "group": "board",
+      "source": "https://insurify.com/company/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

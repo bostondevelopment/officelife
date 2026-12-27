@@ -8,6 +8,12 @@
   ],
   "domain": "csmonitor.com",
   "founded": 1908,
+  "founders": {
+    "names": [
+      "Mary Baker Eddy"
+    ],
+    "source": "https://www.csmonitor.com/"
+  },
   "logo": {
     "file": "csmonitor.png",
     "aspect": 1.0

@@ -22,13 +22,39 @@
       "source": "https://www.addgene.org/contact/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 26391816,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "December 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/900133592",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Chonnettia Jones",
       "title": "President and Executive Director",
       "source": "https://www.addgene.org/mission/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tracy Kiernan",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.addgene.org/management/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Luk Vandenberghe",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://www.addgene.org/management/",
       "checked": "2026-12-26"
     }
   ],

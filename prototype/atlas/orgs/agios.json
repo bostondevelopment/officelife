@@ -6,6 +6,7 @@
     "biotech"
   ],
   "domain": "agios.com",
+  "founded": 2008,
   "logo": {
     "file": "agios.png",
     "aspect": 3.0
@@ -30,6 +31,17 @@
       "source": "https://stockanalysis.com/stocks/agio/employees/",
       "status": "confirmed",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 54028000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000025/0001439222-26-000025-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -39,6 +51,41 @@
       "group": "leader",
       "source": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000129/agio-110526xfyxex991earnin.htm",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Sarah Gheuens",
+      "title": "Chief Medical Officer, Head of R&D",
+      "group": "executive",
+      "source": "https://www.agios.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ellen Lopresti",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.agios.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Cecilia Jones",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.agios.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tsveta Milanova",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.agios.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jackie Fouse",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://www.agios.com/about-us/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

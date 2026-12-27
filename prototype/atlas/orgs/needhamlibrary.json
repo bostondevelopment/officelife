@@ -25,6 +25,20 @@
       "source": "https://www.needhamma.gov/Directory.aspx?did=10",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael O’Neal",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://needhamlibrary.org/trustees/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Meghan Small",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://needhamlibrary.org/trustees/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

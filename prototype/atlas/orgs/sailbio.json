@@ -41,6 +41,13 @@
       "group": "leader",
       "source": "https://www.sail.bio/about-us/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Gene Marcantonio",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.sail.bio/about-us/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": []

@@ -35,6 +35,17 @@
       "status": "confirmed",
       "place": "newton",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 26344417,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/223042122",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

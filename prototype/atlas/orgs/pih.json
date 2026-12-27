@@ -17,7 +17,19 @@
       "source": "https://www.pih.org/contact"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 238255229,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/43567502",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Sheila Davis",

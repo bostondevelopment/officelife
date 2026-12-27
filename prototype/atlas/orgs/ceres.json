@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "ceres",
+  "name": "Ceres",
+  "industries": [
+    "services"
+  ],
+  "domain": "ceres.org",
+  "founded": 1989,
+  "logo": {
+    "file": "ceres.png",
+    "aspect": 3.0,
+    "source": "https://www.ceres.org/visuals/logo-dark.svg"
+  },
+  "presences": [
+    {
+      "site": "boston:ceres",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://idealist.org/en/nonprofit-job/3e46f61d434349cd93613fa1d11bfe4d-executive-assistant-general-counsel-office-and-investor-network-ceres-inc-boston"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 40920450,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "October 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/223053747",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mindy Lubber",
+      "title": "CEO and President",
+      "group": "leader",
+      "source": "https://www.ceres.org/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael Boudett",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://www.ceres.org/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Susan Boyer",
+      "title": "Chief Financial and Administrative Officer",
+      "group": "executive",
+      "source": "https://www.ceres.org/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Donna M. Daniels",
+      "title": "Chief People and Culture Officer",
+      "group": "executive",
+      "source": "https://www.ceres.org/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Neal Kemkar",
+      "title": "Chief Network Officer",
+      "group": "executive",
+      "source": "https://www.ceres.org/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Steven Rothstein",
+      "title": "Chief Program Officer",
+      "group": "executive",
+      "source": "https://www.ceres.org/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Susan Sayers",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.ceres.org/about/leadership",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Ceres launched the Global Reporting Initiative, now a leading standard for sustainability reports.",
+      "source": "https://en.wikipedia.org/wiki/Ceres_(organization)"
+    }
+  ]
+}

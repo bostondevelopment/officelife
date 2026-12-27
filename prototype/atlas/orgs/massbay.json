@@ -37,6 +37,41 @@
       "source": "https://www.massbay.edu/about-us/president",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Lynn Moore",
+      "title": "Chief Unity Officer",
+      "group": "executive",
+      "source": "https://www.massbay.edu/about/president/cabinet",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ilissa K. Povich",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.massbay.edu/board-of-trustees",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Gary Prado",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.massbay.edu/board-of-trustees",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Reyad Shah",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.massbay.edu/board-of-trustees",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Karen Williams",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.massbay.edu/board-of-trustees",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

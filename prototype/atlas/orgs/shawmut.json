@@ -29,6 +29,48 @@
       "source": "https://en.wikipedia.org/wiki/Shawmut_Design_and_Construction",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Dave Margolius",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.shawmut.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "William Pisani",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.shawmut.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Randy Shelly",
+      "title": "Executive Vice President – Hospitality",
+      "group": "executive",
+      "source": "https://www.shawmut.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ron Simoneau",
+      "title": "Executive Vice President – Preconstruction",
+      "group": "executive",
+      "source": "https://www.shawmut.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Greg Skalaski",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.shawmut.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kevin Sullivan",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.shawmut.com/about/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

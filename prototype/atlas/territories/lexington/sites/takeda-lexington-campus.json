@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "takeda-lexington-campus",
+  "name": "Takeda Lexington campus",
+  "type": "office",
+  "address": "300 Shire Way, Lexington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "6bbf0ea0",
+      "c8d47015"
+    ]
+  }
+}

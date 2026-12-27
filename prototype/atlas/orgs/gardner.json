@@ -5,6 +5,12 @@
   "industries": [
     "venue"
   ],
+  "founders": {
+    "names": [
+      "Isabella Stewart Gardner"
+    ],
+    "source": "https://www.gardnermuseum.org/"
+  },
   "logo": {
     "file": "gardner.png",
     "aspect": 3.0,
@@ -42,6 +48,17 @@
       "source": "https://philanthropy.org/990/report/042104334/isabella-stewart-gardner-museum-inc/2023",
       "checked": "2026-12-24",
       "status": "corrected"
+    },
+    {
+      "metric": "revenue",
+      "value": 22348223,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42104334",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

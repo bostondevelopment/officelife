@@ -33,6 +33,17 @@
       "source": "https://gbfb.org/news/press-releases/global-partners-named-fuel-sponsor-of-gbfb",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 18561421000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1323468/000110465926021381/0001104659-26-021381-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -41,6 +52,41 @@
       "title": "President and CEO",
       "source": "https://www.cstoredive.com/news/global-partners-debuts-new-125k-square-foot-corporate-headquarters/830728/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mark Romaine",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.globalp.com/who-we-are/our-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kristin Seabrook",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.globalp.com/who-we-are/our-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Gregory B. Hanson",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.globalp.com/who-we-are/our-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Catie Kerns",
+      "title": "Chief Strategy and Transformation Officer",
+      "group": "executive",
+      "source": "https://www.globalp.com/who-we-are/our-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Matthew Spencer",
+      "title": "Chief Accounting Officer",
+      "group": "executive",
+      "source": "https://www.globalp.com/who-we-are/our-leadership",
       "checked": "2026-12-26"
     }
   ],

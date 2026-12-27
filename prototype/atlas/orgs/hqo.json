@@ -41,6 +41,27 @@
       "group": "leader",
       "source": "https://commercialobserver.com/2026/10/hqo-rex/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Kevin McCarthy",
+      "title": "Co-founder, CTO",
+      "group": "executive",
+      "source": "https://hqo.com/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Shelly Just",
+      "title": "COO",
+      "group": "executive",
+      "source": "https://hqo.com/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Spurti Kanekar",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://hqo.com/company/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

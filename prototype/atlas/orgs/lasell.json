@@ -23,13 +23,32 @@
       "source": "https://www.lasell.edu/discover-lasell.html"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 81014237,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42103585",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Eric Turner",
       "title": "President",
       "source": "https://www.lasell.edu/discover-lasell/president-and-leadership.html",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kim Porter",
+      "title": "Chief Information Officer",
+      "group": "executive",
+      "source": "https://www.lasell.edu/discover-lasell/president-and-leadership/finance-and-operations-cfo.html",
       "checked": "2026-12-26"
     }
   ],

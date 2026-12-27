@@ -23,6 +23,20 @@
       "status": "open",
       "rank": 71,
       "source": "https://huntnewsnu.com/?p=76919"
+    },
+    {
+      "site": "lexington:kostas-research-institute",
+      "role": "Kostas Research Institute",
+      "status": "open",
+      "rank": 60,
+      "source": "https://kostas.northeastern.edu/"
+    },
+    {
+      "site": "lexington:145-south-bedford-street",
+      "role": "Burlington research campus",
+      "status": "open",
+      "rank": 73,
+      "source": "https://pref.northeastern.edu/?p=9463"
     }
   ],
   "domain": "northeastern.edu",
@@ -77,6 +91,29 @@
       "source": "https://facts.northeastern.edu/",
       "checked": "2026-12-24",
       "status": "single-source"
+    },
+    {
+      "metric": "revenue",
+      "value": 2982345642,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/41679980",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 7982,
+      "approx": false,
+      "scope": "employees in Boston (City of Boston FY2025 principal employers, most recent data available)",
+      "scopeLevel": "territory",
+      "asOf": "FY2025",
+      "source": "https://search.boston.gov/sites/default/files/file/2026/01/FY25-ACFR-FINAL.pdf",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

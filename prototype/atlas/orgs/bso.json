@@ -5,6 +5,12 @@
   "industries": [
     "venue"
   ],
+  "founders": {
+    "names": [
+      "Henry Lee Higginson"
+    ],
+    "source": "https://www.bso.org/about/history"
+  },
   "logo": {
     "file": "bso.png",
     "aspect": 1.14

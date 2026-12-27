@@ -9,6 +9,12 @@
   ],
   "domain": "sharkninja.com",
   "founded": 1994,
+  "founders": {
+    "names": [
+      "Mark Rosenzweig"
+    ],
+    "source": "https://www.sharkninja.com/about-us/our-company.html"
+  },
   "logo": {
     "file": "sharkninja.png",
     "aspect": 3.0,
@@ -53,6 +59,48 @@
       "title": "Chief Executive Officer",
       "source": "https://newsroom.sharkninja.com/sharkninja-reports-fourth-quarter-and-full-year-2025-results/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Neil Shah",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.sharkninja.com/about-us/our-company.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Adam Quigley",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.sharkninja.com/about-us/our-company.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Pedro J. Lopez-Baldrich",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.sharkninja.com/about-us/our-company.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ross Richardson",
+      "title": "Chief Design Officer",
+      "group": "executive",
+      "source": "https://www.sharkninja.com/about-us/our-company.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kim Smolko",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.sharkninja.com/about-us/our-company.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Elizabeth Norberg",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.sharkninja.com/about-us/our-company.html",
       "checked": "2026-12-26"
     }
   ],

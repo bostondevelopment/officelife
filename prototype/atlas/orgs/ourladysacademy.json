@@ -22,7 +22,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Chandra Minor",
+      "title": "Principal",
+      "group": "leader",
+      "source": "https://ourladysacademy.org/principals-welcome/",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

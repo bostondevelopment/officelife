@@ -41,6 +41,48 @@
       "source": "https://www.viridiantherapeutics.com/about/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Tom Beetham",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.viridiantherapeutics.com/about/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Shan Wu",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://www.viridiantherapeutics.com/about/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Radhika Tripuraneni",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.viridiantherapeutics.com/about/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tony Casciano",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.viridiantherapeutics.com/about/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Melissa Manno",
+      "title": "Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://www.viridiantherapeutics.com/about/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Seth Harmon",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.viridiantherapeutics.com/about/team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

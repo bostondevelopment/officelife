@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "wbztv",
+  "name": "1170 Soldiers Field Road",
+  "type": "office",
+  "address": "1170 Soldiers Field Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "41d4f97f"
+    ]
+  }
+}

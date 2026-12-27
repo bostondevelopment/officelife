@@ -5,6 +5,12 @@
   "industries": [
     "health"
   ],
+  "founders": {
+    "names": [
+      "Emily Elizabeth Parsons"
+    ],
+    "source": "https://mountauburnhospital.org/about/history"
+  },
   "logo": {
     "file": "mountauburn.png",
     "aspect": 1.93,

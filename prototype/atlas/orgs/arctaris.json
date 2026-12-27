@@ -41,6 +41,20 @@
       "source": "https://www.arctaris.com/team/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Steve Dehner",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.arctaris.com/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Alan K Halfenger",
+      "title": "General Counsel & Chief Compliance Officer",
+      "group": "executive",
+      "source": "https://www.arctaris.com/team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

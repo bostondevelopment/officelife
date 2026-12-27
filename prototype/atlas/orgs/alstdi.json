@@ -30,6 +30,27 @@
       "source": "https://www.als.net/About-ALS-TDI/ALS-TDI-History/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Megan Pinegar",
+      "title": "Chief Operations Officer",
+      "group": "executive",
+      "source": "https://www.als.net/about-als-tdi/als-tdi-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bruce Hain",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.als.net/about-als-tdi/als-tdi-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lynne Nieto",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://www.als.net/about-als-tdi/als-tdi-team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

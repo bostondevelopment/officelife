@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "intervalzero",
+  "name": "IntervalZero",
+  "industries": [
+    "software"
+  ],
+  "domain": "intervalzero.com",
+  "founded": 2008,
+  "logo": {
+    "file": "intervalzero.png",
+    "aspect": 3.0,
+    "source": "https://www.intervalzero.com/wp-content/uploads/2025/04/IntervalZero_2025.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:argent",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.intervalzero.com/intervalzero-address-change/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Jeffrey D. Hibbard",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.intervalzero.com/en-about/en-management-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mark Van Vranken",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.intervalzero.com/en-about/en-management-team/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

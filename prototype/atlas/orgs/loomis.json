@@ -56,6 +56,48 @@
       "group": "board",
       "source": "https://www.im.natixis.com/us/investment-managers-and-capabilities/loomis-sayles-and-company",
       "checked": "2026-12-24"
+    },
+    {
+      "name": "John Gidman",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.loomissayles.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rebecca O'Brien Radford",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://www.loomissayles.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Susan Sieker",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.loomissayles.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "David Waldman",
+      "title": "Chief Investment Officer",
+      "group": "executive",
+      "source": "https://www.loomissayles.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael Crowell",
+      "title": "Chief Investment Research Officer",
+      "group": "executive",
+      "source": "https://www.loomissayles.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Colleen Denzler",
+      "title": "Chief Sustainability Officer",
+      "group": "executive",
+      "source": "https://www.loomissayles.com/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

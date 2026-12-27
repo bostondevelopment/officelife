@@ -43,6 +43,13 @@
       "source": "https://www.village-bank.com/leadership-team/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Andrew Franklin",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.village-bank.com/mortgage-team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

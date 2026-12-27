@@ -30,6 +30,41 @@
       "source": "https://whdh.com/news/boston-athletic-association-names-new-president-ceo/",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Mary Kate Shea",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.baa.org/about/staff/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Scott Stover",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://www.baa.org/about/staff/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Judy Neufeld",
+      "title": "Chief Community Officer",
+      "group": "executive",
+      "source": "https://www.baa.org/about/staff/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Peter R. Brown",
+      "title": "Chair of the Board",
+      "group": "board",
+      "source": "https://www.baa.org/about/board-governors/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "William F. McCarron",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.baa.org/about/board-governors/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

@@ -71,6 +71,17 @@
       "source": "https://www.berklee.edu/about/facts-and-statistics",
       "checked": "2026-12-24",
       "status": "single-source"
+    },
+    {
+      "metric": "revenue",
+      "value": 441448497,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "May 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42300472",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -108,6 +119,20 @@
       "group": "board",
       "source": "https://www.berklee.edu/board-trustees",
       "checked": "2026-12-24"
+    },
+    {
+      "name": "Paul S. Dworkis",
+      "title": "Executive Vice President and Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.berklee.edu/about/leadership/senior-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Betsy Newman",
+      "title": "Executive Vice President and Chief Strategy Officer",
+      "group": "executive",
+      "source": "https://www.berklee.edu/about/leadership/senior-leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

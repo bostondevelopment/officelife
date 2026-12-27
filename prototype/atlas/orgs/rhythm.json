@@ -41,6 +41,48 @@
       "group": "leader",
       "source": "https://www.sec.gov/Archives/edgar/data/0001649904/000162828026069106/q32026earningspr.htm",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Jennifer Lee",
+      "title": "Executive Vice President, Head of North America",
+      "group": "executive",
+      "source": "https://rhythmtx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Yann Mazabraud",
+      "title": "Executive Vice President, Head of International",
+      "group": "executive",
+      "source": "https://rhythmtx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Hunter Smith",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://rhythmtx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Joe Shulman",
+      "title": "Chief Technical Officer",
+      "group": "executive",
+      "source": "https://rhythmtx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Alastair Garfield",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://rhythmtx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Alicia Fiscus",
+      "title": "Chief Regulatory Officer",
+      "group": "executive",
+      "source": "https://rhythmtx.com/about/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

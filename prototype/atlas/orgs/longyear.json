@@ -22,8 +22,49 @@
       "source": "https://projects.propublica.org/nonprofits/api/v2/organizations/42203829.json"
     }
   ],
-  "facts": [],
-  "people": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 5141276,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "December 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42203829",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sandra J. Houston",
+      "title": "President",
+      "group": "leader",
+      "source": "https://www.longyear.org/about/trustees/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "James R. Hertlein",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://www.longyear.org/about/trustees/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Francesca Jordan Karpel",
+      "title": "Vice Chairman",
+      "group": "board",
+      "source": "https://www.longyear.org/about/trustees/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Deborah Thompson McNeil",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.longyear.org/about/trustees/",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

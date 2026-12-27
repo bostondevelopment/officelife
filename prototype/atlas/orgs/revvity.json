@@ -27,6 +27,17 @@
       "source": "https://s202.q4cdn.com/908952201/files/doc_downloads/2026/2713500-2026-Corporate-Fact-Sheet.pdf",
       "status": "confirmed",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 2856051000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-28",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/31791/000003179126000012/0000031791-26-000012-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

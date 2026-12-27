@@ -23,6 +23,56 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Jila Javdani",
+      "title": "President, US West Region",
+      "group": "leader",
+      "source": "https://www.slalom.com/us/en/who-we-are/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Amy Loftus",
+      "title": "Chief Customer Officer",
+      "group": "executive",
+      "source": "https://www.slalom.com/us/en/who-we-are/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Dan Garrison",
+      "title": "Chief AI Officer",
+      "group": "executive",
+      "source": "https://www.slalom.com/us/en/who-we-are/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jim Mitchell",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.slalom.com/us/en/who-we-are/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kristine Santa-Coloma Rohls",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.slalom.com/us/en/who-we-are/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mike Heffernan",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.slalom.com/us/en/who-we-are/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rob Potter",
+      "title": "Chief Accounting Officer",
+      "group": "executive",
+      "source": "https://www.slalom.com/us/en/who-we-are/leadership",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": []
 }

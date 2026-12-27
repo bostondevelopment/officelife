@@ -50,6 +50,17 @@
       "source": "https://www.simmons.edu/why-simmons/simmons-university-glance",
       "checked": "2026-12-24",
       "status": "single-source"
+    },
+    {
+      "metric": "revenue",
+      "value": 220504078,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42103629",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

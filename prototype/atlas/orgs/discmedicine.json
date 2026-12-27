@@ -29,6 +29,48 @@
       "source": "https://www.boardroomalpha.com/sec/iron-def-14a-2026-04-28-0001193125-26-187646",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Jean Franchi",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.discmedicine.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jonathan Yu",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.discmedicine.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Will Savage",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.discmedicine.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Pamela Stephenson",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.discmedicine.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Steve Caffé",
+      "title": "Chief Regulatory Officer",
+      "group": "executive",
+      "source": "https://www.discmedicine.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rahul Rajan Kaushik",
+      "title": "Chief Technical Officer",
+      "group": "executive",
+      "source": "https://www.discmedicine.com/team",
+      "checked": "2026-12-26"
     }
   ],
   "stories": []

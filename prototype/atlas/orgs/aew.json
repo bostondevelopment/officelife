@@ -51,6 +51,48 @@
       "group": "leader",
       "source": "https://www.aew.com/about/people",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Carrie Bellerby",
+      "title": "Co-General Counsel, Chief Compliance Officer, Chief Risk Officer",
+      "group": "executive",
+      "source": "https://www.aew.com/about/people",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Seth Berger",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.aew.com/about/people",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lauren O'Neil",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.aew.com/about/people",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Neal Sharma",
+      "title": "Co-General Counsel",
+      "group": "executive",
+      "source": "https://www.aew.com/about/people",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Piper Sheer",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.aew.com/about/people",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Redmond Costello",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.aew.com/about/people",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

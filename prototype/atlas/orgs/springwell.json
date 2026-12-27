@@ -22,13 +22,60 @@
       "source": "https://www.springwell.com/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 119463998,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2025",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42616064",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Trish Smith",
       "title": "Chief Executive Officer",
       "source": "https://www.springwell.com/leadership/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kara Donellon",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://springwell.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Sarah Hubbard",
+      "title": "Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://springwell.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kristen Letourneau",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://springwell.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Laura Oberlander",
+      "title": "Chief Program Development Officer",
+      "group": "executive",
+      "source": "https://springwell.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Beth Schultz",
+      "title": "Chief Community Engagement Officer",
+      "group": "executive",
+      "source": "https://springwell.com/leadership/",
       "checked": "2026-12-26"
     }
   ],

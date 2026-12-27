@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "kiniksa",
+  "name": "Kiniksa Pharmaceuticals",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "kiniksa.com",
+  "founded": 2015,
+  "logo": {
+    "file": "kiniksa.png",
+    "aspect": 1.34,
+    "source": "https://www.kiniksa.com/themes/custom/kiniksa/logo.png"
+  },
+  "presences": [
+    {
+      "site": "lexington:kiniksa",
+      "role": "US office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://investors.kiniksa.com/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Sanj K. Patel",
+      "title": "CEO & Chairman of the Board",
+      "group": "leader",
+      "source": "https://www.kiniksa.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ross Moat",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.kiniksa.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mark Ragosa",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.kiniksa.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Martina Struck",
+      "title": "Chief Regulatory Officer",
+      "group": "executive",
+      "source": "https://www.kiniksa.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "John Paolini",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.kiniksa.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mei Jang",
+      "title": "Chief Technical Officer",
+      "group": "executive",
+      "source": "https://www.kiniksa.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Joseph Pirrello",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://www.kiniksa.com/leadership",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

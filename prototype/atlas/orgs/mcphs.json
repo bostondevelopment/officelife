@@ -22,7 +22,19 @@
       "source": "https://www.mcphs.edu/about/presidents-message"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 351899896,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42104700",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Richard J. Lessard",
@@ -30,6 +42,48 @@
       "source": "https://www.mcphs.edu/about/presidents-message",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Daniel Jamous",
+      "title": "Chief Academic Technology Officer",
+      "group": "executive",
+      "source": "https://www.mcphs.edu/about/presidents-message/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Patrick Zeller",
+      "title": "Chief Affiliations Officer",
+      "group": "executive",
+      "source": "https://www.mcphs.edu/about/presidents-message/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Keith Bellucci",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.mcphs.edu/about/presidents-message/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Charles Breckling",
+      "title": "Chief Marketing and Communications Officer",
+      "group": "executive",
+      "source": "https://www.mcphs.edu/about/presidents-message/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kevin Dolan",
+      "title": "Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://www.mcphs.edu/about/presidents-message/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ashleigh Jones",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://www.mcphs.edu/about/presidents-message/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

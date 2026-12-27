@@ -42,6 +42,27 @@
       "group": "leader",
       "source": "https://www.iqcapital.vc/news/mindgard-raises-30m-series-a",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Peter Garraghan",
+      "title": "Chief Science Officer and Founder",
+      "group": "executive",
+      "source": "https://mindgard.ai/about",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Aaron Portnoy",
+      "title": "Chief Product Officer",
+      "group": "executive",
+      "source": "https://mindgard.ai/about",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Fergal Glynn",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://mindgard.ai/about",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

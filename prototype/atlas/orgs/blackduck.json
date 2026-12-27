@@ -30,6 +30,48 @@
       "source": "https://news.blackduck.com/2026-12-03-Black-Duck-Names-Balaji-Yelamanchili-Chief-Executive-Officer",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Dipto Chakravarty",
+      "title": "Chief Product & Technology Officer",
+      "group": "executive",
+      "source": "https://www.blackduck.com/company/leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Dom Glavach",
+      "title": "Chief Information Security Officer",
+      "group": "executive",
+      "source": "https://www.blackduck.com/company/leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bill Griffin",
+      "title": "Chief Revenue Officer",
+      "group": "executive",
+      "source": "https://www.blackduck.com/company/leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jim Ivers",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://www.blackduck.com/company/leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Joy Meier",
+      "title": "Chief Human Resources Officer and General Counsel",
+      "group": "executive",
+      "source": "https://www.blackduck.com/company/leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Roman Telerman",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.blackduck.com/company/leadership.html",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

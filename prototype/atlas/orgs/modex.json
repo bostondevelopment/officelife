@@ -30,6 +30,41 @@
       "source": "https://www.modextherapeutics.com/team-member/gary-nabel/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "John Mascola",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://www.modextherapeutics.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kerry Culm",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.modextherapeutics.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Giovanni Abbadessa",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.modextherapeutics.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Peter Bernhardt",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.modextherapeutics.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ji Zhang",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.modextherapeutics.com/about-us/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

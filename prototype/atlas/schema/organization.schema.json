@@ -39,6 +39,16 @@
     "founded": {
       "type": "integer"
     },
+    "founders": {
+      "type": "object",
+      "properties": {
+        "names": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
+        "source": { "type": "string", "pattern": "^https?://" }
+      },
+      "required": ["names", "source"],
+      "additionalProperties": false,
+      "description": "Who started the organization, and where that is stated"
+    },
     "identifiers": {
       "type": "object",
       "additionalProperties": {

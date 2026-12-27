@@ -42,6 +42,41 @@
       "group": "leader",
       "source": "https://www.silversmith.com/team",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Todd MacLean",
+      "title": "Managing Partner",
+      "group": "executive",
+      "source": "https://www.silversmith.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jim Quagliaroli",
+      "title": "Managing Partner",
+      "group": "executive",
+      "source": "https://www.silversmith.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Raf Urdaneta",
+      "title": "Chief Financial Officer & Chief Compliance Officer",
+      "group": "executive",
+      "source": "https://www.silversmith.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lori Whelan",
+      "title": "Managing Partner & COO",
+      "group": "executive",
+      "source": "https://www.silversmith.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jeff Crisan",
+      "title": "Managing Partner",
+      "group": "executive",
+      "source": "https://www.silversmith.com/team",
+      "checked": "2026-12-26"
     }
   ],
   "stories": []

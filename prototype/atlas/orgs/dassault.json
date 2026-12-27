@@ -7,6 +7,7 @@
     "software"
   ],
   "domain": "3ds.com",
+  "founded": 1981,
   "logo": {
     "file": "dassault.png",
     "aspect": 2.85,
@@ -35,7 +36,57 @@
       "checked": "2026-12-25"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "Pascal Daloz",
+      "title": "Chief Executive Officer & Chairman",
+      "group": "leader",
+      "source": "https://www.3ds.com/about/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Florence Verzelen",
+      "title": "Executive Vice President, Europe, Middle East, Africa (EMEA)",
+      "group": "executive",
+      "source": "https://www.3ds.com/about/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Samson Khaou",
+      "title": "Executive Vice President, Asia-Pacific",
+      "group": "executive",
+      "source": "https://www.3ds.com/about/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Erik Swedberg",
+      "title": "Executive Vice President, Americas",
+      "group": "executive",
+      "source": "https://www.3ds.com/about/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Pierre Barnabé",
+      "title": "Executive Vice President, Operations",
+      "group": "executive",
+      "source": "https://www.3ds.com/about/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rouven Bergmann",
+      "title": "Executive Vice President, Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.3ds.com/about/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Laurence Barthès",
+      "title": "Executive Vice President, Chief People & Information Officer",
+      "group": "executive",
+      "source": "https://www.3ds.com/about/company/leadership",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

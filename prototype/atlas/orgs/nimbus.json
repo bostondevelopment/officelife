@@ -29,6 +29,27 @@
       "group": "leader",
       "source": "https://www.thepharmaletter.com/ones-to-watch/nimbus-therapeutics",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Lizabeth Leveille",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://www.nimbustx.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ian Sanderson",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.nimbustx.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bruce Booth",
+      "title": "Chairman and Co-Founder, Nimbus Therapeutics",
+      "group": "board",
+      "source": "https://www.nimbustx.com/about/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

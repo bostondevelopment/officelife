@@ -8,6 +8,12 @@
   ],
   "domain": "matrix.vc",
   "founded": 1982,
+  "founders": {
+    "names": [
+      "Paul Ferri"
+    ],
+    "source": "https://matrix.vc"
+  },
   "logo": {
     "file": "matrix.png",
     "aspect": 1.0

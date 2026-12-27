@@ -25,6 +25,13 @@
       "source": "https://acecwatertown.org/about-us",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Talar Mouradian",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.acecwatertown.org/about-us",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

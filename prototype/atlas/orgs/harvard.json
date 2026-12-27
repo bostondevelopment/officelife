@@ -5,6 +5,12 @@
   "industries": [
     "education"
   ],
+  "founders": {
+    "names": [
+      "Massachusetts General Court"
+    ],
+    "source": "https://www.harvard.edu/about/"
+  },
   "logo": {
     "file": "harvard.png",
     "aspect": 1.0
@@ -57,6 +63,18 @@
       "source": "https://www.harvard.edu/about/",
       "checked": "2026-12-24",
       "status": "confirmed"
+    },
+    {
+      "metric": "employees",
+      "value": 13630,
+      "approx": false,
+      "scope": "employees in Cambridge, full-time equivalents where available (City of Cambridge FY2025 principal employers)",
+      "scopeLevel": "territory",
+      "asOf": "FY2025",
+      "source": "https://www.cambridgema.gov/Departments/Finance/publications/2026/fy25annualcomprehensivefinancialreport",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

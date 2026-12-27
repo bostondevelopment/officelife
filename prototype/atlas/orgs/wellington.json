@@ -5,6 +5,12 @@
   "industries": [
     "investing"
   ],
+  "founders": {
+    "names": [
+      "Walter L. Morgan"
+    ],
+    "source": "https://www.wellington.com/en/about-us/learn-more-about-our-firm"
+  },
   "logo": {
     "file": "wellington.png",
     "aspect": 3.0,

@@ -22,7 +22,19 @@
       "source": "https://www.bostonballet.org/?p=750"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 51962489,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2025",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42312734",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Mikko Nissinen",
@@ -30,6 +42,34 @@
       "source": "https://www.bostonglobe.com/2026/07/30/arts/boston-ballet-announces-2026-27-roster/",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Chris Byrnes",
+      "title": "Treasurer, Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.bostonballet.org/home/the-company/boston-ballet-board/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Blair Spotswood",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.bostonballet.org/home/the-company/boston-ballet-board/staff/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Deborah Moe",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://www.bostonballet.org/home/the-company/boston-ballet-board/staff/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mischa Santora",
+      "title": "Music Director",
+      "group": "executive",
+      "source": "https://www.bostonballet.org/home/the-company/boston-ballet-board/staff/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

@@ -43,6 +43,27 @@
       "group": "leader",
       "source": "https://www.gsk.com/en-gb/media/press-releases/gsk-delivers-strong-2025-performance-and-re-affirms-long-term-outlooks/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Julie Brown",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.gsk.com:443/en-gb/company/board-of-directors-and-leadership-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Roanne Parry",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.gsk.com:443/en-gb/company/board-of-directors-and-leadership-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Shobie Ramakrishnan",
+      "title": "Chief Digital and Technology Officer",
+      "group": "executive",
+      "source": "https://www.gsk.com:443/en-gb/company/board-of-directors-and-leadership-team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

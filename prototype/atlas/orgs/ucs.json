@@ -8,6 +8,13 @@
   ],
   "domain": "ucs.org",
   "founded": 1969,
+  "founders": {
+    "names": [
+      "Henry Way Kendall",
+      "Kurt Gottfried"
+    ],
+    "source": "https://www.ucs.org/about/history"
+  },
   "presences": [
     {
       "site": "boston:ucs",
@@ -17,7 +24,19 @@
       "source": "https://www.ucs.org/contact/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 41916878,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "September 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42535767",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Gretchen Goldman",
@@ -25,6 +44,34 @@
       "source": "https://www.ucs.org/about/news/ucs-president-dr-gretchen-goldman-named-time100-next-list-2026",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Lori Arguelles",
+      "title": "Chief Communications Officer",
+      "group": "executive",
+      "source": "https://www.ucs.org/about/people/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Julia Kent",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.ucs.org/about/people/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Humphreys Munai",
+      "title": "Chief Financial & Operations Officer",
+      "group": "executive",
+      "source": "https://www.ucs.org/about/people/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Macky McCleary",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.ucs.org/about/people/board-directors",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

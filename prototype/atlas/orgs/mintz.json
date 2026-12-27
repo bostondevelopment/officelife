@@ -8,6 +8,14 @@
   ],
   "domain": "mintz.com",
   "founded": 1933,
+  "founders": {
+    "names": [
+      "Benjamin Levin",
+      "Haskell Cohn",
+      "John Lowrance"
+    ],
+    "source": "https://www.mintz.com/why-mintz/our-history"
+  },
   "logo": {
     "file": "mintz.png",
     "aspect": 1.0

@@ -41,6 +41,41 @@
       "group": "leader",
       "source": "https://www.nexamp.com/careers",
       "checked": "2026-12-24"
+    },
+    {
+      "name": "Chris Clark",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.nexamp.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kamran Idrees",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://www.nexamp.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "John Murphy",
+      "title": "Chief Strategy Officer",
+      "group": "executive",
+      "source": "https://www.nexamp.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Chris Perron",
+      "title": "Chief Infrastructure Deployment Officer",
+      "group": "executive",
+      "source": "https://www.nexamp.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Peter Tawczynski",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.nexamp.com/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

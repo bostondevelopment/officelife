@@ -37,6 +37,20 @@
       "source": "https://wasabi.com/company/newsroom/press-releases/wasabi-raises-70m-in-new-equity-to-power-the-next-era-of-data-infrastructure",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Jim Donovan",
+      "title": "Chief Product Officer",
+      "group": "executive",
+      "source": "https://wasabi.com/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Pramod Kalyanasundaram",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://wasabi.com/company/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

@@ -44,6 +44,27 @@
       "status": "open",
       "rank": 74,
       "source": "https://www.costar.com/article/1804614243/takeda-looks-to-offload-nearly-half-a-million-square-feet-of-office-space-near-boston"
+    },
+    {
+      "site": "lexington:95-hayden-avenue",
+      "role": "Lexington campus",
+      "status": "open",
+      "rank": 60,
+      "source": "https://jobs.takeda.com/en/boston"
+    },
+    {
+      "site": "lexington:takeda-lexington-campus",
+      "role": "Lexington campus",
+      "status": "open",
+      "rank": 76,
+      "source": "https://www.takeda.com/en-us/main-addresses/"
+    },
+    {
+      "site": "lexington:takeda-lexington-campus-7a8c",
+      "role": "Lexington campus",
+      "status": "open",
+      "rank": 77,
+      "source": "https://smma.com/?p=27539"
     }
   ],
   "domain": "takeda.com",

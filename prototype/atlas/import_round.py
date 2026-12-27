@@ -16,6 +16,7 @@ ROUND is a folder under atlas/drafts/. It holds:
   decisions.json                optional hand decisions, one key each:
     "place":          {"acme": "aaaa1111"}                 the building, where research gave none ("campus" = see "campus")
     "founded":        {"acme": 1977}                       use this founding year
+    "no_founders":    ["acme"]                             publish no founders
     "drop_orgs":      {"acme": "has not moved in"}         leave this organization out
     "drop_tenants":   ["Acme"]                             never list this name as a building tenant
     "banned_domains": ["hacked.example"]                   never publish a link to this domain
@@ -62,7 +63,7 @@ LOCAL = ("region", "territory", "site")
 GONE = re.compile(r"announc|sublease|sublet|will (move|open|occupy)|not yet|has not moved|yet to move|vacat|leaving|will leave|moving out|relocat", re.I)
 KIND = [(r"rink|arena|practice facility|theat|convention", "hall"), (r"dental school|university|student|college", "university"), (r"school|academy", "school"), (r"hospital", "hospital"), (r"\blabs?\b|research|r&d", "lab"),
         (r"museum", "museum"), (r"hotel", "hotel"), (r"library", "library"), (r"manufactur|factory", "factory"), (r"store|shop|market", "shop"), (r"maintenance|workshop|yard|garage", "workshop"), (r"clinic|medical practice|health cent|primary care", "hospital")]
-KEYS = dict(founded={}, drop_orgs={}, drop_tenants=[], banned_domains=[], domain={}, no_logo=[], joined={}, why={}, scope={}, skip_facts={}, skip_extra=[], site={}, role={}, no_leader=[], no_founded=[], keep_plain=[], campus={},
+KEYS = dict(founded={}, drop_orgs={}, drop_tenants=[], banned_domains=[], domain={}, no_logo=[], joined={}, why={}, scope={}, skip_facts={}, skip_extra=[], site={}, role={}, no_leader=[], no_founded=[], no_founders=[], keep_plain=[], campus={},
             link_labels={}, drop_links=[], patch_links={}, add_extra=[], patch_people={}, add_stories={}, drop_stories={}, local_towns=[], order=[], tax_source=None, page=None, place={})
 J = lambda p: json.loads(pathlib.Path(p).read_text())
 
@@ -205,6 +206,15 @@ def run(P, tid, round_name):
                 new = k.get("new") or {}; v = new.get("value", new.get("founded", (f or {}).get("value")))
                 res["founded"] = int(str(v)[:4]) if v else None; res["founded_verdict"] = k["verdict"]
             else: out("founding year not confirmed", f"{i}: founded dropped,", k["verdict"] if k else "not checked")
+        k = verdicts.get("founders"); f = o.get("founders")
+        res["founders"] = None
+        if f or k:
+            if ok(k):
+                x = {**(f if isinstance(f, dict) else {}), **{a: b for a, b in (k.get("new") or {}).items() if b}}
+                if k.get("source") and k["verdict"] == "corrected": x["source"] = k["source"]
+                who = x.get("names") or x.get("value") or x.get("founders")
+                if who and str(x.get("source", "")).startswith("http") and not banned(x["source"]): res["founders"] = {"names": who, "source": x["source"]}
+            else: out("founders not confirmed", f"{i}: founders dropped,", k["verdict"] if k else "not checked")
         return res
 
     CAMPUS = D["campus"]; JOINED = D["joined"]
@@ -267,6 +277,7 @@ def run(P, tid, round_name):
             if founded: rec["founded"] = int(str(founded)[:4])
             if i in D["no_leader"]: people = [p for p in people if p.get("group") not in (None, "leader")]
             if i in D["no_founded"]: rec.pop("founded", None)
+            if v["founders"] and i not in D["no_founders"]: rec["founders"] = v["founders"]
             rec["facts"] = facts
             rec["people"] = [{**{x: p[x] for x in ("name", "title", "source") if p.get(x)}, "group": p.get("group") if p.get("group") in ("leader", "executive", "board") else "leader"} for p in people]
             rec["stories"] = [clean_story(s) for s in v["stories"]]
@@ -406,7 +417,7 @@ def run(P, tid, round_name):
         candidates += [f"      {b}  {n or ''}  {h or '?'} m, {f or '?'} floors, {m2} m2, {d} m away" for b, n, h, f, m2, d, *_ in found.get(q, [])] or nearby(asked.get(q)) or ["      nothing at that address; try atlas.py find or near"]
 
     # ---------- 4. new figures, people and stories
-    tally = dict(founded=0, facts=0, people=0, stories=0)
+    tally = dict(founded=0, founders=0, facts=0, people=0, stories=0)
     local = lambda q: q.get("scopeLevel") in LOCAL
     def add_fact(r, x):
         """One local and one overall figure per metric is all the app shows; local ones count per territory."""
@@ -425,10 +436,10 @@ def run(P, tid, round_name):
         for f in x["_facts"]: add_fact(r, dict(f))
         if r != was: W(orgfile(x["org"]), r)
 
-    def order(r):  # put "founded" where the other records have it
-        keys = ["$schema", "id", "name", "legalName", "industries", "activity", "parent", "domain", "founded", "identifiers", "logo", "presences", "facts", "people", "stories"]
-        old = [k for k in r if k != "founded"]; at = next((n for n, k in enumerate(old) if k in keys and keys.index(k) > keys.index("founded")), len(old))
-        old.insert(at, "founded"); return {k: r[k] for k in old}
+    def order(r, field="founded"):  # put "founded" and "founders" where the other records have it
+        keys = ["$schema", "id", "name", "legalName", "industries", "activity", "parent", "domain", "founded", "founders", "identifiers", "logo", "presences", "facts", "people", "stories"]
+        old = [k for k in r if k != field]; at = next((n for n, k in enumerate(old) if k in keys and keys.index(k) > keys.index(field)), len(old))
+        old.insert(at, field); return {k: r[k] for k in old}
     for f, (d, c) in enrich.items():
         ck = {x["id"]: x for x in c.get("orgs", [])}
         for o in d["orgs"]:
@@ -441,6 +452,8 @@ def run(P, tid, round_name):
                 if "founded" not in r: r["founded"] = y; r = order(r); tally["founded"] += 1
                 elif v.get("founded_verdict") == "corrected" or i in D["founded"]: r["founded"] = y; tally["founded"] += 1
                 else: say(f"{i}: founded {y} differs from existing {r['founded']}, kept existing")
+            if v["founders"] and "founders" not in r and i not in D["no_founders"]:
+                r["founders"] = v["founders"]; r = order(r, "founders"); tally["founders"] += 1
             for x in v["facts"]:
                 x = decided(i, x)
                 if not x: continue

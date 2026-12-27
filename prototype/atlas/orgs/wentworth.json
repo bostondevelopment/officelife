@@ -51,6 +51,17 @@
       "source": "https://wit.edu/sites/default/files/2026-02/Common%20Data%20Set%202025-2026%20%281%29.pdf",
       "checked": "2026-12-24",
       "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 201041519,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/41958460",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

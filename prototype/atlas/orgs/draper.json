@@ -95,6 +95,27 @@
       "group": "board",
       "source": "https://www.draper.com/about/board-of-directors",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Jennifer Doherty",
+      "title": "Chief Security Officer and Chief Information Officer",
+      "group": "executive",
+      "source": "https://www.draper.com/about/executive-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Aisha Losche",
+      "title": "Chief Corporate and Community Engagement Officer",
+      "group": "executive",
+      "source": "https://www.draper.com/about/executive-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Beverley Malcolm",
+      "title": "Chief Communications Officer",
+      "group": "executive",
+      "source": "https://www.draper.com/about/executive-team",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

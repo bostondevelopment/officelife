@@ -33,6 +33,18 @@
       "source": "https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings/",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 714,
+      "approx": false,
+      "scope": "employees in Burlington (Town of Burlington FY2025 principal employers, state workforce data)",
+      "scopeLevel": "territory",
+      "asOf": "FY2025",
+      "source": "https://www.bpd.org/DocumentCenter/View/19723/FY2025-ACFR",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -41,6 +53,13 @@
       "title": "Chair and Chief Executive Officer",
       "source": "https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Nathalie Scardino",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.salesforce.com/company/leadership/",
       "checked": "2026-12-26"
     }
   ],

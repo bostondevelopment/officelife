@@ -16,7 +16,19 @@
       "source": "https://www.guidestar.org/profile/04-6004303"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 9928448,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "December 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/46004303",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Georgia D. Katsoulomitis",

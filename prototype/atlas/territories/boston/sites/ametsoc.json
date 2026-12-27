@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ametsoc",
+  "name": "45 Beacon Street",
+  "type": "office",
+  "address": "45 Beacon Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "8a43a21e"
+    ]
+  }
+}

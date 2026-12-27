@@ -43,6 +43,20 @@
       "group": "leader",
       "source": "https://www.motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas",
       "checked": "2026-12-24"
+    },
+    {
+      "name": "Daekwon Ko",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://motional.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kitae Kim",
+      "title": "Chief Strategy Officer",
+      "group": "executive",
+      "source": "https://motional.com/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

@@ -24,6 +24,48 @@
       "source": "https://investors.dyne-tx.com/news-releases/news-release-details/dyne-therapeutics-reports-first-quarter-2026-financial-results",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Erick J. Lucera",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.dyne-tx.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Oxana Beskrovnaya",
+      "title": "Chief Innovation Officer",
+      "group": "executive",
+      "source": "https://www.dyne-tx.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ranjan (Ron) Batra",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://www.dyne-tx.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Johanna Friedl-Naderer",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.dyne-tx.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Monica Fay",
+      "title": "Chief Medical Affairs Officer",
+      "group": "executive",
+      "source": "https://www.dyne-tx.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Debra Feldman",
+      "title": "Chief Regulatory Affairs Officer",
+      "group": "executive",
+      "source": "https://www.dyne-tx.com/about-us/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

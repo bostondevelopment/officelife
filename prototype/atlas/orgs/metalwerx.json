@@ -23,7 +23,36 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Meg Salocks",
+      "title": "Interim Executive Director",
+      "group": "leader",
+      "source": "https://metalwerx.org/staff-board-directors",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Holly Pope",
+      "title": "Chairperson",
+      "group": "board",
+      "source": "https://metalwerx.org/staff-board-directors",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael Tzannes",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://metalwerx.org/staff-board-directors",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Stephanie Ellis",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://metalwerx.org/staff-board-directors",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

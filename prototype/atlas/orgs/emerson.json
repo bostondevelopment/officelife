@@ -5,6 +5,12 @@
   "industries": [
     "education"
   ],
+  "founders": {
+    "names": [
+      "Charles Wesley Emerson"
+    ],
+    "source": "https://emerson.edu/about/emersons-history/"
+  },
   "logo": {
     "file": "emerson.png",
     "aspect": 1.0
@@ -58,6 +64,17 @@
       "source": "https://datausa.io/profile/university/emerson-college",
       "checked": "2026-12-24",
       "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 345463060,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/41286950",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

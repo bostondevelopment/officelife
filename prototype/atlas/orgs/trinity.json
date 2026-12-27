@@ -42,6 +42,48 @@
       "source": "https://trinitylifesciences.com/company/press-releases/scott-evangelista-ceo-to-lead-next-chapter/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Stephen Fleming",
+      "title": "Executive Vice President, Clients",
+      "group": "executive",
+      "source": "https://trinitylifesciences.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Herman Sanchez",
+      "title": "Executive Vice President, Clients",
+      "group": "executive",
+      "source": "https://trinitylifesciences.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Omer Ismail",
+      "title": "Chief Strategy Officer",
+      "group": "executive",
+      "source": "https://trinitylifesciences.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Colin Boatwright",
+      "title": "Chief Information Officer",
+      "group": "executive",
+      "source": "https://trinitylifesciences.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tina Durocher-Murphy",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://trinitylifesciences.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Paul Lucchese",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://trinitylifesciences.com/company/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": []

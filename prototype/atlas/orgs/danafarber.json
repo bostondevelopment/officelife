@@ -84,6 +84,17 @@
       "checked": "2026-12-24",
       "status": "corrected",
       "place": "boston"
+    },
+    {
+      "metric": "revenue",
+      "value": 3471594710,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "September 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42263040",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -100,6 +111,48 @@
       "group": "board",
       "source": "https://dfci.widen.net/s/zxtdf6p6vf/trustees-062326.pdf",
       "checked": "2026-12-24"
+    },
+    {
+      "name": "William C. Hahn",
+      "title": "Executive Vice President and Chief Operating and Transformation Officer",
+      "group": "executive",
+      "source": "https://www.dana-farber.org:443/about/leadership/operations-administration",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ivan Samstein",
+      "title": "Executive Vice President and Chief Finance and Business Strategy Officer",
+      "group": "executive",
+      "source": "https://www.dana-farber.org:443/about/leadership/operations-administration",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael Hassett",
+      "title": "Chief Quality Officer",
+      "group": "executive",
+      "source": "https://www.dana-farber.org:443/about/leadership/clinical",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Christopher S. Lathan",
+      "title": "Chief Clinical Access Officer",
+      "group": "executive",
+      "source": "https://www.dana-farber.org:443/about/leadership/clinical",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ann H. Partridge",
+      "title": "Chief Clinical Strategy Officer",
+      "group": "executive",
+      "source": "https://www.dana-farber.org:443/about/leadership/clinical",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kevin M. Haigis",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://www.dana-farber.org:443/about/leadership/chairs-academic",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

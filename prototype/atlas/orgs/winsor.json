@@ -29,6 +29,27 @@
       "group": "leader",
       "source": "https://www.winsor.edu/about/leadership",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Janelle Browning",
+      "title": "Chief Communications Officer",
+      "group": "executive",
+      "source": "https://www.winsor.edu/about/leadership-2/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Karen Geromini",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.winsor.edu/about/leadership-2/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Emily Gurry",
+      "title": "Chief Advancement Officer",
+      "group": "executive",
+      "source": "https://www.winsor.edu/about/leadership-2/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

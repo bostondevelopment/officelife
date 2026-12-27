@@ -30,6 +30,34 @@
       "source": "https://www.hmhco.com/about-us",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Andrew Goldman",
+      "title": "Executive Vice President, HMH Labs",
+      "group": "executive",
+      "source": "https://www.hmhco.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Joe Abbott",
+      "title": "Chief Operating and Financial Officer",
+      "group": "executive",
+      "source": "https://www.hmhco.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Todd Mahler",
+      "title": "Chief Platform and Technology Officer",
+      "group": "executive",
+      "source": "https://www.hmhco.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jessica Naeve",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://www.hmhco.com/about-us/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

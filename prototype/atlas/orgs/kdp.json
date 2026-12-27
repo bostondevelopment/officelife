@@ -35,6 +35,18 @@
       "source": "https://www.keurigdrpepper.com/keurig-dr-pepper-announces-leadership-updates/",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 680,
+      "approx": false,
+      "scope": "employees in Burlington (Town of Burlington FY2025 principal employers, state workforce data)",
+      "scopeLevel": "territory",
+      "asOf": "FY2025",
+      "source": "https://www.bpd.org/DocumentCenter/View/19723/FY2025-ACFR",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -43,6 +55,55 @@
       "title": "Chief Executive Officer",
       "source": "https://www.sec.gov/Archives/edgar/data/0001418135/000119312526409799/d87955dex991.htm",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mary Beth DeNooyer",
+      "title": "Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://www.keurigdrpepper.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Anthony DiSilvestro",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.keurigdrpepper.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Anthony Shoemaker",
+      "title": "Chief Legal Officer & General Counsel",
+      "group": "executive",
+      "source": "https://www.keurigdrpepper.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Carolyn Adams",
+      "title": "Chief Research and Development Officer",
+      "group": "executive",
+      "source": "https://www.keurigdrpepper.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ricard Barri Valentines",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://www.keurigdrpepper.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Guillaume Delle Vigne",
+      "title": "Chief Strategy & Transformation Officer",
+      "group": "executive",
+      "source": "https://www.keurigdrpepper.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Pamela Patsley",
+      "title": "Chair, Board of Directors",
+      "group": "board",
+      "source": "https://www.keurigdrpepper.com/leadership/",
       "checked": "2026-12-26"
     }
   ],

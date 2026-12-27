@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kostas-research-institute",
+  "name": "Kostas Research Institute",
+  "type": "lab",
+  "address": "141 South Bedford Street, Burlington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "8edf2817"
+    ]
+  }
+}

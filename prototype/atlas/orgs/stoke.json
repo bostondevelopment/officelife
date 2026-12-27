@@ -41,6 +41,48 @@
       "source": "https://www.stoketherapeutics.com/about-us/leadership/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Jonathan Allan",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://www.stoketherapeutics.com/about-stoke/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Isabel Aznarez",
+      "title": "Co-Founder & Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.stoketherapeutics.com/about-stoke/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Sara Den Besten",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.stoketherapeutics.com/about-stoke/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jason Hoitt",
+      "title": "Chief Patient Officer",
+      "group": "executive",
+      "source": "https://www.stoketherapeutics.com/about-stoke/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tommy Leggett",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.stoketherapeutics.com/about-stoke/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Thomas McCauley",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://www.stoketherapeutics.com/about-stoke/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

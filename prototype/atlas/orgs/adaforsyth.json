@@ -20,8 +20,35 @@
       "source": "https://forsyth.org/contact/"
     }
   ],
-  "facts": [],
-  "people": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 33325590,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "December 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42104230",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Wenyuan Shi",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://forsyth.org/our-team/?_team_categories=senior-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ben Wu",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://forsyth.org/our-team/?_team_categories=senior-leadership",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

@@ -34,6 +34,17 @@
       "source": "https://informatechtarget.com/about-us/",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 486791000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/2018064/000119312526102183/0001193125-26-102183-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -42,6 +53,55 @@
       "title": "Chief Executive",
       "source": "https://www.informa.com/about-us/executivemanagement/gary-nugent/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Staci M. Gullotta",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://www.informatechtarget.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Steve Niemiec",
+      "title": "Chief Revenue Officer",
+      "group": "executive",
+      "source": "https://www.informatechtarget.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Dan Noreck",
+      "title": "Chief Finance Officer",
+      "group": "executive",
+      "source": "https://www.informatechtarget.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ruth Ovens",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.informatechtarget.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mark Picone",
+      "title": "Chief Product & Technology Officer",
+      "group": "executive",
+      "source": "https://www.informatechtarget.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Karen Winter",
+      "title": "Chief Transformation Officer",
+      "group": "executive",
+      "source": "https://www.informatechtarget.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Patrick Martell",
+      "title": "Chair of the Board",
+      "group": "board",
+      "source": "https://www.informatechtarget.com/about-us/leadership/",
       "checked": "2026-12-26"
     }
   ],

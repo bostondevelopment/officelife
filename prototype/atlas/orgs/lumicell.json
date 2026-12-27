@@ -30,6 +30,13 @@
       "source": "https://lumicell.com/who-we-are/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Jorge Ferrer",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://lumicell.com/who-we-are/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

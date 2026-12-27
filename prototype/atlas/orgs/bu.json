@@ -63,6 +63,29 @@
       "source": "https://www.bu.edu/president/boston-university-facts-stats",
       "checked": "2026-12-24",
       "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 3257563350,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42103547",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 10674,
+      "approx": false,
+      "scope": "employees in Boston (City of Boston FY2025 principal employers, most recent data available)",
+      "scopeLevel": "territory",
+      "asOf": "FY2025",
+      "source": "https://search.boston.gov/sites/default/files/file/2026/01/FY25-ACFR-FINAL.pdf",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

@@ -7,6 +7,7 @@
     "venue"
   ],
   "domain": "ussconstitutionmuseum.org",
+  "founded": 1972,
   "logo": {
     "file": "constitutionmuseum.png",
     "aspect": 1.0,
@@ -21,7 +22,19 @@
       "source": "https://ussconstitutionmuseum.org/visit/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 5244044,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "March 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42505888",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Jeff Draeger",
@@ -29,6 +42,27 @@
       "source": "https://charlestownbridge.com/2025/10/10/uss-constitution-museum-names-draeger-as-president-ceo/",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Jackie Hibbard",
+      "title": "Executive Vice President, Chief Operating Officer & Chief Financial Officer",
+      "group": "executive",
+      "source": "https://ussconstitutionmuseum.org/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Frank Morse",
+      "title": "Vice Chairman",
+      "group": "board",
+      "source": "https://ussconstitutionmuseum.org/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Daniel E. Smith",
+      "title": "Vice Chairman",
+      "group": "board",
+      "source": "https://ussconstitutionmuseum.org/about-us/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

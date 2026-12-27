@@ -28,6 +28,27 @@
       "group": "leader",
       "source": "https://biobot.io/about/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Andrew Perlman",
+      "title": "Board Director",
+      "group": "board",
+      "source": "https://biobot.io/about-biobot/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Newsha Ghaeli",
+      "title": "Board Director",
+      "group": "board",
+      "source": "https://biobot.io/about-biobot/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Vivek Pattipati",
+      "title": "Board Director",
+      "group": "board",
+      "source": "https://biobot.io/about-biobot/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

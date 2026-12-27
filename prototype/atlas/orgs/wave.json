@@ -33,6 +33,17 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 42727000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/0001193125-26-073472-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -41,6 +52,41 @@
       "title": "President and CEO",
       "source": "https://www.biospace.com/press-releases/wave-life-sciences-to-present-at-upcoming-december-2026-investor-conferences",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Chandra Vargeese",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://wavelifesciences.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Chris Wright",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://wavelifesciences.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kyle Moran",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://wavelifesciences.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Monika Vnuk",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://wavelifesciences.com/company/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Chris Francis",
+      "title": "Chief Strategy Officer",
+      "group": "executive",
+      "source": "https://wavelifesciences.com/company/leadership/",
       "checked": "2026-12-26"
     }
   ],

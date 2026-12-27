@@ -30,6 +30,55 @@
       "source": "https://www.winncompanies.com/news/2849-gilbert-winn-named-ceo-of-winncompanies",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Lorraine Witunski",
+      "title": "Executive Vice President HR, Learning & Development, WinnCompanies",
+      "group": "executive",
+      "source": "https://www.winncompanies.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael O'Brien",
+      "title": "Executive Vice President, Head of Partnerships & Government Relations, WinnCompanies",
+      "group": "executive",
+      "source": "https://www.winncompanies.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lynn Bora",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.winncompanies.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Oke Johnson",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.winncompanies.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "John T. Kuppens",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.winncompanies.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael Milko",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.winncompanies.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael T. Putziger",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://www.winncompanies.com/team",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

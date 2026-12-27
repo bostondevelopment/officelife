@@ -43,6 +43,17 @@
       "source": "https://stockanalysis.com/stocks/edit/employees/",
       "status": "confirmed",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 40520000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000017/0001650664-26-000017-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -52,6 +63,20 @@
       "group": "leader",
       "source": "https://biospace.com/press-releases/editas-medicine-announces-third-quarter-2026-results-and-business-updates",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Dan Ory",
+      "title": "Executive Vice President and Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.editasmedicine.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Gregory Whitehead",
+      "title": "Executive Vice President and Chief Technical and Quality Officer",
+      "group": "executive",
+      "source": "https://www.editasmedicine.com/about/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

@@ -34,6 +34,17 @@
       "status": "confirmed",
       "place": "newton",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 47549678,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2025",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42103869",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -42,6 +53,83 @@
       "title": "Interim Head of School",
       "source": "https://bcdschool.org/about-us/school-leadership/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Marie Downey",
+      "title": "Chief Financial and Operating Officer",
+      "group": "executive",
+      "source": "https://bcdschool.org/about-us/contacts/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Alka Batycky",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jason Glass",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Raymonde Guerrier-Alcindor",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tamarra James-Todd",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Heidi Johnson",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Stephen Mortimer",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michelle Sanchez",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rachel Spellman",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Eric Svenson",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kristi Westerling",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://bcdschool.org/about-us/school-leadership/",
       "checked": "2026-12-26"
     }
   ],

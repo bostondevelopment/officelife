@@ -31,6 +31,48 @@
       "source": "https://callminer.com/ccw",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Derek Gabbard",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://callminer.com/our-company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Robert Lane",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://callminer.com/our-company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rachel Simone",
+      "title": "Chief Information Officer",
+      "group": "executive",
+      "source": "https://callminer.com/our-company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Eric Williamson",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://callminer.com/our-company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bruce McMahon",
+      "title": "Chief Product Officer",
+      "group": "executive",
+      "source": "https://callminer.com/our-company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Roderick MacQueen",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://callminer.com/our-company/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

@@ -5,6 +5,12 @@
   "industries": [
     "investing"
   ],
+  "founders": {
+    "names": [
+      "Edward C. Johnson II"
+    ],
+    "source": "https://about.fidelity.com/"
+  },
   "logo": {
     "file": "fidelity.png",
     "aspect": 3.0,

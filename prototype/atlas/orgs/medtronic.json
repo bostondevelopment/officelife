@@ -21,7 +21,19 @@
       "source": "https://www.bostonglobe.com/2024/08/28/business/medtronic-hugo-robot-headquarters/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 36364000000,
+      "approx": false,
+      "scope": "whole company, year ended 2026-04-24",
+      "scopeLevel": "world",
+      "asOf": "April 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026044354/0001628280-26-044354-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Geoff Martha",

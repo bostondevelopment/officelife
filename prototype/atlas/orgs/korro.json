@@ -28,6 +28,17 @@
       "status": "confirmed",
       "label": "Latest fund",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 6392000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1703647/000119312526104156/0001193125-26-104156-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

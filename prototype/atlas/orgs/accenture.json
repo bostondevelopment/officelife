@@ -17,7 +17,19 @@
       "source": "https://www.accenture.com/content/dam/accenture/final/careers/careers-materials/LCA/Document/6ac333894a2f58001c45f8b9-15-1299-09-Boston-Massachusetts-15-Nov-2029.pdf"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 74183445000,
+      "approx": false,
+      "scope": "whole company, year ended 2026-08-31",
+      "scopeLevel": "world",
+      "asOf": "August 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/0001467373-26-000049-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [],
   "stories": [
     {

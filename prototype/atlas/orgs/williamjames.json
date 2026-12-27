@@ -22,13 +22,32 @@
       "source": "https://williamjames.edu/about/presidents-welcome.html"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 48229478,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "May 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42620216",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Nicholas Covino",
       "title": "President",
       "source": "https://williamjames.edu/about/presidents-welcome.html",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Steven S. Fischman",
+      "title": "Vice Chairman",
+      "group": "board",
+      "source": "https://williamjames.edu/about/board-of-trustees.html",
       "checked": "2026-12-26"
     }
   ],

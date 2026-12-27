@@ -29,6 +29,13 @@
       "group": "leader",
       "source": "https://cellarity.com/about",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Atli Thorarensen",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://cellarity.com/about/",
+      "checked": "2026-12-26"
     }
   ]
 }

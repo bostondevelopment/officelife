@@ -43,6 +43,18 @@
       "source": "https://www.advisor360.com/press-release-advisor360-appoints-milind-mehere-as-ceo",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 500,
+      "approx": true,
+      "scope": "approximate employees in Needham (Town of Needham bond statement, October 2025, reported by the employer)",
+      "scopeLevel": "territory",
+      "asOf": "October 2025",
+      "source": "https://needhamma.gov/DocumentCenter/View/60494/October-29-2025-15965000-bond-issue-preliminary",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -51,6 +63,13 @@
       "title": "Chief Executive Officer",
       "source": "https://www.advisor360.com/press-release-advisor360-appoints-milind-mehere-as-ceo",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mat Mathews",
+      "title": "Chief Product and Engineering Officer",
+      "group": "executive",
+      "source": "https://www.advisor360.com/leadership",
       "checked": "2026-12-26"
     }
   ],

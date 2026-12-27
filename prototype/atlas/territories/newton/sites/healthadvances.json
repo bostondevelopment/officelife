@@ -1,7 +1,7 @@
 {
   "$schema": "../../../schema/site.schema.json",
   "id": "healthadvances",
-  "name": "275 Grove Street",
+  "name": "275 Grove Street, second building",
   "type": "office",
   "address": "275 Grove Street",
   "geometry": {

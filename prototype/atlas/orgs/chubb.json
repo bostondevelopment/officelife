@@ -58,6 +58,17 @@
       "source": "https://s201.q4cdn.com/471466897/files/doc_downloads/2026/02/Final-Q4-Company-Profile-2-13-26.pdf",
       "checked": "2026-12-24",
       "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 59402000000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/0000896159-26-000005-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

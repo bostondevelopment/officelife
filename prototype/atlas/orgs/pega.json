@@ -34,6 +34,17 @@
       "source": "https://www.pega.com/system/files/resources/pdf/Pega-Corporate-Factshseet-06-04-26.pdf",
       "status": "confirmed",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 1745812000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1013857/000101385726000017/0001013857-26-000017-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -43,6 +54,90 @@
       "source": "https://www.pega.com/system/files/resources/pdf/Pega-Corporate-Factshseet-06-04-26.pdf",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Don Schuerman",
+      "title": "Chief Technology Officer and Vice President, Marketing and Technology Strategy",
+      "group": "executive",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Katherine Parente",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ken Stillwell",
+      "title": "Chief Operating Officer and Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kerim Akgonul",
+      "title": "Chief Product Officer",
+      "group": "executive",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Frank Guerrera",
+      "title": "Chief Cloud Officer",
+      "group": "executive",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ben Ostapuk",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Peter Gyenes",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Richard Jones",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Christopher Lafond",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Dianne Ledingham",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Larry Weber",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rohit Ghai",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.pega.com/about/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

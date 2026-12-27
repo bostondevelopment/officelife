@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "takeda-lexington-campus-7a8c",
+  "name": "Takeda Lexington campus",
+  "type": "office",
+  "address": "125 Spring Street, Lexington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "7a8ca580"
+    ]
+  }
+}

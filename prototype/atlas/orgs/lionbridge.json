@@ -31,6 +31,34 @@
       "source": "https://www.lionbridge.com/press-release/lionbridge-names-sebastian-bretschneider-chief-executive-officer/",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Ann Lazarus-Barnes",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.lionbridge.com/who-we-are/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Karen Thomas",
+      "title": "Chief Revenue Officer",
+      "group": "executive",
+      "source": "https://www.lionbridge.com/who-we-are/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rich Tobin",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.lionbridge.com/who-we-are/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Craig S. Blumsack",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://www.lionbridge.com/who-we-are/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

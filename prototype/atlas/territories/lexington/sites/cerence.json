@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "cerence",
+  "name": "1500 District Avenue, Burlington",
+  "type": "office",
+  "address": "1500 District Avenue, Burlington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "13ccc02d"
+    ]
+  }
+}

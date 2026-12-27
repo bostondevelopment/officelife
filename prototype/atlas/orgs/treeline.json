@@ -42,6 +42,20 @@
       "source": "https://www.sec.gov/Archives/edgar/data/0001162194/000119312526490415/d11490dex991.htm",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Jeff Engelman",
+      "title": "Co-Founder / Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://treeline.bio/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Spencer Smith",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://treeline.bio/team",
+      "checked": "2026-12-26"
     }
   ],
   "stories": []

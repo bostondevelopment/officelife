@@ -41,6 +41,34 @@
       "group": "leader",
       "source": "https://investors.seaporttx.com/static-files/bb0657ca-51e8-4267-be6e-ec167e40cabf",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Michael Chen",
+      "title": "Co-founder, Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://seaporttx.com/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lana Gladstein",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://seaporttx.com/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lauren White",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://seaporttx.com/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Eric Green",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://seaporttx.com/team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

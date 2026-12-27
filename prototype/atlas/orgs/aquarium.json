@@ -41,6 +41,17 @@
       "source": "https://www.neaq.org/person/vikki-n-spruill/",
       "checked": "2026-12-24",
       "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 54645914,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "December 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42297514",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

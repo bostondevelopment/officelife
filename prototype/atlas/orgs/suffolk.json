@@ -51,6 +51,17 @@
       "source": "https://www.suffolk.edu/about/suffolk-at-a-glance",
       "checked": "2026-12-24",
       "status": "confirmed"
+    },
+    {
+      "metric": "revenue",
+      "value": 352261784,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42133255",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

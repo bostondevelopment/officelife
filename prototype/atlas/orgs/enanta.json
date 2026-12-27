@@ -22,13 +22,60 @@
       "source": "https://www.enanta.com/about/about-enanta/default.aspx"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 63001000,
+      "approx": false,
+      "scope": "whole company, year ended 2026-09-30",
+      "scopeLevel": "world",
+      "asOf": "September 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/0001193125-26-466170-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Jay R. Luly",
       "title": "President and Chief Executive Officer",
       "source": "https://www.enanta.com/about/about-enanta/default.aspx",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tara L. Kieffer",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.enanta.com/about/management-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Matthew P. Kowalsky",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.enanta.com/about/management-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Brendan Luu",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://www.enanta.com/about/management-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Yat Sun Or",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://www.enanta.com/about/management-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Scott T. Rottinghaus",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.enanta.com/about/management-team/",
       "checked": "2026-12-26"
     }
   ],

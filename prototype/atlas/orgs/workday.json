@@ -8,6 +8,13 @@
   ],
   "domain": "workday.com",
   "founded": 2005,
+  "founders": {
+    "names": [
+      "Aneel Bhusri",
+      "David Duffield"
+    ],
+    "source": "https://www.workday.com/en-us/company/about-workday/our-story.html"
+  },
   "logo": {
     "file": "workday.png",
     "aspect": 2.15
@@ -40,6 +47,48 @@
       "title": "Co-founder, Chair and Chief Executive Officer",
       "source": "https://newsroom.workday.com/2026-02-24-Workday-Announces-Fiscal-2026-Fourth-Quarter-and-Full-Year-Financial-Results",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ashley Goldsmith",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.workday.com/en-us/company/about-workday/leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Sarah Kennedy Ellis",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://www.workday.com/en-us/company/about-workday/leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Zane Rowe",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.workday.com/en-us/company/about-workday/leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Gabe Monroy",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.workday.com/en-us/company/about-workday/leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Gina Sheibley",
+      "title": "Chief Communications Officer",
+      "group": "executive",
+      "source": "https://www.workday.com/en-us/company/about-workday/leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Joel Hellermark",
+      "title": "Chief AI Officer",
+      "group": "executive",
+      "source": "https://www.workday.com/en-us/company/about-workday/leadership.html",
       "checked": "2026-12-26"
     }
   ],

@@ -21,7 +21,19 @@
       "source": "https://lesley.edu/news/a-message-from-the-board-of-trustees-presidential-transition"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 150495525,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42103589",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Joanne M. Kossuth",
@@ -29,6 +41,27 @@
       "source": "https://www.bostonglobe.com/2026/11/22/metro/lesley-university-quad-doble/",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Scott Boulet",
+      "title": "Chief Information Officer",
+      "group": "executive",
+      "source": "https://lesley.edu/about-lesley/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mary-Jane McLaughlin",
+      "title": "Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://lesley.edu/about-lesley/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Brian Becker",
+      "title": "Provost",
+      "group": "executive",
+      "source": "https://lesley.edu/about-lesley/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

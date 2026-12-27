@@ -30,6 +30,48 @@
       "group": "leader",
       "source": "https://www.curiumpharma.com/about/management-team/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Mathilde Marret",
+      "title": "Chief Strategy Officer",
+      "group": "executive",
+      "source": "https://www.curiumpharma.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Sakir Mutevelic",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.curiumpharma.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Xavier Defourt",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.curiumpharma.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Joel Morales",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.curiumpharma.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Paul Gronland",
+      "title": "Chief Projects Officer",
+      "group": "executive",
+      "source": "https://www.curiumpharma.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Brendan Hill",
+      "title": "Chief Talent Officer",
+      "group": "executive",
+      "source": "https://www.curiumpharma.com/about/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

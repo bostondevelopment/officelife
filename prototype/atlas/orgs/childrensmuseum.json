@@ -57,6 +57,17 @@
       "status": "single-source",
       "place": "boston",
       "checked": "2026-12-24"
+    },
+    {
+      "metric": "revenue",
+      "value": 11898570,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42103993",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

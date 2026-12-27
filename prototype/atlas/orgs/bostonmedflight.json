@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "bostonmedflight",
+  "name": "Boston MedFlight",
+  "industries": [
+    "health"
+  ],
+  "domain": "bostonmedflight.org",
+  "presences": [
+    {
+      "site": "lexington:bostonmedflight",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://bostonmedflight.org/"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Maura Hughes",
+      "title": "CEO",
+      "group": "leader",
+      "source": "https://asdnews.com/news/aerospace/2026/10/27/boston-medflight-orders-3-airbus-h145-helicopters",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Boston MedFlight carried its first patient on June 26, 1985.",
+      "source": "https://en.wikipedia.org/wiki/Boston_MedFlight"
+    }
+  ]
+}

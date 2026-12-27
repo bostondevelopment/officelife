@@ -35,6 +35,17 @@
       "status": "confirmed",
       "place": "newton",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 1747604,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "August 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/43172689",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -43,6 +54,20 @@
       "title": "Executive Director",
       "source": "https://www.suzukinewton.org/administration-and-board",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mark Bauer",
+      "title": "President",
+      "group": "board",
+      "source": "https://www.suzukinewton.org/administration-and-board",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "David Gaylin",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.suzukinewton.org/administration-and-board",
       "checked": "2026-12-26"
     }
   ],

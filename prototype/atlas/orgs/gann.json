@@ -30,6 +30,13 @@
       "source": "https://en.wikipedia.org/wiki/Gann_Academy",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Brad Orelowitz",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.gannacademy.org/leadership-trustees/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

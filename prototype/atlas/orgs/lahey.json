@@ -43,6 +43,34 @@
       "source": "https://lahey.org/news-stories/all-news-stories/news/2026/06/campaign-expand-access-elevate-patient-care",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Jeffrey Marx",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://lahey.org/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Praveen Mekala",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://lahey.org/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lawrence LaFreniere",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://lahey.org/about/leadership/board-trustees",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Scott Herndon",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://lahey.org/about/leadership/board-trustees",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

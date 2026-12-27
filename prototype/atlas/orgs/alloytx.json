@@ -53,6 +53,20 @@
       "source": "https://www.biospace.com/press-releases/alloy-therapeutics-enters-into-multi-target-collaboration-and-license-agreement-with-biogen-for-use-of-alloys-anticlastic-aso-platform",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Jeff Swenson",
+      "title": "CFO, Alloy",
+      "group": "executive",
+      "source": "https://alloytx.com/about/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Alexander Titus",
+      "title": "CTO, Alloy",
+      "group": "executive",
+      "source": "https://alloytx.com/about/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": []

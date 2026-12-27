@@ -23,7 +23,20 @@
       "source": "https://www.nbcboston.com/news/local/nbc10-boston-about-us/2834500/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 345,
+      "approx": true,
+      "scope": "approximate NBCUniversal employees in Needham (Town of Needham bond statement, October 2025, reported by the employer)",
+      "scopeLevel": "territory",
+      "asOf": "October 2025",
+      "source": "https://needhamma.gov/DocumentCenter/View/60494/October-29-2025-15965000-bond-issue-preliminary",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [],
   "stories": [
     {

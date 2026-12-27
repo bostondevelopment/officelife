@@ -30,6 +30,13 @@
       "source": "https://www.northhill.org/about/board-senior-management/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Nancy Hoffmann",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://northhill.org/about-us/board-senior-management/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

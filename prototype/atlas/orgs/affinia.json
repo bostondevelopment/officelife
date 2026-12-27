@@ -42,6 +42,41 @@
       "source": "https://www.pharmaceutical-technology.com/news/affinia-gene-therapy",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Rami Daoud",
+      "title": "Chief Business and Financial Officer",
+      "group": "executive",
+      "source": "https://affiniatx.com/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Charles Albright",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://affiniatx.com/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jack Lawrence",
+      "title": "Interim Chief Medical Officer",
+      "group": "executive",
+      "source": "https://affiniatx.com/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rob May",
+      "title": "Chief Technical Operations Officer",
+      "group": "executive",
+      "source": "https://affiniatx.com/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Sean P. Nolan",
+      "title": "Chairman of the Board",
+      "group": "board",
+      "source": "https://affiniatx.com/our-team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": []

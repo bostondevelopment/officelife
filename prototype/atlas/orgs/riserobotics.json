@@ -41,6 +41,20 @@
       "group": "leader",
       "source": "https://riserobotics.com/company/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Blake Sessions",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.riserobotics.com/company",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Scott Bryce",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.riserobotics.com/company",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

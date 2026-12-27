@@ -7,6 +7,7 @@
     "education"
   ],
   "domain": "bentley.edu",
+  "founded": 1917,
   "logo": {
     "file": "bentley.png",
     "aspect": 2.97,
@@ -35,7 +36,19 @@
       "source": "https://en.wikipedia.org/wiki/Bentley_Arena"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 384725127,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/41081650",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "E. LaBrent Chrite",

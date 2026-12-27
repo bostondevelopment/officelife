@@ -29,6 +29,20 @@
       "group": "leader",
       "source": "https://vocara.ai/company/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Ethan Siegel",
+      "title": "CPO and Cofounder",
+      "group": "executive",
+      "source": "https://vocara.ai/company/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Cole Paulin",
+      "title": "CTO",
+      "group": "executive",
+      "source": "https://vocara.ai/company/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

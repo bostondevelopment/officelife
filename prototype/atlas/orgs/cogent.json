@@ -42,6 +42,48 @@
       "source": "https://www.cogentbio.com/about/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Jessica Sachs",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.cogentbio.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Cole Pinnow",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.cogentbio.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "John Robinson",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://www.cogentbio.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Brad Barnett",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.cogentbio.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Erin Schellhammer",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.cogentbio.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Evan Kearns",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.cogentbio.com/about/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

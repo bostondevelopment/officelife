@@ -35,6 +35,17 @@
       "status": "confirmed",
       "place": "newton",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 29966671,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42317972",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -43,6 +54,62 @@
       "title": "President and CEO",
       "source": "https://www.bostonjcc.org/who-we-are/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jillian Kohl",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.bostonjcc.org/who-we-are/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jenna Stein",
+      "title": "Chief Engagement Officer",
+      "group": "executive",
+      "source": "https://www.bostonjcc.org/who-we-are/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Shani Winton",
+      "title": "Chief Program Officer",
+      "group": "executive",
+      "source": "https://www.bostonjcc.org/who-we-are/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Matt Adwin",
+      "title": "Chief Information Officer",
+      "group": "executive",
+      "source": "https://www.bostonjcc.org/who-we-are/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kathryn Ruggeri",
+      "title": "Chief Finance & Administration Officer",
+      "group": "executive",
+      "source": "https://www.bostonjcc.org/who-we-are/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mitchell Leiman",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.bostonjcc.org/who-we-are/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rebecca Diamondstein",
+      "title": "Vice Chair",
+      "group": "board",
+      "source": "https://www.bostonjcc.org/who-we-are/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "David Shimoni",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.bostonjcc.org/who-we-are/",
       "checked": "2026-12-26"
     }
   ],

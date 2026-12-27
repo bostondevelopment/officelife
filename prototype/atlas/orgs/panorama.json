@@ -43,6 +43,48 @@
       "group": "leader",
       "source": "https://www.panoramaed.com/about",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Daniel Johnson",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.panoramaed.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Seth Johnson",
+      "title": "Chief Client Officer",
+      "group": "executive",
+      "source": "https://www.panoramaed.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Marc Linden",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.panoramaed.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lisa Woodson",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.panoramaed.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lucy Zarlengo",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://www.panoramaed.com/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Dan Soleimani",
+      "title": "General Counsel and Head of Legal",
+      "group": "executive",
+      "source": "https://www.panoramaed.com/about/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

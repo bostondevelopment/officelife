@@ -54,6 +54,20 @@
       "source": "https://www.brighthorizons.com/newsroom/archive/2026-vumc-child-care-centers-bright-horizons",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Ryan Scott",
+      "title": "Chief Information Officer",
+      "group": "executive",
+      "source": "https://www.brighthorizons.com/who-we-are/leadership/our-leadership/ryan-scott",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Phil Barr",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.brighthorizons.com/about/who-we-are/leadership/our-leadership/phil-barr",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

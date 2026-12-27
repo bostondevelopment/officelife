@@ -44,6 +44,17 @@
       "source": "https://boards-api.greenhouse.io/v1/boards/beamtherapeutics/jobs",
       "status": "confirmed",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 139743000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526065194/0001193125-26-065194-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

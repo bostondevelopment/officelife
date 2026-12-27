@@ -18,7 +18,31 @@
       "source": "https://tripadvisor.mediaroom.com/us-contact-us"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 1891000000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1526520/000119312526051281/0001193125-26-051281-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 640,
+      "approx": true,
+      "scope": "approximate employees in Needham (Town of Needham bond statement, October 2025, reported by the employer)",
+      "scopeLevel": "territory",
+      "asOf": "October 2025",
+      "source": "https://needhamma.gov/DocumentCenter/View/60494/October-29-2025-15965000-bond-issue-preliminary",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Matt Goldberg",

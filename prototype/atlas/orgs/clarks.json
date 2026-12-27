@@ -18,7 +18,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Gary Champion",
+      "title": "President, Clarks Americas",
+      "group": "leader",
+      "source": "https://fashionunited.com/news/business/inside-gary-champions-plan-to-keep-clarks-comfortable-and-relevant/2026082874307",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

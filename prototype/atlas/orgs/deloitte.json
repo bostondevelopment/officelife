@@ -7,6 +7,13 @@
     "services"
   ],
   "domain": "deloitte.com",
+  "founded": 1845,
+  "founders": {
+    "names": [
+      "William Welch Deloitte"
+    ],
+    "source": "https://www.deloitte.com/global/en/about/story/purpose-values/our-history.html"
+  },
   "logo": {
     "file": "deloitte.png",
     "aspect": 3.0,
@@ -22,7 +29,15 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Jason Girzadas",
+      "title": "Chief Executive Officer | Deloitte US",
+      "group": "leader",
+      "source": "https://www.deloitte.com/us/en/about.html?icid=top_governance",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

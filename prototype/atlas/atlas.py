@@ -480,7 +480,7 @@ def locate(tid, addresses, reach=30, hints={}):
         out[q] = c.execute("select b.id,b.n,round(b.h),b.f,round(ST_Area(b.g)*9.1e9) m2,round(ST_Distance(b.g,a.g)*95000) d,round(ST_X(a.g),4) x,round(ST_Y(a.g),4) y from a,b where a.number=? and (a.s=? or a.s like ?||' %') and ST_DWithin(b.g,a.g,?) and ST_Area(b.g)*9.1e9>60 qualify row_number() over(partition by b.id order by d)=1 order by round(ST_Distance(a.g,ST_Point(?,?))*95),d,m2 desc limit 4", [num, street, street, reach / 95000, *(hints.get(q) or (0, 0))]).fetchall()
     return out
 
-ORG_KEYS = ("id", "name", "legalName", "industries", "activity", "parent", "domain", "founded", "identifiers")
+ORG_KEYS = ("id", "name", "legalName", "industries", "activity", "parent", "domain", "founded", "founders", "identifiers")
 def draft(tid, file, write_it=False):
     """Survey files list {"orgs": [...]}; each org has place.site (an existing site) or place.buildings (Overture ids)."""
     tax, orgs, terr = load(); d = read(file)["orgs"]; today = datetime.date.today().isoformat(); sites = terr[tid]["sites"]

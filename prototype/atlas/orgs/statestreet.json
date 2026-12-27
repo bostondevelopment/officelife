@@ -68,6 +68,17 @@
       "source": "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
       "checked": "2026-12-24",
       "status": "single-source"
+    },
+    {
+      "metric": "revenue",
+      "value": 13944000000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000124/0000093751-26-000124-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

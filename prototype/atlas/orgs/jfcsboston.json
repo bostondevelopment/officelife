@@ -34,6 +34,17 @@
       "status": "confirmed",
       "place": "waltham",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 31346583,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "September 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42104356",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -42,6 +53,20 @@
       "title": "Chief Executive Officer",
       "source": "https://www.jfcsboston.org/about/agency-leadership",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Elayne Weinstein",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.jfcsboston.org/about/agency-leadership/executive-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Karen Silverman",
+      "title": "Chief Advancement Officer",
+      "group": "executive",
+      "source": "https://www.jfcsboston.org/about/agency-leadership/executive-team",
       "checked": "2026-12-26"
     }
   ],

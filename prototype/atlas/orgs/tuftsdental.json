@@ -43,6 +43,13 @@
       "group": "leader",
       "source": "https://dental.tufts.edu/about/leadership-team",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Jonathan Stephens",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://dental.tufts.edu/about/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

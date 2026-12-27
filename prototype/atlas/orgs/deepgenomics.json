@@ -29,6 +29,41 @@
       "source": "https://www.deepgenomics.com/team",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Brendan Frey",
+      "title": "Chief Innovation Officer and Founder",
+      "group": "executive",
+      "source": "https://www.deepgenomics.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "David Johnston",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.deepgenomics.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Clive Bertram",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://www.deepgenomics.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Greg Hoffman",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://www.deepgenomics.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Thong Q. Le",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://www.deepgenomics.com/team",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

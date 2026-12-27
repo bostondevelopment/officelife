@@ -43,6 +43,83 @@
       "source": "https://en.wikipedia.org/wiki/Booz_Allen_Hamilton",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Julie McPherson",
+      "title": "Executive Vice President",
+      "group": "executive",
+      "source": "https://www.boozallen.com/about/our-people/our-leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Josh Petty",
+      "title": "General Counsel, Executive Vice President",
+      "group": "executive",
+      "source": "https://www.boozallen.com/about/our-people/our-leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Troy Lahr",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.boozallen.com/about/our-people/our-leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Richard Crowe",
+      "title": "Chief Growth Officer",
+      "group": "executive",
+      "source": "https://www.boozallen.com/about/our-people/our-leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Aimee George Leary",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.boozallen.com/about/our-people/our-leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bill Vass",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.boozallen.com/about/our-people/our-leadership.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mark Gaumond",
+      "title": "Lead Independent Director",
+      "group": "board",
+      "source": "https://www.boozallen.com/about/our-people/board-of-directors.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Debra L. Dial",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.boozallen.com/about/our-people/board-of-directors.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ryan P. Nolan",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.boozallen.com/about/our-people/board-of-directors.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Robert C. O'Brien",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.boozallen.com/about/our-people/board-of-directors.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "William Thornberry",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.boozallen.com/about/our-people/board-of-directors.html",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

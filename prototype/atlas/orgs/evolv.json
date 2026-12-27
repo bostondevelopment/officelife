@@ -29,6 +29,17 @@
       "source": "https://evolv.com/about",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 145905000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1805385/000180538526000012/0001805385-26-000012-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

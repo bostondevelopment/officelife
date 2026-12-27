@@ -31,6 +31,20 @@
       "source": "https://newsroom.fedex.com/newsroom/global-english/fedex-launches-berkshire-greys-fully-autonomous-robotic-trailer-unloader-to-create-a-safer-and-more-efficient-workplace",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Mark Fidler",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.berkshiregrey.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Peter Van Alstine",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.berkshiregrey.com/about-us/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

@@ -30,6 +30,20 @@
       "source": "https://mosesianarts.org/index.php/get-involved/board-of-directors",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Jay Wilson",
+      "title": "President",
+      "group": "board",
+      "source": "https://www.mosesianarts.org/about/board-of-directors/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mark Moreau",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.mosesianarts.org/about/board-of-directors/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

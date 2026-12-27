@@ -41,6 +41,41 @@
       "group": "leader",
       "source": "https://mfn.se/one/a/aktis-oncology/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress-6b57440c",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Tyler Benedum",
+      "title": "Chief Technical Officer",
+      "group": "executive",
+      "source": "https://www.aktisoncology.com/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Akos Czibere",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.aktisoncology.com/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Paul L. Feldman",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://www.aktisoncology.com/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kyle Kuvalanka",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.aktisoncology.com/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Shulamit Ron-Bigger",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.aktisoncology.com/our-team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

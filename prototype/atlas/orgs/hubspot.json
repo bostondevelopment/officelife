@@ -5,6 +5,13 @@
   "industries": [
     "software"
   ],
+  "founders": {
+    "names": [
+      "Brian Halligan",
+      "Dharmesh Shah"
+    ],
+    "source": "https://www.hubspot.com/company/management"
+  },
   "logo": {
     "file": "hubspot.png",
     "aspect": 1

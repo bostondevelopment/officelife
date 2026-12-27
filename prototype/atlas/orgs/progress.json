@@ -8,6 +8,15 @@
   ],
   "domain": "progress.com",
   "founded": 1981,
+  "founders": {
+    "names": [
+      "Charles Ziering",
+      "Clyde Kessel",
+      "Joseph Alsop",
+      "Mary Székely"
+    ],
+    "source": "https://www.progress.com/company/40-years"
+  },
   "logo": {
     "file": "progress.png",
     "aspect": 3.0,
@@ -41,6 +50,48 @@
       "title": "President and Chief Executive Officer",
       "source": "https://www.progress.com/company/leadership",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "John Ainsworth",
+      "title": "Executive Vice President, General Manager, Application and Data Platform",
+      "group": "executive",
+      "source": "https://www.progress.com/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Nick Ellis",
+      "title": "Executive Vice President of Business Operations & Emerging Markets",
+      "group": "executive",
+      "source": "https://www.progress.com/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Stefan Gyoshev",
+      "title": "Executive Vice President, General Manager, Digital Experience",
+      "group": "executive",
+      "source": "https://www.progress.com/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Anthony Folger",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.progress.com/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bridget Collins",
+      "title": "Chief Information Officer",
+      "group": "executive",
+      "source": "https://www.progress.com/company/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jennifer Ortiz",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://www.progress.com/company/leadership",
       "checked": "2026-12-26"
     }
   ],

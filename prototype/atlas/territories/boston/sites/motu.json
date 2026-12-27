@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "motu",
+  "name": "1280 Massachusetts Avenue, Cambridge",
+  "type": "office",
+  "address": "1280 Massachusetts Avenue, Cambridge",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "e299d271"
+    ]
+  }
+}

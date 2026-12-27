@@ -41,6 +41,48 @@
       "group": "leader",
       "source": "https://finviz.com/news/421549/generate-biomedicines-reports-third-quarter-2026-financial-results-and-provides-business-update",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Gevorg Grigoryan",
+      "title": "Co-Founder & Chief Technology Officer",
+      "group": "executive",
+      "source": "https://generatebiomedicines.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Beth Grous",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://generatebiomedicines.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Aarif Khakoo",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://generatebiomedicines.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Laurie Lee",
+      "title": "Chief Medical Officer, Immunology & Inflammation",
+      "group": "executive",
+      "source": "https://generatebiomedicines.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Sean Martin",
+      "title": "Chief Legal Officer & General Counsel",
+      "group": "executive",
+      "source": "https://generatebiomedicines.com/about-us/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Noubar Afeyan",
+      "title": "Chair of the Board",
+      "group": "board",
+      "source": "https://generatebiomedicines.com/about-us/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

@@ -8,6 +8,7 @@
     "bank"
   ],
   "domain": "flywire.com",
+  "founded": 2009,
   "logo": {
     "file": "flywire.png",
     "aspect": 1.0
@@ -80,6 +81,13 @@
       "group": "executive",
       "source": "https://finviz.com/news/320852/flywire-reports-fourth-quarter-and-fiscal-year-2025-financial-results",
       "checked": "2026-12-24"
+    },
+    {
+      "name": "Phillip Riese",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://www.flywire.com/company/about",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

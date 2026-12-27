@@ -42,6 +42,13 @@
       "source": "https://www.skyhawktx.com/about-us/leadership",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Sergey Paushkin",
+      "title": "Co-Founder, Chief Science Officer, & Head of R & D",
+      "group": "executive",
+      "source": "https://www.skyhawktx.com/about-us/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

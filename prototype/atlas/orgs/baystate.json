@@ -31,6 +31,20 @@
       "source": "https://baystatefinancial.com/baystate-opens-needham-office/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Brad Simonds",
+      "title": "Chief Supervisory Officer",
+      "group": "executive",
+      "source": "https://baystatefinancial.com/who-we-are/leadership-firm-specialists/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Joe Jorge",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://baystatefinancial.com/who-we-are/leadership-firm-specialists/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

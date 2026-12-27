@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "uniqure",
+  "name": "uniQure",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "uniqure.com",
+  "logo": {
+    "file": "uniqure.png",
+    "aspect": 1.0,
+    "source": "https://cdn.craft.cloud/fe68e1a2-b284-4f69-ba29-921f065edf17/builds/a37bc9ef-0f4b-4087-ae4e-5a7f85a00fc3/artifacts/assets/favicons/apple-touch-icon.png"
+  },
+  "presences": [
+    {
+      "site": "lexington:boozallen",
+      "role": "US office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.uniqure.com/contact"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Matt Kapusta",
+      "title": "Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.uniqure.com/pioneers-leaders/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Erin Boyer",
+      "title": "Chief People and Culture Officer",
+      "group": "executive",
+      "source": "https://www.uniqure.com/pioneers-leaders/leadership/boyer-erin",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Amin Abujoub",
+      "title": "Chief Technical Operations Officer",
+      "group": "executive",
+      "source": "https://www.uniqure.com/pioneers-leaders/leadership/abujoub-amin",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kylie O’Keefe",
+      "title": "Chief Customer and Strategy Officer",
+      "group": "executive",
+      "source": "https://www.uniqure.com/pioneers-leaders/leadership/okeefe-kylie",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Walid Abi-Saab",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.uniqure.com/pioneers-leaders/leadership/abi-saab-walid",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

@@ -31,6 +31,34 @@
       "source": "https://en.wikipedia.org/wiki/RTI_International",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Andrew D. Cox",
+      "title": "Executive Vice President, Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.rti.org/executive-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bucky Fairfax",
+      "title": "Executive Vice President, Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://www.rti.org/executive-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael H. Kaelin",
+      "title": "Executive Vice President, Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.rti.org/executive-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Anuja G. Purohit",
+      "title": "Executive Vice President, Chief Legal Officer",
+      "group": "executive",
+      "source": "https://www.rti.org/executive-leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

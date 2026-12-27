@@ -30,6 +30,20 @@
       "source": "https://www.wcatv.org/staff",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "David Stokes",
+      "title": "President",
+      "group": "board",
+      "source": "https://www.wcatv.org/bod",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "James O'Connor",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.wcatv.org/bod",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

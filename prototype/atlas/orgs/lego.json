@@ -5,6 +5,12 @@
   "industries": [
     "brand"
   ],
+  "founders": {
+    "names": [
+      "Ole Kirk Kristiansen"
+    ],
+    "source": "https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history"
+  },
   "logo": {
     "file": "lego.png",
     "aspect": 1.0

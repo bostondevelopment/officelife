@@ -38,6 +38,20 @@
       "source": "https://profiles.doe.mass.edu/general/general.aspx?topNavID=1&leftNavId=100&orgtypecode=11&orgcode=02070845",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Joe Vitale",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.newtoncountryday.org/about/school-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Lisa Winick",
+      "title": "Chief Advancement Officer",
+      "group": "executive",
+      "source": "https://www.newtoncountryday.org/about/school-leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

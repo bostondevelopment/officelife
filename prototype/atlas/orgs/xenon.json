@@ -34,6 +34,17 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526076650/xene-20251231.htm",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 7500000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526076650/0001193125-26-076650-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -42,6 +53,48 @@
       "title": "President and Chief Executive Officer",
       "source": "https://www.biospace.com/press-releases/ian-mortimer-receives-the-2026-bloom-burton-award",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "James Empfield",
+      "title": "Executive Vice President, Drug Discovery",
+      "group": "executive",
+      "source": "https://xenon-pharma.com/about",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Shelley McCloskey",
+      "title": "Executive Vice President, Human Resources",
+      "group": "executive",
+      "source": "https://xenon-pharma.com/about",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Robin Sherrington",
+      "title": "Executive Vice President, Strategy and Innovation",
+      "group": "executive",
+      "source": "https://xenon-pharma.com/about",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Darren Cline",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://xenon-pharma.com/about",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Andrea DiFabio",
+      "title": "Chief Legal Officer and Corporate Secretary",
+      "group": "executive",
+      "source": "https://xenon-pharma.com/about",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tucker Kelly",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://xenon-pharma.com/about",
       "checked": "2026-12-26"
     }
   ],

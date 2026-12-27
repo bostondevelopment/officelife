@@ -8,6 +8,14 @@
   ],
   "domain": "oracle.com",
   "founded": 1977,
+  "founders": {
+    "names": [
+      "Bob Miner",
+      "Ed Oates",
+      "Larry Ellison"
+    ],
+    "source": "https://www.oracle.com/corporate/"
+  },
   "logo": {
     "file": "oracle.png",
     "aspect": 3.0
@@ -31,6 +39,18 @@
       "asOf": "2026",
       "source": "https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/",
       "status": "confirmed",
+      "checked": "2026-12-26"
+    },
+    {
+      "metric": "employees",
+      "value": 932,
+      "approx": false,
+      "scope": "employees in Burlington (Town of Burlington FY2025 principal employers, state workforce data)",
+      "scopeLevel": "territory",
+      "asOf": "FY2025",
+      "source": "https://www.bpd.org/DocumentCenter/View/19723/FY2025-ACFR",
+      "status": "confirmed",
+      "place": "boston",
       "checked": "2026-12-26"
     }
   ],

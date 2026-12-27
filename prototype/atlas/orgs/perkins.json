@@ -34,6 +34,17 @@
       "status": "confirmed",
       "place": "waltham",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 79806491,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42103616",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -43,6 +54,104 @@
       "source": "https://www.bu.edu/articles/2026/perkins-school-blind-david-barth/",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Ben Kaplan",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://www.perkins.org/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Maureen Lister",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.perkins.org/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Sean O’Connor",
+      "title": "Chief Development & Marketing Officer",
+      "group": "executive",
+      "source": "https://www.perkins.org/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Nan Qin",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.perkins.org/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Derek Johnston",
+      "title": "Treasurer of the Board of Trustees",
+      "group": "board",
+      "source": "https://www.perkins.org/our-team/officers-members-corporation/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "William Budding",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.perkins.org/our-team/officers-members-corporation/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bret Connor",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.perkins.org/our-team/officers-members-corporation/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Julia Satti Cosentino",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.perkins.org/our-team/officers-members-corporation/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jennifer DeSisto",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.perkins.org/our-team/officers-members-corporation/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Abbie D. Dutterer",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.perkins.org/our-team/officers-members-corporation/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Grant Gund",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.perkins.org/our-team/officers-members-corporation/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kate Katulak Higgins",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.perkins.org/our-team/officers-members-corporation/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Meredith Rosenberg",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.perkins.org/our-team/officers-members-corporation/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Vijay Vishwanath",
+      "title": "Trustee",
+      "group": "board",
+      "source": "https://www.perkins.org/our-team/officers-members-corporation/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

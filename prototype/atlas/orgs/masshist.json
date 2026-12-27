@@ -17,7 +17,19 @@
       "source": "https://www.masshist.org/about"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 7150440,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42108374",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Lisa Krassner",
@@ -25,6 +37,13 @@
       "source": "https://www.masshist.org/president",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Craig Meyer",
+      "title": "CFO & Vice President for Administration",
+      "group": "executive",
+      "source": "https://www.masshist.org/about/staff",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

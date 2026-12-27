@@ -40,6 +40,41 @@
       "group": "leader",
       "source": "https://formlabs.com/company/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Dávid Lakatos",
+      "title": "Chief Product Officer",
+      "group": "executive",
+      "source": "https://formlabs.com/company/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Nick Graham",
+      "title": "Chief Revenue Officer",
+      "group": "executive",
+      "source": "https://formlabs.com/company/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Dan O’Shaughnessy",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://formlabs.com/company/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Okan Okutgen",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://formlabs.com/company/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jennifer Raines-Loring",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://formlabs.com/company/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

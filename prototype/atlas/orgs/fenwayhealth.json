@@ -22,7 +22,19 @@
       "source": "https://fenwayhealth.org/contact/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 113263419,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2025",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42510564",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Jordina Shanks",
@@ -30,6 +42,48 @@
       "source": "https://fenwayhealth.org/leadership-committee/jordina-shanks/",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Will Giordano-Perez",
+      "title": "Chief Medical Officer (CMO)",
+      "group": "executive",
+      "source": "https://fenwayhealth.org/about/executive-committee/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jason Levy",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://fenwayhealth.org/about/executive-committee/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Sara McMullen",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://fenwayhealth.org/about/executive-committee/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rob Swann",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://fenwayhealth.org/about/executive-committee/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jennifer Chrisler",
+      "title": "Board Chair",
+      "group": "board",
+      "source": "https://fenwayhealth.org/about/board-of-directors/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Allen Gove",
+      "title": "Treasurer & Finance Committee Chair",
+      "group": "board",
+      "source": "https://fenwayhealth.org/about/board-of-directors/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

@@ -34,6 +34,17 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926023444/vstm-20251231x10k.htm",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 30914000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926023444/0001104659-26-023444-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -42,6 +53,34 @@
       "title": "President and Chief Executive Officer",
       "source": "https://www.verastem.com/about-us/leadership/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Dan Calkins",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.verastem.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Cathy Carew",
+      "title": "Chief Organizational Effectiveness Officer",
+      "group": "executive",
+      "source": "https://www.verastem.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Daniel Lyons",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.verastem.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Nate Sanburn",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://www.verastem.com/about-us/leadership/",
       "checked": "2026-12-26"
     }
   ],

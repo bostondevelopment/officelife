@@ -52,6 +52,13 @@
       "group": "leader",
       "source": "https://www.morganlewis.com/locations/boston",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Christina Edling Melendi",
+      "title": "Managing Partner of Global Strategy",
+      "group": "executive",
+      "source": "https://www.morganlewis.com/our-firm/leadership-team",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

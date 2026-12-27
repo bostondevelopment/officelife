@@ -22,7 +22,19 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1037540/000103754026000010/bxp-20260410.htm"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 3482279000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1037540/000103754026000006/0001037540-26-000006-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Owen Thomas",

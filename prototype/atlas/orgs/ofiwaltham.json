@@ -17,7 +17,19 @@
       "source": "https://walthamtimes.org/2026/12/15/opportunities-for-inclusion-celebrates-70-years-of-service-to-the-waltham-community/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 7681450,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42441728",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Roberto Moran",

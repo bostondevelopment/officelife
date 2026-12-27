@@ -34,6 +34,17 @@
       "source": "https://www.kymeratx.com/kymera-perspective/ten-years-of-kymera-daring-to-deliver-on-a-new-class-of-medicines/",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 39211000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526073395/0001193125-26-073395-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -42,6 +53,48 @@
       "title": "Founder, President and CEO",
       "source": "https://www.kymeratx.com/kymera-perspective/ten-years-of-kymera-daring-to-deliver-on-a-new-class-of-medicines/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Brian R. Adams",
+      "title": "Chief Legal Officer and Corporate Secretary",
+      "group": "executive",
+      "source": "https://www.kymeratx.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Noah Goodman",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://www.kymeratx.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Neil Graham",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.kymeratx.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bruce Jacobs",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.kymeratx.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Terence Rooney",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.kymeratx.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Felix J. Baker",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://www.kymeratx.com/about-us/leadership/",
       "checked": "2026-12-26"
     }
   ],

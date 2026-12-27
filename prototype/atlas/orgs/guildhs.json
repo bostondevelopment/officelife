@@ -35,6 +35,17 @@
       "status": "confirmed",
       "place": "lexington",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 49628192,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42104849",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -43,6 +54,13 @@
       "title": "CEO",
       "source": "http://providers.org/assets/2026/04/Membership-Monday-The-Guild-for-Human-Services-1.pdf",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ivette Rodriguez",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.guildhumanservices.org/about-guild/guild-senior-team",
       "checked": "2026-12-26"
     }
   ],

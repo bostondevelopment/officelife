@@ -34,6 +34,17 @@
       "status": "corrected",
       "place": "newton",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 10175956,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42104300",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [
@@ -42,6 +53,13 @@
       "title": "President",
       "source": "https://hebrewcollege.edu/about/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rabbi Dan Judson",
+      "title": "Provost",
+      "group": "executive",
+      "source": "https://hebrewcollege.edu/about/college-leadership/",
       "checked": "2026-12-26"
     }
   ],

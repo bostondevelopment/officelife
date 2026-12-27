@@ -471,28 +471,17 @@
     "PC World",
     "University of Massachusetts",
     "National Fire Protection Association",
-    "Object Management Group",
     "Archdiocese of Boston",
-    "American Meteorological Society",
     "Xiph.Org Foundation",
-    "Harmonix Music Systems",
     "The Fletcher School of Law and Diplomacy",
     "United States Court of Appeals for the First Circuit",
     "WB Games Boston",
     "Ghost Story Games",
-    "Ceres",
-    "Federal Home Loan Banks",
-    "Mark of the Unicorn",
-    "ACCION International",
-    "American Public Television",
     "Earthwatch Institute",
-    "Harvard Business Publishing",
     "Stop & Shop",
     "Talbots",
-    "WBZ-TV",
     "iZotope",
     "ActBlue",
-    "Eaton Vance",
     "Law Enforcement Action Partnership",
     "Showcase Cinemas",
     "Altra Industrial Motion",
@@ -510,12 +499,12 @@
     "jobs in its best map area": 18.6,
     "a busy center": 8.3,
     "people": 15.0,
-    "famous names not on the map": 10.0,
+    "famous names not on the map": 9.2,
     "close to what we have": 9.8
    },
    "adjusted": null,
-   "score": 96.7,
-   "target": 545,
+   "score": 95.9,
+   "target": 565,
    "status": "partly mapped",
    "depth": "full",
    "order": 1,
@@ -1101,12 +1090,12 @@
     "jobs in its best map area": 20.0,
     "a busy center": 9.3,
     "people": 12.8,
-    "famous names not on the map": 6.4,
+    "famous names not on the map": 7.2,
     "close to what we have": 7.1
    },
    "adjusted": null,
-   "score": 88.2,
-   "target": 245,
+   "score": 89.0,
+   "target": 255,
    "status": "to do",
    "depth": "full",
    "order": 2,
@@ -1449,12 +1438,12 @@
     "jobs in its best map area": 18.7,
     "a busy center": 8.4,
     "people": 11.2,
-    "famous names not on the map": 8.8,
+    "famous names not on the map": 9.7,
     "close to what we have": 9.4
    },
    "adjusted": null,
-   "score": 87.4,
-   "target": 210,
+   "score": 88.3,
+   "target": 220,
    "status": "to do",
    "depth": "full",
    "order": 3,
@@ -1991,12 +1980,12 @@
     "jobs in its best map area": 19.4,
     "a busy center": 10.0,
     "people": 12.6,
-    "famous names not on the map": 9.0,
+    "famous names not on the map": 10.0,
     "close to what we have": 3.1
    },
    "adjusted": null,
-   "score": 85.7,
-   "target": 225,
+   "score": 86.7,
+   "target": 235,
    "status": "to do",
    "depth": "full",
    "order": 4,
@@ -2462,12 +2451,12 @@
     "jobs in its best map area": 16.6,
     "a busy center": 6.9,
     "people": 12.2,
-    "famous names not on the map": 8.6,
+    "famous names not on the map": 9.5,
     "close to what we have": 8.2
    },
    "adjusted": null,
-   "score": 83.2,
-   "target": 210,
+   "score": 84.1,
+   "target": 215,
    "status": "to do",
    "depth": "full",
    "order": 5,
@@ -2892,449 +2881,17 @@
     "jobs in its best map area": 17.5,
     "a busy center": 7.0,
     "people": 11.6,
-    "famous names not on the map": 8.0,
+    "famous names not on the map": 8.9,
     "close to what we have": 8.8
    },
    "adjusted": null,
-   "score": 83.0,
-   "target": 200,
+   "score": 83.9,
+   "target": 205,
    "status": "to do",
    "depth": "full",
    "order": 6,
    "wave": 1,
    "reach": 0.563
-  },
-  {
-   "id": "lowell",
-   "name": "Lowell and Andover area",
-   "at": [
-    -71.2988,
-    42.6173
-   ],
-   "people": 361956,
-   "jobs": 173138,
-   "mapped": 0.0,
-   "variety": 0.866,
-   "knownFor": [
-    "manufacturing"
-   ],
-   "noIndustry": [],
-   "distance": 19,
-   "busiest": 7007,
-   "after": 0.924,
-   "areas": [
-    {
-     "name": "Lowell",
-     "towns": [
-      "Lowell",
-      "Chelmsford",
-      "Tewksbury",
-      "Billerica"
-     ],
-     "center": [
-      -71.3013,
-      42.6187
-     ],
-     "jobs": 68588,
-     "hot": [
-      [
-       -71.3246,
-       42.5911,
-       5343
-      ],
-      [
-       -71.3232,
-       42.6513,
-       3542
-      ],
-      [
-       -71.31,
-       42.646,
-       3457
-      ],
-      [
-       -71.3254,
-       42.6146,
-       2786
-      ],
-      [
-       -71.2487,
-       42.6383,
-       2414
-      ]
-     ]
-    },
-    {
-     "name": "Andover",
-     "towns": [
-      "Andover",
-      "Tewksbury"
-     ],
-     "center": [
-      -71.1764,
-      42.6653
-     ],
-     "jobs": 30189,
-     "hot": [
-      [
-       -71.1926,
-       42.6402,
-       4367
-      ],
-      [
-       -71.1947,
-       42.6932,
-       2521
-      ],
-      [
-       -71.1464,
-       42.6746,
-       2318
-      ],
-      [
-       -71.2176,
-       42.6902,
-       1855
-      ],
-      [
-       -71.2086,
-       42.6876,
-       1616
-      ]
-     ]
-    },
-    {
-     "name": "Billerica",
-     "towns": [
-      "Billerica",
-      "Tewksbury"
-     ],
-     "center": [
-      -71.2524,
-      42.5556
-     ],
-     "jobs": 22274,
-     "hot": [
-      [
-       -71.2738,
-       42.5612,
-       1348
-      ],
-      [
-       -71.2326,
-       42.5206,
-       1259
-      ],
-      [
-       -71.2134,
-       42.5929,
-       1196
-      ],
-      [
-       -71.2531,
-       42.5287,
-       1184
-      ],
-      [
-       -71.295,
-       42.5704,
-       1018
-      ]
-     ]
-    },
-    {
-     "name": "Westford",
-     "towns": [
-      "Westford",
-      "Littleton",
-      "Chelmsford"
-     ],
-     "center": [
-      -71.4489,
-      42.5565
-     ],
-     "jobs": 17738,
-     "hot": [
-      [
-       -71.4328,
-       42.5584,
-       1203
-      ],
-      [
-       -71.4474,
-       42.5419,
-       1150
-      ],
-      [
-       -71.425,
-       42.5566,
-       1068
-      ],
-      [
-       -71.4284,
-       42.5651,
-       1065
-      ],
-      [
-       -71.4106,
-       42.572,
-       1065
-      ]
-     ]
-    },
-    {
-     "name": "Tewksbury",
-     "towns": [
-      "Andover",
-      "Tewksbury"
-     ],
-     "center": [
-      -71.167,
-      42.6007
-     ],
-     "jobs": 10155,
-     "hot": [
-      [
-       -71.1723,
-       42.6117,
-       3443
-      ],
-      [
-       -71.2165,
-       42.6063,
-       1688
-      ],
-      [
-       -71.1939,
-       42.614,
-       993
-      ],
-      [
-       -71.1582,
-       42.614,
-       792
-      ],
-      [
-       -71.1721,
-       42.6083,
-       281
-      ]
-     ]
-    },
-    {
-     "name": "Tyngsborough",
-     "towns": [
-      "Tyngsborough",
-      "Chelmsford",
-      "Dracut",
-      "Lowell",
-      "Westford"
-     ],
-     "center": [
-      -71.3868,
-      42.6532
-     ],
-     "jobs": 10976,
-     "hot": [
-      [
-       -71.3681,
-       42.6174,
-       1105
-      ],
-      [
-       -71.3848,
-       42.6526,
-       520
-      ],
-      [
-       -71.3714,
-       42.6414,
-       498
-      ],
-      [
-       -71.3561,
-       42.6831,
-       456
-      ],
-      [
-       -71.3659,
-       42.6455,
-       427
-      ]
-     ]
-    }
-   ],
-   "territories": [],
-   "started": [],
-   "towns": [
-    {
-     "id": "2501737000",
-     "name": "Lowell",
-     "at": [
-      -71.3203,
-      42.6395
-     ],
-     "people": 115554,
-     "jobs": 39117,
-     "mapped": 0.0
-    },
-    {
-     "id": "2500901465",
-     "name": "Andover",
-     "at": [
-      -71.1734,
-      42.6564
-     ],
-     "people": 36569,
-     "jobs": 35168,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501705805",
-     "name": "Billerica",
-     "at": [
-      -71.2734,
-      42.5576
-     ],
-     "people": 42119,
-     "jobs": 25188,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501713135",
-     "name": "Chelmsford",
-     "at": [
-      -71.3457,
-      42.6038
-     ],
-     "people": 36392,
-     "jobs": 23490,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501769415",
-     "name": "Tewksbury",
-     "at": [
-      -71.2312,
-      42.6152
-     ],
-     "people": 31342,
-     "jobs": 16445,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501776135",
-     "name": "Westford",
-     "at": [
-      -71.4339,
-      42.5722
-     ],
-     "people": 24643,
-     "jobs": 12055,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501717475",
-     "name": "Dracut",
-     "at": [
-      -71.309,
-      42.6795
-     ],
-     "people": 32617,
-     "jobs": 7041,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501735950",
-     "name": "Littleton",
-     "at": [
-      -71.4909,
-      42.5375
-     ],
-     "people": 10141,
-     "jobs": 6935,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501771025",
-     "name": "Tyngsborough",
-     "at": [
-      -71.4209,
-      42.6703
-     ],
-     "people": 12380,
-     "jobs": 4790,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501752805",
-     "name": "Pepperell",
-     "at": [
-      -71.5878,
-      42.6711
-     ],
-     "people": 11604,
-     "jobs": 1707,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501711525",
-     "name": "Carlisle",
-     "at": [
-      -71.3524,
-      42.5281
-     ],
-     "people": 5237,
-     "jobs": 908,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501717825",
-     "name": "Dunstable",
-     "at": [
-      -71.4967,
-      42.6745
-     ],
-     "people": 3358,
-     "jobs": 294,
-     "mapped": 0.0
-    }
-   ],
-   "famous": [
-    "University of Massachusetts Lowell",
-    "Bruker",
-    "Millipore Corporation",
-    "Automatix",
-    "E Ink Corporation",
-    "Entegris",
-    "M/A-COM Technology Solutions",
-    "MKS Instruments",
-    "Market Basket",
-    "Shawsheen Indians",
-    "Wellfleet Communications",
-    "Aras Corp",
-    "Fishman",
-    "Konarka Technologies",
-    "NetScout Systems",
-    "SofTech, Inc.",
-    "Telebit"
-   ],
-   "parts": {
-    "jobs not on the map yet": 30.4,
-    "jobs in its best map area": 18.1,
-    "a busy center": 6.8,
-    "people": 11.9,
-    "famous names not on the map": 5.4,
-    "close to what we have": 8.9
-   },
-   "adjusted": null,
-   "score": 81.5,
-   "target": 205,
-   "status": "to do",
-   "depth": "full",
-   "order": 7,
-   "wave": 1,
-   "reach": 0.607
   },
   {
    "id": "danvers",
@@ -3747,267 +3304,448 @@
     "jobs in its best map area": 18.6,
     "a busy center": 6.8,
     "people": 12.0,
-    "famous names not on the map": 5.3,
+    "famous names not on the map": 5.8,
     "close to what we have": 8.5
    },
    "adjusted": null,
-   "score": 81.1,
-   "target": 195,
+   "score": 81.6,
+   "target": 205,
+   "status": "to do",
+   "depth": "full",
+   "order": 7,
+   "wave": 1,
+   "reach": 0.603
+  },
+  {
+   "id": "lowell",
+   "name": "Lowell and Andover area",
+   "at": [
+    -71.2988,
+    42.6173
+   ],
+   "people": 361956,
+   "jobs": 173138,
+   "mapped": 0.0,
+   "variety": 0.866,
+   "knownFor": [
+    "manufacturing"
+   ],
+   "noIndustry": [],
+   "distance": 19,
+   "busiest": 7007,
+   "after": 0.924,
+   "areas": [
+    {
+     "name": "Lowell",
+     "towns": [
+      "Lowell",
+      "Chelmsford",
+      "Tewksbury",
+      "Billerica"
+     ],
+     "center": [
+      -71.3013,
+      42.6187
+     ],
+     "jobs": 68588,
+     "hot": [
+      [
+       -71.3246,
+       42.5911,
+       5343
+      ],
+      [
+       -71.3232,
+       42.6513,
+       3542
+      ],
+      [
+       -71.31,
+       42.646,
+       3457
+      ],
+      [
+       -71.3254,
+       42.6146,
+       2786
+      ],
+      [
+       -71.2487,
+       42.6383,
+       2414
+      ]
+     ]
+    },
+    {
+     "name": "Andover",
+     "towns": [
+      "Andover",
+      "Tewksbury"
+     ],
+     "center": [
+      -71.1764,
+      42.6653
+     ],
+     "jobs": 30189,
+     "hot": [
+      [
+       -71.1926,
+       42.6402,
+       4367
+      ],
+      [
+       -71.1947,
+       42.6932,
+       2521
+      ],
+      [
+       -71.1464,
+       42.6746,
+       2318
+      ],
+      [
+       -71.2176,
+       42.6902,
+       1855
+      ],
+      [
+       -71.2086,
+       42.6876,
+       1616
+      ]
+     ]
+    },
+    {
+     "name": "Billerica",
+     "towns": [
+      "Billerica",
+      "Tewksbury"
+     ],
+     "center": [
+      -71.2524,
+      42.5556
+     ],
+     "jobs": 22274,
+     "hot": [
+      [
+       -71.2738,
+       42.5612,
+       1348
+      ],
+      [
+       -71.2326,
+       42.5206,
+       1259
+      ],
+      [
+       -71.2134,
+       42.5929,
+       1196
+      ],
+      [
+       -71.2531,
+       42.5287,
+       1184
+      ],
+      [
+       -71.295,
+       42.5704,
+       1018
+      ]
+     ]
+    },
+    {
+     "name": "Westford",
+     "towns": [
+      "Westford",
+      "Littleton",
+      "Chelmsford"
+     ],
+     "center": [
+      -71.4489,
+      42.5565
+     ],
+     "jobs": 17738,
+     "hot": [
+      [
+       -71.4328,
+       42.5584,
+       1203
+      ],
+      [
+       -71.4474,
+       42.5419,
+       1150
+      ],
+      [
+       -71.425,
+       42.5566,
+       1068
+      ],
+      [
+       -71.4284,
+       42.5651,
+       1065
+      ],
+      [
+       -71.4106,
+       42.572,
+       1065
+      ]
+     ]
+    },
+    {
+     "name": "Tewksbury",
+     "towns": [
+      "Andover",
+      "Tewksbury"
+     ],
+     "center": [
+      -71.167,
+      42.6007
+     ],
+     "jobs": 10155,
+     "hot": [
+      [
+       -71.1723,
+       42.6117,
+       3443
+      ],
+      [
+       -71.2165,
+       42.6063,
+       1688
+      ],
+      [
+       -71.1939,
+       42.614,
+       993
+      ],
+      [
+       -71.1582,
+       42.614,
+       792
+      ],
+      [
+       -71.1721,
+       42.6083,
+       281
+      ]
+     ]
+    },
+    {
+     "name": "Tyngsborough",
+     "towns": [
+      "Tyngsborough",
+      "Chelmsford",
+      "Dracut",
+      "Lowell",
+      "Westford"
+     ],
+     "center": [
+      -71.3868,
+      42.6532
+     ],
+     "jobs": 10976,
+     "hot": [
+      [
+       -71.3681,
+       42.6174,
+       1105
+      ],
+      [
+       -71.3848,
+       42.6526,
+       520
+      ],
+      [
+       -71.3714,
+       42.6414,
+       498
+      ],
+      [
+       -71.3561,
+       42.6831,
+       456
+      ],
+      [
+       -71.3659,
+       42.6455,
+       427
+      ]
+     ]
+    }
+   ],
+   "territories": [],
+   "started": [],
+   "towns": [
+    {
+     "id": "2501737000",
+     "name": "Lowell",
+     "at": [
+      -71.3203,
+      42.6395
+     ],
+     "people": 115554,
+     "jobs": 39117,
+     "mapped": 0.0
+    },
+    {
+     "id": "2500901465",
+     "name": "Andover",
+     "at": [
+      -71.1734,
+      42.6564
+     ],
+     "people": 36569,
+     "jobs": 35168,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501705805",
+     "name": "Billerica",
+     "at": [
+      -71.2734,
+      42.5576
+     ],
+     "people": 42119,
+     "jobs": 25188,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501713135",
+     "name": "Chelmsford",
+     "at": [
+      -71.3457,
+      42.6038
+     ],
+     "people": 36392,
+     "jobs": 23490,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501769415",
+     "name": "Tewksbury",
+     "at": [
+      -71.2312,
+      42.6152
+     ],
+     "people": 31342,
+     "jobs": 16445,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501776135",
+     "name": "Westford",
+     "at": [
+      -71.4339,
+      42.5722
+     ],
+     "people": 24643,
+     "jobs": 12055,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501717475",
+     "name": "Dracut",
+     "at": [
+      -71.309,
+      42.6795
+     ],
+     "people": 32617,
+     "jobs": 7041,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501735950",
+     "name": "Littleton",
+     "at": [
+      -71.4909,
+      42.5375
+     ],
+     "people": 10141,
+     "jobs": 6935,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501771025",
+     "name": "Tyngsborough",
+     "at": [
+      -71.4209,
+      42.6703
+     ],
+     "people": 12380,
+     "jobs": 4790,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501752805",
+     "name": "Pepperell",
+     "at": [
+      -71.5878,
+      42.6711
+     ],
+     "people": 11604,
+     "jobs": 1707,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501711525",
+     "name": "Carlisle",
+     "at": [
+      -71.3524,
+      42.5281
+     ],
+     "people": 5237,
+     "jobs": 908,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501717825",
+     "name": "Dunstable",
+     "at": [
+      -71.4967,
+      42.6745
+     ],
+     "people": 3358,
+     "jobs": 294,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Bruker",
+    "Millipore Corporation",
+    "Automatix",
+    "E Ink Corporation",
+    "Entegris",
+    "M/A-COM Technology Solutions",
+    "MKS Instruments",
+    "Market Basket",
+    "Shawsheen Indians",
+    "Wellfleet Communications",
+    "Aras Corp",
+    "Fishman",
+    "Konarka Technologies",
+    "NetScout Systems",
+    "SofTech, Inc.",
+    "Telebit"
+   ],
+   "parts": {
+    "jobs not on the map yet": 30.4,
+    "jobs in its best map area": 18.1,
+    "a busy center": 6.8,
+    "people": 11.9,
+    "famous names not on the map": 5.4,
+    "close to what we have": 8.9
+   },
+   "adjusted": null,
+   "score": 81.5,
+   "target": 210,
    "status": "to do",
    "depth": "full",
    "order": 8,
    "wave": 1,
    "reach": 0.647
-  },
-  {
-   "id": "waltham",
-   "name": "Waltham and Newton area",
-   "at": [
-    -71.2467,
-    42.3826
-   ],
-   "people": 388454,
-   "jobs": 235212,
-   "mapped": 0.525,
-   "variety": 0.844,
-   "knownFor": [
-    "company head offices",
-    "professional and technical services",
-    "information and media"
-   ],
-   "noIndustry": [
-    "company head offices"
-   ],
-   "distance": 3,
-   "busiest": 5342,
-   "after": 0.901,
-   "areas": [
-    {
-     "name": "Concord",
-     "towns": [
-      "Concord",
-      "Acton"
-     ],
-     "center": [
-      -71.3928,
-      42.4645
-     ],
-     "jobs": 17442,
-     "hot": [
-      [
-       -71.3756,
-       42.4509,
-       1719
-      ],
-      [
-       -71.3826,
-       42.4575,
-       1409
-      ],
-      [
-       -71.4086,
-       42.4856,
-       498
-      ],
-      [
-       -71.4252,
-       42.4938,
-       472
-      ],
-      [
-       -71.3945,
-       42.4662,
-       460
-      ]
-     ]
-    }
-   ],
-   "territories": [
-    "boston",
-    "lexington",
-    "newton",
-    "waltham"
-   ],
-   "started": [
-    {
-     "id": "lexington",
-     "organizations": 31,
-     "target": 112
-    },
-    {
-     "id": "newton",
-     "organizations": 75,
-     "target": 146
-    }
-   ],
-   "towns": [
-    {
-     "id": "2501772600",
-     "name": "Waltham",
-     "at": [
-      -71.2507,
-      42.387
-     ],
-     "people": 65218,
-     "jobs": 67121,
-     "mapped": 1.0
-    },
-    {
-     "id": "2501745560",
-     "name": "Newton",
-     "at": [
-      -71.2072,
-      42.3331
-     ],
-     "people": 88923,
-     "jobs": 52760,
-     "mapped": 0.27
-    },
-    {
-     "id": "2501735215",
-     "name": "Lexington",
-     "at": [
-      -71.2409,
-      42.4419
-     ],
-     "people": 34454,
-     "jobs": 25761,
-     "mapped": 0.29
-    },
-    {
-     "id": "2502174175",
-     "name": "Wellesley",
-     "at": [
-      -71.2763,
-      42.3077
-     ],
-     "people": 29550,
-     "jobs": 19676,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501773405",
-     "name": "Watertown",
-     "at": [
-      -71.1764,
-      42.3667
-     ],
-     "people": 35329,
-     "jobs": 19071,
-     "mapped": 0.95
-    },
-    {
-     "id": "2501715060",
-     "name": "Concord",
-     "at": [
-      -71.37,
-      42.457
-     ],
-     "people": 18491,
-     "jobs": 12502,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501700380",
-     "name": "Acton",
-     "at": [
-      -71.4354,
-      42.4865
-     ],
-     "people": 24021,
-     "jobs": 11384,
-     "mapped": 0.0
-    },
-    {
-     "id": "2501701605",
-     "name": "Arlington",
-     "at": [
-      -71.1617,
-      42.417
-     ],
-     "people": 46308,
-     "jobs": 10809,
-     "mapped": 0.61
-    },
-    {
-     "id": "2501705070",
-     "name": "Belmont",
-     "at": [
-      -71.1802,
-      42.3919
-     ],
-     "people": 27295,
-     "jobs": 8156,
-     "mapped": 1.0
-    },
-    {
-     "id": "2501777255",
-     "name": "Weston",
-     "at": [
-      -71.2931,
-      42.3581
-     ],
-     "people": 11851,
-     "jobs": 5268,
-     "mapped": 0.34
-    },
-    {
-     "id": "2501735425",
-     "name": "Lincoln",
-     "at": [
-      -71.3091,
-      42.4335
-     ],
-     "people": 7014,
-     "jobs": 2704,
-     "mapped": 0.0
-    }
-   ],
-   "famous": [
-    "Polaroid Corporation",
-    "Saucony",
-    "WiTricity",
-    "PerkinElmer",
-    "The Conversation",
-    "Steinway Musical Instruments",
-    "Hairenik",
-    "InnoCentive",
-    "PAREXEL",
-    "AquaBounty Technologies",
-    "CyberArk",
-    "Massachusetts Medical Society",
-    "Adapteva",
-    "Foster-Miller",
-    "Mercer Family Foundation",
-    "Number Nine Visual Technology",
-    "Agenus",
-    "Anti-Phishing Working Group",
-    "Ardence",
-    "Focal Press",
-    "General Radio",
-    "Ginger Software",
-    "Infinidat",
-    "IntervalZero",
-    "Pimsleur Language Programs",
-    "Sperry Top-Sider",
-    "VMware Carbon Black"
-   ],
-   "parts": {
-    "jobs not on the map yet": 27.9,
-    "jobs in its best map area": 12.4,
-    "a busy center": 6.0,
-    "people": 12.1,
-    "famous names not on the map": 8.3,
-    "close to what we have": 9.8
-   },
-   "adjusted": null,
-   "score": 76.5,
-   "target": 240,
-   "status": "in progress",
-   "depth": "full",
-   "order": 9,
-   "wave": 2,
-   "reach": 0.671
   },
   {
    "id": "lawrence",
@@ -4299,17 +4037,17 @@
     "jobs in its best map area": 17.1,
     "a busy center": 5.7,
     "people": 11.7,
-    "famous names not on the map": 4.5,
+    "famous names not on the map": 5.0,
     "close to what we have": 7.9
    },
    "adjusted": null,
-   "score": 74.7,
-   "target": 165,
+   "score": 75.2,
+   "target": 170,
    "status": "to do",
    "depth": "full",
-   "order": 10,
+   "order": 9,
    "wave": 2,
-   "reach": 0.697
+   "reach": 0.673
   },
   {
    "id": "milford",
@@ -4771,13 +4509,245 @@
     "jobs in its best map area": 14.6,
     "a busy center": 5.2,
     "people": 11.2,
-    "famous names not on the map": 6.1,
+    "famous names not on the map": 6.7,
     "close to what we have": 8.2
    },
    "adjusted": null,
-   "score": 73.2,
-   "target": 165,
+   "score": 73.8,
+   "target": 170,
    "status": "to do",
+   "depth": "full",
+   "order": 10,
+   "wave": 2,
+   "reach": 0.699
+  },
+  {
+   "id": "waltham",
+   "name": "Waltham and Newton area",
+   "at": [
+    -71.2467,
+    42.3826
+   ],
+   "people": 388454,
+   "jobs": 235212,
+   "mapped": 0.525,
+   "variety": 0.844,
+   "knownFor": [
+    "company head offices",
+    "professional and technical services",
+    "information and media"
+   ],
+   "noIndustry": [
+    "company head offices"
+   ],
+   "distance": 3,
+   "busiest": 5342,
+   "after": 0.901,
+   "areas": [
+    {
+     "name": "Concord",
+     "towns": [
+      "Concord",
+      "Acton"
+     ],
+     "center": [
+      -71.3928,
+      42.4645
+     ],
+     "jobs": 17442,
+     "hot": [
+      [
+       -71.3756,
+       42.4509,
+       1719
+      ],
+      [
+       -71.3826,
+       42.4575,
+       1409
+      ],
+      [
+       -71.4086,
+       42.4856,
+       498
+      ],
+      [
+       -71.4252,
+       42.4938,
+       472
+      ],
+      [
+       -71.3945,
+       42.4662,
+       460
+      ]
+     ]
+    }
+   ],
+   "territories": [
+    "boston",
+    "lexington",
+    "newton",
+    "waltham"
+   ],
+   "started": [
+    {
+     "id": "lexington",
+     "organizations": 44,
+     "target": 116
+    },
+    {
+     "id": "newton",
+     "organizations": 77,
+     "target": 152
+    }
+   ],
+   "towns": [
+    {
+     "id": "2501772600",
+     "name": "Waltham",
+     "at": [
+      -71.2507,
+      42.387
+     ],
+     "people": 65218,
+     "jobs": 67121,
+     "mapped": 1.0
+    },
+    {
+     "id": "2501745560",
+     "name": "Newton",
+     "at": [
+      -71.2072,
+      42.3331
+     ],
+     "people": 88923,
+     "jobs": 52760,
+     "mapped": 0.27
+    },
+    {
+     "id": "2501735215",
+     "name": "Lexington",
+     "at": [
+      -71.2409,
+      42.4419
+     ],
+     "people": 34454,
+     "jobs": 25761,
+     "mapped": 0.29
+    },
+    {
+     "id": "2502174175",
+     "name": "Wellesley",
+     "at": [
+      -71.2763,
+      42.3077
+     ],
+     "people": 29550,
+     "jobs": 19676,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501773405",
+     "name": "Watertown",
+     "at": [
+      -71.1764,
+      42.3667
+     ],
+     "people": 35329,
+     "jobs": 19071,
+     "mapped": 0.95
+    },
+    {
+     "id": "2501715060",
+     "name": "Concord",
+     "at": [
+      -71.37,
+      42.457
+     ],
+     "people": 18491,
+     "jobs": 12502,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501700380",
+     "name": "Acton",
+     "at": [
+      -71.4354,
+      42.4865
+     ],
+     "people": 24021,
+     "jobs": 11384,
+     "mapped": 0.0
+    },
+    {
+     "id": "2501701605",
+     "name": "Arlington",
+     "at": [
+      -71.1617,
+      42.417
+     ],
+     "people": 46308,
+     "jobs": 10809,
+     "mapped": 0.61
+    },
+    {
+     "id": "2501705070",
+     "name": "Belmont",
+     "at": [
+      -71.1802,
+      42.3919
+     ],
+     "people": 27295,
+     "jobs": 8156,
+     "mapped": 1.0
+    },
+    {
+     "id": "2501777255",
+     "name": "Weston",
+     "at": [
+      -71.2931,
+      42.3581
+     ],
+     "people": 11851,
+     "jobs": 5268,
+     "mapped": 0.34
+    },
+    {
+     "id": "2501735425",
+     "name": "Lincoln",
+     "at": [
+      -71.3091,
+      42.4335
+     ],
+     "people": 7014,
+     "jobs": 2704,
+     "mapped": 0.0
+    }
+   ],
+   "famous": [
+    "Polaroid Corporation",
+    "Hairenik",
+    "Massachusetts Medical Society",
+    "Anti-Phishing Working Group",
+    "Focal Press",
+    "General Radio",
+    "Ginger Software",
+    "Infinidat",
+    "Pimsleur Language Programs"
+   ],
+   "parts": {
+    "jobs not on the map yet": 27.9,
+    "jobs in its best map area": 12.4,
+    "a busy center": 6.0,
+    "people": 12.1,
+    "famous names not on the map": 5.4,
+    "close to what we have": 9.8
+   },
+   "adjusted": null,
+   "score": 73.6,
+   "target": 245,
+   "status": "in progress",
    "depth": "full",
    "order": 11,
    "wave": 2,
@@ -5128,12 +5098,12 @@
     "jobs in its best map area": 14.6,
     "a busy center": 5.0,
     "people": 11.0,
-    "famous names not on the map": 3.4,
+    "famous names not on the map": 3.7,
     "close to what we have": 7.3
    },
    "adjusted": null,
-   "score": 68.0,
-   "target": 150,
+   "score": 68.3,
+   "target": 155,
    "status": "to do",
    "depth": "full",
    "order": 12,
@@ -5589,12 +5559,12 @@
     "jobs in its best map area": 14.0,
     "a busy center": 3.8,
     "people": 11.2,
-    "famous names not on the map": 2.7,
+    "famous names not on the map": 3.0,
     "close to what we have": 7.4
    },
    "adjusted": null,
-   "score": 65.5,
-   "target": 145,
+   "score": 65.8,
+   "target": 150,
    "status": "to do",
    "depth": "full",
    "order": 13,
@@ -5862,12 +5832,12 @@
     "jobs in its best map area": 15.8,
     "a busy center": 5.7,
     "people": 10.4,
-    "famous names not on the map": 2.3,
+    "famous names not on the map": 2.6,
     "close to what we have": 6.0
    },
    "adjusted": null,
-   "score": 65.1,
-   "target": 125,
+   "score": 65.4,
+   "target": 130,
    "status": "to do",
    "depth": "full",
    "order": 14,
@@ -6153,12 +6123,12 @@
     "jobs in its best map area": 16.1,
     "a busy center": 5.7,
     "people": 10.5,
-    "famous names not on the map": 2.5,
+    "famous names not on the map": 2.7,
     "close to what we have": 5.3
    },
    "adjusted": null,
-   "score": 65.0,
-   "target": 125,
+   "score": 65.2,
+   "target": 130,
    "status": "to do",
    "depth": "full",
    "order": 15,
@@ -6557,15 +6527,15 @@
     "jobs in its best map area": 14.0,
     "a busy center": 5.7,
     "people": 10.2,
-    "famous names not on the map": 2.3,
+    "famous names not on the map": 2.5,
     "close to what we have": 3.8
    },
    "adjusted": {
     "points": 3,
     "why": "Job figures are averaged over quiet months, so they understate a summer economy of hotels, theaters and harbors."
    },
-   "score": 63.3,
-   "target": 120,
+   "score": 63.5,
+   "target": 125,
    "status": "to do",
    "depth": "full",
    "order": 16,
@@ -7038,12 +7008,12 @@
     "jobs in its best map area": 12.6,
     "a busy center": 7.7,
     "people": 10.1,
-    "famous names not on the map": 4.4,
+    "famous names not on the map": 4.9,
     "close to what we have": 3.1
    },
    "adjusted": null,
-   "score": 62.9,
-   "target": 130,
+   "score": 63.4,
+   "target": 135,
    "status": "to do",
    "depth": "full",
    "order": 17,
@@ -7331,12 +7301,12 @@
     "jobs in its best map area": 13.8,
     "a busy center": 5.2,
     "people": 10.3,
-    "famous names not on the map": 2.2,
+    "famous names not on the map": 2.5,
     "close to what we have": 6.5
    },
    "adjusted": null,
-   "score": 61.9,
-   "target": 115,
+   "score": 62.2,
+   "target": 120,
    "status": "to do",
    "depth": "full",
    "order": 18,
@@ -7925,15 +7895,15 @@
     "jobs in its best map area": 13.8,
     "a busy center": 6.1,
     "people": 9.8,
-    "famous names not on the map": 2.3,
+    "famous names not on the map": 2.6,
     "close to what we have": 0.0
    },
    "adjusted": {
     "points": 3,
     "why": "Its museums, music and theater festivals matter far more to the map than their job counts suggest."
    },
-   "score": 58.8,
-   "target": 115,
+   "score": 59.1,
+   "target": 120,
    "status": "to do",
    "depth": "full",
    "order": 19,
@@ -8369,12 +8339,12 @@
     "jobs in its best map area": 11.1,
     "a busy center": 3.6,
     "people": 8.8,
-    "famous names not on the map": 2.4,
+    "famous names not on the map": 2.7,
     "close to what we have": 3.5
    },
    "adjusted": null,
-   "score": 49.1,
-   "target": 80,
+   "score": 49.4,
+   "target": 85,
    "status": "to do",
    "depth": "medium",
    "order": 20,
@@ -8644,11 +8614,11 @@
     "jobs in its best map area": 10.1,
     "a busy center": 3.7,
     "people": 8.6,
-    "famous names not on the map": 2.9,
+    "famous names not on the map": 3.2,
     "close to what we have": 4.4
    },
    "adjusted": null,
-   "score": 49.0,
+   "score": 49.3,
    "target": 80,
    "status": "to do",
    "depth": "medium",
@@ -8813,12 +8783,12 @@
     "jobs in its best map area": 10.7,
     "a busy center": 4.5,
     "people": 7.8,
-    "famous names not on the map": 1.9,
+    "famous names not on the map": 2.1,
     "close to what we have": 7.3
    },
    "adjusted": null,
-   "score": 48.7,
-   "target": 60,
+   "score": 48.9,
+   "target": 65,
    "status": "to do",
    "depth": "medium",
    "order": 22,

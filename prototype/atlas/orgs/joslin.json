@@ -7,6 +7,12 @@
     "health"
   ],
   "domain": "joslin.org",
+  "founders": {
+    "names": [
+      "Elliott P. Joslin"
+    ],
+    "source": "https://joslin.org/about"
+  },
   "logo": {
     "file": "joslin.png",
     "aspect": 2.79,
@@ -21,8 +27,63 @@
       "source": "https://joslin.org/about/joslin-move"
     }
   ],
-  "facts": [],
-  "people": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 71591609,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "September 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42203836",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Susan Lit",
+      "title": "Interim President & Chief Operating Officer",
+      "group": "leader",
+      "source": "https://joslin.org/about/leadership/trustees",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "George L. King",
+      "title": "Chief Scientific Officer, Senior Vice President",
+      "group": "executive",
+      "source": "https://joslin.org/about/leadership/senior-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Satish Bhogadi",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://joslin.org/about/leadership/senior-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "C. Ronald Kahn",
+      "title": "Chief Academic Officer",
+      "group": "executive",
+      "source": "https://joslin.org/about/leadership/senior-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Sanjeev Mehta",
+      "title": "Chief Medical Officer, Chief Medical Information Officer",
+      "group": "executive",
+      "source": "https://joslin.org/about/leadership/senior-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Martin “Marty” Pasqualini",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://joslin.org/about/leadership/trustees",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

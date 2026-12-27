@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "cerence",
+  "name": "Cerence",
+  "industries": [
+    "software"
+  ],
+  "domain": "cerence.com",
+  "founded": 2019,
+  "logo": {
+    "file": "cerence.png",
+    "aspect": 3.0,
+    "source": "https://www.cerence.com/"
+  },
+  "presences": [
+    {
+      "site": "lexington:cerence",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://investors.cerence.com/sec-filings/all-sec-filings/content/0001628280-26-054339/0001628280-26-054339.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 311768000,
+      "approx": false,
+      "scope": "whole company, year ended 2026-09-30",
+      "scopeLevel": "world",
+      "asOf": "September 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076514/0001628280-26-076514-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Brian Krzanich",
+      "title": "President and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://investors.cerence.com/governance/board-of-directors",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jennifer Salinas",
+      "title": "Executive Vice President, Chief Administrative Officer & General Counsel",
+      "group": "executive",
+      "source": "https://www.cerence.com/about/about-us",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Nils Schanz",
+      "title": "Executive Vice President, Product & Technology",
+      "group": "executive",
+      "source": "https://www.cerence.com/about/about-us",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tony Rodriquez",
+      "title": "Executive Vice President, Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.cerence.com/about/about-us",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kristi Ann Matus",
+      "title": "Chairperson of the Board",
+      "group": "board",
+      "source": "https://investors.cerence.com/governance/board-of-directors",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Christine Boles",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.cerence.com/governance/board-of-directors",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Marianne Budnik",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.cerence.com/governance/board-of-directors",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Douglas Davis",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.cerence.com/governance/board-of-directors",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Marion Harris",
+      "title": "Director",
+      "group": "board",
+      "source": "https://investors.cerence.com/governance/board-of-directors",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

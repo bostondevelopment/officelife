@@ -5,6 +5,12 @@
   "industries": [
     "software"
   ],
+  "founders": {
+    "names": [
+      "Langley Steinert"
+    ],
+    "source": "https://www.cargurus.com/about/cargurus"
+  },
   "logo": {
     "file": "cargurus.png",
     "aspect": 1.0

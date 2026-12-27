@@ -7,6 +7,12 @@
   ],
   "domain": "adventinternational.com",
   "founded": 1984,
+  "founders": {
+    "names": [
+      "Peter Brooke"
+    ],
+    "source": "https://www.adventinternational.com/about-us/"
+  },
   "logo": {
     "file": "advent.png",
     "aspect": 3.0
@@ -60,6 +66,20 @@
       "group": "leader",
       "source": "https://www.adventinternational.com/news/advent-raises-30-billion-for-global-fund-complex",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Ronald Ayles",
+      "title": "Managing Partner, Frankfurt",
+      "group": "executive",
+      "source": "https://www.adventinternational.com/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "David Mussafer",
+      "title": "Managing Partner, Boston",
+      "group": "executive",
+      "source": "https://www.adventinternational.com/our-team/?sf_paged=10",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

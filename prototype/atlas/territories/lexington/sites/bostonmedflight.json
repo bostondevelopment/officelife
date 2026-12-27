@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bostonmedflight",
+  "name": "Boston MedFlight",
+  "type": "office",
+  "address": "150 Hanscom Drive, Bedford",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4f6a33a1"
+    ]
+  }
+}

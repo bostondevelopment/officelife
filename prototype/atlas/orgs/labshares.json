@@ -38,6 +38,13 @@
       "source": "https://labshares.com/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Dave Baxley",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.labshares.com/about-us",
+      "checked": "2026-12-26"
     }
   ],
   "stories": []

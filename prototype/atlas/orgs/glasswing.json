@@ -28,6 +28,20 @@
       "group": "leader",
       "source": "https://glasswing.vc/team/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Rick Grinnell",
+      "title": "Founder and Managing Partner",
+      "group": "executive",
+      "source": "https://glasswing.vc/our-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jessica Mullins Camburn",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://glasswing.vc/our-team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

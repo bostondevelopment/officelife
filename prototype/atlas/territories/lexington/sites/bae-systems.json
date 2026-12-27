@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "bae-systems",
+  "name": "BAE Systems",
+  "type": "lab",
+  "address": "2 Forbes Road, Lexington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "132c9570"
+    ]
+  }
+}

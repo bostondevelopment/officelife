@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "agenus",
+  "name": "Agenus",
+  "industries": [
+    "biotech"
+  ],
+  "domain": "agenusbio.com",
+  "founded": 1994,
+  "founders": {
+    "names": [
+      "Garo H. Armen"
+    ],
+    "source": "https://www.agenusbio.com/"
+  },
+  "logo": {
+    "file": "agenus.png",
+    "aspect": 3.0,
+    "source": "https://www.agenusbio.com/"
+  },
+  "presences": [
+    {
+      "site": "lexington:agenus",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://agenusbio.com/contact-us"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 114196000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526108632/0001193125-26-108632-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
+  "people": [
+    {
+      "name": "Garo H. Armen",
+      "title": "Chairman and Chief Executive Officer",
+      "group": "leader",
+      "source": "https://www.agenusbio.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Craig Winter",
+      "title": "Chief Information Officer",
+      "group": "executive",
+      "source": "https://www.agenusbio.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Robin Taylor",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.agenusbio.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Stefanie Perna-Nacar",
+      "title": "Chief Communications & Government Relations Officer",
+      "group": "executive",
+      "source": "https://www.agenusbio.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Steven O’Day",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.agenusbio.com/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tracy Mazza Clemente",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.agenusbio.com/team",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": []
+}

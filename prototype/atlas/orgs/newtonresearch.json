@@ -42,6 +42,13 @@
       "source": "https://www.newton.ai/about",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Matthew Emans",
+      "title": "CTO & Founder",
+      "group": "executive",
+      "source": "https://www.newton.ai/about",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

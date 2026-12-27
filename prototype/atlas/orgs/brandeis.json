@@ -46,6 +46,17 @@
       "status": "confirmed",
       "place": "waltham",
       "checked": "2026-12-25"
+    },
+    {
+      "metric": "revenue",
+      "value": 502522897,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "June 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/42103552",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

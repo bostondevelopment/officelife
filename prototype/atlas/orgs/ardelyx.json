@@ -42,6 +42,41 @@
       "source": "https://ardelyx.com/about-ardelyx/leadership/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Rajani Dinavahi",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://ardelyx.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Felecia Ettenberg",
+      "title": "Chief Legal Officer",
+      "group": "executive",
+      "source": "https://ardelyx.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "John Bishop",
+      "title": "Chief Technical and Quality Officer",
+      "group": "executive",
+      "source": "https://ardelyx.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mike Kelliher",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://ardelyx.com/about-us/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jamie Brady",
+      "title": "Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://ardelyx.com/about-us/leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

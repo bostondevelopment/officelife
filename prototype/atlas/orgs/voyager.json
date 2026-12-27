@@ -22,13 +22,32 @@
       "source": "https://data.sec.gov/submissions/CIK0001640266.json"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 40374000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1640266/000110465926025197/0001104659-26-025197-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Alfred Sandrock",
       "title": "Chief Executive Officer",
       "source": "https://voyagertherapeutics.com/about-leadership/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Todd Carter",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://www.voyagertherapeutics.com/about-leadership/",
       "checked": "2026-12-26"
     }
   ],

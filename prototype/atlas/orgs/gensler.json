@@ -37,6 +37,41 @@
       "source": "https://www.gensler.com/offices/boston",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Greg Richart",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.gensler.com/people",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Philippe Phaneuf",
+      "title": "Chief Operating Officer, Principal",
+      "group": "executive",
+      "source": "https://www.gensler.com/people",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Joseph Joseph",
+      "title": "Chief Digital Officer, Principal",
+      "group": "executive",
+      "source": "https://www.gensler.com/people",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael Bodziner",
+      "title": "Co-Chief Human Resources Officer, Principal",
+      "group": "executive",
+      "source": "https://www.gensler.com/people",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Larissa Gray",
+      "title": "Co-Chief Human Resources Officer, Global Compliance Director, Principal",
+      "group": "executive",
+      "source": "https://www.gensler.com/people",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

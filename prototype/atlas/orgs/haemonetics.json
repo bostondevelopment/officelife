@@ -7,6 +7,7 @@
     "health"
   ],
   "domain": "haemonetics.com",
+  "founded": 1971,
   "logo": {
     "file": "haemonetics.png",
     "aspect": 1.0,
@@ -42,6 +43,34 @@
       "source": "https://www.nasdaq.com/articles/haemonetics-q4-earnings-call-highlights",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Michelle L. Basil",
+      "title": "Executive Vice President, General Counsel",
+      "group": "executive",
+      "source": "https://www.haemonetics.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Frank W. Chan",
+      "title": "Executive Vice President, Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.haemonetics.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "James C. D’Arecca",
+      "title": "Executive Vice President, Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.haemonetics.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Roy Galvin",
+      "title": "Executive Vice President, Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.haemonetics.com/about-us/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

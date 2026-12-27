@@ -42,6 +42,13 @@
       "group": "leader",
       "source": "https://www.brattle.com/firm-leadership/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Barbara Levine",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://www.brattle.com/people/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

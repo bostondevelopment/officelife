@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "qinetiqus",
+  "name": "QinetiQ US (Foster-Miller)",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "qinetiq.com",
+  "founded": 1956,
+  "logo": {
+    "file": "qinetiqus.png",
+    "aspect": 3.0,
+    "source": "https://www.qinetiq.com/-/media/Qinetiq-Media/Images/Header/logo.svg"
+  },
+  "presences": [
+    {
+      "site": "waltham:qinetiqus",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.qinetiq.com/who-we-are/our-locations"
+    }
+  ],
+  "facts": [],
+  "people": [
+    {
+      "name": "Tom Vecchiolla",
+      "title": "President and CEO, QinetiQ US",
+      "group": "leader",
+      "source": "https://www.qinetiq.com/en-us/who-we-are/leadership-team",
+      "checked": "2026-12-26"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Founded by MIT engineers as Foster-Miller, it once built molding machines for Velcro before its TALON robots.",
+      "source": "https://en.wikipedia.org/wiki/Foster-Miller"
+    }
+  ]
+}

@@ -135,6 +135,14 @@
    "why": "Boston and Cambridge permits proved Bank of America, Slalom, Analysis Group and Meta in boston-6, where news and job boards had not",
    "from": "boston-6",
    "learned": "2026-12-26"
+  },
+  {
+   "id": "founders-proof",
+   "kind": "rule",
+   "what": "Take founders and founding years from a page about this organization that names them; Wikidata is only a lead, and a list missing a co-founder is wrong.",
+   "why": "Wikidata matched only 86% of founding years, and several founder lists were partial",
+   "from": "boston-9",
+   "learned": "2026-12-26"
   }
  ],
  "covered": {
@@ -256,6 +264,10 @@
    "outside-offices": {
     "on": "2026-12-26",
     "note": "6 added and MIT Lincoln Laboratory; Booz Allen needs a dated page"
+   },
+   "largest-buildings": {
+    "on": "2026-12-26",
+    "note": "beats 1 and 3 researched: 51 buildings explained, 6 new organizations"
    }
   }
  },
@@ -1644,6 +1656,30 @@
      1
     ],
     "facts": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "round": "lexington-4b",
+   "territory": "lexington",
+   "on": "2026-12-26",
+   "organizations": 6,
+   "wrong": {
+    "extra": [
+     25,
+     8
+    ],
+    "addresses": [
+     17,
+     6
+    ],
+    "buildings": [
+     12,
+     56
+    ],
+    "stories": [
      0,
      1
     ]

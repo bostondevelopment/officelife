@@ -8,6 +8,7 @@
     "manufacturing"
   ],
   "domain": "catalent.com",
+  "founded": 2007,
   "logo": {
     "file": "catalent.png",
     "aspect": 3.0
@@ -22,7 +23,22 @@
     }
   ],
   "facts": [],
-  "people": [],
+  "people": [
+    {
+      "name": "Alessandro Maselli",
+      "title": "President & Chief Executive Officer",
+      "group": "leader",
+      "source": "https://catalent.com/about",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "John Greisch",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://catalent.com/about",
+      "checked": "2026-12-26"
+    }
+  ],
   "stories": [
     {
       "kind": "fact",

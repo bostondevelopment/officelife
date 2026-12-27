@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "careonelex",
+  "name": "CareOne at Lexington",
+  "industries": [
+    "health"
+  ],
+  "domain": "care-one.com",
+  "logo": {
+    "file": "careonelex.png",
+    "aspect": 2.75,
+    "source": "https://www.care-one.com/wp-content/uploads/2023/07/logoCareOne.svg"
+  },
+  "presences": [
+    {
+      "site": "lexington:careonelex",
+      "role": "Nursing and rehabilitation center",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.care-one.com/locations/careone-at-lexington"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": []
+}

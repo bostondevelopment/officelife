@@ -30,6 +30,41 @@
       "group": "leader",
       "source": "https://www.businesswire.com/news/home/20250314398238/en/Lightkeeper-Secures-Growth-Investment-from-PSG",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Danny Dias",
+      "title": "Chief Product Officer, Co-Founder",
+      "group": "executive",
+      "source": "https://lightkeeper.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Larry Longo",
+      "title": "Chief Operating Officer, Co-Founder",
+      "group": "executive",
+      "source": "https://lightkeeper.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bill Blinn",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://lightkeeper.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jenny Kim DeSmyter",
+      "title": "Chief Revenue Officer",
+      "group": "executive",
+      "source": "https://lightkeeper.com/about/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Greg Johnson",
+      "title": "Chief Client Officer",
+      "group": "executive",
+      "source": "https://lightkeeper.com/about/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

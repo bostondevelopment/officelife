@@ -1,0 +1,253 @@
+{
+ "checked": "2026-12-26",
+ "hubs": [
+  {
+   "id": "danaher",
+   "name": "Danaher",
+   "kind": "parent",
+   "source": "https://www.biospace.com/danaher-completes-acquisition-of-abcam"
+  }
+ ],
+ "links": [
+  {
+   "from": "biogen",
+   "to": "stoke",
+   "type": "partner",
+   "label": "develops Dravet medicine with",
+   "detail": "Biogen and Stoke are developing zorevunersen, a medicine for Dravet syndrome, under a 2025 collaboration.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://investors.biogen.com/news-releases/news-release-details/biogen-and-stoke-therapeutics-enter-collaboration-develop-and",
+   "how": "search text only"
+  },
+  {
+   "from": "softbank",
+   "to": "berkshiregrey",
+   "type": "family",
+   "label": "owns",
+   "detail": "SoftBank, an investor since 2019, agreed in 2023 to buy the rest of Berkshire Grey.",
+   "since": "2023",
+   "until": null,
+   "current": true,
+   "source": "https://www.goodwinlaw.com/en/news-and-events/news/2023/03/03_24-berkshire-grey-definitive-merger-softbank-group",
+   "how": "opened page"
+  },
+  {
+   "from": "commonwealth",
+   "to": "advisor360",
+   "type": "family",
+   "label": "spun off",
+   "detail": "Advisor360 began as Commonwealth's own advisor software and became a separate company in 2019.",
+   "since": "2019",
+   "until": null,
+   "current": true,
+   "source": "https://www.financial-planning.com/news/commonwealths-advisor360-reaches-deal-with-massmutual",
+   "how": "opened page"
+  },
+  {
+   "from": "advisor360",
+   "to": "massmutual",
+   "type": "client",
+   "label": "licenses software to",
+   "detail": "MassMutual was the first outside company to license Advisor360's advisor software.",
+   "since": "2019",
+   "until": null,
+   "current": true,
+   "source": "https://riabiz.com/a/2019/4/12/commonwealth-ceo-wayne-bloom-brushes-off-rep-pushback-spins-off-advisor360-to-sell-formerly-exclusive-software-and-research-to-competitors",
+   "how": "opened page"
+  },
+  {
+   "from": "danaher",
+   "to": "abcam",
+   "type": "family",
+   "label": "owns",
+   "detail": "Danaher completed its acquisition of Abcam in December 2023.",
+   "since": "2023",
+   "until": null,
+   "current": true,
+   "source": "https://www.biospace.com/danaher-completes-acquisition-of-abcam",
+   "how": "opened page"
+  },
+  {
+   "from": "danaher",
+   "to": "veralto",
+   "type": "family",
+   "label": "spun off",
+   "detail": "Veralto became its own company when Danaher separated it in 2023.",
+   "since": "2023",
+   "until": "2023",
+   "current": false,
+   "source": "https://www.biospace.com/danaher-corporation-completes-separation-of-veralto-corporation",
+   "how": "search text only"
+  },
+  {
+   "from": "cimpress",
+   "to": "celtics",
+   "type": "money",
+   "label": "sponsored jerseys of",
+   "detail": "Vistaprint's logo went on the Celtics jersey as the team's patch sponsor from the 2020-21 season.",
+   "since": "2020",
+   "until": "2024",
+   "current": false,
+   "source": "https://www.nba.com/celtics/news/pressrelease/vistaprint-and-celtics-announce-new-multi-year-partnership",
+   "how": "opened page"
+  },
+  {
+   "from": "sharkninja",
+   "to": "bu",
+   "type": "partner",
+   "label": "runs AI lab with",
+   "detail": "SharkNinja and BU's Questrom School of Business created the SharkNinja AI & Analytics Lab.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://newsroom.sharkninja.com/sharkninja-and-boston-universitys-questrom-school-of-business-to-collaborate-on-a-dedicated-ai-analytics-lab/",
+   "how": "opened page"
+  },
+  {
+   "from": "wcvb",
+   "to": "baa",
+   "type": "partner",
+   "label": "broadcasts the Marathon for",
+   "detail": "WCVB is the B.A.A.'s exclusive local broadcast partner for the Boston Marathon.",
+   "since": "2023",
+   "until": null,
+   "current": true,
+   "source": "https://www.baa.org/news/espn-and-wcvb-channel-5-extend-multi-year-broadcast-partnership-boston-marathon-presented-bank/",
+   "how": "opened page"
+  },
+  {
+   "from": "shawmut",
+   "to": "perkins",
+   "type": "client",
+   "label": "built tech center for",
+   "detail": "Shawmut built the Grousbeck Center for Students and Technology on the Perkins campus.",
+   "since": "2011",
+   "until": "2011",
+   "current": false,
+   "source": "https://nerej.com/shawmut-design-and-construction-completes-grousbeck-center-for-students-technology-at-perkins-school-for-the-blind-designed-by-gund-partnership",
+   "how": "opened page"
+  },
+  {
+   "from": "atlas",
+   "to": "cogent",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Atlas Venture joined the 2020 private placement in Unum Therapeutics, which became Cogent Biosciences.",
+   "since": "2020",
+   "until": null,
+   "current": true,
+   "source": "https://www.lw.com/news/advises-the-placement-agent-in-unum-private-placement",
+   "how": "opened page"
+  },
+  {
+   "from": "bu",
+   "to": "hebrewcollege",
+   "type": "partner",
+   "label": "partners in interfaith study with",
+   "detail": "BU School of Theology is a Hebrew College partner in interfaith education.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://hebrewcollege.edu/about/our-partners/",
+   "how": "opened page"
+  },
+  {
+   "from": "bc",
+   "to": "hebrewcollege",
+   "type": "partner",
+   "label": "works on interfaith learning with",
+   "detail": "Hebrew College's Miller Center works closely with Boston College's School of Theology and Ministry.",
+   "since": null,
+   "until": null,
+   "current": true,
+   "source": "https://hebrewcollege.edu/about/our-partners/",
+   "how": "opened page"
+  },
+  {
+   "from": "amazon",
+   "to": "here",
+   "type": "client",
+   "label": "supplies cloud to",
+   "detail": "HERE committed in 2025 to a 10-year, $1 billion cloud infrastructure agreement with AWS.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://www.globenewswire.com/news-release/2025/01/06/3004755/0/en/here-and-aws-collaborate-on-new-here-ai-mapping-solutions-to-accelerate-the-development-of-software-defined-vehicles.html",
+   "how": "search text only"
+  },
+  {
+   "from": "bcg",
+   "to": "agilent",
+   "type": "partner",
+   "label": "works on AI with",
+   "detail": "Agilent, OpenAI and BCG announced a collaboration in June 2026 to speed up AI across Agilent.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.bcg.com/news/3june2026-agilent-openai-bcg-collaborate-ai-innovation",
+   "how": "opened page"
+  },
+  {
+   "from": "thermofisher",
+   "to": "werfen",
+   "type": "client",
+   "label": "supplies lab automation to",
+   "detail": "Werfen distributes Thermo Fisher's TCAutomation system worldwide for hemostasis labs.",
+   "since": "2015",
+   "until": null,
+   "current": true,
+   "source": "https://werfen.com/na/en/werfen-signs-long-term-exclusive-worldwide-distributor-agreement-thermo-fisher-scientific",
+   "how": "opened page"
+  },
+  {
+   "from": "oracle",
+   "to": "astrazeneca",
+   "type": "partner",
+   "label": "explores AI research with",
+   "detail": "Oracle and AstraZeneca announced a non-binding collaboration on AI-enabled clinical research in 2026.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.oracle.com/europe/news/announcement/oracle-and-astrazeneca-partner-to-advance-ai-enabled-healthcare-2026-10-20/",
+   "how": "search text only"
+  },
+  {
+   "from": "villagebank",
+   "to": "newtv",
+   "type": "money",
+   "label": "matches gifts to",
+   "detail": "Village Bank pledged to match up to $15,000 in gifts to NewTV's capital campaign.",
+   "since": "2025",
+   "until": null,
+   "current": true,
+   "source": "https://www.newtv.org/post/village-bank-match-donations-newtv",
+   "how": "opened page"
+  },
+  {
+   "from": "mimecast",
+   "to": "rapid7",
+   "type": "partner",
+   "label": "integrates with",
+   "detail": "Mimecast's email security connects with Rapid7's SIEM and SOAR tools.",
+   "since": "2021",
+   "until": null,
+   "current": true,
+   "source": "https://www.mimecast.com/newsroom/the-mimecast-ecosystem-now-offers-over-60-integrations/",
+   "how": "opened page"
+  },
+  {
+   "from": "nwh",
+   "to": "jcc",
+   "type": "partner",
+   "label": "ran a heart-health series with",
+   "detail": "Newton-Wellesley Hospital and JCC Greater Boston presented a healthy-lifestyle series in 2025.",
+   "since": "2025",
+   "until": "2025",
+   "current": false,
+   "source": "https://www.bostonjcc.org/?p=10002247",
+   "how": "search text only"
+  }
+ ]
+}

@@ -7,6 +7,12 @@
   ],
   "domain": "ta.com",
   "founded": 1968,
+  "founders": {
+    "names": [
+      "Peter Brooke"
+    ],
+    "source": "https://www.ta.com/news/?type=company"
+  },
   "logo": {
     "file": "ta.png",
     "aspect": 1.0
@@ -52,6 +58,48 @@
       "group": "leader",
       "source": "https://www.ta.com/team/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Hythem T. El-Nazer",
+      "title": "Co-Managing Partner",
+      "group": "executive",
+      "source": "https://www.ta.com/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Damon M. Khouri",
+      "title": "Chief Information and Technology Officer",
+      "group": "executive",
+      "source": "https://www.ta.com/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Arthur B. Price",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://www.ta.com/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kelly H. Riera",
+      "title": "Chief Compliance Officer",
+      "group": "executive",
+      "source": "https://www.ta.com/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Marie Suesse",
+      "title": "Chief Human Capital Officer",
+      "group": "executive",
+      "source": "https://www.ta.com/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Gregory M. Wallace",
+      "title": "Chief Financial Officer, Funds",
+      "group": "executive",
+      "source": "https://www.ta.com/team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

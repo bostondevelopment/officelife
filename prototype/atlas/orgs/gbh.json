@@ -59,6 +59,48 @@
       "group": "board",
       "source": "https://www.wgbh.org/foundation/annual-report",
       "checked": "2026-12-24"
+    },
+    {
+      "name": "Shane Miner",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.wgbh.org/foundation/leadership/executive-leadership-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Vanessa Brown",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.wgbh.org/foundation/leadership/executive-leadership-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tina Cassidy",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://www.wgbh.org/foundation/leadership/executive-leadership-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "James Levy",
+      "title": "Chief Financial Officer and Treasurer",
+      "group": "executive",
+      "source": "https://www.wgbh.org/foundation/leadership/executive-leadership-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Erik Nordin",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.wgbh.org/foundation/leadership/executive-leadership-team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Yemisi Oloruntola-Coates",
+      "title": "Chief Inclusion Officer",
+      "group": "executive",
+      "source": "https://www.wgbh.org/foundation/leadership/executive-leadership-team",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

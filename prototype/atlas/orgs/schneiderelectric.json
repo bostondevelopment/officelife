@@ -9,6 +9,13 @@
   ],
   "domain": "se.com",
   "founded": 1836,
+  "founders": {
+    "names": [
+      "Adolphe Schneider",
+      "Joseph-Eugène Schneider"
+    ],
+    "source": "https://www.se.com/ww/en/about-us/company-profile/history/schneider-electric-history/"
+  },
   "logo": {
     "file": "schneiderelectric.png",
     "aspect": 2.82

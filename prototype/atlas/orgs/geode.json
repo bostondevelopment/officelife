@@ -30,6 +30,48 @@
       "source": "https://geodecapital.com/firm/team/business-management",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Tim Estella",
+      "title": "Chief Investment Officer",
+      "group": "executive",
+      "source": "https://www.geodecapital.com/firm/team/investment-leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael Ciccone",
+      "title": "Chief Compliance Officer",
+      "group": "executive",
+      "source": "https://www.geodecapital.com/firm/team/business-management",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Sorin Codreanu",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.geodecapital.com/firm/team/business-management",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Laura Doherty",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://www.geodecapital.com/firm/team/business-management",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Brad E. Moyer",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://www.geodecapital.com/firm/team/business-management",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Thomas Hammond",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.geodecapital.com/firm/team/business-management",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

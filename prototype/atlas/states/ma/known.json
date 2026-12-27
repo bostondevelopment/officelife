@@ -277,8 +277,8 @@
   "fame": 37,
   "town": "Newton",
   "unit": "2501745560",
-  "org": null,
-  "status": "waiting"
+  "org": "bc",
+  "status": "on the map"
  },
  {
   "id": "Q1587900",
@@ -317,8 +317,8 @@
   "fame": 35,
   "town": "Needham",
   "unit": "2502144105",
-  "org": null,
-  "status": "waiting"
+  "org": "tripadvisor",
+  "status": "on the map"
  },
  {
   "id": "Q637936",
@@ -378,8 +378,8 @@
   "fame": 30,
   "town": "Amherst",
   "unit": "2501501370",
-  "org": null,
-  "status": "waiting"
+  "org": "umasscharlesriver",
+  "status": "on the map"
  },
  {
   "id": "Q202988",
@@ -470,7 +470,7 @@
   "town": "Needham",
   "unit": "2502144105",
   "org": null,
-  "status": "waiting"
+  "status": "missing"
  },
  {
   "id": "Q785943",
@@ -632,8 +632,8 @@
   "fame": 23,
   "town": "Boston",
   "unit": "2502507000",
-  "org": null,
-  "status": "missing"
+  "org": "fenwaysports",
+  "status": "on the map"
  },
  {
   "id": "Q171985",
@@ -705,7 +705,8 @@
   "town": "Needham",
   "unit": "2502144105",
   "org": null,
-  "status": "waiting"
+  "status": "left out",
+  "why": "Outside the mapped areas: listed in Milford"
  },
  {
   "id": "Q1687798",
@@ -715,7 +716,8 @@
   "town": "Lexington",
   "unit": "2501735215",
   "org": null,
-  "status": "waiting"
+  "status": "left out",
+  "why": "Moved away: now in Rockford, MI"
  },
  {
   "id": "Q1056123",
@@ -807,7 +809,8 @@
   "town": "Watertown",
   "unit": "2501773405",
   "org": null,
-  "status": "missing"
+  "status": "left out",
+  "why": "Moved away: headquarters now Stuart, FL"
  },
  {
   "id": "Q143028",
@@ -858,7 +861,7 @@
   "town": "Burlington",
   "unit": "2501709840",
   "org": null,
-  "status": "waiting"
+  "status": "missing"
  },
  {
   "id": "Q465726",
@@ -867,8 +870,8 @@
   "fame": 17,
   "town": "Boston",
   "unit": "2502507000",
-  "org": null,
-  "status": "missing"
+  "org": "ametsoc",
+  "status": "on the map"
  },
  {
   "id": "Q1516450",
@@ -918,8 +921,8 @@
   "fame": 17,
   "town": "Lowell",
   "unit": "2501737000",
-  "org": null,
-  "status": "waiting"
+  "org": "umlri",
+  "status": "on the map"
  },
  {
   "id": "Q1404053",
@@ -960,7 +963,8 @@
   "town": "Waltham",
   "unit": "2501772600",
   "org": null,
-  "status": "missing"
+  "status": "left out",
+  "why": "Moved away: headquarters is Shelton, CT"
  },
  {
   "id": "Q2061730",
@@ -1114,8 +1118,8 @@
   "fame": 14,
   "town": "Burlington",
   "unit": "2501709840",
-  "org": null,
-  "status": "waiting"
+  "org": "kdp",
+  "status": "on the map"
  },
  {
   "id": "Q1453540",
@@ -1259,8 +1263,8 @@
   "fame": 13,
   "town": "Waltham",
   "unit": "2501772600",
-  "org": null,
-  "status": "missing"
+  "org": "theconversationus",
+  "status": "on the map"
  },
  {
   "id": "Q195754",
@@ -1331,8 +1335,8 @@
   "fame": 12,
   "town": "Cambridge",
   "unit": "2501711000",
-  "org": null,
-  "status": "missing"
+  "org": "harmonix",
+  "status": "on the map"
  },
  {
   "id": "Q5926631",
@@ -1549,8 +1553,8 @@
   "fame": 10,
   "town": "Boston",
   "unit": "2502507000",
-  "org": null,
-  "status": "left out",
+  "org": "analysisgroup",
+  "status": "part of one on the map",
   "why": "Too minor for the map now: Real or unclear, but few visitors would look for it"
  },
  {
@@ -1581,8 +1585,8 @@
   "fame": 10,
   "town": "Boston",
   "unit": "2502507000",
-  "org": null,
-  "status": "missing"
+  "org": "goto",
+  "status": "on the map"
  },
  {
   "id": "Q3128016",
@@ -1623,8 +1627,8 @@
   "fame": 10,
   "town": "Springfield",
   "unit": "2501367000",
-  "org": null,
-  "status": "waiting"
+  "org": "massmutual",
+  "status": "on the map"
  },
  {
   "id": "Q1162009",
@@ -1655,7 +1659,8 @@
   "town": "Waltham",
   "unit": "2501772600",
   "org": null,
-  "status": "missing"
+  "status": "left out",
+  "why": "Moved away: corporate headquarters is in Astoria, NY"
  },
  {
   "id": "Q10860683",
@@ -2017,8 +2022,8 @@
   "fame": 8,
   "town": "Boston",
   "unit": "2502507000",
-  "org": null,
-  "status": "missing"
+  "org": "ceres",
+  "status": "on the map"
  },
  {
   "id": "Q448217",
@@ -2028,7 +2033,8 @@
   "town": "Boston",
   "unit": "2502507000",
   "org": null,
-  "status": "missing"
+  "status": "left out",
+  "why": "Already on the map as fhlbboston"
  },
  {
   "id": "Q5639547",
@@ -2058,7 +2064,8 @@
   "town": "Waltham",
   "unit": "2501772600",
   "org": null,
-  "status": "missing"
+  "status": "left out",
+  "why": "Bought by Wazoku, whose own page lists only London"
  },
  {
   "id": "Q3152226",
@@ -2097,8 +2104,8 @@
   "fame": 8,
   "town": "Cambridge",
   "unit": "2501711000",
-  "org": null,
-  "status": "missing"
+  "org": "motu",
+  "status": "on the map"
  },
  {
   "id": "Q15903261",
@@ -2139,8 +2146,8 @@
   "fame": 8,
   "town": "Waltham",
   "unit": "2501772600",
-  "org": null,
-  "status": "missing"
+  "org": "parexel",
+  "status": "on the map"
  },
  {
   "id": "Q544251",
@@ -2180,8 +2187,8 @@
   "fame": 8,
   "town": "Needham",
   "unit": "2502144105",
-  "org": null,
-  "status": "waiting"
+  "org": "sharkninja",
+  "status": "on the map"
  },
  {
   "id": "Q7538146",
@@ -2283,8 +2290,8 @@
   "fame": 8,
   "town": "Concord",
   "unit": "2501715060",
-  "org": null,
-  "status": "waiting"
+  "org": "welchs",
+  "status": "on the map"
  },
  {
   "id": "Q774437",
@@ -2408,8 +2415,8 @@
   "fame": 7,
   "town": "Bedford",
   "unit": "2501704615",
-  "org": null,
-  "status": "waiting"
+  "org": "progress",
+  "status": "on the map"
  },
  {
   "id": "Q4048384",
@@ -2512,7 +2519,8 @@
   "town": "Cambridge",
   "unit": "2501711000",
   "org": null,
-  "status": "missing"
+  "status": "left out",
+  "why": "Moved away: headquarters is Washington, DC"
  },
  {
   "id": "Q16974682",
@@ -2541,8 +2549,8 @@
   "fame": 6,
   "town": "Boston",
   "unit": "2502507000",
-  "org": null,
-  "status": "missing"
+  "org": "aptonline",
+  "status": "on the map"
  },
  {
   "id": "Q1113755",
@@ -2562,7 +2570,8 @@
   "town": "Waltham",
   "unit": "2501772600",
   "org": null,
-  "status": "missing"
+  "status": "left out",
+  "why": "Moved away: address is in Harvard, MA"
  },
  {
   "id": "Q4793226",
@@ -2645,7 +2654,8 @@
   "town": "Newton",
   "unit": "2501745560",
   "org": null,
-  "status": "waiting"
+  "status": "left out",
+  "why": "Part of Palo Alto Networks"
  },
  {
   "id": "Q28407257",
@@ -2767,8 +2777,8 @@
   "fame": 6,
   "town": "Boston",
   "unit": "2502507000",
-  "org": null,
-  "status": "missing"
+  "org": "harvardbusinesspublishing",
+  "status": "on the map"
  },
  {
   "id": "Q1587851",
@@ -2890,8 +2900,8 @@
   "fame": 6,
   "town": "Cambridge",
   "unit": "2501711000",
-  "org": null,
-  "status": "missing"
+  "org": "publicissapient",
+  "status": "on the map"
  },
  {
   "id": "Q117461246",
@@ -3013,8 +3023,8 @@
   "fame": 6,
   "town": "Needham",
   "unit": "2502144105",
-  "org": null,
-  "status": "waiting"
+  "org": "wbztv",
+  "status": "on the map"
  },
  {
   "id": "Q3564675",
@@ -3116,7 +3126,8 @@
   "town": "Lexington",
   "unit": "2501735215",
   "org": null,
-  "status": "waiting"
+  "status": "left out",
+  "why": "Inactive"
  },
  {
   "id": "Q4721812",
@@ -3353,8 +3364,8 @@
   "fame": 5,
   "town": "Boston",
   "unit": "2502507000",
-  "org": null,
-  "status": "missing"
+  "org": "eatonvance",
+  "status": "on the map"
  },
  {
   "id": "Q5366900",
@@ -3404,8 +3415,8 @@
   "fame": 5,
   "town": "Waltham",
   "unit": "2501772600",
-  "org": null,
-  "status": "missing"
+  "org": "qinetiqus",
+  "status": "part of one on the map"
  },
  {
   "id": "Q19604401",
@@ -3434,8 +3445,8 @@
   "fame": 5,
   "town": "Waltham",
   "unit": "2501772600",
-  "org": null,
-  "status": "missing"
+  "org": "globalpartners",
+  "status": "on the map"
  },
  {
   "id": "Q631535",
@@ -3526,7 +3537,8 @@
   "town": "Waltham",
   "unit": "2501772600",
   "org": null,
-  "status": "missing"
+  "status": "left out",
+  "why": "Not a workplace for this map: a private family foundation"
  },
  {
   "id": "Q84045964",
@@ -3566,7 +3578,8 @@
   "town": "Lexington",
   "unit": "2501735215",
   "org": null,
-  "status": "waiting"
+  "status": "left out",
+  "why": "Closed: acquired by S3"
  },
  {
   "id": "Q7093431",
@@ -3750,8 +3763,8 @@
   "fame": 4,
   "town": "Lexington",
   "unit": "2501735215",
-  "org": null,
-  "status": "waiting"
+  "org": "agenus",
+  "status": "on the map"
  },
  {
   "id": "Q16824426",
@@ -3842,7 +3855,7 @@
   "town": "Lexington",
   "unit": "2501735215",
   "org": null,
-  "status": "waiting"
+  "status": "missing"
  },
  {
   "id": "Q626351",
@@ -3862,7 +3875,8 @@
   "town": "Waltham",
   "unit": "2501772600",
   "org": null,
-  "status": "missing"
+  "status": "left out",
+  "why": "Part of IntervalZero, which is on the map"
  },
  {
   "id": "Q4830196",
@@ -4187,7 +4201,7 @@
   "town": "Lexington",
   "unit": "2501735215",
   "org": null,
-  "status": "waiting"
+  "status": "missing"
  },
  {
   "id": "Q5758699",
@@ -4267,8 +4281,8 @@
   "fame": 4,
   "town": "Waltham",
   "unit": "2501772600",
-  "org": null,
-  "status": "missing"
+  "org": "intervalzero",
+  "status": "on the map"
  },
  {
   "id": "Q3194570",
@@ -4610,7 +4624,8 @@
   "town": "Lexington",
   "unit": "2501735215",
   "org": null,
-  "status": "waiting"
+  "status": "left out",
+  "why": "Moved away: the old Massachusetts headquarters is closed"
  },
  {
   "id": "Q14715866",
@@ -4744,7 +4759,8 @@
   "town": "Waltham",
   "unit": "2501772600",
   "org": null,
-  "status": "missing"
+  "status": "left out",
+  "why": "Part of Broadcom; no Waltham office shown"
  },
  {
   "id": "Q7945165",
@@ -4763,9 +4779,8 @@
   "fame": 4,
   "town": "Boston",
   "unit": "2502507000",
-  "org": null,
-  "status": "left out",
-  "why": "Moved away: Studios at 5 TV Place, Needham, outside the area"
+  "org": "wcvb",
+  "status": "on the map"
  },
  {
   "id": "Q12072937",

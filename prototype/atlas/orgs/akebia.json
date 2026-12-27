@@ -22,13 +22,32 @@
       "source": "https://data.sec.gov/submissions/CIK0001517022.json"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 236196000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1517022/000151702226000020/0001517022-26-000020-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "John Butler",
       "title": "President and Chief Executive Officer",
       "source": "https://akebia.com/about/",
       "group": "leader",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Adrian Adams",
+      "title": "Chairperson",
+      "group": "board",
+      "source": "https://akebia.com/about/",
       "checked": "2026-12-26"
     }
   ],

@@ -30,6 +30,20 @@
       "source": "https://en.wikipedia.org/wiki/Charles_River_Museum_of_Industry_%26_Innovation",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Rudy Ruggles",
+      "title": "Chair",
+      "group": "board",
+      "source": "https://www.charlesrivermuseum.org/about-us",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Doug Waybright",
+      "title": "Treasurer",
+      "group": "board",
+      "source": "https://www.charlesrivermuseum.org/about-us",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

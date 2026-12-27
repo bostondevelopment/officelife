@@ -30,6 +30,34 @@
       "source": "https://businesswire.com/news/home/20260224564610/en/Alkermes-plc-Announces-CEO-Succession-Plan",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Craig Hopkinson",
+      "title": "Executive Vice President, Research & Development and Chief Medical Officer",
+      "group": "executive",
+      "source": "https://www.alkermes.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michelle Kramer",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.alkermes.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Joshua Reed",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.alkermes.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Richard F. Pops",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://www.alkermes.com/about-us/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

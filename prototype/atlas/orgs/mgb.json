@@ -58,6 +58,48 @@
       "group": "leader",
       "source": "https://www.massgeneralbrigham.org/en/about/leadership",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Paul Anderson",
+      "title": "Chief Academic Officer",
+      "group": "executive",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mark Bohen",
+      "title": "Chief Marketing and Communications Officer",
+      "group": "executive",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Chris Coburn",
+      "title": "Chief Innovation Officer",
+      "group": "executive",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Niyum Gandhi",
+      "title": "Chief Financial Officer and Treasurer",
+      "group": "executive",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jane Moran",
+      "title": "Chief Information and Digital Officer",
+      "group": "executive",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Laura S. Peabody",
+      "title": "Chief Legal Officer and General Counsel",
+      "group": "executive",
+      "source": "https://www.massgeneralbrigham.org/en/about/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

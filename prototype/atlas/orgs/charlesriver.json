@@ -30,6 +30,13 @@
       "source": "https://cra.com/corporate-leadership/",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Alex Mirchevsky",
+      "title": "Chief Information Security Officer",
+      "group": "executive",
+      "source": "https://cra.com/corporate-leadership/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

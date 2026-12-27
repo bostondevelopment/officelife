@@ -42,6 +42,41 @@
       "source": "https://www.cardurion.com/about/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Karen Lewis",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://cardurion.com/about-cardurion/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Michael E. Mendelsohn",
+      "title": "Founder and Chief Strategy Officer",
+      "group": "executive",
+      "source": "https://cardurion.com/about-cardurion/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Howard K. Surks",
+      "title": "Chief Medical and Scientific Officer",
+      "group": "executive",
+      "source": "https://cardurion.com/about-cardurion/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ron Renaud",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://cardurion.com/board/ron-renaud/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Emma Reeve",
+      "title": "Director",
+      "group": "board",
+      "source": "https://cardurion.com/board/emma-reeve/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

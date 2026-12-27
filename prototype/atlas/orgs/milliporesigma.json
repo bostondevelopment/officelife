@@ -18,7 +18,20 @@
       "source": "https://www.hrc.org/resources/corporations/emd-serono-milliporesigma-and-emd-electronics"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "employees",
+      "value": 1000,
+      "approx": true,
+      "scope": "employees in Burlington (Town of Burlington FY2025 principal employers, state workforce data)",
+      "scopeLevel": "territory",
+      "asOf": "FY2025",
+      "source": "https://www.bpd.org/DocumentCenter/View/19723/FY2025-ACFR",
+      "status": "confirmed",
+      "place": "boston",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Jean-Charles Wirth",

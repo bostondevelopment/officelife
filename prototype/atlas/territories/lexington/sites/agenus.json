@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "agenus",
+  "name": "3 Forbes Road",
+  "type": "lab",
+  "address": "3 Forbes Road",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "55093246"
+    ]
+  }
+}

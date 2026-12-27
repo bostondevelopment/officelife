@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "motu",
+  "name": "MOTU",
+  "industries": [
+    "manufacturing"
+  ],
+  "domain": "motu.com",
+  "founded": 1980,
+  "logo": {
+    "file": "motu.png",
+    "aspect": 3.0,
+    "source": "https://motu.com/en-us/"
+  },
+  "presences": [
+    {
+      "site": "boston:motu",
+      "role": "Headquarters",
+      "status": "open",
+      "rank": 60,
+      "source": "https://motu.com/en-us/company/"
+    }
+  ],
+  "facts": [],
+  "people": [],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Before its music gear, Mark of the Unicorn made text editors, starting with one called MINCE.",
+      "source": "https://en.wikipedia.org/wiki/Mark_of_the_Unicorn"
+    }
+  ]
+}

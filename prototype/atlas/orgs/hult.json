@@ -28,7 +28,19 @@
       "source": "https://www.hult.edu/housing/boston/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 193212427,
+      "approx": false,
+      "scope": "whole organization, from its tax return",
+      "scopeLevel": "world",
+      "asOf": "July 2024",
+      "source": "https://projects.propublica.org/nonprofits/organizations/43348440",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Matt Lilley",

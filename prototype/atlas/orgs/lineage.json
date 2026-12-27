@@ -28,6 +28,48 @@
       "source": "https://www.businesswire.com/news/home/20260805466504/en/",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Robb LeMasters",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://www.onelineage.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Natalie Matsler",
+      "title": "Chief Legal Officer & Corporate Secretary",
+      "group": "executive",
+      "source": "https://www.onelineage.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Tim Smith",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.onelineage.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kelly Burlage",
+      "title": "Chief Human Resources Officer",
+      "group": "executive",
+      "source": "https://www.onelineage.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Greg Bryan",
+      "title": "Chief Integrated Solutions Officer",
+      "group": "executive",
+      "source": "https://www.onelineage.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Brian McGowan",
+      "title": "Chief Network Optimization Officer",
+      "group": "executive",
+      "source": "https://www.onelineage.com/about-us/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

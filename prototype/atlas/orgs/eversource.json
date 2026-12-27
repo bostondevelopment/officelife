@@ -21,7 +21,19 @@
       "source": "https://fortune.com/company-assets/864/quartr/annual-report-10-k-b1806-2026-02-17-07-55-11.pdf"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 13547244000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/72741/000162828026008461/0001628280-26-008461-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Joe Nolan",

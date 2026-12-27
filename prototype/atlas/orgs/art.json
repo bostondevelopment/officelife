@@ -8,6 +8,12 @@
   ],
   "domain": "americanrepertorytheater.org",
   "founded": 1980,
+  "founders": {
+    "names": [
+      "Robert Brustein"
+    ],
+    "source": "https://americanrepertorytheater.org/about-us/"
+  },
   "logo": {
     "file": "art.png",
     "aspect": 1.36,

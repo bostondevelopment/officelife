@@ -28,6 +28,27 @@
       "source": "https://nerej.com/king-street-properties-signs-terrestrial-bio-to-42000-sf-lease",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Lynda Tussey",
+      "title": "Chief Development Officer",
+      "group": "executive",
+      "source": "https://www.terrestrialbio.com/about-us",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kathryn Kosuda",
+      "title": "Co-Founder, Chief Scientific Officer, Board Member",
+      "group": "executive",
+      "source": "https://www.terrestrialbio.com/about-us",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Marella Thorell",
+      "title": "Chief Finance and Business Officer",
+      "group": "executive",
+      "source": "https://www.terrestrialbio.com/about-us",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

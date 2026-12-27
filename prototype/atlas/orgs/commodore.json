@@ -42,6 +42,27 @@
       "source": "https://www.commodorebuilders.com/people/",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "David W. Jolin",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://commodorebuilders.com/people/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Richard Lucht",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://commodorebuilders.com/people/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "David Starmer",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://commodorebuilders.com/people/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

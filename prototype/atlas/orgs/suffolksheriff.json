@@ -29,6 +29,13 @@
       "group": "leader",
       "source": "https://scsdma.org/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Melissa Garand",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://scsdma.org/executive-team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

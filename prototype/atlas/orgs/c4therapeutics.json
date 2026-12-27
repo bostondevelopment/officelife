@@ -21,7 +21,19 @@
       "source": "https://c4therapeutics.com/contact-us/"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 35947000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1662579/000162828026012000/0001628280-26-012000-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Andrew Hirsch",
@@ -29,6 +41,83 @@
       "source": "https://c4therapeutics.com/about-us/leadership",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Scott Boyle",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://c4therapeutics.com/our-company/leadership-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Len Reyno",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://c4therapeutics.com/our-company/leadership-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Kelly Schick",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://c4therapeutics.com/our-company/leadership-team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ron Cooper",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://c4therapeutics.com/our-company/board-of-directors/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Ken Anderson",
+      "title": "Director",
+      "group": "board",
+      "source": "https://c4therapeutics.com/our-company/board-of-directors/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Laura Bessen",
+      "title": "Director",
+      "group": "board",
+      "source": "https://c4therapeutics.com/our-company/board-of-directors/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Stephen Fawell",
+      "title": "Director",
+      "group": "board",
+      "source": "https://c4therapeutics.com/our-company/board-of-directors/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Donna Grogan",
+      "title": "Director",
+      "group": "board",
+      "source": "https://c4therapeutics.com/our-company/board-of-directors/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Steve Hoerter",
+      "title": "Director",
+      "group": "board",
+      "source": "https://c4therapeutics.com/our-company/board-of-directors/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Owen Hughes",
+      "title": "Director",
+      "group": "board",
+      "source": "https://c4therapeutics.com/our-company/board-of-directors/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Utpal Koppikar",
+      "title": "Director",
+      "group": "board",
+      "source": "https://c4therapeutics.com/our-company/board-of-directors/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": []

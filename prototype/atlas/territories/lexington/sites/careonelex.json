@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "careonelex",
+  "name": "CareOne at Lexington",
+  "type": "office",
+  "address": "178 Lowell Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c1caa433"
+    ]
+  }
+}

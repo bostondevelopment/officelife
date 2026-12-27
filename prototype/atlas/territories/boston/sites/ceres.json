@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "ceres",
+  "name": "99 Chauncy Street",
+  "type": "office",
+  "address": "99 Chauncy Street",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "4500a42a"
+    ]
+  }
+}

@@ -39,6 +39,76 @@
       "source": "https://www.werfen.com/en/corporate-governance",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Marc Rubiralta",
+      "title": "Chairman",
+      "group": "board",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jordi Rubiralta",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Xavier Rubiralta",
+      "title": "Director",
+      "group": "board",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Nina Beikert",
+      "title": "Independent Director",
+      "group": "board",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Luís Cantarell",
+      "title": "Independent Director",
+      "group": "board",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Myra Davis",
+      "title": "Independent Director",
+      "group": "board",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Germán Castejón",
+      "title": "Independent Director",
+      "group": "board",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Barbara Lopez",
+      "title": "Independent Director",
+      "group": "board",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Belén Romana",
+      "title": "Independent Director",
+      "group": "board",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Javier Gómez",
+      "title": "CFO, non-Director",
+      "group": "board",
+      "source": "https://www.werfen.com/en/corporate-governance",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

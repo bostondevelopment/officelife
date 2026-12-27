@@ -42,6 +42,27 @@
       "source": "https://biospace.com/press-releases/climb-bio-reports-third-quarter-2026-financial-results-and-provides-business-updates",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Perrin Wilson",
+      "title": "Chief Business Officer",
+      "group": "executive",
+      "source": "https://climbbio.com/about-us/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Susan Altschuller",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://climbbio.com/about-us/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Edgar Charles",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://climbbio.com/about-us/team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": []

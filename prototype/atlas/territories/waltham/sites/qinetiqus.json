@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "qinetiqus",
+  "name": "358 Second Avenue",
+  "type": "office",
+  "address": "358 Second Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "58005fbb"
+    ]
+  }
+}

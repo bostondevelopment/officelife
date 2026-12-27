@@ -9,6 +9,13 @@
   ],
   "domain": "kayak.com",
   "founded": 2004,
+  "founders": {
+    "names": [
+      "Steve Hafner",
+      "Paul English"
+    ],
+    "source": "https://www.kayak.com/c/help/about/"
+  },
   "logo": {
     "file": "kayak.png",
     "aspect": 1.0

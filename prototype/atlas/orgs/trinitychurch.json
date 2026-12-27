@@ -25,6 +25,13 @@
       "source": "https://trinitychurchboston.org/staff",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Rob Hess",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://trinitychurchboston.org/staff/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

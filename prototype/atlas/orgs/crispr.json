@@ -8,6 +8,14 @@
   ],
   "domain": "crisprtx.com",
   "founded": 2013,
+  "founders": {
+    "names": [
+      "Emmanuelle Charpentier",
+      "Rodger Novak",
+      "Shaun Foy"
+    ],
+    "source": "https://crisprtx.com/about-us/leadership/dr-rodger-novak-1"
+  },
   "logo": {
     "file": "crispr.png",
     "aspect": 1.0
@@ -21,7 +29,19 @@
       "source": "https://crisprtx.com/about-us/contact"
     }
   ],
-  "facts": [],
+  "facts": [
+    {
+      "metric": "revenue",
+      "value": 3510000,
+      "approx": false,
+      "scope": "whole company, year ended 2025-12-31",
+      "scopeLevel": "world",
+      "asOf": "December 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526048957/0001193125-26-048957-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
+    }
+  ],
   "people": [
     {
       "name": "Samarth Kulkarni",
@@ -29,6 +49,20 @@
       "group": "leader",
       "source": "https://biospace.com/press-releases/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Naimish Patel",
+      "title": "Chief Medical Officer",
+      "group": "executive",
+      "source": "https://crisprtx.com/about-us/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Siva Sakhamuri",
+      "title": "Chief Technical Officer",
+      "group": "executive",
+      "source": "https://crisprtx.com/about-us/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

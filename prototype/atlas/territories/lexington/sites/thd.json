@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "thd",
+  "name": "Lincoln North",
+  "type": "office",
+  "address": "55 Old Bedford Road, Lincoln",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "9d81037e"
+    ]
+  }
+}

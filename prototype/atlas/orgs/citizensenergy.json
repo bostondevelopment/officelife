@@ -29,6 +29,13 @@
       "group": "leader",
       "source": "https://citizensenergy.com/about/",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Ernie Panos",
+      "title": "CFO",
+      "group": "executive",
+      "source": "https://citizensenergy.com/who-we-are/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

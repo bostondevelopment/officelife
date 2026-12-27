@@ -72,6 +72,20 @@
       "group": "board",
       "source": "https://engine.xyz/about/board",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Katherine Otway",
+      "title": "Chief Strategy Officer",
+      "group": "executive",
+      "source": "https://engine.xyz/about/team",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Jason Pulsifer",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://engine.xyz/about/team",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

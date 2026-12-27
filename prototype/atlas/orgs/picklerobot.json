@@ -42,6 +42,27 @@
       "group": "leader",
       "source": "https://www.mmh.com/article/pickle_robot_closes_50_million_series_b_fundin/Robotics",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Ariana Eisenstein",
+      "title": "Founder & CTO",
+      "group": "executive",
+      "source": "https://www.picklerobot.com/company",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Pete Blair",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://www.picklerobot.com/company",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "John Preston",
+      "title": "Chief Operations Officer",
+      "group": "executive",
+      "source": "https://www.picklerobot.com/company",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

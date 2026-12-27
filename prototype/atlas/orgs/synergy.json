@@ -28,6 +28,20 @@
       "source": "https://www.connectcre.com/stories/synergy-completes-revamp-of-10-post-office-square-in-downtown-boston/",
       "group": "leader",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Mark Bresnahan",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://synergyboston.com/leadership/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rachel Kirby Sandeman",
+      "title": "Chief Marketing Officer",
+      "group": "executive",
+      "source": "https://synergyboston.com/leadership/",
+      "checked": "2026-12-26"
     }
   ]
 }

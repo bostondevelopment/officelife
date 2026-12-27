@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "azenta",
+  "name": "Burlington Summit, 200 Summit Drive",
+  "type": "office",
+  "address": "200 Summit Drive, Burlington",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "be7a16a3"
+    ]
+  }
+}

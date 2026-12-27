@@ -42,6 +42,48 @@
       "source": "https://ir.candeltx.com/node/9971/html",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Francesca Barone",
+      "title": "Chief Scientific Officer",
+      "group": "executive",
+      "source": "https://candeltx.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Charles Schoch",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://candeltx.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Mark Sims",
+      "title": "Chief Commercial Officer",
+      "group": "executive",
+      "source": "https://candeltx.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Susan Stewart",
+      "title": "Chief Regulatory Officer",
+      "group": "executive",
+      "source": "https://candeltx.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Maria Ostrovsky",
+      "title": "General Counsel",
+      "group": "executive",
+      "source": "https://candeltx.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Paul B. Manning",
+      "title": "Chair of the Board",
+      "group": "board",
+      "source": "https://candeltx.com/leadership",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

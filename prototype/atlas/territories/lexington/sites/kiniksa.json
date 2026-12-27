@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/site.schema.json",
+  "id": "kiniksa",
+  "name": "100 Hayden Avenue",
+  "type": "office",
+  "address": "100 Hayden Avenue",
+  "geometry": {
+    "source": "buildings",
+    "buildings": [
+      "c0e88fe1"
+    ]
+  }
+}

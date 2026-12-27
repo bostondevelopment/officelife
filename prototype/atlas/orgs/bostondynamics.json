@@ -9,6 +9,12 @@
   ],
   "domain": "bostondynamics.com",
   "founded": 1992,
+  "founders": {
+    "names": [
+      "Marc Raibert"
+    ],
+    "source": "https://bostondynamics.com/about"
+  },
   "logo": {
     "file": "bostondynamics.png",
     "aspect": 3.0,

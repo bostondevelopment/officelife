@@ -29,6 +29,17 @@
       "source": "https://en.wikipedia.org/wiki/Agilent_Technologies",
       "status": "confirmed",
       "checked": "2026-12-26"
+    },
+    {
+      "metric": "revenue",
+      "value": 7551000000,
+      "approx": false,
+      "scope": "whole company, year ended 2026-10-31",
+      "scopeLevel": "world",
+      "asOf": "October 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000108/0001090872-26-000108-index.htm",
+      "status": "confirmed",
+      "checked": "2026-12-26"
     }
   ],
   "people": [

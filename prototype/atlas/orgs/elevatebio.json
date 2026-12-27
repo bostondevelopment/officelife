@@ -37,6 +37,20 @@
       "source": "https://www.biospace.com/press-releases/elevatebio-appoints-christopher-murphy-as-chief-executive-officer-and-member-of-the-board-of-directors",
       "group": "leader",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "Bhakti Bhargava",
+      "title": "Chief Financial Officer",
+      "group": "executive",
+      "source": "https://elevate.bio/about/team/",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Steven Falcone",
+      "title": "Chief Operating Officer",
+      "group": "executive",
+      "source": "https://elevate.bio/about/team/",
+      "checked": "2026-12-26"
     }
   ],
   "stories": [

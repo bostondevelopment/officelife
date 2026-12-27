@@ -54,6 +54,27 @@
       "group": "leader",
       "source": "https://www.aura.com/about",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Jeff Belanger",
+      "title": "Chief People Officer",
+      "group": "executive",
+      "source": "https://www.aura.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Bill Lundregan",
+      "title": "Chief Legal Officer & Secretary",
+      "group": "executive",
+      "source": "https://www.aura.com/leadership",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Rekha Singh",
+      "title": "Chief Technology Officer",
+      "group": "executive",
+      "source": "https://www.aura.com/leadership",
+      "checked": "2026-12-26"
     }
   ]
 }
