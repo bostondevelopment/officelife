@@ -120,6 +120,8 @@
 #filters .ends [aria-pressed=true]{background:var(--text);color:#10161c}
 
 .views{display:grid}
+.views h3{margin:18px 0 2px;padding-bottom:6px;border-bottom:1px solid #2a3947;font-size:13px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.views h3:first-child{margin-top:4px}
 #filters .views button{display:flex;align-items:center;gap:14px;padding:12px 10px 10px;margin:0 -10px;border-radius:8px}
 #filters .views button:hover{background:#1a2733}
 .views span{flex:1}

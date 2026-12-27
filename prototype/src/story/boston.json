@@ -199,6 +199,14 @@
       ]
     },
     {
+      "id": "century",
+      "title": "A century at work",
+      "text": "All of these were already going in 1926. It is one of the ready-made views: each asks a question and sets the filters to answer it.",
+      "industries": [],
+      "preset": "founded=-1926",
+      "sources": []
+    },
+    {
       "id": "billion-dollar-club",
       "title": "The billion-dollar club",
       "text": "These all bring in $1 billion or more a year, counted across the whole organization. The revenue filter is set for you; move it to try your own.",

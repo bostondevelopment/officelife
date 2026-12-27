@@ -45,12 +45,23 @@ const OWNERSHIP = [['public', 'Public'], ['private', 'Private'], ['subsidiary', 
 
 /** Ready-made filters, each answering a question. `q` is the same text that goes in the address bar. They only ever set filters. */
 export const VIEWS = [
-  { name: 'Who is young and well funded?', how: 'Founded since 2015, raised $100M or more', q: 'founded=2015-&raised=100000000-' },
-  { name: 'Who is hiring the most?', how: '20 or more open jobs', q: 'openings=20-' },
-  { name: 'Who is tied to everyone?', how: '8 or more known connections', q: 'connections=8-' },
-  { name: 'Who has been here a century?', how: 'Founded in 1926 or earlier', q: 'founded=-1926' },
-  { name: 'Who are the giants?', how: 'Yearly revenue of $10B or more', q: 'revenue=10000000000-' },
-  { name: 'Who funds biotech?', how: 'Biotech and venture capital with money between them', q: 'industry=biotech,venture&links=money&ends=both' },
+  { group: "Money", name: "Who are the giants?", how: "Yearly revenue of $10B or more", q: "revenue=10000000000-" },
+  { group: "Money", name: "Who is in the billion-dollar club?", how: "Yearly revenue of $1B or more", q: "revenue=1000000000-" },
+  { group: "Money", name: "Who is worth the most?", how: "Market value of $10B or more", q: "market=10000000000-" },
+  { group: "Money", name: "Who has raised a fortune?", how: "$1B or more raised", q: "raised=1000000000-" },
+  { group: "Money", name: "Which nonprofits are heavyweights?", how: "Nonprofits with $1B or more in yearly revenue", q: "ownership=nonprofit&revenue=1000000000-" },
+  { group: "History", name: "Who was here before the light bulb?", how: "Founded in 1879 or earlier", q: "founded=-1879" },
+  { group: "History", name: "Who has been here a century?", how: "Founded in 1926 or earlier", q: "founded=-1926" },
+  { group: "History", name: "Where does the old money sit?", how: "Banks, insurers and investors from 1900 or earlier", q: "industry=bank,insurer,investing&founded=-1900" },
+  { group: "History", name: "Who is brand new?", how: "Founded since 2021", q: "founded=2021-" },
+  { group: "Growth and jobs", name: "Who is young and well funded?", how: "Founded since 2015, raised $100M or more", q: "founded=2015-&raised=100000000-" },
+  { group: "Growth and jobs", name: "Who is hiring the most?", how: "20 or more open jobs", q: "openings=20-" },
+  { group: "Growth and jobs", name: "Who employs the most?", how: "10,000 or more employees", q: "employees=10000-" },
+  { group: "Growth and jobs", name: "Who has the most room?", how: "Buildings of a million square feet or more", q: "building=1000000-" },
+  { group: "Ties", name: "Who is tied to everyone?", how: "8 or more known connections", q: "connections=8-" },
+  { group: "Ties", name: "Who funds biotech?", how: "Biotech and venture capital with money between them", q: "industry=biotech,venture&links=money&ends=both" },
+  { group: "Ties", name: "Which families run deep?", how: "Parents, spin-offs and the companies they started", q: "links=family" },
+  { group: "Ties", name: "Who is building AI together?", how: "AI companies and the partners they work with", q: "industry=ai,software&links=partner&ends=both" },
 ];
 
 /**

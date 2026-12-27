@@ -360,6 +360,11 @@ async function start() {
       if (view) {
         const card = $('tour').getBoundingClientRect(), beside = !small() && innerWidth > innerHeight;
         const pad = { left: beside ? Math.round(card.right) + 20 : 20, right: beside ? 40 : 20, top: small() ? 150 : 190, bottom: beside ? 110 : Math.round(innerHeight - card.top) + 20 };
+        // With the filters open there are two things to keep clear of: the panel as well as the card.
+        if (document.body.classList.contains('filtering')) {
+          const tray = $('filters').getBoundingClientRect();
+          Object.assign(pad, small() ? { top: Math.round(card.bottom) + 30, bottom: Math.round(innerHeight * .52) } : { left: Math.round(tray.right) + 20, right: beside ? Math.round(innerWidth - card.left) + 10 : 20 });
+        }
         const center = [(view[0][0] + view[1][0]) / 2, (view[0][1] + view[1][1]) / 2], turn = home.bearing * Math.PI / 180, pitch = 45;
         // How wide and tall the box looks once the map is turned and tilted, in kilometres.
         const east = apart([view[0][0], center[1]], [view[1][0], center[1]]), north = apart([center[0], view[0][1]], [center[0], view[1][1]]);
@@ -380,7 +385,12 @@ async function start() {
       if (!links) return; const still = links.still; links.still = true; // the story frames this itself
       if (links.on !== !!id) links.toggle(!!id); if (id) links.focusOn(id, false); links.still = still;
     },
-    panel: on => { if (on) ui.open('figures'); else ui.close(); },
+    panel: tab => {
+      if (!tab) return ui.close();
+      ui.open(tab);
+      // The view in use may sit below the fold: bring it up, so it can be seen switched on.
+      if (tab === 'views') setTimeout(() => { const tray = $('filters'), on = tray.querySelector('[data-act=view][aria-pressed=true]'); if (on) tray.scrollTop += on.getBoundingClientRect().top - tray.getBoundingClientRect().top - tray.clientHeight * .4; }, 250);
+    },
     finish: () => { glide({ ...home, elevation: 0, padding: FLAT }, 2200, settle); ui.open(); },
   });
 

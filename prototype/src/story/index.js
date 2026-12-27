@@ -13,9 +13,9 @@ export function mountStory({ city, filters, data, frame, ready, panel, wires, ad
     address(c.id); // each stop has its own link
     city.all = c.links ? false : area; // with lines on, only the connected stand out
     // every organization of the chapter in this city gets its sign; neighbouring towns get none
-    only(() => { filters.reset(); for (const id of c.industries) filters.pick('industry', id); if (c.figure) filters.setRange(c.figure.id, c.figure.min, null); });
+    only(() => { filters.reset(); for (const id of c.industries) filters.pick('industry', id); if (c.figure) filters.setRange(c.figure.id, c.figure.min, null); if (c.preset) { filters.read(new URLSearchParams(c.preset)); filters.changed(); } });
     only(() => wires(c.links ?? null)); // a stop about connections draws one organization's lines
-    panel(!!c.figure); // a stop about a figure opens the filters, so you can see it set
+    panel(c.figure ? 'figures' : c.preset ? 'views' : c.links ? 'ties' : null); // these stops open the filters on their own tab, so you can see what is set
     $('tour').hidden = false; document.body.classList.add('touring', 'story');
     $('tourText').innerHTML = `<small>${esc(story.title)}</small><b>${esc(c.title)}</b> ${esc(c.text)}`;
     $('tourStep').textContent = `${i + 1} of ${story.chapters.length}`;
@@ -28,7 +28,7 @@ export function mountStory({ city, filters, data, frame, ready, panel, wires, ad
 
   function hide() { at = null; address(null); city.all = false; $('tour').hidden = true; document.body.classList.remove('touring', 'story'); $('tourBack').hidden = false; $('tourEnd').textContent = 'End tour'; }
   /** Close the card and put the map back. */
-  function end() { if (!open()) return false; hide(); panel(false); wires(null); only(() => filters.reset()); return true; }
+  function end() { if (!open()) return false; hide(); panel(null); wires(null); only(() => filters.reset()); return true; }
 
   return {
     has: area => !!STORIES[area], isOpen: open, end,
