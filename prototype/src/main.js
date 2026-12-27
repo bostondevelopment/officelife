@@ -1,4 +1,5 @@
 import 'maplibre-gl/dist/maplibre-gl.css';
+import { track, filtered } from './analytics.js'; // first, so it sees the address the visitor arrived on
 import '@fontsource-variable/overpass';
 import './style.css';
 import maplibregl from 'maplibre-gl';
@@ -79,7 +80,7 @@ async function start() {
     minZoom: 7, maxZoom: 20.6, maxPitch: 78, maxBounds: [[w - 1.5, s - 1], [e + 1.5, n + 1]],
     canvasContextAttributes: { antialias: true }, attributionControl: false,
   });
-  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: 'Buildings: Overture Maps, OpenStreetMap, MassGIS. Trains: MBTA. Logos belong to their owners; not affiliated.' }));
+  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: 'Buildings: Overture Maps, OpenStreetMap, MassGIS. Trains: MBTA. Logos belong to their owners; not affiliated. Visits are measured with Google Analytics.' }));
   map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
   const city = new CityScene({ industries, activities: index.activities, casts: index.casts, mercator: maplibregl.MercatorCoordinate.fromLngLat(first.origin) });
   const filters = new Filters({ orgs: data.orgs, floors: new Map(Object.entries(data.sites).map(([id, x]) => [id, x.floor])), industries, types: TYPES, links: drawable(linkData, new Set(byId.keys())) });
@@ -136,7 +137,7 @@ async function start() {
     if (await pages.start()) return;
     const spot = city.spots.find(x => x.id === wanted); if (spot) { select(spot); return; }
     // A visit to the plain map opens on the story; a link to a building, a view or a filter goes where it says.
-    if ((asked.has('tour') || !location.search && !location.hash) && story.start(first.id, asked.get('tour'))) return;
+    if ((asked.has('tour') || [...asked.keys()].every(k => /^(utm_\w+|fbclid|gclid|msclkid)$/.test(k)) && !location.hash) && story.start(first.id, asked.get('tour'))) return;
     if (!view && !calm && !flying) map.flyTo({ ...home, duration: 5200, essential: true });
   }
 
@@ -213,6 +214,7 @@ async function start() {
     if (plain.chosen) { if (spot) plain.choose(null); else { selectPlain(null); return; } }
     if (city.selected === spot) { if (spot) { closeList(); if (!arrived) approach(spot, orbit); } return; }
     city.selected = spot; spin = false; $('tip').hidden = true;
+    if (spot) track('open_place', { place: spot.id });
     if (spot && small()) ui.close();
     $('panel').hidden = !spot; document.body.classList.toggle('chosen', !!spot);
     if (!spot) city.focus = null;
@@ -302,7 +304,7 @@ async function start() {
   });
   filters.onChange(() => {
     if (filters.active && plain.on) { plain.on = false; plain.only = null; $('plainKey').hidden = true; $('plainBtn')?.setAttribute('aria-pressed', 'false'); if (plain.chosen) selectPlain(null); }
-    if (stopAt >= 0) endTour(); story.changed(); applyFilters(); address();
+    if (stopAt >= 0) endTour(); story.changed(); applyFilters(); address(); filtered(filters.write(new URLSearchParams()), () => !!story?.isOpen());
   });
   /** Keep filters in the address bar, so a link brings back the same view. */
   let later = 0;
