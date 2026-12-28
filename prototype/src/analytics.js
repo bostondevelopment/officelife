@@ -1,6 +1,6 @@
 // Google Analytics. It only loads on the live site, so local work never shows up in the numbers;
 // everywhere else events still queue in window.dataLayer, where they can be read while testing.
-const ID = 'G-7KYWRMTN17', LIVE = location.hostname === 'bostondevelopment.github.io';
+const ID = 'G-7KYWRMTN17', LIVE = ['cityofboston.business', 'www.cityofboston.business', 'bostondevelopment.github.io'].includes(location.hostname);
 
 window.dataLayer = window.dataLayer || [];
 function gtag() { window.dataLayer.push(arguments); }

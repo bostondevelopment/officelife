@@ -2,7 +2,7 @@
 
 A 3D night map of Boston and Cambridge: who works where, what they do all day, and how they are connected. A fun side project.
 
-**Open it:** https://bostondevelopment.github.io/officelife/
+**Open it:** https://cityofboston.business/
 
 The app and its data are in [`prototype/`](prototype/README.md). Every push to `main` publishes the site.
 

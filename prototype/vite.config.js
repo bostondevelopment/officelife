@@ -4,7 +4,7 @@ import { esc } from './src/format.js';
 import { Book, enrich, placesOf } from './src/pages/render.js';
 
 // The public address. Change it here (or set SITE_URL) if the site moves; links people share are built from it.
-const SITE = (process.env.SITE_URL ?? 'https://bostondevelopment.github.io/officelife/').replace(/\/*$/, '/');
+const SITE = (process.env.SITE_URL ?? 'https://cityofboston.business/').replace(/\/*$/, '/');
 const at = p => fileURLToPath(new URL(p, import.meta.url)), json = p => JSON.parse(readFileSync(at(p), 'utf8'));
 
 /** Every city's pages, from the same data and words the app uses. */

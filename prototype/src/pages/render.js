@@ -97,8 +97,9 @@ export class Book {
     const list = this.links.filter(l => (l.from === o.id || l.to === o.id) && l.from !== l.to && l.current !== false && l.detail && link(l.source)); if (!list.length) return '';
     const row = l => {
       const id = l.from === o.id ? l.to : l.from, here = this.homes.get(id)?.[0], far = !here && this.away.get(id);
-      const to = here ? { href: this.url(this.routes.get(this.names.get(id))), name: here.org.name } : far ? { href: `${this.root}${far.territory}/${slugify(far.name)}/`, name: `${far.name} in ${far.area}` } : null;
-      return `<li><p>${esc(l.detail)}</p><a class="from" href="${link(l.source)}" target="_blank" rel="noopener">${esc(host(l.source))}</a>${to ? `<a class="hop" href="${esc(to.href)}">See ${esc(to.name)}</a>` : ''}${l.how === 'opened page' ? '' : '<small>Seen in search results only, not double-checked</small>'}</li>`;
+      const to = here ? { href: this.url(this.routes.get(this.names.get(id))), name: here.org.name, org: here.org } : far ? { href: `${this.root}${far.territory}/${slugify(far.name)}/`, name: `${far.name} in ${far.area}`, org: far } : null;
+      // The logo repeats the "See …" link beside it, so keyboards and screen readers get only the worded one.
+      return `<li>${to ? `<a class="mark" href="${esc(to.href)}" title="${esc(to.name)}" tabindex="-1" aria-hidden="true">${this.icon(to.org)}</a>` : ''}<p>${esc(l.detail)}</p><a class="from" href="${link(l.source)}" target="_blank" rel="noopener">${esc(host(l.source))}</a>${to ? `<a class="hop" href="${esc(to.href)}">See ${esc(to.name)}</a>` : ''}${l.how === 'opened page' ? '' : '<small>Seen in search results only, not double-checked</small>'}</li>`;
     };
     return `<section><h2>Connections</h2><ul class="links">${list.slice(0, 5).map(row).join('')}</ul>${list.length > 5 ? `<details><summary>${list.length - 5} more</summary><ul class="links">${list.slice(5).map(row).join('')}</ul></details>` : ''}</section>`;
   }

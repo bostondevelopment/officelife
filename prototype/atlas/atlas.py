@@ -407,7 +407,7 @@ def whole_map(orgs, live):
         best = {}  # the whole-organization figure where there is one, and the newest of those
         for f in sorted(o["facts"], key=lambda f: (f.get("scopeLevel") not in ("region", "territory", "site"), f["checked"])):
             if f["metric"] in FIGURES: best[f["metric"]] = {k: f[k] for k in ("metric", "value", "currency", "approx", "scope", "scopeLevel", "asOf", "label") if k in f}
-        out.append({"id": oid, "name": o["name"], "industries": o["industries"], **({"founded": o["founded"]} if o.get("founded") else {}), "leaders": [p["name"] for p in o["people"] if p["group"] == "leader"], "facts": list(best.values()), "presences": stays})
+        out.append({"id": oid, "name": o["name"], "industries": o["industries"], **({"founded": o["founded"]} if o.get("founded") else {}), **({"logo": o["logo"]} if o.get("logo") else {}), "leaders": [p["name"] for p in o["people"] if p["group"] == "leader"], "facts": list(best.values()), "presences": stays})
     # Every town in the states we have planned, so search can answer for places that are not mapped yet. A town belongs to an area when its middle is inside it.
     towns = []; inside = lambda b, p: b[0] < p[0] < b[2] and b[1] < p[1] < b[3]
     for f in sorted((ROOT / "states").glob("*/plan.json")):
