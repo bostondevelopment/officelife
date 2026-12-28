@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/organization.schema.json",
+  "id": "subconscious",
+  "name": "Subconscious",
+  "legalName": "Subconscious Systems Technologies, Inc.",
+  "industries": [
+    "ai"
+  ],
+  "domain": "subconscious.dev",
+  "founders": {
+    "names": [
+      "Jack O'Brien",
+      "Hongyin Luo"
+    ],
+    "source": "https://www.subconscious.dev/blog/subconscious-raises-5-1-million-to-build-the-inference-platform-for-long-running-agents"
+  },
+  "logo": {
+    "file": "subconscious.png",
+    "aspect": 1.0,
+    "source": "https://www.subconscious.dev/android-chrome-192x192.png"
+  },
+  "presences": [
+    {
+      "site": "boston:cic",
+      "role": "Office",
+      "status": "open",
+      "rank": 60,
+      "source": "https://www.subconscious.dev/privacy"
+    }
+  ],
+  "facts": [
+    {
+      "metric": "raised",
+      "value": 5100000,
+      "scope": "pre-seed and seed rounds together",
+      "scopeLevel": "world",
+      "asOf": "September 2026",
+      "source": "https://www.subconscious.dev/blog/subconscious-raises-5-1-million-to-build-the-inference-platform-for-long-running-agents",
+      "currency": "USD",
+      "status": "confirmed",
+      "checked": "2026-12-28"
+    },
+    {
+      "metric": "openings",
+      "value": 2,
+      "scope": "roles listed for Boston",
+      "scopeLevel": "world",
+      "asOf": "28 December 2026",
+      "source": "https://www.subconscious.dev/careers",
+      "status": "confirmed",
+      "checked": "2026-12-28"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jack O'Brien",
+      "title": "Co-Founder and CEO",
+      "source": "https://www.subconscious.dev/blog/subconscious-raises-5-1-million-to-build-the-inference-platform-for-long-running-agents",
+      "group": "leader",
+      "checked": "2026-12-28"
+    },
+    {
+      "name": "Hongyin Luo",
+      "title": "Co-Founder and CTO",
+      "source": "https://www.subconscious.dev/blog/subconscious-raises-5-1-million-to-build-the-inference-platform-for-long-running-agents",
+      "group": "executive",
+      "checked": "2026-12-28"
+    }
+  ],
+  "stories": [
+    {
+      "kind": "fact",
+      "text": "Subconscious was born out of MIT research on helping AI agents keep long jobs in their heads without paying for every word again.",
+      "source": "https://www.subconscious.dev/blog/subconscious-raises-5-1-million-to-build-the-inference-platform-for-long-running-agents"
+    },
+    {
+      "kind": "fact",
+      "text": "The team's mascot is called Alpha, also known as Alpha Go.",
+      "source": "https://www.subconscious.dev/about"
+    }
+  ]
+}

@@ -8857,6 +8857,32 @@
    "source": "https://www.bostonjcc.org/calendar/walk-and-talk-health-walking-group/2026-12-08/",
    "how": "opened page",
    "checked": "2026-12-26"
+  },
+  {
+   "from": "mit",
+   "to": "subconscious",
+   "type": "family",
+   "label": "research that became",
+   "detail": "Subconscious was born out of MIT research into making AI inference more efficient.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.subconscious.dev/blog/subconscious-raises-5-1-million-to-build-the-inference-platform-for-long-running-agents",
+   "how": "opened page",
+   "checked": "2026-12-28"
+  },
+  {
+   "from": "underscore",
+   "to": "subconscious",
+   "type": "money",
+   "label": "invested in",
+   "detail": "Underscore VC joined the $5.1 million pre-seed and seed rounds for Subconscious.",
+   "since": "2026",
+   "until": null,
+   "current": true,
+   "source": "https://www.subconscious.dev/blog/subconscious-raises-5-1-million-to-build-the-inference-platform-for-long-running-agents",
+   "how": "opened page",
+   "checked": "2026-12-28"
   }
  ]
 }
