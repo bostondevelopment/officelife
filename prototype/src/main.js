@@ -80,7 +80,7 @@ async function start() {
     minZoom: 7, maxZoom: 20.6, maxPitch: 78, maxBounds: [[w - 1.5, s - 1], [e + 1.5, n + 1]],
     canvasContextAttributes: { antialias: true }, attributionControl: false,
   });
-  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: 'Buildings: Overture Maps, OpenStreetMap, MassGIS. Trains: MBTA. Logos belong to their owners; not affiliated. Visits are measured with Google Analytics.' }));
+  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: 'Buildings: Overture Maps, OpenStreetMap, MassGIS. Trains: MBTA. Logos belong to their owners; not affiliated. Not affiliated with the City of Boston. Visits are measured with Google Analytics.' }));
   map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
   const city = new CityScene({ industries, activities: index.activities, casts: index.casts, mercator: maplibregl.MercatorCoordinate.fromLngLat(first.origin) });
   const filters = new Filters({ orgs: data.orgs, floors: new Map(Object.entries(data.sites).map(([id, x]) => [id, x.floor])), industries, types: TYPES, links: drawable(linkData, new Set(byId.keys())) });
