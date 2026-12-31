@@ -4,7 +4,7 @@
   "chapters": [
     {
       "id": "schools",
-      "title": "It started with colleges",
+      "title": "Where the talent starts",
       "text": "Harvard was founded in 1636 and is the oldest college in the United States. MIT followed in 1861, and research grew up around both.",
       "sources": [
         "https://www.harvard.edu/about/",
@@ -20,7 +20,7 @@
         "bank",
         "insurer"
       ],
-      "title": "Banks and insurers come first",
+      "title": "The foundations of finance",
       "text": "State Street traces its start to 1792, and Eastern Bank followed in 1818. John Hancock opened in 1862 and Liberty Mutual in 1912.",
       "sources": [
         "https://s203.q4cdn.com/888565246/files/doc_financials/2025/ar/SSC_AR_2025_RGB_FINAL.pdf",
@@ -44,7 +44,7 @@
         "manufacturing",
         "brand"
       ],
-      "title": "Boston makes things",
+      "title": "Brands built here",
       "text": "Gillette sold 51 razors in its first year. New Balance started out making arch supports, and Converse began in Malden as a rubber shoe company.",
       "sources": [
         "https://en.wikipedia.org/wiki/Gillette",
@@ -54,7 +54,7 @@
     },
     {
       "id": "hospitals",
-      "title": "Then the hospitals",
+      "title": "Medicine's proving ground",
       "text": "In Longwood, researchers at Boston Children's grew poliovirus in 1949, opening the way to polio vaccines. Across town, Mass General had already given ether anesthesia its first public showing, in 1846.",
       "sources": [
         "https://en.wikipedia.org/wiki/Ether_Dome",
@@ -80,7 +80,7 @@
         "investing",
         "venture"
       ],
-      "title": "The city that minds the money",
+      "title": "Where capital compounds",
       "text": "Money made here went back to work. Wellington traces to a 1928 fund, Fidelity arrived in 1946, and Bain Capital began in 1984.",
       "sources": [
         "https://en.wikipedia.org/wiki/Walter_L._Morgan",
@@ -102,7 +102,7 @@
       "industries": [
         "services"
       ],
-      "title": "Law and consulting",
+      "title": "The trusted advisors",
       "text": "Two Harvard Law graduates started Ropes & Gray in 1865. Boston Consulting Group began in 1963 with one employee, and Bill Bain opened Bain & Company in his Beacon Hill apartment in 1973.",
       "sources": [
         "https://en.wikipedia.org/wiki/Ropes_%26_Gray",
@@ -122,7 +122,7 @@
     },
     {
       "id": "kendall-square",
-      "title": "Kendall Square turns to biology",
+      "title": "Biotech's home turf",
       "text": "Biogen dates to 1978. Research centers grew up nearby, and Whitehead's genome center made the largest single contribution to the Human Genome Project.",
       "sources": [
         "https://news.mit.edu/2025/biogen-to-consolidate-operations-first-mit-k",
@@ -147,7 +147,7 @@
       "industries": [
         "software"
       ],
-      "title": "Then software",
+      "title": "Scaling software",
       "text": "Boston's tech companies keep coming. Akamai's name is Hawaiian for clever, Wayfair began with a single website selling media stands, and Toast began as a phone payment app.",
       "sources": [
         "https://en.wikipedia.org/wiki/Akamai_Technologies",
@@ -157,7 +157,7 @@
     },
     {
       "id": "ai",
-      "title": "And now, AI",
+      "title": "The AI frontier",
       "text": "Liquid AI spun out of MIT's computer science and AI lab. Lila uses AI to run lab experiments, and most of the team at Suno, which makes AI music, are musicians.",
       "sources": [
         "https://www.liquid.ai/company",
@@ -180,7 +180,7 @@
     },
     {
       "id": "connections",
-      "title": "Everyone knows someone",
+      "title": "The network effect",
       "text": "Follow the lines out of MIT. It co-founded the Broad Institute, created The Engine to help science startups, and saw Liquid AI and Draper spin out of its labs.",
       "industries": [],
       "links": "mit",
@@ -200,7 +200,7 @@
     },
     {
       "id": "century",
-      "title": "A century at work",
+      "title": "Built to last",
       "text": "All of these were already going in 1926. It is one of the ready-made views: each asks a question and sets the filters to answer it.",
       "industries": [],
       "preset": "founded=-1926",
