@@ -159,7 +159,7 @@ async function start() {
     if (!pages?.open) search.where(z < 9.5 ? nearestArea(c).parent ?? '' : areas.at(c, .6)?.name ?? near2(c));
     if (z > (links?.on ? 9.4 : FADE.in) - .2 && !(flying && heading && !areas.live.has(heading))) areas.follow(c, heading && flying ? .1 : Math.max(1.5, KM()));
   }
-  const titled = () => here ? `Office Life: ${here.name}` : 'Office Life', nearestArea = c => list.reduce((a, b) => apart(b.home.center, c) < apart(a.home.center, c) ? b : a);
+  const titled = () => here ? `City of Boston Business: ${here.name}` : 'City of Boston Business', nearestArea = c => list.reduce((a, b) => apart(b.home.center, c) < apart(a.home.center, c) ? b : a);
   const near2 = c => { let best = null; for (const t of data.towns) { const d = apart(t.at, c); if (d < 12 && (!best || d < best.d)) best = { t, d }; } return best ? `Near ${best.t.name}` : nearestArea(c).parent ?? ''; };
   map.on('move', () => { if (performance.now() - looked > 160) look(); });
   map.on('moveend', () => { clearTimeout(saver); saver = setTimeout(() => { look(); if (roamed && !story?.isOpen() && !pages?.open && !city.selected && !spin && !flying) history.replaceState(null, '', mapUrl(null)); }, 300); });

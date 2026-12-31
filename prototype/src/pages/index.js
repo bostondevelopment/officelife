@@ -47,7 +47,7 @@ export class Pages {
       if (now) el.classList.add('in'); else requestAnimationFrame(() => requestAnimationFrame(() => { if (this.open) el.classList.add('in'); }));
     }
     if (this.city.selected !== r.spot) this.select(r.spot);
-    this.back.href = this.mapUrl(r.spot); document.title = `${r.book.title(r)} | Office Life`;
+    this.back.href = this.mapUrl(r.spot); document.title = `${r.book.title(r)} | City of Boston Business`;
     this.city.focus = r.org && r.spot.tenants.length > 1 ? r.org.id : null; this.wake();
     if (!same) this.pose(r.spot, now ? 0 : from ? 2300 : 1500);
     const fill = () => {
@@ -82,7 +82,7 @@ export class Pages {
 
   share() {
     const r = this.open, b = r?.book; if (!r) return; const url = new URL(b.url(b.main(r)), location.origin).href, title = b.title(r), text = b.lines(r).join('. ');
-    this.card.innerHTML = `<h2>Share ${esc(title)}</h2><figure><img alt="" width="1200" height="630" src="${esc(b.root)}share/${esc(b.city.id)}/${esc(b.main(r).slug)}.jpg"><figcaption><b>${esc(title)} | Office Life</b><span>${esc(text)}</span></figcaption></figure><div class="do"><button class="go">Copy link</button>${navigator.share ? '<button class="send">Send</button>' : ''}<button class="shut">Close</button></div>`;
+    this.card.innerHTML = `<h2>Share ${esc(title)}</h2><figure><img alt="" width="1200" height="630" src="${esc(b.root)}share/${esc(b.city.id)}/${esc(b.main(r).slug)}.jpg"><figcaption><b>${esc(title)} | City of Boston Business</b><span>${esc(text)}</span></figcaption></figure><div class="do"><button class="go">Copy link</button>${navigator.share ? '<button class="send">Send</button>' : ''}<button class="shut">Close</button></div>`;
     const on = (s, f) => { const x = this.card.querySelector(s); if (x) x.onclick = f; };
     this.card.querySelector('img').onerror = ev => ev.target.remove();
     on('.go', async ev => { const t = ev.target; try { await navigator.clipboard.writeText(url); t.textContent = 'Link copied'; } catch { t.outerHTML = `<input readonly aria-label="Link" value="${esc(url)}">`; this.card.querySelector('input').select(); } });

@@ -1,4 +1,4 @@
-# Office Life
+# City of Boston Business
 
 A 3D night map of Boston and Cambridge, with a first set of places in Waltham, Watertown, Newton, Lexington and Quincy. Company offices, hospitals, campuses, stadiums and museums stand on their real lots, with their logos above them and people going about their work.
 

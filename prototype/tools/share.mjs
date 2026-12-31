@@ -8,7 +8,7 @@ import { chrome } from './chrome.mjs';
 
 const LOOK = 2, OUT = new URL('../public/share/', import.meta.url), LIST = new URL('made.json', OUT), args = process.argv.slice(2), all = args.includes('--all'), only = args.filter(a => !a.startsWith('--'));
 const CSS = `html #page .bar,html #page .sheet,#hubPanel{display:none!important}html #page .hero{height:630px;cursor:default}html #page .say{width:640px;margin:0;padding:0 0 44px 52px;opacity:1;transform:none}html #page .say h1{font-size:72px;margin-bottom:14px}html #page .say h1.long{font-size:52px}html #page .say p{font-size:25px;line-height:1.35}html #page .in-b{font-size:25px;text-decoration:none!important}html #page .hero::after{height:90px}
-html #page::before{content:"Office Life";position:fixed;left:52px;top:40px;z-index:9;font-size:27px;font-weight:800;line-height:1}
+html #page::before{content:"City of Boston Business";position:fixed;left:52px;top:40px;z-index:9;font-size:27px;font-weight:800;line-height:1}
 .cover>:not(#map,#page){display:none!important}.cover .maplibregl-control-container{display:none}`;
 
 const made = existsSync(LIST) ? JSON.parse(readFileSync(LIST, 'utf8')) : {}, jobs = [], keep = new Set();
